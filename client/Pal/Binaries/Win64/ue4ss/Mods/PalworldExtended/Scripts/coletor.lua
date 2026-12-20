@@ -1725,6 +1725,12 @@ end
 function P.coletorTick(b)
     pcall(jorGravar)
     if desligado or not C.ligado() then return end
+    -- Cliente de servidor dedicado: quem coleta e o SERVIDOR (ele recebe o nivel comprado pelo "coletor nivel N" do
+    -- servcmd e mexe nos baus/drops de verdade). No cliente a rodada so alteraria copias locais (replicadas) dos baus.
+    if P.servcmd and P.servcmd.clienteRemoto then
+        local okr, remoto = pcall(P.servcmd.clienteRemoto)
+        if okr and remoto == true then return end
+    end
     if os.clock() < pausaAte then return end
     if pendente then if (b or 0) % 4 ~= 3 then return end elseif (b or 0) % INTERVALO ~= 7 then return end   -- com trabalho acumulado: a cada 1 s
     if P.mundoDesde and (P.t - P.mundoDesde) < ESPERA_MUNDO then return end

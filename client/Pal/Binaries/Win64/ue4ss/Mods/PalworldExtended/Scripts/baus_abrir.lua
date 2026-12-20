@@ -208,13 +208,85 @@ local function escreverSlot(sl, id, qtd)
     return lido == id
 end
 
+-- Maestria Dungeon Master: XP por bau aberto. +1 em bau comum, +5 em bau de masmorra (loteria/id com "Dungeon" ou
+-- interior da masmorra em Z < -30000, o mesmo corte do maestrias_gat). Roda no servidor (ganchos de abertura), 1x por
+-- bau (trava feitos[k] logo abaixo); nao depende do sorteio de loot (bauTier) nem de o loot ser "do mundo".
+local DENTRO_Z_BAU = -30000
+local function txtBau(v)
+    if type(v) == "string" then return v end
+    return P.safe(function() return v.Key:ToString() end) or P.safe(function() return v:ToString() end)
+end
+local function loteriaDoBau(o)
+    local achado
+    local function ler(obj, cls, prof)
+        if achado or not obj or not cls or prof > 2 then return end
+        local passos = 0
+        while P.valid(cls) and passos < 8 and not achado do
+            pcall(function() cls:ForEachProperty(function(pr)
+                if achado then return end
+                local nm = pr:GetFName():ToString()
+                local baixo = nm:lower()
+                if baixo:find("lottery", 1, true) then
+                    local sv = txtBau(P.safe(function() return obj[nm] end))
+                    if type(sv) == "string" and sv ~= "" and sv ~= "None" then achado = sv end
+                end
+                local tipo = pr:GetClass():GetFName():ToString()
+                if tipo == "StructProperty" and (baixo:find("parameter") or baixo:find("save") or baixo:find("init") or baixo:find("treasure")) then
+                    ler(P.safe(function() return obj[nm] end), P.safe(function() return pr:GetStruct() end), prof + 1)
+                end
+            end) end)
+            cls = P.safe(function() return cls:GetSuperStruct() end)
+            passos = passos + 1
+        end
+    end
+    ler(o, P.safe(function() return o:GetClass() end), 0)
+    return achado
+end
+local function zDoBau(modelo, ator)
+    for _, o in ipairs({ modelo, ator }) do
+        if P.valid(o) then
+            local tr = P.safe(function() return o:GetTransform() end)
+            local t = tr and P.safe(function() return tr.Translation end)
+            local z = t and P.num(P.safe(function() return t.Z end))
+            if z then return z end
+            local l = P.safe(function() return o:K2_GetActorLocation() end)
+            z = l and P.num(P.safe(function() return l.Z end))
+            if z then return z end
+        end
+    end
+end
+local function bauDeMasmorra(modelo, ator)
+    for _, o in ipairs({ modelo, ator }) do
+        if P.valid(o) then
+            local lot = loteriaDoBau(o)
+            if type(lot) == "string" and lot:find("Dungeon", 1, true) then return true end
+            local c = P.safe(function() return o.CachedFieldLotteryName:ToString() end)
+            if type(c) == "string" and c:find("Dungeon", 1, true) then return true end
+            local mid = P.safe(function() return o:GetMapObjectId():ToString() end)
+            if type(mid) == "string" and mid:find("Dungeon", 1, true) then return true end
+        end
+    end
+    local z = zDoBau(modelo, ator)
+    return z ~= nil and z < DENTRO_Z_BAU
+end
+local function xpBau(modelo, ator)
+    local M = P.maestria
+    if not (M and M.xp) then return end
+    local uid
+    if M.uidDeAtor then uid = M.uidDeAtor(ator) end
+    if not uid and M.uidPerto then uid = M.uidPerto(modelo) end
+    local masm = bauDeMasmorra(modelo, ator)
+    P.noJogo(function() M.xp("masmorra", masm and 5 or 1, masm and "bau de masmorra" or "bau aberto", uid) end)
+end
+
 local function refazer(modelo, origem, ator)
-    if P.cfg.bauTier == false then return end
     if not P.valid(modelo) then return end
     local k = P.safe(function() return modelo:GetAddress() end)
     if k and feitos[k] and P.agora() - feitos[k] < 5 then return end
     if k then feitos[k] = P.agora() end
     if P.safe(function() return modelo.bOpened end) == true then return end
+    pcall(xpBau, modelo, ator)                               -- +1/+5 XP de Dungeon Master por bau aberto
+    if P.cfg.bauTier == false then return end
     local t = P.bauTier or 1
     local G = gruposDo(t)
     if not G then return end
