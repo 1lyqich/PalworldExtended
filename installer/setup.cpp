@@ -385,7 +385,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.2.4";
+static const wchar_t* kAppVersion = L"2.3.0";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -1188,6 +1188,8 @@ struct UpdateCheck
     std::wstring err, version, notes;
     int files = 0;
     long long bytes = 0;
+    int coreCount = 0, pakCount = 0;
+    long long totalBytes = 0;
 };
 static UpdateCheck g_upd;
 static std::atomic<bool> g_checking{ false };
@@ -1201,6 +1203,12 @@ static UpdateCheck DoCheck(const std::wstring& gameDirIn)
     RemoteManifest man = ParseRemoteManifest(mtext);
     if (!man.valid) { u.error = true; u.err = L"некорректный manifest.txt"; return u; }
     u.version = man.version; u.notes = man.notes;
+    u.coreCount = (int)man.core.size();
+    u.pakCount = (int)man.paks.size();
+    u.totalBytes = 0;
+    for (const auto& e : man.core) u.totalBytes += e.size;
+    if (!man.paksZ.empty()) { for (const auto& e : man.paksZ) u.totalBytes += e.csize; }
+    else { for (const auto& e : man.paks) u.totalBytes += e.size; }
     std::wstring gameDir = CleanPath(gameDirIn);
     if (gameDir.empty() || !LooksLikeGameDir(gameDir)) { u.error = true; u.needGameDir = true; u.err = L"сначала укажи папку игры"; return u; }
     LocalState st = LoadState(gameDir);
@@ -1744,9 +1752,11 @@ static const int WM_APP_DONE = WM_APP + 2;
 static const int WM_APP_UPD = WM_APP + 4;
 struct ProgMsg { std::wstring status, info; int done = 0, total = 0; };
 
-static const float CW = 780.0f;      // логическая ширина контента
-static const float CH = 600.0f;      // логическая высота контента
+static const float CW = 1000.0f;     // логическая ширина контента
+static const float CH = 640.0f;      // логическая высота контента
 static const float SHADOW = 20.0f;   // поле под тень
+static const float SIDEW = 240.0f;   // ширина боковой панели
+static const float TOPH = 62.0f;     // высота верхней полосы
 
 static HWND g_hwnd = nullptr;
 static HINSTANCE g_hInst = nullptr;
@@ -1754,8 +1764,10 @@ static Bitmap* g_iconBmp = nullptr;
 static std::wstring g_gameDir;
 static std::wstring g_status = L"Готов к установке";
 static std::wstring g_progInfo;
+static std::wstring g_lastMsg;
 static int g_done = 0, g_total = 0;
 static int g_state = 0;           // 0 idle, 1 working, 2 done-ok, 3 error
+static int g_page = 0;            // 0 обзор, 1 журнал, 2 о моде
 static int g_hover = -1;
 static bool g_tracking = false;
 static int g_autoOp = 0;          // 0 install, 1 uninstall, 2 clean
@@ -1763,7 +1775,8 @@ static bool g_autoStart = false;
 static std::thread g_worker;
 
 static int g_lastOp = 0;
-enum { BTN_INSTALL = 1, BTN_UNINSTALL = 2, BTN_BROWSE = 3, BTN_EXIT = 4, BTN_CLEAN = 5, BTN_MIN = 6, BTN_CLOSE = 7, BTN_UPDATE = 8 };
+enum { BTN_INSTALL = 1, BTN_UNINSTALL = 2, BTN_BROWSE = 3, BTN_EXIT = 4, BTN_CLEAN = 5, BTN_MIN = 6, BTN_CLOSE = 7, BTN_UPDATE = 8,
+       BTN_NAV0 = 9, BTN_NAV1 = 10, BTN_NAV2 = 11, BTN_GITHUB = 12, BTN_OPEN = 13, BTN_OPENLOG = 14 };
 enum { OP_INSTALL = 0, OP_UNINSTALL = 1, OP_CLEAN = 2, OP_UPDATE = 3, OP_ONLINE = 4 };
 
 static const wchar_t* kClassName = L"PWESetupWindow";
@@ -1778,6 +1791,54 @@ static void DrawTextLeft(Graphics& g, const std::wstring& s, Font& f, Brush& br,
     StringFormat sf; sf.SetAlignment(al); sf.SetLineAlignment(StringAlignmentCenter); sf.SetTrimming(tr); sf.SetFormatFlags(StringFormatFlagsNoWrap);
     RectF rc(x, y, w, h);
     g.DrawString(s.c_str(), (INT)s.size(), &f, rc, &sf, &br);
+}
+
+static float TextW(Graphics& g, const std::wstring& s, Font& f)
+{
+    StringFormat sf(StringFormat::GenericTypographic());
+    RectF rc; g.MeasureString(s.c_str(), (INT)s.size(), &f, PointF(0, 0), &sf, &rc);
+    return rc.Width;
+}
+
+static float TrackedWidth(Graphics& g, const std::wstring& s, Font& f, float track)
+{
+    StringFormat sf(StringFormat::GenericTypographic());
+    float w = 0;
+    for (size_t i = 0; i < s.size(); i++)
+    {
+        RectF rc; g.MeasureString(s.c_str() + i, 1, &f, PointF(0, 0), &sf, &rc);
+        w += rc.Width;
+        if (i + 1 < s.size()) w += track;
+    }
+    return w;
+}
+
+// Текст с разрядкой (для мелких заголовков-«капсов»)
+static float DrawTracked(Graphics& g, const std::wstring& s, Font& f, Brush& br, float x, float y, float h, float track, StringAlignment al = StringAlignmentNear)
+{
+    float w = TrackedWidth(g, s, f, track);
+    if (al == StringAlignmentCenter) x -= w * 0.5f;
+    else if (al == StringAlignmentFar) x -= w;
+    StringFormat sf(StringFormat::GenericTypographic());
+    sf.SetFormatFlags(StringFormatFlagsNoWrap);
+    float lh = f.GetHeight(&g);
+    float ty = y + (h - lh) * 0.5f;
+    float cx = x;
+    for (size_t i = 0; i < s.size(); i++)
+    {
+        g.DrawString(s.c_str() + i, 1, &f, PointF(cx, ty), &sf, &br);
+        RectF rc; g.MeasureString(s.c_str() + i, 1, &f, PointF(0, 0), &sf, &rc);
+        cx += rc.Width + track;
+    }
+    return w;
+}
+
+static std::wstring FirstLine(const std::wstring& s)
+{
+    size_t p = s.find(L'\n');
+    std::wstring r = (p == std::wstring::npos) ? s : s.substr(0, p);
+    while (!r.empty() && (r.back() == L'\r' || r.back() == L' ')) r.pop_back();
+    return r;
 }
 
 static void RoundRectPath(GraphicsPath& p, const RectF& r, float rad)
@@ -1809,11 +1870,129 @@ static void FillRadial(Graphics& g, float cx, float cy, float rx, float ry, cons
     pg.SetSurroundColors(cols, &n);
     g.FillPath(&pg, &p);
 }
+static Color Tint(const Color& c, int a)
+{
+    if (a < 0) a = 0; if (a > 255) a = 255;
+    return Color((BYTE)a, c.GetR(), c.GetG(), c.GetB());
+}
+
+// ---- векторные значки (рисуются кодом, без растров)
+static void IconGrid(Graphics& g, const RectF& b, const Color& c)
+{
+    SolidBrush br(c);
+    float gap = b.Width * 0.14f, s = (b.Width - gap) * 0.5f, rad = s * 0.28f;
+    for (int i = 0; i < 2; i++) for (int j = 0; j < 2; j++) FillRound(g, RectF(b.X + j * (s + gap), b.Y + i * (s + gap), s, s), rad, &br);
+}
+static void IconTerm(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.8f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    GraphicsPath path; RoundRectPath(path, RectF(b.X + b.Width * 0.08f, b.Y + b.Height * 0.16f, b.Width * 0.84f, b.Height * 0.68f), b.Width * 0.2f);
+    g.DrawPath(&p, &path);
+    g.DrawLine(&p, b.X + b.Width * 0.28f, b.Y + b.Height * 0.40f, b.X + b.Width * 0.44f, b.Y + b.Height * 0.50f);
+    g.DrawLine(&p, b.X + b.Width * 0.44f, b.Y + b.Height * 0.50f, b.X + b.Width * 0.28f, b.Y + b.Height * 0.60f);
+    g.DrawLine(&p, b.X + b.Width * 0.56f, b.Y + b.Height * 0.62f, b.X + b.Width * 0.72f, b.Y + b.Height * 0.62f);
+}
+static void IconInfo(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.8f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound);
+    g.DrawEllipse(&p, b.X + b.Width * 0.10f, b.Y + b.Height * 0.10f, b.Width * 0.80f, b.Height * 0.80f);
+    g.DrawLine(&p, b.X + b.Width * 0.50f, b.Y + b.Height * 0.46f, b.X + b.Width * 0.50f, b.Y + b.Height * 0.68f);
+    SolidBrush br(c); float r = b.Width * 0.075f;
+    g.FillEllipse(&br, b.X + b.Width * 0.50f - r, b.Y + b.Height * 0.31f - r, r * 2, r * 2);
+}
+static void IconCode(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.8f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    PointF l[3] = { PointF(b.X + b.Width * 0.38f, b.Y + b.Height * 0.24f), PointF(b.X + b.Width * 0.10f, b.Y + b.Height * 0.50f), PointF(b.X + b.Width * 0.38f, b.Y + b.Height * 0.76f) };
+    g.DrawLines(&p, l, 3);
+    PointF r[3] = { PointF(b.X + b.Width * 0.62f, b.Y + b.Height * 0.24f), PointF(b.X + b.Width * 0.90f, b.Y + b.Height * 0.50f), PointF(b.X + b.Width * 0.62f, b.Y + b.Height * 0.76f) };
+    g.DrawLines(&p, r, 3);
+}
+static void IconArrowNE(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    g.DrawLine(&p, b.X + b.Width * 0.20f, b.Y + b.Height * 0.80f, b.X + b.Width * 0.80f, b.Y + b.Height * 0.20f);
+    g.DrawLine(&p, b.X + b.Width * 0.36f, b.Y + b.Height * 0.20f, b.X + b.Width * 0.80f, b.Y + b.Height * 0.20f);
+    g.DrawLine(&p, b.X + b.Width * 0.80f, b.Y + b.Height * 0.20f, b.X + b.Width * 0.80f, b.Y + b.Height * 0.64f);
+}
+static void IconFolder(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    GraphicsPath body; RoundRectPath(body, RectF(b.X + b.Width * 0.10f, b.Y + b.Height * 0.30f, b.Width * 0.80f, b.Height * 0.52f), b.Width * 0.14f);
+    g.DrawPath(&p, &body);
+    g.DrawLine(&p, b.X + b.Width * 0.14f, b.Y + b.Height * 0.30f, b.X + b.Width * 0.14f, b.Y + b.Height * 0.22f);
+    g.DrawLine(&p, b.X + b.Width * 0.14f, b.Y + b.Height * 0.22f, b.X + b.Width * 0.44f, b.Y + b.Height * 0.22f);
+    g.DrawLine(&p, b.X + b.Width * 0.44f, b.Y + b.Height * 0.22f, b.X + b.Width * 0.52f, b.Y + b.Height * 0.30f);
+}
+static void IconDownload(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(2.0f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    g.DrawEllipse(&p, b.X + b.Width * 0.08f, b.Y + b.Height * 0.08f, b.Width * 0.84f, b.Height * 0.84f);
+    g.DrawLine(&p, b.X + b.Width * 0.50f, b.Y + b.Height * 0.30f, b.X + b.Width * 0.50f, b.Y + b.Height * 0.68f);
+    g.DrawLine(&p, b.X + b.Width * 0.34f, b.Y + b.Height * 0.52f, b.X + b.Width * 0.50f, b.Y + b.Height * 0.68f);
+    g.DrawLine(&p, b.X + b.Width * 0.66f, b.Y + b.Height * 0.52f, b.X + b.Width * 0.50f, b.Y + b.Height * 0.68f);
+}
+static void IconShield(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    PointF pts[6] = { PointF(b.X + b.Width * 0.50f, b.Y + b.Height * 0.10f), PointF(b.X + b.Width * 0.84f, b.Y + b.Height * 0.24f), PointF(b.X + b.Width * 0.84f, b.Y + b.Height * 0.50f),
+                      PointF(b.X + b.Width * 0.50f, b.Y + b.Height * 0.90f), PointF(b.X + b.Width * 0.16f, b.Y + b.Height * 0.50f), PointF(b.X + b.Width * 0.16f, b.Y + b.Height * 0.24f) };
+    g.DrawPolygon(&p, pts, 6);
+}
+static void IconWindow(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound);
+    GraphicsPath body; RoundRectPath(body, RectF(b.X + b.Width * 0.10f, b.Y + b.Height * 0.16f, b.Width * 0.80f, b.Height * 0.68f), b.Width * 0.16f);
+    g.DrawPath(&p, &body);
+    g.DrawLine(&p, b.X + b.Width * 0.10f, b.Y + b.Height * 0.40f, b.X + b.Width * 0.90f, b.Y + b.Height * 0.40f);
+    g.DrawLine(&p, b.X + b.Width * 0.28f, b.Y + b.Height * 0.60f, b.X + b.Width * 0.50f, b.Y + b.Height * 0.60f);
+}
+static void IconTarget(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound);
+    float cx = b.X + b.Width * 0.5f, cy = b.Y + b.Height * 0.5f, r = b.Width * 0.34f;
+    g.DrawEllipse(&p, cx - r, cy - r, r * 2, r * 2);
+    SolidBrush br(c); float r2 = b.Width * 0.11f;
+    g.FillEllipse(&br, cx - r2, cy - r2, r2 * 2, r2 * 2);
+    g.DrawLine(&p, cx, b.Y + b.Height * 0.08f, cx, b.Y + b.Height * 0.20f);
+    g.DrawLine(&p, cx, b.Y + b.Height * 0.80f, cx, b.Y + b.Height * 0.92f);
+    g.DrawLine(&p, b.X + b.Width * 0.08f, cy, b.X + b.Width * 0.20f, cy);
+    g.DrawLine(&p, b.X + b.Width * 0.80f, cy, b.X + b.Width * 0.92f, cy);
+}
+static void IconLayers(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    PointF top[4] = { PointF(b.X + b.Width * 0.50f, b.Y + b.Height * 0.12f), PointF(b.X + b.Width * 0.90f, b.Y + b.Height * 0.34f),
+                      PointF(b.X + b.Width * 0.50f, b.Y + b.Height * 0.56f), PointF(b.X + b.Width * 0.10f, b.Y + b.Height * 0.34f) };
+    g.DrawPolygon(&p, top, 4);
+    PointF l1[3] = { PointF(b.X + b.Width * 0.12f, b.Y + b.Height * 0.52f), PointF(b.X + b.Width * 0.50f, b.Y + b.Height * 0.74f), PointF(b.X + b.Width * 0.88f, b.Y + b.Height * 0.52f) };
+    g.DrawLines(&p, l1, 3);
+    PointF l2[3] = { PointF(b.X + b.Width * 0.12f, b.Y + b.Height * 0.68f), PointF(b.X + b.Width * 0.50f, b.Y + b.Height * 0.90f), PointF(b.X + b.Width * 0.88f, b.Y + b.Height * 0.68f) };
+    g.DrawLines(&p, l2, 3);
+}
+static void IconChip(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.6f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound);
+    GraphicsPath body; RoundRectPath(body, RectF(b.X + b.Width * 0.24f, b.Y + b.Height * 0.24f, b.Width * 0.52f, b.Height * 0.52f), b.Width * 0.10f);
+    g.DrawPath(&p, &body);
+    for (int k = 0; k < 3; k++)
+    {
+        float t = 0.36f + k * 0.14f;
+        g.DrawLine(&p, b.X + b.Width * 0.08f, b.Y + b.Height * t, b.X + b.Width * 0.24f, b.Y + b.Height * t);
+        g.DrawLine(&p, b.X + b.Width * 0.76f, b.Y + b.Height * t, b.X + b.Width * 0.92f, b.Y + b.Height * t);
+        g.DrawLine(&p, b.X + b.Width * t, b.Y + b.Height * 0.08f, b.X + b.Width * t, b.Y + b.Height * 0.24f);
+        g.DrawLine(&p, b.X + b.Width * t, b.Y + b.Height * 0.76f, b.X + b.Width * t, b.Y + b.Height * 0.92f);
+    }
+}
 
 struct Layout
 {
-    RectF content, bMin, bClose, banner, bUpdate, field, browse, bar, log, bInstall, bUninstall, bClean, bExit;
-    float statusY = 0, footerY = 0;
+    RectF content, side, bMin, bClose;
+    RectF nav[3], gh;
+    RectF hero, stat[4], strip, bStrip, folder, field, browse, openFolder;
+    RectF primary, bUninstall, bClean, bExit;
+    RectF logCard, logOpen;
+    RectF aboutList, aboutKv, bGh, bOpenGame;
 };
 static Layout GetLayout(int W, int H)
 {
@@ -1822,35 +2001,64 @@ static Layout GetLayout(int W, int H)
     float o = S(SHADOW);
     auto R = [&](float x, float y, float w, float h) { return RectF(o + S(x), o + S(y), S(w), S(h)); };
     L.content = R(0, 0, CW, CH);
-    L.bClose = R(CW - 18 - 36, 13, 36, 30);
-    L.bMin = R(CW - 18 - 36 - 38, 13, 36, 30);
-    float m = 28;
-    L.banner = R(m, 100, CW - 2 * m, 42);
-    L.bUpdate = R(CW - m - 12 - 126, 106, 126, 30);
-    float bw = 150, gap = 10, fh = 44, fy = 174;
-    L.field = R(m, fy, CW - 2 * m - bw - gap, fh);
-    L.browse = R(CW - m - bw, fy, bw, fh);
-    L.bar = R(m, 264, CW - 2 * m, 10);
-    L.log = R(m, 290, CW - 2 * m, 200);
-    L.bInstall = R(m, 506, 224, 46);
-    L.bUninstall = R(m + 224 + 10, 506, 148, 46);
-    L.bClean = R(m + 224 + 10 + 148 + 10, 506, 192, 46);
-    L.bExit = R(CW - m - 112, 506, 112, 46);
-    L.statusY = o + S(232);
-    L.footerY = o + S(566);
+    L.side = R(0, 0, SIDEW, CH);
+    L.bClose = R(CW - 24 - 36, 16, 36, 30);
+    L.bMin = R(CW - 24 - 36 - 6 - 36, 16, 36, 30);
+    for (int i = 0; i < 3; i++) L.nav[i] = R(14, 190 + i * 50, 212, 44);
+    L.gh = R(14, CH - 13 - 16 - 10 - 38, 212, 38);
+    float mx = 264, mw = 712;
+    L.hero = R(mx, 76, mw, 204);
+    for (int i = 0; i < 4; i++) L.stat[i] = R(mx + i * 180.5f, 292, 170.5f, 56);
+    L.strip = R(mx, 360, mw, 50);
+    L.bStrip = R(mx + mw - 9 - 136, 369, 136, 32);
+    L.folder = R(mx, 420, mw, 80);
+    L.openFolder = R(mx + mw - 16 - 38, 454, 38, 38);
+    L.browse = R(mx + mw - 16 - 38 - 8 - 118, 454, 118, 38);
+    L.field = R(mx + 16, 454, mw - 32 - 38 - 8 - 118 - 8, 38);
+    L.primary = R(mx, 516, 280, 52);
+    L.bUninstall = R(mx + 290, 516, 118, 52);
+    L.bClean = R(mx + 290 + 128, 516, 150, 52);
+    L.bExit = R(mx + mw - 104, 516, 104, 52);
+    L.logCard = R(mx, 76, mw, 462);
+    L.logOpen = R(mx + mw - 140, 548, 140, 38);
+    L.aboutList = R(mx, 76, 442, 462);
+    L.aboutKv = R(mx + 442 + 12, 76, 258, 462);
+    L.bOpenGame = R(mx + 442 + 12 + 16, 76 + 462 - 64, 258 - 32, 38);
+    L.bGh = R(mx + 442 + 12 + 16, 76 + 462 - 64 - 8 - 38, 258 - 32, 38);
     return L;
+}
+
+static int PrimaryBtnId()
+{
+    if (g_upd.done && !g_upd.error && g_upd.available) return BTN_UPDATE;
+    return BTN_INSTALL;
 }
 
 static int HitTest(const Layout& L, POINT pt)
 {
-    if (InRect(L.bInstall, pt.x, pt.y)) return BTN_INSTALL;
-    if (InRect(L.bUninstall, pt.x, pt.y)) return BTN_UNINSTALL;
-    if (InRect(L.bClean, pt.x, pt.y)) return BTN_CLEAN;
-    if (InRect(L.browse, pt.x, pt.y)) return BTN_BROWSE;
-    if (InRect(L.bExit, pt.x, pt.y)) return BTN_EXIT;
     if (InRect(L.bMin, pt.x, pt.y)) return BTN_MIN;
     if (InRect(L.bClose, pt.x, pt.y)) return BTN_CLOSE;
-    if (InRect(L.bUpdate, pt.x, pt.y)) return BTN_UPDATE;
+    for (int i = 0; i < 3; i++) if (InRect(L.nav[i], pt.x, pt.y)) return BTN_NAV0 + i;
+    if (InRect(L.gh, pt.x, pt.y)) return BTN_GITHUB;
+    if (g_page == 0)
+    {
+        if (g_state != 1 && InRect(L.primary, pt.x, pt.y)) return PrimaryBtnId();
+        if (InRect(L.bUninstall, pt.x, pt.y)) return BTN_UNINSTALL;
+        if (InRect(L.bClean, pt.x, pt.y)) return BTN_CLEAN;
+        if (InRect(L.bExit, pt.x, pt.y)) return BTN_EXIT;
+        if (InRect(L.browse, pt.x, pt.y)) return BTN_BROWSE;
+        if (InRect(L.openFolder, pt.x, pt.y)) return BTN_OPEN;
+        if (InRect(L.bStrip, pt.x, pt.y)) return BTN_UPDATE;
+    }
+    else if (g_page == 1)
+    {
+        if (InRect(L.logOpen, pt.x, pt.y)) return BTN_OPENLOG;
+    }
+    else
+    {
+        if (InRect(L.bGh, pt.x, pt.y)) return BTN_GITHUB;
+        if (InRect(L.bOpenGame, pt.x, pt.y)) return BTN_OPEN;
+    }
     return -1;
 }
 
@@ -1889,7 +2097,7 @@ static void PaintWindow(HWND hwnd)
         // --- стеклянная подложка (путь нужен и для тени)
         GraphicsPath clip; RoundRectPath(clip, L.content, S(18));
 
-        // --- мягкая тень под окном (только снаружи контента, чтобы не темнить стекло)
+        // --- мягкая тень под окном (только снаружи контента)
         {
             int shPx = (int)S(SHADOW);
             Region full; full.MakeInfinite();
@@ -1908,315 +2116,741 @@ static void PaintWindow(HWND hwnd)
             g.ResetClip();
         }
 
+        // --- фон: тёмное стекло с бирюзовым, синим и фиолетовым свечением
         g.SetClip(&clip);
         {
-            LinearGradientBrush bg(PointF(0, L.content.Y), PointF(0, L.content.Y + L.content.Height), Color(170, 10, 14, 34), Color(194, 15, 21, 50));
+            LinearGradientBrush bg(PointF(L.content.X, L.content.Y), PointF(L.content.X + L.content.Width * 0.45f, L.content.Y + L.content.Height), Color(255, 7, 18, 32), Color(255, 19, 15, 46));
             g.FillRectangle(&bg, L.content);
-            FillRadial(g, L.content.X + S(70), L.content.Y - S(50), S(440), S(310), Color(105, 56, 138, 255), Color(0, 56, 138, 255));
-            FillRadial(g, L.content.X + L.content.Width - S(30), L.content.Y + L.content.Height + S(40), S(480), S(340), Color(112, 146, 88, 255), Color(0, 146, 88, 255));
-            FillRadial(g, L.content.X + L.content.Width * 0.55f, L.content.Y + S(110), S(300), S(160), Color(38, 40, 150, 255), Color(0, 40, 150, 255));
+            FillRadial(g, L.content.X + S(60), L.content.Y - S(40), S(460), S(330), Color(64, 45, 212, 191), Color(0, 45, 212, 191));
+            FillRadial(g, L.content.X + L.content.Width - S(40), L.content.Y + L.content.Height + S(50), S(520), S(390), Color(104, 139, 92, 246), Color(0, 139, 92, 246));
+            FillRadial(g, L.content.X + L.content.Width * 0.62f, L.content.Y + S(30), S(400), S(220), Color(38, 56, 189, 248), Color(0, 56, 189, 248));
         }
         g.ResetClip();
         {
-            // тонкая светящаяся рамка
-            LinearGradientBrush penBrush(PointF(0, L.content.Y), PointF(0, L.content.Y + L.content.Height), Color(96, 255, 255, 255), Color(22, 255, 255, 255));
-            Pen bp(&penBrush, S(1.2f));
+            LinearGradientBrush penBrush(PointF(0, L.content.Y), PointF(0, L.content.Y + L.content.Height), Color(118, 255, 255, 255), Color(34, 255, 255, 255));
+            Pen bp(&penBrush, S(1.1f));
             g.DrawPath(&bp, &clip);
         }
 
+        // --- боковая панель
+        g.SetClip(&clip);
+        {
+            LinearGradientBrush sbg(PointF(0, L.content.Y), PointF(0, L.content.Y + L.content.Height), Color(140, 3, 9, 20), Color(54, 10, 16, 40));
+            g.FillRectangle(&sbg, L.side);
+            LinearGradientBrush lgb(PointF(0, L.content.Y), PointF(0, L.content.Y + L.content.Height), Color(0, 255, 255, 255), Color(0, 255, 255, 255));
+            Color lc[] = { Color(0, 255, 255, 255), Color(40, 255, 255, 255), Color(30, 255, 255, 255), Color(0, 255, 255, 255) };
+            REAL lp[] = { 0.0f, 0.25f, 0.80f, 1.0f };
+            lgb.SetInterpolationColors(lc, lp, 4);
+            Pen lpen(&lgb, S(1));
+            g.DrawLine(&lpen, L.side.X + L.side.Width, L.side.Y, L.side.X + L.side.Width, L.side.Y + L.side.Height);
+            LinearGradientBrush tgb(PointF(0, L.content.Y + S(110)), PointF(0, L.content.Y + S(470)), Color(0, 45, 212, 191), Color(0, 139, 92, 246));
+            Color tc[] = { Color(0, 45, 212, 191), Color(110, 45, 212, 191), Color(90, 139, 92, 246), Color(0, 139, 92, 246) };
+            REAL tp[] = { 0.0f, 0.30f, 0.72f, 1.0f };
+            tgb.SetInterpolationColors(tc, tp, 4);
+            Pen tpen(&tgb, S(1.2f));
+            g.DrawLine(&tpen, L.side.X + L.side.Width, L.content.Y + S(110), L.side.X + L.side.Width, L.content.Y + S(470));
+        }
+        g.ResetClip();
+
         FontFamily fam(L"Segoe UI");
+        FontFamily famSemi(L"Segoe UI Semibold");
+        FontFamily famDisp(L"Bahnschrift");
         FontFamily famMono(L"Consolas");
-        Font fTitle(&fam, S(25), FontStyleBold, UnitPixel);
-        Font fSub(&fam, S(12), FontStyleRegular, UnitPixel);
-        Font fLabel(&fam, S(10.5f), FontStyleBold, UnitPixel);
-        Font fField(&fam, S(13), FontStyleRegular, UnitPixel);
-        Font fBtn(&fam, S(14.5f), FontStyleBold, UnitPixel);
-        Font fBtn2(&fam, S(13.5f), FontStyleRegular, UnitPixel);
-        Font fStatus(&fam, S(15), FontStyleBold, UnitPixel);
-        Font fPct(&fam, S(12), FontStyleRegular, UnitPixel);
-        Font fFoot(&fam, S(10.5f), FontStyleRegular, UnitPixel);
-        Font fLog(&famMono, S(11), FontStyleRegular, UnitPixel);
-        Font fBanner(&fam, S(12.5f), FontStyleBold, UnitPixel);
-
-        SolidBrush brTitle(Color(255, 243, 247, 255));
-        SolidBrush brSub(Color(255, 154, 176, 220));
-        SolidBrush brLabel(Color(255, 143, 165, 214));
-        SolidBrush brField(Color(255, 232, 238, 252));
-        SolidBrush brFoot(Color(255, 114, 133, 178));
-        SolidBrush brLog(Color(255, 168, 186, 222));
-        SolidBrush brLogTime(Color(255, 98, 116, 158));
-
-        // --- шапка: иконка + название
-        float ix = L.content.X + S(26), iy = L.content.Y + S(20), isz = S(46);
-        FillRadial(g, ix + isz * 0.5f, iy + isz * 0.5f, S(56), S(56), Color(78, 96, 180, 255), Color(0, 96, 180, 255));
-        if (g_iconBmp) g.DrawImage(g_iconBmp, RectF(ix, iy, isz, isz));
-        DrawTextLeft(g, L"Palworld Extended", fTitle, brTitle, L.content.X + S(84), L.content.Y + S(18), S(480), S(34), StringAlignmentNear, StringTrimmingNone);
-        DrawTextLeft(g, L"Установщик модпака  ·  Palworld build 6044  ·  Aurora + UE4SS", fSub, brSub, L.content.X + S(85), L.content.Y + S(52), S(520), S(18), StringAlignmentNear, StringTrimmingNone);
-
-        // --- кнопки окна (свернуть / закрыть)
-        auto drawCap = [&](const RectF& r, int id, bool close)
-        {
-            bool hov = (g_hover == id) && (close ? g_state != 1 : true);
-            if (hov)
-            {
-                SolidBrush hb(close ? Color(235, 232, 72, 86) : Color(34, 255, 255, 255));
-                FillRound(g, r, S(9), &hb);
-            }
-            Pen pen(Color(255, hov ? 255 : 186, hov ? 255 : 202, hov ? 255 : 234), S(1.6f));
-            pen.SetStartCap(LineCapRound); pen.SetEndCap(LineCapRound);
-            float cx = r.X + r.Width / 2, cy = r.Y + r.Height / 2, k = S(4.6f);
-            if (close) { g.DrawLine(&pen, cx - k, cy - k, cx + k, cy + k); g.DrawLine(&pen, cx - k, cy + k, cx + k, cy - k); }
-            else g.DrawLine(&pen, cx - k, cy, cx + k, cy);
-        };
-        drawCap(L.bMin, BTN_MIN, false);
-        drawCap(L.bClose, BTN_CLOSE, true);
-
-        // --- разделитель под шапкой
-        {
-            LinearGradientBrush dl(PointF(L.content.X + S(28), 0), PointF(L.content.X + L.content.Width - S(28), 0), Color(0, 255, 255, 255), Color(46, 255, 255, 255));
-            Color cols[] = { Color(10, 255, 255, 255), Color(44, 255, 255, 255), Color(10, 255, 255, 255) };
-            REAL pos[] = { 0.0f, 0.5f, 1.0f };
-            dl.SetInterpolationColors(cols, pos, 3);
-            Pen dp(&dl, S(1));
-            g.DrawLine(&dp, L.content.X + S(28), L.content.Y + S(90), L.content.X + L.content.Width - S(28), L.content.Y + S(90));
-        }
-
-        // --- папка игры
-        DrawTextLeft(g, L"ПАПКА ИГРЫ", fLabel, brLabel, L.content.X + S(30), L.content.Y + S(154), S(300), S(16), StringAlignmentNear, StringTrimmingNone);
-        {
-            SolidBrush fb(Color(86, 5, 8, 22));
-            Pen fp(Color(42, 255, 255, 255), S(1));
-            FillRound(g, L.field, S(12), &fb, &fp);
-            std::wstring shown = g_gameDir.empty() ? L"Palworld не найден — нажми «Обзор…»" : g_gameDir;
-            SolidBrush tb(g_gameDir.empty() ? Color(255, 140, 158, 196) : Color(255, 232, 238, 252));
-            DrawTextLeft(g, shown, fField, tb, L.field.X + S(14), L.field.Y, L.field.Width - S(28), L.field.Height, StringAlignmentNear, g_gameDir.empty() ? StringTrimmingEllipsisCharacter : StringTrimmingEllipsisPath);
-        }
+        bool hasSemi = (famSemi.GetLastStatus() == Ok);
+        bool hasDisp = (famDisp.GetLastStatus() == Ok);
+        const FontFamily* pSemi = hasSemi ? &famSemi : &fam;
+        const FontFamily* pDisp = hasDisp ? &famDisp : &fam;
 
         bool busy = (g_state == 1);
+        bool updReady = g_upd.done && !g_upd.error;
+        bool updAvail = updReady && g_upd.available;
+        bool checking = g_checking.load() || !g_upd.done;
+        bool haveGame = !g_gameDir.empty();
+        bool haveStats = g_upd.coreCount > 0;
+        float phase = (float)(GetTickCount64() % 1400) / 1400.0f;
 
-        // --- кнопки-пилюли
-        auto drawBtn = [&](const RectF& r, int id, const std::wstring& label, int style, bool enabled)
+        // ============================================================ БОКОВАЯ ПАНЕЛЬ
+        // эмблема-дракон
+        {
+            float esz = S(72);
+            float ex = L.content.X + S(SIDEW * 0.5f) - esz * 0.5f, ey = L.content.Y + S(24);
+            FillRadial(g, ex + esz * 0.5f, ey + esz * 0.5f, S(64), S(64), Color(84, 45, 212, 191), Color(0, 45, 212, 191));
+            FillRadial(g, ex + esz * 0.5f, ey + esz * 0.58f, S(54), S(54), Color(52, 139, 92, 246), Color(0, 139, 92, 246));
+            if (g_iconBmp) g.DrawImage(g_iconBmp, RectF(ex, ey, esz, esz));
+        }
+        // словесный знак
+        {
+            Font fW1(&fam, S(10.5f), FontStyleBold, UnitPixel);
+            SolidBrush br1(Color(255, 143, 230, 218));
+            DrawTracked(g, L"PALWORLD", fW1, br1, L.content.X + S(SIDEW * 0.5f), L.content.Y + S(106), S(14), S(4.2f), StringAlignmentCenter);
+
+            // EXTENDED — золотой градиент по контуру букв
+            {
+                float ty = L.content.Y + S(121), th = S(30);
+                Font fT(pDisp, S(27), FontStyleBold, UnitPixel);
+                StringFormat sf; sf.SetAlignment(StringAlignmentCenter); sf.SetLineAlignment(StringAlignmentCenter); sf.SetFormatFlags(StringFormatFlagsNoWrap);
+                GraphicsPath tp;
+                tp.AddString(L"EXTENDED", 8, pDisp, FontStyleBold, S(27), RectF(L.content.X, ty, S(SIDEW), th), &sf);
+                LinearGradientBrush gb(PointF(0, ty), PointF(0, ty + th), Color(255, 254, 243, 199), Color(255, 245, 158, 11));
+                Color gc[] = { Color(255, 254, 243, 199), Color(255, 251, 191, 36), Color(255, 245, 158, 11) };
+                REAL gp[] = { 0.0f, 0.52f, 1.0f };
+                gb.SetInterpolationColors(gc, gp, 3);
+                g.FillPath(&gb, &tp);
+            }
+            // пилюля версии
+            {
+                std::wstring vs = std::wstring(L"v") + kAppVersion;
+                Font fV(&fam, S(10.5f), FontStyleBold, UnitPixel);
+                float tw = TextW(g, vs, fV);
+                RectF pr(L.content.X + S(SIDEW * 0.5f) - (tw + S(24)) * 0.5f, L.content.Y + S(153), tw + S(24), S(21));
+                SolidBrush pb(Color(16, 255, 255, 255));
+                Pen pp(Color(26, 255, 255, 255), S(1));
+                FillRound(g, pr, S(10.5f), &pb, &pp);
+                SolidBrush tb(Color(255, 185, 200, 232));
+                DrawTextLeft(g, vs, fV, tb, pr.X, pr.Y, pr.Width, pr.Height, StringAlignmentCenter, StringTrimmingNone);
+            }
+        }
+        // навигация
+        {
+            const wchar_t* navLab[3] = { L"Обзор", L"Журнал", L"О моде" };
+            for (int i = 0; i < 3; i++)
+            {
+                RectF r = L.nav[i];
+                bool act = (g_page == i);
+                bool hov = (g_hover == BTN_NAV0 + i) && !act;
+                if (act)
+                {
+                    SolidBrush nb(Color(20, 45, 212, 191));
+                    Pen np(Color(92, 45, 212, 191), S(1));
+                    FillRound(g, r, S(12), &nb, &np);
+                    LinearGradientBrush ng(PointF(r.X, 0), PointF(r.X + r.Width, 0), Color(64, 45, 212, 191), Color(0, 45, 212, 191));
+                    FillRound(g, r, S(12), &ng);
+                    FillRadial(g, r.X + S(2), r.Y + r.Height * 0.5f, S(22), S(20), Color(130, 45, 212, 191), Color(0, 45, 212, 191));
+                    SolidBrush ab(Color(255, 45, 212, 191));
+                    FillRound(g, RectF(r.X, r.Y + S(12), S(3), r.Height - S(24)), S(1.5f), &ab);
+                }
+                else if (hov)
+                {
+                    SolidBrush hb(Color(14, 255, 255, 255));
+                    FillRound(g, r, S(12), &hb);
+                }
+                Color ic = act ? Color(255, 94, 234, 212) : (hov ? Color(255, 219, 230, 255) : Color(255, 159, 176, 212));
+                Color tc = act ? Color(255, 242, 255, 252) : (hov ? Color(255, 219, 230, 255) : Color(255, 159, 176, 212));
+                RectF ib(r.X + S(15), r.Y + (r.Height - S(18)) * 0.5f, S(18), S(18));
+                if (i == 0) IconGrid(g, ib, ic); else if (i == 1) IconTerm(g, ib, ic); else IconInfo(g, ib, ic);
+                Font fN(pSemi, S(13.5f), hasSemi ? FontStyleRegular : FontStyleBold, UnitPixel);
+                SolidBrush tb(tc);
+                DrawTextLeft(g, navLab[i], fN, tb, r.X + S(44), r.Y, r.Width - S(50), r.Height, StringAlignmentNear, StringTrimmingNone);
+            }
+        }
+        // низ панели: ссылка на GitHub и подпись
+        {
+            RectF r = L.gh;
+            bool hov = (g_hover == BTN_GITHUB);
+            SolidBrush fb(Color(hov ? 24 : 9, 255, 255, 255));
+            Pen fp(Color(hov ? 54 : 20, 255, 255, 255), S(1));
+            FillRound(g, r, S(11), &fb, &fp);
+            Color ic = hov ? Color(255, 143, 230, 218) : Color(255, 120, 214, 202);
+            RectF ib(r.X + S(11), r.Y + (r.Height - S(16)) * 0.5f, S(16), S(16));
+            IconCode(g, ib, ic);
+            Font fG(&fam, S(11.5f), FontStyleBold, UnitPixel);
+            SolidBrush tb(hov ? Color(255, 240, 247, 255) : Color(255, 201, 214, 240));
+            DrawTextLeft(g, L"Репозиторий на GitHub", fG, tb, r.X + S(36), r.Y, r.Width - S(36) - S(26), r.Height, StringAlignmentNear, StringTrimmingEllipsisCharacter);
+            RectF ab(r.X + r.Width - S(26), r.Y + (r.Height - S(12)) * 0.5f, S(12), S(12));
+            IconArrowNE(g, ab, hov ? Color(255, 143, 230, 218) : Color(255, 127, 147, 187));
+
+            Font fS(&fam, S(10), FontStyleRegular, UnitPixel);
+            SolidBrush vb(Color(255, 93, 113, 156));
+            DrawTextLeft(g, L"Palworld 1.1.0  ·  build 6044", fS, vb, L.content.X, L.content.Y + CH - S(29), S(SIDEW), S(16), StringAlignmentCenter, StringTrimmingNone);
+        }
+
+        // ============================================================ ВЕРХНЯЯ ПОЛОСА
+        {
+            const wchar_t* pageTitle[3] = { L"Обзор", L"Журнал", L"О моде" };
+            const wchar_t* pageSub[3] = { L"Установка и обновление модпака", L"Что делал лаунчер и что делает сейчас", L"Что лаунчер ставит в папку Palworld" };
+            Font fT(pDisp, S(20), FontStyleBold, UnitPixel);
+            SolidBrush tb(Color(255, 241, 245, 255));
+            DrawTextLeft(g, pageTitle[g_page], fT, tb, L.content.X + S(264), L.content.Y + S(9), S(500), S(26), StringAlignmentNear, StringTrimmingNone);
+            Font fS(&fam, S(11.5f), FontStyleRegular, UnitPixel);
+            SolidBrush sb(Color(255, 128, 149, 192));
+            DrawTextLeft(g, pageSub[g_page], fS, sb, L.content.X + S(265), L.content.Y + S(34), S(520), S(16), StringAlignmentNear, StringTrimmingNone);
+
+            LinearGradientBrush dgb(PointF(L.content.X + S(SIDEW), 0), PointF(L.content.X + L.content.Width, 0), Color(0, 255, 255, 255), Color(0, 255, 255, 255));
+            Color dc[] = { Color(0, 255, 255, 255), Color(28, 255, 255, 255), Color(28, 255, 255, 255), Color(0, 255, 255, 255) };
+            REAL dp[] = { 0.0f, 0.10f, 0.86f, 1.0f };
+            dgb.SetInterpolationColors(dc, dp, 4);
+            Pen dpen(&dgb, S(1));
+            g.DrawLine(&dpen, L.content.X + S(SIDEW), L.content.Y + S(TOPH), L.content.X + L.content.Width, L.content.Y + S(TOPH));
+
+            auto drawCap = [&](const RectF& r, int id, bool close)
+            {
+                bool hov = (g_hover == id) && (close ? g_state != 1 : true);
+                if (hov)
+                {
+                    SolidBrush hb(close ? Color(235, 232, 72, 86) : Color(24, 255, 255, 255));
+                    FillRound(g, r, S(9), &hb);
+                }
+                Color pc = hov ? Color(255, 255, 255, 255) : Color(255, 185, 200, 232);
+                Pen pen(pc, S(1.6f));
+                pen.SetStartCap(LineCapRound); pen.SetEndCap(LineCapRound);
+                float cx = r.X + r.Width / 2, cy = r.Y + r.Height / 2, k = S(4.6f);
+                if (close) { g.DrawLine(&pen, cx - k, cy - k, cx + k, cy + k); g.DrawLine(&pen, cx - k, cy + k, cx + k, cy - k); }
+                else g.DrawLine(&pen, cx - k, cy, cx + k, cy);
+            };
+            drawCap(L.bMin, BTN_MIN, false);
+            drawCap(L.bClose, BTN_CLOSE, true);
+        }
+
+        // общие кнопки
+        auto drawGhost = [&](const RectF& r, int id, const std::wstring& label, bool enabled, float radius, float fontPx, bool danger = false)
         {
             bool hov = (g_hover == id) && enabled;
-            float rad = S(12);
-            if (style == 0)
-            {
-                if (enabled)
-                {
-                    FillRadial(g, r.X + r.Width * 0.32f, r.Y + r.Height * 0.5f, r.Width * 0.72f, r.Height * 1.5f, Color(hov ? 78 : 46, 70, 220, 255), Color(0, 70, 220, 255));
-                    Color c1 = hov ? Color(255, 132, 240, 255) : Color(255, 60, 226, 255);
-                    Color c2 = hov ? Color(255, 188, 160, 255) : Color(255, 150, 122, 255);
-                    LinearGradientBrush b(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), c1, c2);
-                    FillRound(g, r, rad, &b);
-                    Pen hp(Color(110, 255, 255, 255), S(1));
-                    GraphicsPath rp; RoundRectPath(rp, RectF(r.X + S(1), r.Y + S(1), r.Width - S(2), r.Height - S(2)), rad - S(1));
-                    g.DrawPath(&hp, &rp);
-                    SolidBrush tb(Color(255, 8, 14, 34));
-                    DrawTextLeft(g, label, fBtn, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
-                }
-                else
-                {
-                    SolidBrush b(Color(64, 120, 140, 190));
-                    FillRound(g, r, rad, &b);
-                    SolidBrush tb(Color(255, 150, 168, 200));
-                    DrawTextLeft(g, label, fBtn, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
-                }
-            }
-            else if (style == 1)
-            {
-                SolidBrush b(hov ? Color(58, 255, 255, 255) : Color(26, 255, 255, 255));
-                Pen p(Color(255, hov ? 110 : 54, hov ? 122 : 64, hov ? 164 : 100), S(1));
-                FillRound(g, r, rad, &b, &p);
-                SolidBrush tb(Color(255, enabled ? (hov ? 250 : 224) : 110, enabled ? (hov ? 252 : 232) : 124, enabled ? 255 : 162));
-                DrawTextLeft(g, label, fBtn2, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
-            }
-            else if (style == 3)
-            {
-                // «Очистить игру»: спокойная, при наведении — красноватая
-                SolidBrush b(hov ? Color(64, 255, 96, 110) : Color(26, 255, 255, 255));
-                Pen p(hov ? Color(205, 255, 112, 126) : Color(255, 78, 92, 116), S(1));
-                FillRound(g, r, rad, &b, &p);
-                SolidBrush tb(hov ? Color(255, 255, 192, 198) : Color(255, 234, 204, 210));
-                DrawTextLeft(g, label, fBtn2, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
-            }
-            else
-            {
-                if (hov) { SolidBrush b(Color(34, 255, 255, 255)); FillRound(g, r, rad, &b); }
-                SolidBrush tb(Color(255, enabled ? (hov ? 236 : 178) : 100, enabled ? (hov ? 242 : 194) : 112, enabled ? (hov ? 255 : 224) : 150));
-                DrawTextLeft(g, label, fBtn2, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
-            }
+            if (danger && hov) { SolidBrush b(Color(36, 255, 96, 110)); Pen p(Color(108, 255, 112, 126), S(1)); FillRound(g, r, S(radius), &b, &p); }
+            else if (hov) { SolidBrush b(Color(24, 255, 255, 255)); Pen p(Color(34, 255, 255, 255), S(1)); FillRound(g, r, S(radius), &b, &p); }
+            else { SolidBrush b(Color(12, 255, 255, 255)); Pen p(Color(28, 255, 255, 255), S(1)); FillRound(g, r, S(radius), &b, &p); }
+            Color tc;
+            if (!enabled) tc = Color(255, 120, 136, 172);
+            else if (danger && hov) tc = Color(255, 255, 219, 224);
+            else if (hov) tc = Color(255, 240, 246, 255);
+            else tc = danger ? Color(255, 246, 201, 207) : Color(255, 219, 229, 250);
+            Font f(pSemi, S(fontPx), hasSemi ? FontStyleRegular : FontStyleBold, UnitPixel);
+            SolidBrush tb(tc);
+            DrawTextLeft(g, label, f, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
         };
-        // --- баннер обновлений (GitHub)
-        {
-            int bs; // 0 проверка, 1 последняя версия, 2 есть обновление, 3 ошибка, 4 идёт обновление
-            if (g_state == 1 && (g_lastOp == OP_UPDATE || g_lastOp == OP_ONLINE)) bs = 4;
-            else if (g_checking.load() || !g_upd.done) bs = 0;
-            else if (g_upd.error) bs = 3;
-            else if (g_upd.available) bs = 2;
-            else bs = 1;
 
-            Color fill, border, txtc, circ;
-            std::wstring text, btnLabel;
-            bool btnPrimary = false, btnEnabled = true;
-            if (bs == 0)
+        auto drawPrimary = [&](const RectF& r, int id, const std::wstring& label, bool enabled, bool working)
+        {
+            bool hov = (g_hover == id) && enabled;
+            if (working)
             {
-                fill = Color(38, 255, 255, 255); border = Color(42, 255, 255, 255); txtc = Color(255, 176, 192, 226); circ = Color(255, 120, 140, 192);
-                text = L"Проверяю обновления на GitHub…"; btnLabel = L"Проверяю…"; btnEnabled = false;
+                SolidBrush b(Color(255, 26, 46, 80));
+                Pen p(Color(30, 255, 255, 255), S(1));
+                FillRound(g, r, S(14), &b, &p);
+                float sz = S(18);
+                float sx = r.X + S(28), sy = r.Y + (r.Height - sz) * 0.5f;
+                Pen sp(Color(56, 255, 255, 255), S(2.4f)); sp.SetStartCap(LineCapRound); sp.SetEndCap(LineCapRound);
+                g.DrawArc(&sp, sx, sy, sz, sz, (REAL)(phase * 360.0), 110);
+                Pen sp2(Color(255, 94, 234, 212), S(2.4f)); sp2.SetStartCap(LineCapRound); sp2.SetEndCap(LineCapRound);
+                g.DrawArc(&sp2, sx, sy, sz, sz, (REAL)(phase * 360.0), 64);
+                Font f(pDisp, S(16), FontStyleBold, UnitPixel);
+                SolidBrush tb(Color(255, 207, 217, 242));
+                DrawTextLeft(g, label, f, tb, r.X + S(54), r.Y, r.Width - S(70), r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
+                return;
             }
-            else if (bs == 1)
+            FillRadial(g, r.X + r.Width * 0.5f, r.Y + r.Height * 1.02f, r.Width * 0.62f, S(26), Color(hov ? 96 : 62, 245, 158, 11), Color(0, 245, 158, 11));
+            Color c1 = hov ? Color(255, 254, 243, 199) : Color(255, 253, 230, 138);
+            Color c2 = hov ? Color(255, 251, 191, 36) : Color(255, 245, 158, 11);
+            LinearGradientBrush b(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), c1, c2);
+            FillRound(g, r, S(14), &b);
+            Pen hl(Color(110, 255, 255, 255), S(1));
+            GraphicsPath hp; RoundRectPath(hp, RectF(r.X + S(1), r.Y + S(1), r.Width - S(2), r.Height - S(2)), S(13));
+            g.DrawPath(&hl, &hp);
+            Color ink(255, 28, 19, 5);
+            RectF ib(r.X + S(22), r.Y + (r.Height - S(20)) * 0.5f, S(20), S(20));
+            IconDownload(g, ib, ink);
+            Font f(pDisp, S(16), FontStyleBold, UnitPixel);
+            SolidBrush tb(ink);
+            DrawTextLeft(g, label, f, tb, r.X + S(50), r.Y, r.Width - S(64), r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
+        };
+
+        // ============================================================ СТРАНИЦА: ОБЗОР
+        if (g_page == 0)
+        {
+            // ---- герой-карточка
             {
-                fill = Color(30, 60, 220, 140); border = Color(72, 90, 230, 160); txtc = Color(255, 190, 244, 214); circ = Color(255, 110, 232, 170);
-                text = L"Установлена последняя версия — v" + g_upd.version; btnLabel = L"Проверить";
-            }
-            else if (bs == 2)
-            {
-                fill = Color(54, 50, 150, 255); border = Color(130, 90, 200, 255); txtc = Color(255, 244, 248, 255); circ = Color(255, 110, 225, 255);
-                text = L"Доступно обновление v" + g_upd.version;
-                if (g_upd.files > 0) text += L"  ·  файлов: " + std::to_wstring(g_upd.files) + L", " + FmtSize(g_upd.bytes);
-                else if (g_upd.launcherNew) text += L"  ·  обновление лаунчера";
-                btnLabel = L"Обновить"; btnPrimary = true;
-            }
-            else if (bs == 3)
-            {
-                fill = Color(42, 255, 170, 90); border = Color(86, 255, 180, 100); txtc = Color(255, 255, 214, 168); circ = Color(255, 255, 190, 110);
-                text = g_upd.needGameDir ? g_upd.err : (L"GitHub: " + g_upd.err); btnLabel = L"Проверить";
-            }
-            else
-            {
-                fill = Color(46, 50, 150, 255); border = Color(100, 90, 200, 255); txtc = Color(255, 244, 248, 255); circ = Color(255, 110, 225, 255);
-                text = (g_lastOp == OP_ONLINE) ? L"Устанавливаю модпак из интернета…" : L"Обновляю модпак с GitHub…"; btnLabel = (g_lastOp == OP_ONLINE) ? L"Устанавливаю…" : L"Обновляю…"; btnEnabled = false;
-            }
-            SolidBrush fb(fill); Pen bp(border, S(1));
-            FillRound(g, L.banner, S(12), &fb, &bp);
-            // кружок со стрелкой вверх
-            float cx = L.banner.X + S(24), cy = L.banner.Y + L.banner.Height / 2;
-            SolidBrush cb(circ); g.FillEllipse(&cb, cx - S(11), cy - S(11), S(22), S(22));
-            Pen ap(Color(255, 10, 16, 40), S(1.9f)); ap.SetStartCap(LineCapRound); ap.SetEndCap(LineCapRound);
-            g.DrawLine(&ap, cx, cy + S(4.6f), cx, cy - S(4.6f));
-            g.DrawLine(&ap, cx - S(4.2f), cy - S(0.4f), cx, cy - S(4.6f));
-            g.DrawLine(&ap, cx + S(4.2f), cy - S(0.4f), cx, cy - S(4.6f));
-            SolidBrush tb(txtc);
-            DrawTextLeft(g, text, fBanner, tb, L.banner.X + S(46), L.banner.Y, L.banner.Width - S(46) - S(150), L.banner.Height, StringAlignmentNear, StringTrimmingEllipsisCharacter);
-            // кнопка баннера
-            {
-                bool hov = (g_hover == BTN_UPDATE) && btnEnabled;
-                RectF r = L.bUpdate;
-                if (btnPrimary)
+                RectF r = L.hero;
+                GraphicsPath hp; RoundRectPath(hp, r, S(18));
+                g.SetClip(&hp);
+                LinearGradientBrush hb(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), Color(208, 18, 36, 62), Color(208, 13, 18, 46));
+                g.FillRectangle(&hb, r);
+                FillRadial(g, r.X - S(50), r.Y - S(40), S(400), S(270), Color(72, 45, 212, 191), Color(0, 45, 212, 191));
+                FillRadial(g, r.X + r.Width - S(20), r.Y - S(50), S(380), S(320), Color(104, 139, 92, 246), Color(0, 139, 92, 246));
+                if (g_iconBmp)
                 {
-                    FillRadial(g, r.X + r.Width * 0.35f, r.Y + r.Height * 0.5f, r.Width * 0.7f, r.Height * 1.6f, Color(hov ? 80 : 48, 70, 220, 255), Color(0, 70, 220, 255));
-                    LinearGradientBrush b(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), hov ? Color(255, 132, 240, 255) : Color(255, 60, 226, 255), hov ? Color(255, 188, 160, 255) : Color(255, 150, 122, 255));
-                    FillRound(g, r, S(9), &b);
-                    SolidBrush btb(Color(255, 8, 14, 34));
-                    DrawTextLeft(g, btnLabel, fBanner, btb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
+                    ImageAttributes ia;
+                    ColorMatrix cm = {};
+                    cm.m[0][0] = 1; cm.m[1][1] = 1; cm.m[2][2] = 1; cm.m[3][3] = 0.12f; cm.m[4][4] = 1;
+                    ia.SetColorMatrix(&cm);
+                    float ws = S(300);
+                    g.DrawImage(g_iconBmp, RectF(r.X + r.Width - ws + S(34), r.Y + r.Height - ws + S(80), ws, ws), 0, 0, (REAL)g_iconBmp->GetWidth(), (REAL)g_iconBmp->GetHeight(), UnitPixel, &ia);
+                }
+                g.ResetClip();
+                LinearGradientBrush bb(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), Color(46, 255, 255, 255), Color(20, 255, 255, 255));
+                Pen bpen(&bb, S(1));
+                g.DrawPath(&bpen, &hp);
+
+                // тексты состояния
+                std::wstring chipTxt, h1, hsub; Color chipC;
+                if (busy)
+                {
+                    chipTxt = L"ВЫПОЛНЯЕТСЯ"; chipC = Color(255, 196, 181, 253);
+                    h1 = g_status;
+                    hsub = L"Файлы сверяются по SHA-256. Игру не запускай до конца установки.";
+                }
+                else if (g_state == 2)
+                {
+                    chipTxt = L"ГОТОВО"; chipC = Color(255, 110, 231, 183);
+                    h1 = g_status.empty() ? L"Готово!" : g_status;
+                    hsub = FirstLine(g_lastMsg);
+                }
+                else if (g_state == 3)
+                {
+                    chipTxt = L"ОШИБКА"; chipC = Color(255, 253, 164, 175);
+                    h1 = g_status.empty() ? L"Что-то пошло не так" : g_status;
+                    hsub = FirstLine(g_lastMsg);
+                }
+                else if (!haveGame)
+                {
+                    chipTxt = L"ГОТОВ К РАБОТЕ"; chipC = Color(255, 94, 234, 212);
+                    h1 = L"Готов к установке";
+                    hsub = L"Palworld не найден — укажи папку игры ниже.";
+                }
+                else if (checking)
+                {
+                    chipTxt = L"ПРОВЕРКА ОБНОВЛЕНИЙ"; chipC = Color(255, 196, 181, 253);
+                    h1 = L"Проверяю обновления…";
+                    hsub = L"Сверяю manifest.txt с файлами на диске.";
+                }
+                else if (g_upd.error)
+                {
+                    chipTxt = L"НЕТ СВЯЗИ С GITHUB"; chipC = Color(255, 253, 164, 175);
+                    h1 = L"Не удалось проверить обновления";
+                    hsub = g_upd.needGameDir ? L"Palworld не найден — укажи папку игры ниже." : g_upd.err;
+                }
+                else if (g_upd.available)
+                {
+                    chipTxt = L"ДОСТУПНО ОБНОВЛЕНИЕ"; chipC = Color(255, 252, 211, 77);
+                    h1 = L"Доступно обновление v" + g_upd.version;
+                    hsub = L"Файлов к загрузке: " + std::to_wstring(g_upd.files) + L"  ·  " + FmtSize(g_upd.bytes);
+                    if (g_upd.launcherNew) hsub += L"  ·  обновится лаунчер";
                 }
                 else
                 {
-                    SolidBrush b(hov ? Color(62, 255, 255, 255) : Color(26, 255, 255, 255));
-                    Pen p(Color(255, hov ? 120 : 60, hov ? 130 : 70, hov ? 170 : 110), S(1));
-                    FillRound(g, r, S(9), &b, &p);
-                    SolidBrush btb(Color(255, btnEnabled ? (hov ? 250 : 226) : 120, btnEnabled ? (hov ? 252 : 234) : 134, btnEnabled ? 255 : 172));
-                    DrawTextLeft(g, btnLabel, fBanner, btb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingNone);
+                    chipTxt = L"ВСЁ АКТУАЛЬНО"; chipC = Color(255, 110, 231, 183);
+                    h1 = L"Установлена последняя версия";
+                    hsub = L"Версия v" + g_upd.version + L"  ·  Palworld 1.1.0 (build 6044)  ·  изменений нет";
+                }
+
+                // чип-статус
+                {
+                    Font fC(&fam, S(9.5f), FontStyleBold, UnitPixel);
+                    float tw = TrackedWidth(g, chipTxt, fC, S(1.2f));
+                    float cw = S(23) + tw + S(13), ch = S(26);
+                    RectF cr(r.X + S(24), r.Y + S(19), cw, ch);
+                    SolidBrush cb(Tint(chipC, 34));
+                    Pen cp(Tint(chipC, 96), S(1));
+                    FillRound(g, cr, S(13), &cb, &cp);
+                    float pulse = (busy || (g_state == 0 && haveGame && checking)) ? (0.55f + 0.45f * sinf(phase * 6.2831853f)) : 1.0f;
+                    float dx = cr.X + S(12.5f), dy = cr.Y + ch * 0.5f, ds = S(7);
+                    FillRadial(g, dx, dy, S(11), S(11), Tint(chipC, (int)(96 * pulse)), Tint(chipC, 0));
+                    SolidBrush db(Tint(chipC, (int)(255 * pulse)));
+                    g.FillEllipse(&db, dx - ds * 0.5f, dy - ds * 0.5f, ds, ds);
+                    SolidBrush tb(chipC);
+                    DrawTracked(g, chipTxt, fC, tb, cr.X + S(23), cr.Y, ch, S(1.2f));
+                }
+                // заголовок и подпись
+                {
+                    Font fH(pDisp, S(28), FontStyleBold, UnitPixel);
+                    SolidBrush tb(Color(255, 248, 250, 252));
+                    DrawTextLeft(g, h1, fH, tb, r.X + S(24), r.Y + S(49), r.Width - S(48), S(38), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    Font fS(&fam, S(12.5f), FontStyleRegular, UnitPixel);
+                    SolidBrush sb(Color(255, 169, 188, 220));
+                    DrawTextLeft(g, hsub, fS, sb, r.X + S(24), r.Y + S(90), r.Width - S(48), S(20), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                }
+                // прогресс
+                {
+                    RectF bar(r.X + S(24), r.Y + r.Height - S(18) - S(10), r.Width - S(48), S(10));
+                    float frac = 0; std::wstring info, pct;
+                    if (busy)
+                    {
+                        if (g_total > 0) frac = (float)g_done / (float)g_total;
+                        info = g_progInfo.empty() ? L"Подготовка…" : g_progInfo;
+                        if (g_total > 0) { wchar_t b[24]; swprintf_s(b, L"%d%%", (int)(frac * 100 + 0.5f)); pct = b; }
+                    }
+                    else if (g_state == 2) { frac = 1.0f; info = L"Операция завершена"; pct = L"100%"; }
+                    else if (updAvail) { frac = 0; info = L"Готово к загрузке: " + std::to_wstring(g_upd.files) + L" файлов"; pct = L"0%"; }
+                    else if (updReady) { frac = 1.0f; info = L"Изменений нет — всё на месте"; pct = L"100%"; }
+                    else if (g_state == 0 && !haveGame) { info = L"Жду папку игры"; }
+                    float rowY = bar.Y - S(29);
+                    Font fI(&fam, S(12), FontStyleRegular, UnitPixel);
+                    SolidBrush ib(Color(255, 182, 198, 230));
+                    float pctW = S(84);
+                    DrawTextLeft(g, info, fI, ib, r.X + S(24), rowY, r.Width - S(48) - pctW, S(22), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    if (!pct.empty())
+                    {
+                        Font fP(pDisp, S(21), FontStyleBold, UnitPixel);
+                        SolidBrush pb(Color(255, 253, 230, 138));
+                        DrawTextLeft(g, pct, fP, pb, r.X + r.Width - S(24) - pctW, rowY, pctW, S(22), StringAlignmentFar, StringTrimmingNone);
+                    }
+                    SolidBrush trb(Color(184, 3, 6, 16));
+                    Pen trp(Color(20, 255, 255, 255), S(1));
+                    FillRound(g, bar, S(5), &trb, &trp);
+                    if (frac > 0.002f || (busy && g_total <= 0))
+                    {
+                        GraphicsPath bc; RoundRectPath(bc, bar, S(5)); g.SetClip(&bc);
+                        if (busy && g_total <= 0)
+                        {
+                            float segW = bar.Width * 0.30f;
+                            float x = bar.X - segW + (bar.Width + segW) * phase;
+                            LinearGradientBrush fill(PointF(x, 0), PointF(x + segW, 0), Color(0, 45, 212, 191), Color(0, 45, 212, 191));
+                            Color cols[] = { Color(0, 45, 212, 191), Color(255, 94, 234, 212), Color(255, 167, 139, 250), Color(0, 251, 191, 36) };
+                            REAL pos[] = { 0.0f, 0.30f, 0.72f, 1.0f };
+                            fill.SetInterpolationColors(cols, pos, 4);
+                            g.FillRectangle(&fill, x, bar.Y, segW, bar.Height);
+                        }
+                        else if (frac > 0.002f)
+                        {
+                            float w = bar.Width * frac;
+                            if (w < S(10)) w = S(10);
+                            if (w > bar.Width) w = bar.Width;
+                            LinearGradientBrush fill(PointF(bar.X, 0), PointF(bar.X + bar.Width, 0), Color(255, 45, 212, 191), Color(255, 251, 191, 36));
+                            Color cols[] = { Color(255, 45, 212, 191), Color(255, 56, 189, 248), Color(255, 167, 139, 250), Color(255, 251, 191, 36) };
+                            REAL pos[] = { 0.0f, 0.35f, 0.70f, 1.0f };
+                            fill.SetInterpolationColors(cols, pos, 4);
+                            g.FillRectangle(&fill, bar.X, bar.Y, w, bar.Height);
+                            if (busy)
+                            {
+                                float sw = S(70);
+                                float sx = bar.X + (bar.Width + sw) * phase - sw;
+                                LinearGradientBrush sheen(PointF(sx, 0), PointF(sx + sw, 0), Color(0, 255, 255, 255), Color(0, 255, 255, 255));
+                                Color sc[] = { Color(0, 255, 255, 255), Color(60, 255, 255, 255), Color(0, 255, 255, 255) };
+                                REAL sp[] = { 0.0f, 0.5f, 1.0f };
+                                sheen.SetInterpolationColors(sc, sp, 3);
+                                g.FillRectangle(&sheen, sx, bar.Y, sw, bar.Height);
+                            }
+                        }
+                        g.ResetClip();
+                    }
                 }
             }
+
+            // ---- плитки со сводкой
+            {
+                const wchar_t* statK[4] = { L"ФАЙЛОВ ЯДРА", L"ПАКОВ", L"ОБЪЁМ", L"ПОТОКОВ" };
+                Color statC[4] = { Color(255, 45, 212, 191), Color(255, 56, 189, 248), Color(255, 167, 139, 250), Color(255, 251, 191, 36) };
+                std::wstring statV[4], statS[4];
+                if (haveStats)
+                {
+                    statV[0] = std::to_wstring(g_upd.coreCount);
+                    statV[1] = std::to_wstring(g_upd.pakCount);
+                    statV[2] = FmtSize(g_upd.totalBytes);
+                }
+                else { statV[0] = L"—"; statV[1] = L"—"; statV[2] = L"—"; }
+                statV[3] = L"8"; statS[3] = L"параллельно";
+                for (int i = 0; i < 4; i++)
+                {
+                    RectF r = L.stat[i];
+                    SolidBrush fb(Color(158, 14, 25, 48));
+                    Pen fp(Color(20, 255, 255, 255), S(1));
+                    FillRound(g, r, S(14), &fb, &fp);
+                    FillRadial(g, r.X + S(1), r.Y + r.Height * 0.5f, S(24), S(28), Tint(statC[i], 70), Tint(statC[i], 0));
+                    SolidBrush ab(statC[i]);
+                    FillRound(g, RectF(r.X, r.Y + S(14), S(2.5f), r.Height - S(28)), S(1.2f), &ab);
+                    Font fK(&fam, S(9), FontStyleBold, UnitPixel);
+                    SolidBrush kb(Color(255, 128, 149, 192));
+                    DrawTracked(g, statK[i], fK, kb, r.X + S(15), r.Y + S(8), S(13), S(1.4f));
+                    Font fV(pDisp, S(16), FontStyleBold, UnitPixel);
+                    SolidBrush vb(Color(255, 243, 247, 255));
+                    DrawTextLeft(g, statV[i], fV, vb, r.X + S(15), r.Y + S(22), r.Width - S(24), S(26), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    if (!statS[i].empty())
+                    {
+                        float vw = TextW(g, statV[i], fV);
+                        Font fSS(&fam, S(10.5f), FontStyleRegular, UnitPixel);
+                        SolidBrush sb2(Color(255, 143, 164, 207));
+                        DrawTextLeft(g, statS[i], fSS, sb2, r.X + S(15) + vw + S(5), r.Y + S(22), S(110), S(26), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    }
+                }
+            }
+
+            // ---- полоса обновлений (GitHub)
+            {
+                int bs;
+                if (busy && (g_lastOp == OP_UPDATE || g_lastOp == OP_ONLINE)) bs = 4;
+                else if (checking) bs = 0;
+                else if (g_upd.error) bs = 3;
+                else if (g_upd.available) bs = 2;
+                else bs = 1;
+
+                Color sc, stc; std::wstring stext, sbtn; bool sPrimary = false, sEnabled = true;
+                if (bs == 0) { sc = Color(255, 167, 139, 250); stc = Color(255, 221, 211, 255); stext = L"Проверяю обновления на GitHub…"; sbtn = L"Проверяю…"; sEnabled = false; }
+                else if (bs == 1) { sc = Color(255, 52, 211, 153); stc = Color(255, 198, 245, 227); stext = L"Установлена последняя версия — v" + g_upd.version; sbtn = L"Проверить"; }
+                else if (bs == 2)
+                {
+                    sc = Color(255, 251, 191, 36); stc = Color(255, 254, 243, 199);
+                    stext = L"Доступно обновление v" + g_upd.version;
+                    if (g_upd.files > 0) stext += L"  ·  файлов: " + std::to_wstring(g_upd.files) + L", " + FmtSize(g_upd.bytes);
+                    else if (g_upd.launcherNew) stext += L"  ·  обновление лаунчера";
+                    sbtn = L"Обновить"; sPrimary = true;
+                }
+                else if (bs == 3) { sc = Color(255, 253, 164, 175); stc = Color(255, 255, 214, 168); stext = g_upd.needGameDir ? L"Укажи папку игры — проверю обновления" : (L"GitHub: " + g_upd.err); sbtn = L"Проверить"; }
+                else { sc = Color(255, 167, 139, 250); stc = Color(255, 221, 211, 255); stext = (g_lastOp == OP_ONLINE) ? L"Устанавливаю модпак из интернета…" : L"Обновляю модпак с GitHub…"; sbtn = (g_lastOp == OP_ONLINE) ? L"Устанавливаю…" : L"Обновляю…"; sEnabled = false; }
+
+                SolidBrush fb(Tint(sc, 22));
+                Pen fp(Tint(sc, 72), S(1));
+                FillRound(g, L.strip, S(14), &fb, &fp);
+                float pulse = (bs == 0 || bs == 4) ? (0.5f + 0.5f * sinf(phase * 6.2831853f)) : 1.0f;
+                float dx = L.strip.X + S(20.5f), dy = L.strip.Y + L.strip.Height * 0.5f, ds = S(9);
+                FillRadial(g, dx, dy, S(14), S(14), Tint(sc, (int)(110 * pulse)), Tint(sc, 0));
+                SolidBrush db(Tint(sc, (int)(255 * pulse)));
+                g.FillEllipse(&db, dx - ds * 0.5f, dy - ds * 0.5f, ds, ds);
+
+                Font fB(pSemi, S(12.5f), hasSemi ? FontStyleRegular : FontStyleBold, UnitPixel);
+                SolidBrush tb(stc);
+                float bw = L.bStrip.Width;
+                DrawTextLeft(g, stext, fB, tb, L.strip.X + S(36), L.strip.Y, L.strip.Width - S(36) - bw - S(26), L.strip.Height, StringAlignmentNear, StringTrimmingEllipsisCharacter);
+
+                // кнопка полосы
+                {
+                    bool hov = (g_hover == BTN_UPDATE) && sEnabled;
+                    RectF r = L.bStrip;
+                    if (sPrimary)
+                    {
+                        FillRadial(g, r.X + r.Width * 0.4f, r.Y + r.Height * 0.5f, r.Width * 0.75f, r.Height * 1.8f, Color(hov ? 90 : 54, 245, 158, 11), Color(0, 245, 158, 11));
+                        LinearGradientBrush b(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), hov ? Color(255, 254, 243, 199) : Color(255, 253, 230, 138), hov ? Color(255, 251, 191, 36) : Color(255, 245, 158, 11));
+                        FillRound(g, r, S(9), &b);
+                        SolidBrush btb(Color(255, 28, 19, 5));
+                        DrawTextLeft(g, sbtn, fB, btb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
+                    }
+                    else
+                    {
+                        SolidBrush b(Color(hov ? 30 : 16, 255, 255, 255));
+                        Pen p(Color(hov ? 50 : 32, 255, 255, 255), S(1));
+                        FillRound(g, r, S(9), &b, &p);
+                        SolidBrush btb(sEnabled ? Color(255, hov ? 244 : 226, hov ? 248 : 232, 255) : Color(255, 130, 146, 180));
+                        DrawTextLeft(g, sbtn, fB, btb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
+                    }
+                }
+            }
+
+            // ---- карточка «папка игры»
+            {
+                SolidBrush fb(Color(158, 14, 25, 48));
+                Pen fp(Color(20, 255, 255, 255), S(1));
+                FillRound(g, L.folder, S(16), &fb, &fp);
+                Font fL(&fam, S(9.5f), FontStyleBold, UnitPixel);
+                SolidBrush lb(Color(255, 128, 149, 192));
+                DrawTracked(g, L"ПАПКА ИГРЫ", fL, lb, L.folder.X + S(16), L.folder.Y + S(9), S(16), S(1.4f));
+                // статус-пилюля
+                {
+                    bool ok = haveGame;
+                    Color pc = ok ? Color(255, 110, 231, 183) : Color(255, 252, 211, 77);
+                    std::wstring ptxt = ok ? L"Palworld найден" : L"не найдена";
+                    Font fP(&fam, S(10), FontStyleBold, UnitPixel);
+                    float tw = TextW(g, ptxt, fP);
+                    float pw = S(19) + tw + S(11), ph = S(20);
+                    RectF pr(L.folder.X + L.folder.Width - S(16) - pw, L.folder.Y + S(9), pw, ph);
+                    SolidBrush pb(Tint(pc, 28));
+                    Pen pp(Tint(pc, 70), S(1));
+                    FillRound(g, pr, S(10), &pb, &pp);
+                    SolidBrush db(pc);
+                    g.FillEllipse(&db, pr.X + S(9), pr.Y + ph * 0.5f - S(2.5f), S(5), S(5));
+                    SolidBrush tb(pc);
+                    DrawTextLeft(g, ptxt, fP, tb, pr.X + S(19), pr.Y, pw - S(24), ph, StringAlignmentNear, StringTrimmingNone);
+                }
+                // поле пути
+                {
+                    SolidBrush fbg(Color(160, 4, 8, 20));
+                    Pen fpen(Color(22, 255, 255, 255), S(1));
+                    FillRound(g, L.field, S(11), &fbg, &fpen);
+                    RectF ib(L.field.X + S(12), L.field.Y + (L.field.Height - S(15)) * 0.5f, S(15), S(15));
+                    IconFolder(g, ib, Color(255, 94, 234, 212));
+                    std::wstring shown = haveGame ? g_gameDir : L"Palworld не найден — нажми «Обзор…»";
+                    Font fF(&fam, S(12.5f), FontStyleRegular, UnitPixel);
+                    SolidBrush tb(haveGame ? Color(255, 230, 236, 251) : Color(255, 139, 157, 196));
+                    DrawTextLeft(g, shown, fF, tb, L.field.X + S(36), L.field.Y, L.field.Width - S(48), L.field.Height, StringAlignmentNear, haveGame ? StringTrimmingEllipsisPath : StringTrimmingEllipsisCharacter);
+                }
+                drawGhost(L.browse, BTN_BROWSE, L"Обзор…", !busy, 11, 12.5f, false);
+                // кнопка «открыть папку» со значком
+                {
+                    bool hov = (g_hover == BTN_OPEN) && haveGame;
+                    SolidBrush b(Color(hov ? 24 : 12, 255, 255, 255));
+                    Pen p(Color(hov ? 36 : 28, 255, 255, 255), S(1));
+                    FillRound(g, L.openFolder, S(11), &b, &p);
+                    Color ic = hov ? Color(255, 240, 246, 255) : (haveGame ? Color(255, 185, 200, 232) : Color(255, 110, 126, 162));
+                    RectF ib(L.openFolder.X + (L.openFolder.Width - S(16)) * 0.5f, L.openFolder.Y + (L.openFolder.Height - S(16)) * 0.5f, S(16), S(16));
+                    IconFolder(g, ib, ic);
+                }
+            }
+
+            // ---- кнопки действий
+            {
+                std::wstring lab;
+                int pid = PrimaryBtnId();
+                if (busy) lab = (g_lastOp == OP_UPDATE) ? L"Обновляю…" : (g_lastOp == OP_UNINSTALL) ? L"Удаляю…" : (g_lastOp == OP_CLEAN) ? L"Чищу…" : L"Устанавливаю…";
+                else if (updAvail) lab = L"Обновить до v" + g_upd.version;
+                else lab = L"Установить";
+                drawPrimary(L.primary, pid, lab, !busy, busy);
+                drawGhost(L.bUninstall, BTN_UNINSTALL, L"Удалить", !busy, 14, 12.5f, false);
+                drawGhost(L.bClean, BTN_CLEAN, L"Очистить игру", !busy, 14, 12.5f, true);
+                drawGhost(L.bExit, BTN_EXIT, busy ? L"Подожди…" : L"Закрыть", !busy, 14, 12.5f, false);
+            }
         }
-
-        drawBtn(L.browse, BTN_BROWSE, L"Обзор…", 1, !busy);
-
-        // --- статус
+        // ============================================================ СТРАНИЦА: ЖУРНАЛ
+        else if (g_page == 1)
         {
-            Color sc = Color(255, 192, 206, 238);
-            if (g_state == 2) sc = Color(255, 122, 240, 180);
-            else if (g_state == 3) sc = Color(255, 255, 118, 136);
-            else if (g_state == 1) sc = Color(255, 228, 238, 255);
-            SolidBrush sb(sc);
-            bool haveInfo = (g_state == 1 && !g_progInfo.empty());
-            float infoW = S(310);
-            DrawTextLeft(g, g_status, fStatus, sb, L.content.X + S(30), L.statusY, haveInfo ? (L.content.Width - S(60) - infoW) : S(600), S(22), StringAlignmentNear, StringTrimmingEllipsisCharacter);
-            if (haveInfo)
-            {
-                SolidBrush ib(Color(255, 176, 194, 232));
-                DrawTextLeft(g, g_progInfo, fPct, ib, L.content.X + L.content.Width - S(30) - infoW, L.statusY, infoW, S(22), StringAlignmentFar, StringTrimmingNone);
-            }
-            else if (g_state == 1 && g_total > 0)
-            {
-                wchar_t b[32]; swprintf_s(b, L"%d%%", (int)((long long)g_done * 100 / g_total));
-                SolidBrush pb(Color(255, 160, 178, 218));
-                DrawTextLeft(g, b, fPct, pb, L.content.X + L.content.Width - S(30) - S(80), L.statusY, S(80), S(22), StringAlignmentFar, StringTrimmingNone);
-            }
-        }
-
-        // --- прогресс-бар
-        {
-            SolidBrush track(Color(96, 3, 5, 16));
-            Pen tp(Color(44, 255, 255, 255), S(1));
-            FillRound(g, L.bar, S(5), &track, &tp);
-            float frac = 0;
-            if (g_total > 0) frac = (float)g_done / (float)g_total;
-            if (g_state == 2) frac = 1.0f;
-            GraphicsPath clipBar; RoundRectPath(clipBar, L.bar, S(5));
-            g.SetClip(&clipBar);
-            if (g_state == 1 && g_total <= 0)
-            {
-                float segW = L.bar.Width * 0.34f;
-                float phase = (float)(GetTickCount64() % 1500) / 1500.0f;
-                float x = L.bar.X - segW + (L.bar.Width + segW) * phase;
-                LinearGradientBrush fill(PointF(x, 0), PointF(x + segW, 0), Color(0, 53, 226, 255), Color(0, 155, 123, 255));
-                Color cols[] = { Color(0, 60, 226, 255), Color(255, 96, 226, 255), Color(255, 165, 130, 255), Color(0, 155, 123, 255) };
-                REAL pos[] = { 0.0f, 0.28f, 0.72f, 1.0f };
-                fill.SetInterpolationColors(cols, pos, 4);
-                g.FillRectangle(&fill, x, L.bar.Y, segW, L.bar.Height);
-            }
-            else if (frac > 0.001f)
-            {
-                float w = L.bar.Width * frac;
-                if (w < S(10)) w = S(10);
-                if (w > L.bar.Width) w = L.bar.Width;
-                LinearGradientBrush fill(PointF(L.bar.X, 0), PointF(L.bar.X + L.bar.Width, 0), Color(255, 60, 226, 255), Color(255, 160, 128, 255));
-                g.FillRectangle(&fill, L.bar.X, L.bar.Y, w, L.bar.Height);
-            }
-            g.ResetClip();
-        }
-
-        // --- лог
-        {
-            SolidBrush lb(Color(126, 4, 7, 20));
-            Pen lp(Color(38, 255, 255, 255), S(1));
-            FillRound(g, L.log, S(14), &lb, &lp);
-            GraphicsPath clipLog; RoundRectPath(clipLog, L.log, S(14));
-            g.SetClip(&clipLog);
+            SolidBrush cb(Color(170, 6, 10, 24));
+            Pen cp(Color(20, 255, 255, 255), S(1));
+            FillRound(g, L.logCard, S(16), &cb, &cp);
+            GraphicsPath lc; RoundRectPath(lc, L.logCard, S(16));
+            g.SetClip(&lc);
             std::vector<std::wstring> lines;
             { std::lock_guard<std::mutex> lk(g_logMx); lines = g_logLines; }
-            float lineH = S(17.0f);
-            int maxLines = (int)((L.log.Height - S(16)) / lineH);
+            Font fL(&famMono, S(11.5f), FontStyleRegular, UnitPixel);
+            float lineH = S(18.5f);
+            float lx = L.logCard.X + S(16), lw = L.logCard.Width - S(32);
+            float y0 = L.logCard.Y + S(13);
+            int maxLines = (int)((L.logCard.Height - S(22)) / lineH);
             if (maxLines < 1) maxLines = 1;
-            int start = (int)lines.size() - maxLines; if (start < 0) start = 0;
-            float y = L.log.Y + S(8);
-            float timeW = S(128);
-            for (int i = start; i < (int)lines.size(); i++)
+            if (lines.empty())
             {
-                const std::wstring& s = lines[i];
-                if (s.size() > 20 && s[19] == L' ')
+                Font fE(&fam, S(12.5f), FontStyleRegular, UnitPixel);
+                SolidBrush ph(Color(255, 110, 130, 170));
+                DrawTextLeft(g, L"Пока пусто. Запусти установку или проверку — всё появится здесь.", fE, ph, L.logCard.X + S(16), L.logCard.Y + L.logCard.Height * 0.5f - S(12), L.logCard.Width - S(32), S(24), StringAlignmentCenter, StringTrimmingNone);
+            }
+            else
+            {
+                int start = (int)lines.size() - maxLines; if (start < 0) start = 0;
+                float y = y0;
+                float timeW = S(62);
+                for (int i = start; i < (int)lines.size(); i++)
                 {
-                    DrawTextLeft(g, s.substr(0, 19), fLog, brLogTime, L.log.X + S(14), y, timeW, lineH, StringAlignmentNear, StringTrimmingNone);
-                    DrawTextLeft(g, s.substr(20), fLog, brLog, L.log.X + S(14) + timeW + S(8), y, L.log.Width - S(36) - timeW - S(8), lineH, StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    const std::wstring& s = lines[i];
+                    std::wstring tm, msg;
+                    if (s.size() > 20 && s[19] == L' ') { tm = s.substr(11, 8); msg = s.substr(20); }
+                    else msg = s;
+                    if (!tm.empty())
+                    {
+                        SolidBrush tb(Color(255, 95, 115, 156));
+                        DrawTextLeft(g, tm, fL, tb, lx, y, timeW, lineH, StringAlignmentNear, StringTrimmingNone);
+                    }
+                    Color mc(255, 182, 198, 230);
+                    if (msg.find(L"ОШИБКА") != std::wstring::npos || msg.find(L"ERROR") != std::wstring::npos || msg.find(L"error=") != std::wstring::npos) mc = Color(255, 255, 143, 160);
+                    else if (msg.find(L"завершен") != std::wstring::npos || msg.find(L"Готово") != std::wstring::npos || msg.find(L"RESULT OK") != std::wstring::npos) mc = Color(255, 126, 240, 180);
+                    SolidBrush mb(mc);
+                    DrawTextLeft(g, msg, fL, mb, lx + timeW + S(10), y, lw - timeW - S(10), lineH, StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    y += lineH;
                 }
-                else
-                {
-                    DrawTextLeft(g, s, fLog, brLog, L.log.X + S(14), y, L.log.Width - S(28), lineH, StringAlignmentNear, StringTrimmingEllipsisCharacter);
-                }
-                y += lineH;
             }
             g.ResetClip();
+            // подвал страницы журнала
+            {
+                Font fK(&fam, S(9.5f), FontStyleBold, UnitPixel);
+                SolidBrush kb(Color(255, 128, 149, 192));
+                DrawTracked(g, L"ФАЙЛ ЖУРНАЛА", fK, kb, L.content.X + S(264), L.content.Y + S(546), S(15), S(1.4f));
+                Font fP(&fam, S(12), FontStyleRegular, UnitPixel);
+                SolidBrush pb(Color(255, 201, 214, 240));
+                DrawTextLeft(g, g_logPath, fP, pb, L.content.X + S(264), L.content.Y + S(562), S(712 - 152), S(22), StringAlignmentNear, StringTrimmingEllipsisPath);
+                drawGhost(L.logOpen, BTN_OPENLOG, L"Открыть лог", true, 11, 12.5f, false);
+            }
+        }
+        // ============================================================ СТРАНИЦА: О МОДЕ
+        else
+        {
+            // список компонентов
+            {
+                SolidBrush lb(Color(158, 14, 25, 48));
+                Pen lp(Color(20, 255, 255, 255), S(1));
+                FillRound(g, L.aboutList, S(16), &lb, &lp);
+                struct Comp { const wchar_t* name; const wchar_t* desc; int icon; Color c; };
+                Comp comps[5] = {
+                    { L"PalworldExtended Balanced 1.5.3", L"Квесты, боссы, сложности и правки баланса", 0, Color(255, 251, 191, 36) },
+                    { L"Aurora (PalboxUI)", L"Оверлей по F10: задания, карта, настройки", 1, Color(255, 45, 212, 191) },
+                    { L"HUD Locator 2.14.1", L"Метки на палов, игроков, сундуки и яйца  ·  Alt+F6", 2, Color(255, 167, 139, 250) },
+                    { L"104 пака", L"Скины крыльев, тела, причёски, сеты, оружие и другое", 3, Color(255, 56, 189, 248) },
+                    { L"Ядро", L"UE4SS 4.0.0  ·  PalSchema 0.6.72  ·  загрузка в 8 потоков", 4, Color(255, 244, 114, 182) },
+                };
+                float rowH = (L.aboutList.Height - S(12)) / 5.0f;
+                for (int i = 0; i < 5; i++)
+                {
+                    RectF rr(L.aboutList.X + S(8), L.aboutList.Y + S(6) + rowH * i, L.aboutList.Width - S(16), rowH);
+                    if (i > 0)
+                    {
+                        LinearGradientBrush sep(PointF(rr.X + S(8), 0), PointF(rr.X + rr.Width - S(8), 0), Color(0, 255, 255, 255), Color(0, 255, 255, 255));
+                        Color sc[] = { Color(0, 255, 255, 255), Color(18, 255, 255, 255), Color(0, 255, 255, 255) };
+                        REAL sp[] = { 0.0f, 0.5f, 1.0f };
+                        sep.SetInterpolationColors(sc, sp, 3);
+                        Pen spen(&sep, S(1));
+                        g.DrawLine(&spen, rr.X + S(8), rr.Y, rr.X + rr.Width - S(8), rr.Y);
+                    }
+                    Color c = comps[i].c;
+                    float isz = S(38);
+                    RectF ib(rr.X + S(10), rr.Y + (rowH - isz) * 0.5f, isz, isz);
+                    SolidBrush ico(Tint(c, 34));
+                    Pen icp(Tint(c, 88), S(1));
+                    FillRound(g, ib, S(11), &ico, &icp);
+                    RectF gl(ib.X + S(9.5f), ib.Y + S(9.5f), S(19), S(19));
+                    if (comps[i].icon == 0) IconShield(g, gl, c);
+                    else if (comps[i].icon == 1) IconWindow(g, gl, c);
+                    else if (comps[i].icon == 2) IconTarget(g, gl, c);
+                    else if (comps[i].icon == 3) IconLayers(g, gl, c);
+                    else IconChip(g, gl, c);
+                    Font fN(&fam, S(13.5f), FontStyleBold, UnitPixel);
+                    SolidBrush nb(Color(255, 243, 247, 255));
+                    DrawTextLeft(g, comps[i].name, fN, nb, rr.X + S(62), rr.Y + rowH * 0.5f - S(21), rr.Width - S(72), S(20), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                    Font fD(&fam, S(11.5f), FontStyleRegular, UnitPixel);
+                    SolidBrush db(Color(255, 148, 168, 208));
+                    DrawTextLeft(g, comps[i].desc, fD, db, rr.X + S(62), rr.Y + rowH * 0.5f + S(1), rr.Width - S(72), S(18), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+                }
+            }
+            // колонка «сборка»
+            {
+                SolidBrush kb(Color(158, 14, 25, 48));
+                Pen kp(Color(20, 255, 255, 255), S(1));
+                FillRound(g, L.aboutKv, S(16), &kb, &kp);
+                Font fK(&fam, S(9.5f), FontStyleBold, UnitPixel);
+                SolidBrush kbr(Color(255, 128, 149, 192));
+                DrawTracked(g, L"СБОРКА", fK, kbr, L.aboutKv.X + S(16), L.aboutKv.Y + S(13), S(15), S(1.4f));
+                const wchar_t* kk[7] = { L"Игра", L"Build", L"Файлов ядра", L"Паков", L"Объём", L"Потоков", L"Лаунчер" };
+                std::wstring vv[7] = { L"Palworld 1.1.0", L"6044",
+                    haveStats ? std::to_wstring(g_upd.coreCount) : L"—", haveStats ? std::to_wstring(g_upd.pakCount) : L"—",
+                    haveStats ? FmtSize(g_upd.totalBytes) : L"—", L"8", std::wstring(L"v") + kAppVersion };
+                float ky = L.aboutKv.Y + S(36), kh = S(31);
+                for (int i = 0; i < 7; i++)
+                {
+                    if (i > 0) { Pen sp(Color(14, 255, 255, 255), S(1)); g.DrawLine(&sp, L.aboutKv.X + S(16), ky, L.aboutKv.X + L.aboutKv.Width - S(16), ky); }
+                    Font f1(&fam, S(12), FontStyleRegular, UnitPixel);
+                    SolidBrush b1(Color(255, 148, 168, 208));
+                    DrawTextLeft(g, kk[i], f1, b1, L.aboutKv.X + S(16), ky, S(120), kh, StringAlignmentNear, StringTrimmingNone);
+                    Font f2(pDisp, S(13.5f), FontStyleBold, UnitPixel);
+                    SolidBrush b2(Color(255, 238, 244, 255));
+                    DrawTextLeft(g, vv[i], f2, b2, L.aboutKv.X + S(16), ky, L.aboutKv.Width - S(32), kh, StringAlignmentFar, StringTrimmingNone);
+                    ky += kh;
+                }
+                // кнопки внизу колонки
+                {
+                    RectF r = L.bGh;
+                    bool hov = (g_hover == BTN_GITHUB);
+                    SolidBrush b(Color(46, 45, 212, 191));
+                    Pen p(Color(hov ? 140 : 92, 45, 212, 191), S(1));
+                    FillRound(g, r, S(11), &b, &p);
+                    LinearGradientBrush gb(PointF(r.X, 0), PointF(r.X + r.Width, 0), Color(hov ? 76 : 48, 45, 212, 191), Color(24, 56, 189, 248));
+                    FillRound(g, r, S(11), &gb);
+                    Font f(&fam, S(12.5f), FontStyleBold, UnitPixel);
+                    std::wstring lab = L"Открыть на GitHub";
+                    float tw = TextW(g, lab, f);
+                    float total = S(15) + S(8) + tw;
+                    float sx = r.X + (r.Width - total) * 0.5f;
+                    RectF ib(sx, r.Y + (r.Height - S(15)) * 0.5f, S(15), S(15));
+                    IconCode(g, ib, Color(255, 94, 234, 212));
+                    SolidBrush tb(Color(255, 242, 255, 252));
+                    DrawTextLeft(g, lab, f, tb, sx + S(23), r.Y, tw + S(12), r.Height, StringAlignmentNear, StringTrimmingNone);
+                }
+                drawGhost(L.bOpenGame, BTN_OPEN, L"Открыть папку игры", haveGame, 11, 12.5f, false);
+                {
+                    Font fN(&fam, S(10.5f), FontStyleRegular, UnitPixel);
+                    SolidBrush nb(Color(255, 98, 118, 159));
+                    DrawTextLeft(g, L"Только свой или приватный сервер", fN, nb, L.aboutKv.X + S(8), L.aboutKv.Y + L.aboutKv.Height - S(22), L.aboutKv.Width - S(16), S(14), StringAlignmentCenter, StringTrimmingNone);
+                }
+            }
         }
 
-        // --- кнопки действий
-        drawBtn(L.bInstall, BTN_INSTALL, L"Установить", 0, !busy);
-        drawBtn(L.bUninstall, BTN_UNINSTALL, L"Удалить", 1, !busy);
-        drawBtn(L.bClean, BTN_CLEAN, L"Очистить игру", 3, !busy);
-        drawBtn(L.bExit, BTN_EXIT, busy ? L"Подожди…" : L"Закрыть", 2, !busy);
-
-        // --- подпись
-        DrawTextLeft(g, L"v2.2.4", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
+        // ============================================================ ПОДПИСЬ ВНИЗУ
+        {
+            Font fF(&fam, S(10.5f), FontStyleRegular, UnitPixel);
+            SolidBrush tb(Color(255, 98, 118, 159));
+            DrawTextLeft(g, L"Palworld 1.1.0  ·  build 6044  ·  Aurora  ·  UE4SS  ·  PalSchema", fF, tb, L.content.X + S(264), L.content.Y + CH - S(29), S(520), S(16), StringAlignmentNear, StringTrimmingEllipsisCharacter);
+            DrawTextLeft(g, std::wstring(L"v") + kAppVersion, fF, tb, L.content.X + CW - S(24) - S(80), L.content.Y + CH - S(29), S(80), S(16), StringAlignmentFar, StringTrimmingNone);
+        }
     }
 
     RECT wr; GetWindowRect(hwnd, &wr);
@@ -2295,6 +2929,7 @@ static void StartWorker(int op, bool elevated)
     g_status = (op == OP_UNINSTALL) ? L"Удаляю модпак…" : (op == OP_CLEAN) ? L"Чищу папку игры…" : (op == OP_UPDATE) ? L"Обновляю модпак с GitHub…" : (op == OP_ONLINE) ? L"Устанавливаю модпак из интернета…" : L"Устанавливаю модпак…";
     g_done = 0; g_total = 0;
     g_progInfo.clear();
+    g_lastMsg.clear();
     { std::lock_guard<std::mutex> lk(g_logMx); g_logLines.clear(); }
     g_logStarted = false;
     InvalidateRect(g_hwnd, nullptr, FALSE);
@@ -2340,6 +2975,7 @@ static void StartWorker(int op, bool elevated)
 static void StartCheck()
 {
     if (g_checking.exchange(true)) return;
+    if (g_hwnd) SetTimer(g_hwnd, 1, 50, nullptr);
     if (g_checkThread.joinable()) g_checkThread.join();
     std::wstring game = g_gameDir;
     HWND hwnd = g_hwnd;
@@ -2369,7 +3005,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
     }
     case WM_ERASEBKGND: return 1;
     case WM_TIMER:
-        if (g_state == 1 && g_total <= 0) InvalidateRect(hwnd, nullptr, FALSE);
+        if (g_state == 1 || g_checking.load()) InvalidateRect(hwnd, nullptr, FALSE);
         return 0;
     case WM_NCHITTEST:
     {
@@ -2379,7 +3015,8 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         Layout L = GetLayout(rc.right, rc.bottom);
         if (!InRect(L.content, pt.x, pt.y)) return HTTRANSPARENT;
         if (InRect(L.bMin, pt.x, pt.y) || InRect(L.bClose, pt.x, pt.y)) return HTCLIENT;
-        if (pt.y < L.content.Y + S(90)) return HTCAPTION;
+        if (pt.x > L.side.X + L.side.Width && pt.y < L.content.Y + S(TOPH)) return HTCAPTION;
+        if (pt.x <= L.side.X + L.side.Width && pt.y < L.content.Y + S(176)) return HTCAPTION;
         return HTCLIENT;
     }
     case WM_NCLBUTTONDBLCLK:
@@ -2398,6 +3035,9 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
     case WM_SETCURSOR:
         if (LOWORD(lp) == HTCLIENT && g_hover >= 0) { SetCursor(LoadCursorW(nullptr, IDC_HAND)); return TRUE; }
         break;
+    case WM_KEYDOWN:
+        if (wp == VK_ESCAPE && g_state != 1) { PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }
+        break;
     case WM_LBUTTONDOWN:
     {
         POINT pt{ GET_X_LPARAM(lp), GET_Y_LPARAM(lp) };
@@ -2405,13 +3045,30 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         int h = HitTest(GetLayout(rc.right, rc.bottom), pt);
         if (h == BTN_MIN) { ShowWindow(hwnd, SW_MINIMIZE); return 0; }
         if (h == BTN_CLOSE) { if (g_state != 1) PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }
+        if (h == BTN_NAV0 || h == BTN_NAV1 || h == BTN_NAV2) { g_page = h - BTN_NAV0; g_hover = -1; InvalidateRect(hwnd, nullptr, FALSE); return 0; }
+        if (h == BTN_GITHUB)
+        {
+            ShellExecuteW(nullptr, L"open", L"https://github.com/1lyqich/PalworldExtended", nullptr, nullptr, SW_SHOWNORMAL);
+            return 0;
+        }
+        if (h == BTN_OPENLOG)
+        {
+            if (FileExistsL(g_logPath)) ShellExecuteW(nullptr, L"open", g_logPath.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+            else if (!g_exeDir.empty()) ShellExecuteW(nullptr, L"open", g_exeDir.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+            return 0;
+        }
         if (g_state == 1) return 0;
+        if (h == BTN_OPEN)
+        {
+            if (!g_gameDir.empty()) ShellExecuteW(nullptr, L"open", g_gameDir.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+            return 0;
+        }
         if (h == BTN_BROWSE)
         {
             std::wstring d = BrowseFolder(hwnd, g_gameDir);
             if (!d.empty())
             {
-                if (LooksLikeGameDir(d)) { g_gameDir = d; g_status = L"Готов к установке"; g_state = 0; }
+                if (LooksLikeGameDir(d)) { g_gameDir = d; g_status = L"Готов к установке"; g_state = 0; g_lastMsg.clear(); }
                 else MessageBoxW(hwnd, L"В этой папке нет Palworld.", L"Palworld Extended", MB_ICONWARNING | MB_OK);
             }
             InvalidateRect(hwnd, nullptr, FALSE);
@@ -2477,6 +3134,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         return 0;
     }
     case WM_APP_UPD:
+        if (g_state != 1) KillTimer(hwnd, 1);
         InvalidateRect(hwnd, nullptr, FALSE);
         return 0;
     case WM_APP_DONE:
@@ -2487,6 +3145,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         {
             g_state = r->ok ? 2 : 3;
             g_status = r->title;
+            g_lastMsg = r->msg;
             g_done = 0; g_total = 0;
             g_progInfo.clear();
             InvalidateRect(hwnd, nullptr, FALSE);
@@ -2650,19 +3309,19 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
 
     int W = (int)((CW + 2 * SHADOW) * g_scale), H = (int)((CH + 2 * SHADOW) * g_scale);
     int sx = (GetSystemMetrics(SM_CXSCREEN) - W) / 2, sy = (GetSystemMetrics(SM_CYSCREEN) - H) / 2;
-    HWND hwnd = CreateWindowExW(WS_EX_LAYERED | WS_EX_APPWINDOW, kClassName, L"Palworld Extended — установка модпака", WS_POPUP, sx, sy, W, H, nullptr, nullptr, hInst, nullptr);
+    HWND hwnd = CreateWindowExW(WS_EX_LAYERED | WS_EX_APPWINDOW, kClassName, L"Palworld Extended", WS_POPUP, sx, sy, W, H, nullptr, nullptr, hInst, nullptr);
     if (!hwnd) return 1;
     PaintWindow(hwnd);
     ShowWindow(hwnd, SW_SHOW);
     UpdateWindow(hwnd);
 
     DeleteFileW(LPth(ExePath() + L".old").c_str());
+    StartCheck();
     if (g_autoStart)
     {
         // запуск от администратора после UAC: сразу начинаем операцию
         PostMessageW(hwnd, WM_APP + 3, 0, 0);
     }
-    else StartCheck();
 
     MSG msg;
     while (GetMessageW(&msg, nullptr, 0, 0))

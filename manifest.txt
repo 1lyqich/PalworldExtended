@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.2.4
+version=2.3.0
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Лаунчер v2.2.4: файлы ядра теперь качаются в 8 потоков — установка и обновление идут быстрее, а прогресс-бар учитывает все загрузки сразу.
+notes=Лаунчер v2.3.0: новый интерфейс — боковая панель с вкладками «Обзор», «Журнал» и «О моде», карточка статуса с прогрессом, сводка по сборке, переход в репозиторий и папку игры.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.2.4
-launcher_size=486200
-launcher_sha256=8b8f9679286b5b1aa85d9812df663c28864e2c7c03712ca2cd48424c6ad061d9
+launcher_version=2.3.0
+launcher_size=533304
+launcher_sha256=55b05a726950560ce0db6e1e88c134ca26c87cf3e32447dd4ad2132082cfb490
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE
