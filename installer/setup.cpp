@@ -55,6 +55,7 @@ static bool g_logStarted = false;
 static float g_scale = 1.0f;           // масштаб по DPI (1.0 = 96 dpi)
 static bool g_pendingLauncherUpdate = false;   // PWE_Setup.exe.new ждёт подмены при выходе
 static bool g_relaunchAfterUpdate = false;     // после подмены перезапустить лаунчер
+static bool g_relaunchAutoUpdate = false;      // перезапустить с /autoupdate: новым лаунчером сразу докачать файлы сборки
 
 static inline float S(float v) { return v * g_scale; }
 
@@ -362,7 +363,9 @@ static void ApplyPendingLauncherUpdate()
         if (g_relaunchAfterUpdate)
         {
             g_relaunchAfterUpdate = false;
-            ShellExecuteW(nullptr, L"open", exe.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+            const wchar_t* params = g_relaunchAutoUpdate ? L"/autoupdate" : nullptr;
+            g_relaunchAutoUpdate = false;
+            ShellExecuteW(nullptr, L"open", exe.c_str(), params, nullptr, SW_SHOWNORMAL);
         }
     }
 }
@@ -395,7 +398,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.6";
+static const wchar_t* kAppVersion = L"2.3.7";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -1421,7 +1424,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     r.ok = true;
     r.title = L"Обновлено до v" + man.version;
     r.msg = L"Файлов: " + std::to_wstring(dlFiles) + L" · " + FmtSize(plan.bytes) + L".";
-    (void)launcherDone;
+    if (launcherDone) r.msg += L"\nЛаунчер обновится при выходе и откроется заново уже новой версии.";
     return r;
 }
 
@@ -1523,7 +1526,7 @@ static WorkerResult DoLauncherUpdate(const std::wstring& root, const std::wstrin
     Log(L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L") — подменится при выходе.");
     r.ok = true;
     r.title = L"Лаунчер обновлён до v" + man.launcherVersion;
-    r.msg = L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L").\n\nСейчас лаунчер закроется и откроется заново уже новой версии.";
+    r.msg = L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L").\n\nСейчас лаунчер закроется, откроется заново уже новой версии и сам докачает свежие файлы сборки.";
     return r;
 }
 
@@ -3542,7 +3545,7 @@ static void StartWorker(int op, bool elevated)
         WorkerResult res;
         if (op == OP_UNINSTALL) res = DoUninstall(root, game, rep);
         else if (op == OP_CLEAN) res = DoClean(root, game, rep);
-        else if (op == OP_UPDATE) res = DoUpdate(root, game, rep);
+        else if (op == OP_UPDATE) res = DoUpdate(root, game, rep, false, true);
         else if (op == OP_ONLINE) res = DoOnlineInstall(root, game, rep);
         else if (op == OP_LAUNCHER) res = DoLauncherUpdate(root, game, rep);
         else res = DoInstall(root, payload, game, rep);
@@ -3787,12 +3790,14 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             g_progInfo.clear();
             InvalidateRect(hwnd, nullptr, FALSE);
             MessageBoxW(hwnd, r->msg.c_str(), (L"Palworld Extended — " + r->title).c_str(), (r->ok ? MB_ICONINFORMATION : MB_ICONERROR) | MB_OK);
-            bool relaunch = r->ok && g_lastOp == OP_LAUNCHER;
+            bool relaunch = r->ok && (g_lastOp == OP_LAUNCHER || (g_lastOp == OP_UPDATE && g_pendingLauncherUpdate));
             delete r;
             if (relaunch)
             {
-                // новая версия лаунчера применится при выходе; перезапускаемся уже с ней
+                // новая версия лаунчера применится при выходе; перезапускаемся уже с ней.
+                // после обновления только лаунчера — сразу продолжаем обновление файлов сборки (/autoupdate)
                 g_relaunchAfterUpdate = true;
+                g_relaunchAutoUpdate = (g_lastOp == OP_LAUNCHER);
                 DestroyWindow(hwnd);
                 return 0;
             }
@@ -3827,7 +3832,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
 // ------------------------------------------------------------------ точка входа
 struct Args
 {
-    bool install = false, uninstall = false, clean = false, update = false, online = false, launcher = false, check = false, quiet = false, elevated = false;
+    bool install = false, uninstall = false, clean = false, update = false, online = false, launcher = false, check = false, quiet = false, elevated = false, autoupdate = false;
     std::wstring game, payload, log, repo;
 };
 
@@ -3846,6 +3851,7 @@ static Args ParseArgs()
         else if (s == L"/online" || s == L"--online") a.online = true;
         else if (s == L"/launcher" || s == L"--launcher") a.launcher = true;
         else if (s == L"/check" || s == L"--check") a.check = true;
+        else if (s == L"/autoupdate" || s == L"--autoupdate") a.autoupdate = true;
         else if ((s == L"/repo" || s == L"--repo") && i + 1 < argc) a.repo = argv[++i];
         else if (s == L"/quiet" || s == L"--quiet" || s == L"/silent") a.quiet = true;
         else if (s == L"/elevated") a.elevated = true;
@@ -3953,12 +3959,13 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
 
     g_gameDir = FindPalworld(a.game);
     if (a.launcher) g_autoOp = OP_LAUNCHER;
-    else if (a.update) g_autoOp = OP_UPDATE;
+    else if (a.update || a.autoupdate) g_autoOp = OP_UPDATE;
     else if (a.online) g_autoOp = OP_ONLINE;
     else if (a.clean) g_autoOp = OP_CLEAN;
     else if (a.uninstall) g_autoOp = OP_UNINSTALL;
     else g_autoOp = OP_INSTALL;
-    if ((a.install || a.uninstall || a.clean || a.update || a.online || a.launcher) && !g_gameDir.empty()) g_autoStart = true;
+    if ((a.install || a.uninstall || a.clean || a.update || a.online || a.launcher || a.autoupdate) && !g_gameDir.empty()) g_autoStart = true;
+    if (a.autoupdate) Log(L"Автопродолжение после обновления лаунчера: сразу обновляю файлы сборки.");
     Log(std::wstring(L"PWE_Setup v") + kAppVersion + L" запущен. Репозиторий обновлений: " + g_repoBase);
     if (g_gameDir.empty()) Log(L"Palworld не найден автоматически — выбери папку игры кнопкой «Обзор…».");
     else Log(L"Папка игры: " + g_gameDir);

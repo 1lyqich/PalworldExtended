@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.3.13
+version=2.3.14
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Лаунчер v2.3.6: после установки из офлайн-архива (payload) сам сверяется с GitHub-манифестом и, если архив устарел (например, старый оверлей), докачивает свежие файлы с проверкой SHA-256; без интернета установка из архива всё равно завершается, обновление можно повторить кнопкой «Обновить».
+notes=Лаунчер v2.3.7: кнопка «Обновить» обновляет и сборку, и сам лаунчер; после обновления лаунчера он перезапускается и сразу сам докачивает файлы сборки, так что обновление только лаунчера больше не оставляет старые файлы. Добавлен скрипт диагностики tools/diag/PWE_check.bat (какой DLL оверлея стоит в игре, запускался ли Aurora, что делал лаунчер).
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.3.6
-launcher_size=573240
-launcher_sha256=bcc6b87b168dfd48bd9c06889b96c523efd7f7f92b295fb44eea69eccf921a74
+launcher_version=2.3.7
+launcher_size=574264
+launcher_sha256=33eb2d621f093abeb7a1876d3c6394aa430fa14f5ec59325e9d29fffd04a31e2
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE
