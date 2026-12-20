@@ -8,7 +8,8 @@ function Get-Sha([string]$p) { try { return (Get-FileHash -Algorithm SHA256 -Lit
 function Get-Md5([string]$p) { try { return (Get-FileHash -Algorithm MD5 -LiteralPath $p -ErrorAction Stop).Hash.ToLower() } catch { return "" } }
 function Short([string]$s, [int]$n) { if ($null -eq $s) { return "" }; if ($s.Length -le $n) { return $s }; return $s.Substring(0, $n) }
 
-$NEW_SHA = '55967eda58c8936c82b38cb373c18121e826a897931ab16c7c4cb231e3a0bfbd'
+$NEW_SHA = '0865b97fe77c041384010e1c8a47f79b2b9d73de2e01c21412f4fc868164b72a'
+$PREV_SHA = '55967eda58c8936c82b38cb373c18121e826a897931ab16c7c4cb231e3a0bfbd'
 $OLD_MD5 = '14cca64ca4818072c7f842b912170cec'
 $UI_SHA  = 'c3d1ed4cd0060b6139b76019d7d9455a0a0828a4579bc1d640354440e7ffda96'
 
@@ -17,7 +18,8 @@ function Describe-Dll([string]$p) {
     $fi = Get-Item -LiteralPath $p
     $sz = $fi.Length; $sha = Get-Sha $p; $md5 = Get-Md5 $p
     $v = "неизвестный (не из релиза v2.3.5+)"
-    if ($sz -eq 888320 -and $sha -eq $NEW_SHA) { $v = "НОВЫЙ - Драконье ядро (v2.3.5+)" }
+    if ($sz -eq 891904 -and $sha -eq $NEW_SHA) { $v = "НОВЫЙ - Драконье ядро (v2.3.15+, сам создаёт папку bridge)" }
+    elseif ($sz -eq 888320 -and $sha -eq $PREV_SHA) { $v = "v2.3.5-v2.3.14 (Драконье ядро, но папку bridge не создаёт)" }
     elseif ($sz -eq 896512 -or $md5 -eq $OLD_MD5) { $v = "СТАРЫЙ - до v2.3.5 (плоский синий ImGui)" }
     return ("{0} байт | md5 {1} | sha256 {2} | изменён {3} | {4}" -f $sz, (Short $md5 12), (Short $sha 16), $fi.LastWriteTime.ToString('yyyy-MM-dd HH:mm:ss'), $v)
 }
@@ -236,7 +238,7 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
             Remove-Item -LiteralPath $wt -Force -ErrorAction SilentlyContinue
             Out "  запись в bridge: OK"
         } catch { Out "  запись в bridge: НЕ УДАЁТСЯ (нет прав на запись!) - оверлей не сможет писать overlay.txt/palboxui.log" }
-    } else { Out "  папки bridge НЕТ" }
+    } else { Out "  папки bridge НЕТ (на чистой установке её никто не создавал: DLL до v2.3.15 и лаунчер до v2.3.8 её не создают -> оверлей молча не может писать overlay.txt/palboxui.log, F10 = синее меню)" }
     $ov = Join-Path $br 'overlay.txt'
     if (Test-Path -LiteralPath $ov) {
         $raw = (Get-Content -LiteralPath $ov -Raw -ErrorAction SilentlyContinue)
@@ -318,10 +320,15 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
     if (-not (Test-Path -LiteralPath $main)) { Out "  PalboxUI не установлен -> F10 откроет резервное меню мода (синее)." }
     else {
         $sz = (Get-Item -LiteralPath $main).Length; $sha = Get-Sha $main
-        $dllNew = ($sz -eq 888320 -and $sha -eq $NEW_SHA)
+        $dllNew = ($sz -eq 891904 -and $sha -eq $NEW_SHA)
+        $dllPrev = ($sz -eq 888320 -and $sha -eq $PREV_SHA)
         $hasOvLog = Test-Path -LiteralPath $plog
-        if ($dllNew -and $hasOvLog) { Out "  DLL новый, оверлей Aurora запускался (есть palboxui.log)." }
-        elseif ($dllNew -and -not $hasOvLog) { Out "  DLL новый, но palboxui.log НЕТ -> оверлей Aurora не стартовал. Смотри разделы: КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS, поиск вне bridge. F10 -> синее резервное меню." }
+        $hasBridge = Test-Path -LiteralPath $br
+        if ($dllNew -and $hasOvLog) { Out "  DLL новый (v2.3.15+), оверлей Aurora запускался (есть palboxui.log)." }
+        elseif ($dllNew -and -not $hasOvLog) { Out "  DLL новый (v2.3.15+), но palboxui.log НЕТ -> оверлей Aurora не стартовал. Смотри разделы: КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS, поиск вне bridge. F10 -> синее резервное меню." }
+        elseif ($dllPrev -and -not $hasBridge) { Out "  ПРИЧИНА НАЙДЕНА: папки bridge НЕТ, а DLL v2.3.5-v2.3.14 её не создаёт -> оверлей молча не мог писать overlay.txt/palboxui.log, F10 -> синее резервное меню. Лечится: обновить лаунчер до v2.3.8 / сборку до v2.3.15, либо создать папку ...\Mods\PalworldExtended\bridge вручную." }
+        elseif ($dllPrev -and $hasOvLog) { Out "  DLL v2.3.5-v2.3.14, оверлей Aurora запускался (есть palboxui.log). Папку bridge теперь создаёт лаунчер v2.3.8 / DLL v2.3.15 - стоит обновиться." }
+        elseif ($dllPrev) { Out "  DLL v2.3.5-v2.3.14, папка bridge есть, но palboxui.log НЕТ -> оверлей Aurora не стартовал. Смотри КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS, поиск вне bridge." }
         else { Out "  DLL СТАРЫЙ (до v2.3.5) -> нужен «Обновить» в лаунчере (или свежий офлайн-архив)." }
     }
 }
@@ -358,7 +365,8 @@ function Check-Launchers {
         $sz = $fi.Length; $sha = Get-Sha $exe
         $fv = ""; try { $fv = $fi.VersionInfo.FileVersion } catch { }
         $v = "неизвестная версия"
-        if ($sz -eq 574264 -and $sha -eq '33eb2d621f093abeb7a1876d3c6394aa430fa14f5ec59325e9d29fffd04a31e2') { $v = "v2.3.7 (свежий: Обновить всё + авто-докачка после обновления лаунчера)" }
+        if ($sz -eq 575288 -and $sha -eq 'ecacebda48f15721f07fbd924cf449d939d8c6ae56fb262995101fe79ef2d20f') { $v = "v2.3.8 (свежий: создаёт папку bridge, Обновить всё, авто-докачка после обновления лаунчера)" }
+        elseif ($sz -eq 574264 -and $sha -eq '33eb2d621f093abeb7a1876d3c6394aa430fa14f5ec59325e9d29fffd04a31e2') { $v = "v2.3.7 (Обновить всё + авто-докачка; папку bridge ещё не создаёт)" }
         elseif ($sz -eq 573240 -and $sha -eq 'bcc6b87b168dfd48bd9c06889b96c523efd7f7f92b295fb44eea69eccf921a74') { $v = "v2.3.6" }
         elseif ($sz -eq 569144 -and $sha -eq 'c3516f65ccd61976a83091859490619168c2102c0cc981ed8bd8198b10ae84c2') { $v = "v2.3.5 (старый, обновления лаунчера и мода раздельно)" }
         elseif ($sz -eq 479032) { $v = "v2.2.3 (очень старый)" }
@@ -391,7 +399,7 @@ function Check-Launchers {
 }
 
 # ===================== MAIN =====================
-Out "PWE_check v2 - диагностика Palworld Extended (расширенная: UE4SS.log, антивирус, поиск следов оверлея)"
+Out "PWE_check v3 - диагностика Palworld Extended (UE4SS.log, антивирус, поиск следов оверлея, проверка папки bridge)"
 Out ("Время: " + (Get-Date).ToString('yyyy-MM-dd HH:mm:ss') + " | ПК: " + $env:COMPUTERNAME + " | пользователь: " + $env:USERNAME)
 Out ("Windows: " + [System.Environment]::OSVersion.VersionString + " | PowerShell: " + $PSVersionTable.PSVersion.ToString())
 
@@ -438,13 +446,20 @@ if ($games.Count -eq 0) {
         $plog = Join-Path $g 'Pal\Binaries\Win64\ue4ss\Mods\PalworldExtended\bridge\palboxui.log'
         $tag = ""
         if ($runningDirs.ContainsKey($g.ToLower())) { $tag = " [ЗАПУЩЕНА]" }
+        $brd = Join-Path $g 'Pal\Binaries\Win64\ue4ss\Mods\PalworldExtended\bridge'
         if (-not (Test-Path -LiteralPath $main)) { Out ("  " + $g + $tag + " -> PalboxUI НЕТ -> F10 = резервное синее меню мода") }
         else {
             $sz = (Get-Item -LiteralPath $main).Length; $sha = Get-Sha $main
-            if ($sz -eq 888320 -and $sha -eq $NEW_SHA) {
-                if (Test-Path -LiteralPath $plog) { Out ("  " + $g + $tag + " -> DLL НОВЫЙ, Aurora запускалась") }
-                else { Out ("  " + $g + $tag + " -> DLL НОВЫЙ, но Aurora НЕ запускалась (palboxui.log нет): смотри КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS и поиск вне bridge") }
-            } else {
+            if ($sz -eq 891904 -and $sha -eq $NEW_SHA) {
+                if (Test-Path -LiteralPath $plog) { Out ("  " + $g + $tag + " -> DLL НОВЫЙ (v2.3.15+), Aurora запускалась") }
+                else { Out ("  " + $g + $tag + " -> DLL НОВЫЙ (v2.3.15+), но Aurora НЕ запускалась (palboxui.log нет): смотри КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS и поиск вне bridge") }
+            }
+            elseif ($sz -eq 888320 -and $sha -eq $PREV_SHA) {
+                if (-not (Test-Path -LiteralPath $brd)) { Out ("  " + $g + $tag + " -> ПРИЧИНА: папки bridge НЕТ, а DLL v2.3.5-v2.3.14 её не создаёт -> F10 = синее меню. Нужен лаунчер v2.3.8 / сборка v2.3.15 (или создать папку bridge вручную)") }
+                elseif (Test-Path -LiteralPath $plog) { Out ("  " + $g + $tag + " -> DLL v2.3.5-v2.3.14, Aurora запускалась; стоит обновиться до v2.3.15") }
+                else { Out ("  " + $g + $tag + " -> DLL v2.3.5-v2.3.14, bridge есть, но Aurora НЕ запускалась: смотри UE4SS.log / ЗАЩИТА WINDOWS") }
+            }
+            else {
                 Out ("  " + $g + $tag + " -> DLL СТАРЫЙ (" + $sz + " байт) -> нужно «Обновить» в лаунчере")
             }
         }

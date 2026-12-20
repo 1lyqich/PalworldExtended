@@ -166,6 +166,15 @@ static std::wstring JoinPath(const std::wstring& a, const std::wstring& b)
     if (a.back() == L'\\' || a.back() == L'/') return a + b;
     return a + L"\\" + b;
 }
+// Папка bridge — канал связи Lua-мода и оверлея Aurora (state.json, cmd.txt, overlay.txt, net.txt...).
+// На чистой установке её никто не создавал: оверлей молча не мог записать overlay.txt/palboxui.log,
+// Lua не мог писать state.json/net.txt, и F10 открывал резервное синее меню вместо Aurora.
+static void EnsureBridgeDir(const std::wstring& gameDir)
+{
+    std::wstring br = JoinPath(gameDir, L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\PalworldExtended\\bridge");
+    if (DirCreate(br)) Log(L"Папка bridge готова: " + br);
+    else Log(L"Не удалось создать папку bridge: " + br);
+}
 static std::wstring Lower(std::wstring s) { for (auto& c : s) c = towlower(c); return s; }
 static bool EndsWithI(const std::wstring& s, const std::wstring& suf)
 {
@@ -398,7 +407,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.7";
+static const wchar_t* kAppVersion = L"2.3.8";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -1358,6 +1367,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         std::wstring full = JoinPath(gameDir, rel);
         if (FileExistsL(full) && DeleteFileW(LPth(full).c_str())) Log(L"Удалён устаревший файл: " + rel);
     }
+    EnsureBridgeDir(gameDir);
     // 4) состояние + список файлов для «Удалить»
     LocalState ns; ns.valid = true; ns.version = man.version; ns.paksVersion = man.paksVersion;
     ns.core = man.core; ns.paks = man.paks;
@@ -1803,6 +1813,7 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
             if (low.rfind(L"pal\\content\\paks\\~mods\\", 0) == 0) st.paks.push_back(e);
             else { Sha256File(full, e.sha); st.core.push_back(e); }
         }
+        EnsureBridgeDir(gameDir);
         SaveState(gameDir, st);
         Log(L"Состояние для автообновления записано (ядро " + std::to_wstring(st.core.size()) + L", паков " + std::to_wstring(st.paks.size()) + L")");
     }
