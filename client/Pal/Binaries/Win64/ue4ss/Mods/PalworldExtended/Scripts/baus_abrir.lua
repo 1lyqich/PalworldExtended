@@ -8,6 +8,8 @@ if not okB or type(DB) ~= "table" or type(DB.tiers) ~= "table" then
     P.log("baus: dados_baus.lua ausente, troca ao abrir desligada")
     return
 end
+local okL, DL = pcall(require, "dados_lixo")      -- loot das pilhas de lixo (Junk) por tier do jogador
+if not okL or type(DL) ~= "table" or type(DL.tiers) ~= "table" then DL = nil end
 
 local nLog = 0
 local feitos = {}                 -- modelo -> momento (o mesmo bau pode passar por dois ganchos)
@@ -279,6 +281,54 @@ local function xpBau(modelo, ator)
     P.noJogo(function() M.xp("masmorra", masm and 5 or 1, masm and "bau de masmorra" or "bau aberto", uid) end)
 end
 
+-- ---------------------------------------------------------------- pilhas de lixo (Junkyard / Junk)
+-- O jogo sorteia o loot da pilha quando ela nasce (tabelas Junk_* por regiao; o zz_PWE_Gold.json do pacote dava 10x
+-- menos ouro nos mapas iniciais). Aqui, ao abrir, o loot e refeito pelo TIER do jogador (o mesmo dos baus do mundo):
+-- ouro garantido + Dog Coin garantido + 1 item (2 itens se a pilha tiver 4 slots). A pilha NAO entra no sorteio de
+-- bau (antes podia virar um bau inteiro, porque Money/DogCoin/Sphere estao em originais).
+local function refazerLixo(modelo, ator, lot, origem)
+    if not DL then return end
+    local cm = P.safe(function() return modelo:GetItemContainerModule() end)
+    local cont = cm and (P.safe(function() return cm:GetContainer() end) or P.safe(function() return cm.TargetContainer end))
+    if not P.valid(cont) then return end
+    local arr = P.safe(function() return cont.ItemSlotArray end)
+    local nSlots = arr and (P.num(P.safe(function() return #arr end)) or 0) or 0
+    if nSlots == 0 then return end
+    local t = math.max(1, math.min(#DL.tiers, P.bauTier or 1))
+    local T = DL.tiers[t]
+    if type(T) ~= "table" then return end
+    local function sorteio(a, b) a, b = tonumber(a) or 1, tonumber(b) or 1; return (b > a) and math.random(a, b) or a end
+    local function pick(lista)
+        local tot = 0
+        for _, e in ipairs(lista or {}) do tot = tot + (tonumber(e[4]) or 0) end
+        if tot <= 0 then return nil end
+        local r = math.random() * tot
+        for _, e in ipairs(lista) do
+            r = r - (tonumber(e[4]) or 0)
+            if r <= 0 then return e end
+        end
+        return lista[#lista]
+    end
+    local res = {}
+    if T.ouro then res[#res + 1] = { "Money", sorteio(T.ouro[1], T.ouro[2]) } end
+    if T.dog then res[#res + 1] = { "DogCoin", sorteio(T.dog[1], T.dog[2]) } end
+    local e1 = pick(T.itens); if e1 then res[#res + 1] = { e1[1], sorteio(e1[2], e1[3]) } end
+    if nSlots >= 4 then local e2 = pick(T.itens); if e2 then res[#res + 1] = { e2[1], sorteio(e2[2], e2[3]) } end end
+    local antes = nLog < 6 and conteudo(cont) or nil
+    local ok = true
+    for i = 1, nSlots do
+        local sl = P.safe(function() return arr[i] end)
+        if sl then
+            local r = res[i]
+            if r then ok = escreverSlot(sl, r[1], r[2]) and ok else ok = escreverSlot(sl, "None", 0) and ok end
+        end
+    end
+    if antes then
+        nLog = nLog + 1
+        P.log(string.format("lixo: (%s) %s tier %d, %d slots: [%s] -> [%s] %s", tostring(origem), tostring(lot), t, nSlots, antes, conteudo(cont), ok and "" or "(escrita falhou)"))
+    end
+end
+
 local function refazer(modelo, origem, ator)
     if not P.valid(modelo) then return end
     local k = P.safe(function() return modelo:GetAddress() end)
@@ -286,6 +336,20 @@ local function refazer(modelo, origem, ator)
     if k then feitos[k] = P.agora() end
     if P.safe(function() return modelo.bOpened end) == true then return end
     pcall(xpBau, modelo, ator)                               -- +1/+5 XP de Dungeon Master por bau aberto
+    -- pilha de lixo (Junk): rework proprio; ponto de lixo da pesca (Salvage/FishingJunkSpot): loot do jogo, sem troca por bau
+    local lot = loteriaDoBau(modelo)
+    if not lot and P.valid(ator) then lot = loteriaDoBau(ator) end
+    local cls = P.valid(ator) and (P.safe(function() return ator:GetClass():GetFName():ToString() end) or "") or ""
+    local clsM = P.safe(function() return modelo:GetClass():GetFName():ToString() end) or ""
+    local ehJunkCls = tostring(cls):find("RequiredLongHold_Junk", 1, true) ~= nil or tostring(clsM):find("RequiredLongHold_Junk", 1, true) ~= nil
+    if (type(lot) == "string" and lot:find("^Junk_")) or ehJunkCls then
+        pcall(refazerLixo, modelo, ator, lot or "Junk_?", origem)
+        return
+    end
+    if (type(lot) == "string" and (lot:find("^Salvage_") or lot:find("FishingJunk", 1, true)))
+        or tostring(cls):find("FishingJunkSpot", 1, true) then
+        return
+    end
     if P.cfg.bauTier == false then return end
     local t = P.bauTier or 1
     local G = gruposDo(t)

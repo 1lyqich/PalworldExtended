@@ -726,8 +726,35 @@ end
 -- Interceptacao do golpe fatal: antes de o jogo gravar HP <= 0 (PalCharacterParameterComponent:SetHP), troca o valor pela vida maxima.
 -- So age quando o novo HP e <= 0 (filtro barato) e ha carga. Se o jogo nao chamar SetHP por esse caminho, nada acontece (a cura aos 20% continua).
 local setHPLog, setHPVisto = 0, 0
+-- O ator/pawn e o JOGADOR LOCAL (dono das cargas deste processo)? No cliente de servidor dedicado os eventos de morte
+-- (OnDeadCharacter / status Dying) chegam tambem para os outros jogadores; sem esta checagem o Revive de quem tem a
+-- habilidade disparava quando um timmey morria perto, nao levantava o timmey e ainda gastava a carga (ia para o cooldown).
+local function atorEhJogadorLocal(ator, ip)
+    if not P.valid(ator) then return false end
+    local addr = P.safe(function() return ator:GetAddress() end)
+    local pc = P.controle()
+    local pawn = pc and P.safe(function() return pc.Pawn end)
+    if P.valid(pawn) and addr ~= nil and P.safe(function() return pawn:GetAddress() end) == addr then return true end
+    local ipL = P.jogadorIP()
+    if P.valid(ipL) and P.valid(ip) then
+        local a, b = P.safe(function() return ipL:GetAddress() end), P.safe(function() return ip:GetAddress() end)
+        if a ~= nil and a == b then return true end
+    end
+    return false
+end
+local function mesmoGuid(a, b)
+    if a == nil or b == nil then return false end
+    for _, c in ipairs({ "A", "B", "C", "D" }) do
+        if (P.num(P.safe(function() return a[c] end)) or 0) ~= (P.num(P.safe(function() return b[c] end)) or 0) then return false end
+    end
+    return true
+end
+-- O Pal e do jogador LOCAL? (antes bastava ter QUALQUER dono: o Pal de um timmey morrendo perto gastava o NOSSO Pal Revive)
 local function guidUsadoOwner(g)
     if g == nil then return false end
+    local ip = P.jogadorIP()
+    local meu = P.valid(ip) and (P.safe(function() return ip.IndividualId.PlayerUId end) or P.safe(function() return ip.SaveParameter.OwnerPlayerUId end)) or nil
+    if meu ~= nil then return mesmoGuid(g, meu) end
     for _, c in ipairs({ "A", "B", "C", "D" }) do
         if (P.num(P.safe(function() return g[c] end)) or 0) ~= 0 then return true end
     end
@@ -743,6 +770,7 @@ pcall(RegisterHook, "/Script/Pal.PalCharacter:OnDeadCharacter", function(self)
     local ator = P.safe(function() return self:get() end)
     local ip = P.valid(ator) and P.safe(function() return ator:GetCharacterParameterComponent().IndividualParameter end)
     if P.valid(ip) and P.safe(function() return ip.SaveParameter.IsPlayer end) == true then
+        if not atorEhJogadorLocal(ator, ip) then return end     -- morte de timmey nao e a nossa morte
         P.log(string.format("conquerer: OnDeadCharacter (jogador) hp=%s IsDead=%s cargas=%d", tostring(P.num(P.safe(function() return ip:GetHP().Value end))),
             tostring(P.safe(function() return ip:IsDead() end)), C.mercyCargas("mercy_player")))
         morteJanela = P.agora() + 14
@@ -757,6 +785,15 @@ pcall(RegisterHook, "/Script/Pal.PalCharacter:OnDeadCharacter", function(self)
                 if herbil == true then
                     P.log("conquerer: revive do Pal (Herbil) em andamento; carga do Revive preservada")
                     return
+                end
+                -- Cliente de servidor dedicado: o revive local levanta so a copia do cliente; o servidor continua com o
+                -- jogador morto e o movimento (glider!) e puxado de volta. Pede ao servidor para levantar o pawn dele.
+                if P.servcmd and P.servcmd.clienteRemoto and P.servcmd.clienteRemoto() == true and P.servcmd.enviar then
+                    local uid = P.uidJogador and P.uidJogador() or nil
+                    if uid then
+                        local okE, enviado = pcall(P.servcmd.enviar, "revive " .. uid)
+                        P.log(string.format("conquerer: revive no servidor pedido (uid=%s, enviado=%s)", tostring(uid), tostring(okE and enviado)))
+                    end
                 end
                 local lista = P.safe(function() return FindAllOf("PalNetworkCharacterStatusOperationComponent") end) or {}
                 local feito = 0
@@ -856,6 +893,60 @@ pcall(RegisterHook, "/Script/Pal.PalCharacter:OnDeadCharacter", function(self)
         end
     end
 end)
+-- Revive autoritativo no SERVIDOR (pedido do cliente pelo servcmd: "revive <uid>"). O cliente que tem a carga do
+-- Revive levanta a copia local na hora; aqui o pawn do servidor tambem e levantado (ReviveFromDying + FullRecoveryHP +
+-- RemoveStatus(15) + cancela a acao de morte). Sem isso o servidor ficava com o jogador morto e o movimento no glider
+-- era puxado de volta (borracha) depois de cada Revive.
+function C.reviverServidor(uid)
+    if not (P.servcmd and P.servcmd.ehServidor) then return false end
+    local ctx = P.contextoJogador and P.contextoJogador(uid) or nil
+    if not ctx then P.log("conquerer: revive no servidor: jogador offline " .. tostring(uid)); return false end
+    local ator = ctx.pawn
+    if not P.valid(ator) then return false end
+    local g0 = P.geracao
+    local function passo(rotulo)
+        if P.geracao ~= g0 or not P.valid(ator) then return end
+        local comp = P.safe(function() return ator:GetCharacterParameterComponent() end)
+        local ip = P.valid(comp) and P.safe(function() return comp.IndividualParameter end)
+        if not (P.valid(comp) and P.valid(ip)) then return end
+        local function est() return string.format("IsDead=%s IsDying=%s hp=%s", tostring(P.safe(function() return ip:IsDead() end)),
+            tostring(P.safe(function() return comp:IsDying() end)), tostring(P.num(P.safe(function() return ip:GetHP().Value end)) or "?")) end
+        local morto = P.safe(function() return ip:IsDead() end) == true
+        local caido = P.safe(function() return comp:IsDying() end) == true
+        P.log(string.format("conquerer: revive no servidor (%s) uid=%s: %s", rotulo, tostring(uid), est()))
+        if not (morto or caido) then return end
+        pcall(function() comp:ReviveFromDying() end)
+        pcall(function() ip:FullRecoveryHP() end)
+        local sc = P.safe(function() return ator.StatusComponent end)
+        if P.valid(sc) then
+            pcall(function() sc:RemoveStatus(15) end)
+            pcall(function() sc:RemoveStatus_ToServer(15, 0) end)
+        end
+        local ac = P.safe(function() return ator.ActionComponent end) or P.safe(function() return ator:GetActionComponent() end)
+        if P.valid(ac) then
+            local a0 = P.safe(function() return ac:GetCurrentAction() end)
+            if P.valid(a0) then pcall(function() a0.IsEnd = true end) end
+            pcall(function() ac:CancelActionByType(3) end)
+            pcall(function() ac:CancelActionByType(101) end)
+        end
+        P.log(string.format("conquerer: revive no servidor: levantado (%s) %s", rotulo, est()))
+        if P.valid(ac) then
+            ExecuteInGameThreadWithDelay(500, function()
+                if P.geracao ~= g0 or not P.valid(ac) then return end
+                local a1 = P.safe(function() return ac:GetCurrentAction() end)
+                if P.valid(a1) then
+                    pcall(function() a1.IsEnd = true end)
+                    pcall(function() ac:CancelAllAction() end)
+                    P.log("conquerer: revive no servidor: acao de morte cancelada")
+                end
+            end)
+        end
+    end
+    pcall(passo, "agora")
+    ExecuteInGameThreadWithDelay(300, function() pcall(passo, "300ms") end)
+    ExecuteInGameThreadWithDelay(1200, function() pcall(passo, "1200ms") end)
+    return true
+end
 -- (gancho OnDamage removido)
 -- Ponto realmente anterior a aplicacao do dano: PalUtility:ProcessDamageAndPlayEffectsByDamageInfo(Attacker, Defender, DamageInfo, ...).
 -- PalDamageInfo tem bCannotKill; marcamos quando o Defender e o jogador (ou Pal do jogador) com carga. O OnDamage (acima) cura depois.
@@ -974,6 +1065,7 @@ local function aoCriarStatus(self, id, param)
         palReviverCaido(dono, ipD, compP, P.geracao, chave)
         return
     end
+    if not atorEhJogadorLocal(dono, ipD) then return end      -- status Dying de outro jogador nao mexe no nosso Revive
     herbilNativo = (idx == 2)
     if mercyTemNivel and C.mercyCargas("mercy_player") > 0 and st ~= nil and idx ~= 2 then
         pcall(function() st.GeneralIndex = 2 end)

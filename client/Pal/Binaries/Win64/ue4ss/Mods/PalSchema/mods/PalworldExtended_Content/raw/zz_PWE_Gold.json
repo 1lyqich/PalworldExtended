@@ -238,7 +238,7 @@
       "StaticItemId": "Money",
       "MinNum": 100,
       "MaxNum": 120,
-      "NumUnit": 1,
+      "NumUnit": 10,
       "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
       "BonusExpRate": 1.0
     },
@@ -249,7 +249,7 @@
       "StaticItemId": "Money",
       "MinNum": 120,
       "MaxNum": 140,
-      "NumUnit": 1,
+      "NumUnit": 10,
       "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
       "BonusExpRate": 1.0
     },
@@ -260,7 +260,7 @@
       "StaticItemId": "Money",
       "MinNum": 140,
       "MaxNum": 160,
-      "NumUnit": 1,
+      "NumUnit": 10,
       "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
       "BonusExpRate": 1.0
     },
@@ -271,7 +271,7 @@
       "StaticItemId": "Money",
       "MinNum": 180,
       "MaxNum": 200,
-      "NumUnit": 1,
+      "NumUnit": 10,
       "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
       "BonusExpRate": 1.0
     },
@@ -282,7 +282,7 @@
       "StaticItemId": "Money",
       "MinNum": 160,
       "MaxNum": 180,
-      "NumUnit": 1,
+      "NumUnit": 10,
       "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
       "BonusExpRate": 1.0
     },
@@ -293,7 +293,7 @@
       "StaticItemId": "Money",
       "MinNum": 200,
       "MaxNum": 220,
-      "NumUnit": 1,
+      "NumUnit": 10,
       "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
       "BonusExpRate": 1.0
     },

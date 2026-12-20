@@ -214,6 +214,19 @@ local function executar(cmd, resto, origem)
         if P.coletor and P.coletor.recarregar then pcall(P.coletor.recarregar) end
         P.log("servcmd: coletor nivel " .. num .. " (mundo " .. id .. ")")
         return "ok"
+    elseif cmd == "revive" then
+        -- "revive <uid>": o cliente que tem a carga do Revive pede ao servidor para levantar o pawn dele tambem (o
+        -- revive local do cliente sobe so a copia local; o servidor ficava com o jogador morto e o glider puxava de volta)
+        local uid = resto:match("^(%S+)")
+        if not uid or uid == "" then return "revive invalido: " .. resto end
+        if origem and origem ~= "!" and origem ~= uid then
+            P.log("servcmd: revive negado (from=" .. tostring(origem) .. " uid=" .. tostring(uid) .. ")")
+            return "negado"
+        end
+        if not (P.conquerer and P.conquerer.reviverServidor) then return "conquerer desligado" end
+        local r = P.conquerer.reviverServidor(uid)
+        P.log("servcmd: revive " .. tostring(uid) .. " -> " .. tostring(r))
+        return r and "ok" or "falhou"
     elseif cmd == "quest" then
         -- "quest <uid> deliver <n>" / "quest <uid> abandon <n>": pedido do cliente para as quests do servidor (quests.lua)
         local uid, acao, arg = resto:match("^(%S+)%s+(%S+)%s*(%S*)")
