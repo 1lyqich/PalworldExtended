@@ -326,8 +326,8 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
         $hasBridge = Test-Path -LiteralPath $br
         if ($dllNew -and $hasOvLog) { Out "  DLL новый (v2.3.15+), оверлей Aurora запускался (есть palboxui.log)." }
         elseif ($dllNew -and -not $hasOvLog) { Out "  DLL новый (v2.3.15+), но palboxui.log НЕТ -> оверлей Aurora не стартовал. Смотри разделы: КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS, поиск вне bridge. F10 -> синее резервное меню." }
-        elseif ($dllPrev -and -not $hasBridge) { Out "  ПРИЧИНА НАЙДЕНА: папки bridge НЕТ, а DLL v2.3.5-v2.3.14 её не создаёт -> оверлей молча не мог писать overlay.txt/palboxui.log, F10 -> синее резервное меню. Лечится: обновить лаунчер до v2.3.8 / сборку до v2.3.15, либо создать папку ...\Mods\PalworldExtended\bridge вручную." }
-        elseif ($dllPrev -and $hasOvLog) { Out "  DLL v2.3.5-v2.3.14, оверлей Aurora запускался (есть palboxui.log). Папку bridge теперь создаёт лаунчер v2.3.8 / DLL v2.3.15 - стоит обновиться." }
+        elseif ($dllPrev -and -not $hasBridge) { Out "  ПРИЧИНА НАЙДЕНА: папки bridge НЕТ, а DLL v2.3.5-v2.3.14 её не создаёт -> оверлей молча не мог писать overlay.txt/palboxui.log, F10 -> синее резервное меню. Лечится: обновить лаунчер до v2.3.8+ (сейчас v2.3.9) / сборку до v2.3.15, либо создать папку ...\Mods\PalworldExtended\bridge вручную." }
+        elseif ($dllPrev -and $hasOvLog) { Out "  DLL v2.3.5-v2.3.14, оверлей Aurora запускался (есть palboxui.log). Папку bridge теперь создаёт лаунчер v2.3.8+ / DLL v2.3.15 - стоит обновиться." }
         elseif ($dllPrev) { Out "  DLL v2.3.5-v2.3.14, папка bridge есть, но palboxui.log НЕТ -> оверлей Aurora не стартовал. Смотри КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS, поиск вне bridge." }
         else { Out "  DLL СТАРЫЙ (до v2.3.5) -> нужен «Обновить» в лаунчере (или свежий офлайн-архив)." }
     }
@@ -365,7 +365,8 @@ function Check-Launchers {
         $sz = $fi.Length; $sha = Get-Sha $exe
         $fv = ""; try { $fv = $fi.VersionInfo.FileVersion } catch { }
         $v = "неизвестная версия"
-        if ($sz -eq 575288 -and $sha -eq 'ecacebda48f15721f07fbd924cf449d939d8c6ae56fb262995101fe79ef2d20f') { $v = "v2.3.8 (свежий: создаёт папку bridge, Обновить всё, авто-докачка после обновления лаунчера)" }
+        if ($sz -eq 576312 -and $sha -eq '7eb0b25b7a0d68cb13c4e5d0387e19c264e98bf51a704c036b76f20f668ff719') { $v = "v2.3.9 (самый свежий: одна главная кнопка, «Доступно обновление», сначала лаунчер -> потом файлы сборки; папку bridge создаёт)" }
+        elseif ($sz -eq 575288 -and $sha -eq 'ecacebda48f15721f07fbd924cf449d939d8c6ae56fb262995101fe79ef2d20f') { $v = "v2.3.8 (создаёт папку bridge, Обновить всё, авто-докачка; предыдущий)" }
         elseif ($sz -eq 574264 -and $sha -eq '33eb2d621f093abeb7a1876d3c6394aa430fa14f5ec59325e9d29fffd04a31e2') { $v = "v2.3.7 (Обновить всё + авто-докачка; папку bridge ещё не создаёт)" }
         elseif ($sz -eq 573240 -and $sha -eq 'bcc6b87b168dfd48bd9c06889b96c523efd7f7f92b295fb44eea69eccf921a74') { $v = "v2.3.6" }
         elseif ($sz -eq 569144 -and $sha -eq 'c3516f65ccd61976a83091859490619168c2102c0cc981ed8bd8198b10ae84c2') { $v = "v2.3.5 (старый, обновления лаунчера и мода раздельно)" }
@@ -455,7 +456,7 @@ if ($games.Count -eq 0) {
                 else { Out ("  " + $g + $tag + " -> DLL НОВЫЙ (v2.3.15+), но Aurora НЕ запускалась (palboxui.log нет): смотри КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS и поиск вне bridge") }
             }
             elseif ($sz -eq 888320 -and $sha -eq $PREV_SHA) {
-                if (-not (Test-Path -LiteralPath $brd)) { Out ("  " + $g + $tag + " -> ПРИЧИНА: папки bridge НЕТ, а DLL v2.3.5-v2.3.14 её не создаёт -> F10 = синее меню. Нужен лаунчер v2.3.8 / сборка v2.3.15 (или создать папку bridge вручную)") }
+                if (-not (Test-Path -LiteralPath $brd)) { Out ("  " + $g + $tag + " -> ПРИЧИНА: папки bridge НЕТ, а DLL v2.3.5-v2.3.14 её не создаёт -> F10 = синее меню. Нужен лаунчер v2.3.8+ (сейчас v2.3.9) / сборка v2.3.15 (или создать папку bridge вручную)") }
                 elseif (Test-Path -LiteralPath $plog) { Out ("  " + $g + $tag + " -> DLL v2.3.5-v2.3.14, Aurora запускалась; стоит обновиться до v2.3.15") }
                 else { Out ("  " + $g + $tag + " -> DLL v2.3.5-v2.3.14, bridge есть, но Aurora НЕ запускалась: смотри UE4SS.log / ЗАЩИТА WINDOWS") }
             }
