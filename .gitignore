@@ -13,3 +13,7 @@ token*.txt
 
 # local caches
 .cache/
+
+# launcher build artifacts
+installer/PWE_Setup.exe
+installer/repo_config.h
