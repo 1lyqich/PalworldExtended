@@ -475,6 +475,11 @@ local function resumoGolpes()
     end
 end
 local function golpe(quem, ...)
+    -- Servidor dedicado: cada CLIENTE conta os proprios golpes (pawn/montaria local verificado) e manda os usos pelo
+    -- servcmd (maestrias.lua, progresso do mundo no servidor). Aqui no servidor o atacante nao diz qual jogador bateu
+    -- (e so um PC e comparado), entao contar aqui perderia os golpes do outro jogador ou contaria em dobro.
+    local S = P.servcmd
+    if S and S.dedicado then return end
     local r = rajada[quem]
     local agora = os.clock()
     local g = gst[quem]

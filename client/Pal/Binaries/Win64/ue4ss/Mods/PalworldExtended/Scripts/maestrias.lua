@@ -12,6 +12,28 @@ local prog, salvar = P.progSave("PWE_maestrias", function(p) p.xp = p.xp or {}; 
 local M = { D = D }
 P.maestria = M
 
+-- ---------------------------------------------------------------- sincronizacao com o servidor dedicado
+-- No servidor dedicado (PalServer) o progresso das maestrias do MUNDO mora no arquivo do servidor. O cliente conectado
+-- a ele (dono ou amigo) espelha esse estado (vem junto com o estado das quests: quests.lua -> questnet.lua) e manda de
+-- volta os eventos que so o cliente ve (golpes em arvore/pedra, Gauntlet, Last Gladiator, arena...). Assim o mundo tem
+-- UM progresso so, como no single-player/host: todo mundo contribui e os bonus sao aplicados no servidor. As funcoes
+-- ficam no fim do arquivo; aqui so as variaveis usadas por M.xp/M.uso.
+local espelhoAtivo, ultimaSig, mundoDaSig = false, nil, nil
+local pendUso, fila = {}, {}
+local uidCache, uidT = nil, -100
+local enfileirar, uidCliente, motivoLimpo
+local ultimoLocal, ultimoRemoto, aplicandoRemoto = {}, {}, false
+local JANELA_DUP = { masmorra = 30, arenareal = 20, invasao = 20, gauntlet = 10, arena = 10, expedicao = 10, laboratorio = 5, cozinha = 3, criacao = 3, fazenda = 3, rancho = 3 }
+local JANELA_PADRAO = 15
+local function janela(id) return JANELA_DUP[id] or JANELA_PADRAO end
+local function SC() return P.servcmd end                -- servcmd.lua carrega por ultimo: consultar so em tempo de execucao
+local function ehClienteDedicado()
+    local S = SC()
+    if not S or not S.clienteRemoto then return false end
+    local ok, r = pcall(S.clienteRemoto)
+    return ok and r == true
+end
+
 local POS = { muito_facil = 0, facil = 0.25, normal = 0.5, dificil = 0.75, muito_dificil = 1 }
 local function posDif()
     local d = P.dif and P.dif.atual
@@ -114,9 +136,24 @@ end
 local function fmt(v) return (string.format("%.2f", v):gsub("0+$", ""):gsub("%.$", "")) end
 
 local sujo, contLog = false, {}
+-- cliente de servidor dedicado (espelho ligado): o evento vai para o servidor, que soma no progresso do mundo
+-- servidor: ignora o evento se o cliente ja mandou o mesmo (ultimoRemoto recente): nao conta em dobro
+function M.duplicado(id)
+    if aplicandoRemoto then return false end
+    return (os.clock() - (ultimoRemoto[id] or -1e9)) < janela(id)
+end
 function M.xp(id, n, motivo)
     local d = D.maestrias[id]
     if not d then return end
+    if espelhoAtivo and not aplicandoRemoto then
+        local uid = uidCliente()
+        if uid then
+            enfileirar(string.format("maestria %s xp %s %s", uid, id, motivoLimpo(motivo)))
+            return
+        end
+    end
+    if M.duplicado(id) then return end
+    if not aplicandoRemoto then ultimoLocal[id] = os.clock() end   -- so o que o SERVIDOR contou sozinho alimenta o dedupe dos eventos do cliente
     n = (n or d.xpPor) * (d.semMultXP and 1 or M.xpMult())
     local antes = M.nivel(id)
     local teto = M.curva(id)[#M.curva(id)]
@@ -167,6 +204,10 @@ function M.uso(id)
     local d = D.maestrias[id]
     if not d or not d.usosPorXp then return end
     local extra = (id == "mineracao" or id == "arvores") and (bonusMulticutter() / 100) or 0
+    if espelhoAtivo then                                   -- cliente de servidor dedicado: manda os usos juntos (P.maestriaTick)
+        pendUso[id] = (pendUso[id] or 0) + 1 + extra
+        return
+    end
     prog.uso[id] = (prog.uso[id] or 0) + 1 + extra
     if prog.uso[id] >= d.usosPorXp then
         prog.uso[id] = prog.uso[id] - d.usosPorXp
@@ -201,5 +242,207 @@ function P.abaMaestrias(C)
     end
     t("textoSuave", 40, y0 + #D.ordem * passo, 0.85, "Progress is per save (a new world starts at zero). Bonus per level depends on the difficulty.")
 end
+
+-- ---------------------------------------------------------------- sincronizacao com o servidor dedicado (parte 2)
+local MOTIVO_MAX = 48
+motivoLimpo = function(m)
+    local s = tostring(m or "evento"):gsub("[\r\n\t]", " "):gsub("%s+", " ")
+    s = s:gsub("^%s+", ""):gsub("%s+$", "")
+    if #s > MOTIVO_MAX then s = s:sub(1, MOTIVO_MAX) end
+    if s == "" then s = "evento" end
+    return s
+end
+uidCliente = function()
+    if uidCache and (P.agora() - uidT) < 5 then return uidCache end
+    local ok, u = pcall(function() return P.uidJogador() end)
+    if ok and type(u) == "string" and u ~= "" then uidCache, uidT = u, P.agora() end
+    return uidCache
+end
+local function enviar(cmd)
+    local S = SC()
+    if not (S and S.enviar) then return false end
+    local ok, r = pcall(S.enviar, cmd)
+    return ok and r == true
+end
+enfileirar = function(cmd)
+    if #fila >= 120 then
+        if not fila.cheia then fila.cheia = true; P.log("maestria: fila cheia; evento descartado: " .. cmd) end
+        return
+    end
+    fila[#fila + 1] = cmd
+end
+local function copiarNumeros(t)
+    local out = {}
+    if type(t) == "table" then
+        for _, id in ipairs(D.ordem) do
+            local v = tonumber(t[id])
+            if v and v > 0 then out[id] = v end
+        end
+    end
+    return out
+end
+-- SERVIDOR: estado do mundo para publicar aos clientes (vai junto com o estado das quests, quests.lua/questnet.lua)
+function M.estado()
+    if not P.saveId() then return nil end
+    local xp, uso, partes = {}, {}, {}
+    for _, id in ipairs(D.ordem) do
+        xp[id] = prog.xp[id] or 0
+        uso[id] = prog.uso[id] or 0
+        partes[#partes + 1] = tostring(xp[id]) .. "/" .. tostring(uso[id])
+    end
+    return { sig = table.concat(partes, ","), xp = xp, uso = uso }
+end
+-- CLIENTE: espelha o estado do mundo publicado pelo servidor. O arquivo local vira a copia do mundo (o XP que so
+-- existia aqui, de antes desta versao, e levado uma vez para o servidor pelo comando "import").
+local sujoEsp, ultLogEsp = false, -1000
+local function salvarEspelho()
+    if sujoEsp then return end
+    sujoEsp = true
+    ExecuteWithDelay(2000, function() sujoEsp = false; pcall(salvar) end)
+end
+function M.aplicarRemoto(est)
+    if type(est) ~= "table" or type(est.sig) ~= "string" then return end
+    if not ehClienteDedicado() then return end
+    local sid = P.saveId()
+    if not sid then return end
+    if sid ~= mundoDaSig then mundoDaSig, ultimaSig = sid, nil end
+    if est.sig == ultimaSig then return end
+    local uid = uidCliente()
+    if not uid then return end
+    local primeira = not espelhoAtivo
+    if not prog.espelho then
+        local partes = {}
+        for _, id in ipairs(D.ordem) do
+            local meu, dele = tonumber(prog.xp[id]) or 0, tonumber(est.xp and est.xp[id]) or 0
+            if meu > dele then
+                if not enviar(string.format("maestria %s import %s %d", uid, id, math.floor(meu))) then return end   -- tenta de novo no proximo estado
+                partes[#partes + 1] = id .. "=" .. math.floor(meu)
+            end
+        end
+        if #partes > 0 then P.log("maestria: progresso local levado para o mundo do servidor: " .. table.concat(partes, " ")) end
+        prog.espelho = true
+    end
+    local antes, mudou = {}, false
+    for _, id in ipairs(D.ordem) do antes[id] = M.nivel(id) end
+    prog.xp = copiarNumeros(est.xp)
+    prog.uso = copiarNumeros(est.uso)
+    ultimaSig = est.sig
+    if primeira then
+        espelhoAtivo = true
+        P.log("maestria: sincronizada com o servidor dedicado (o progresso do mundo fica no servidor; eventos do cliente vao pelo servcmd)")
+        pcall(salvar)
+    else
+        salvarEspelho()
+    end
+    for _, id in ipairs(D.ordem) do
+        local dep = M.nivel(id)
+        if dep > antes[id] then
+            mudou = true
+            local d = D.maestrias[id]
+            P.aviso(string.format("[Mastery] %s reached level %d! (+%s%% %s)", P.T(d.nome), dep, fmt(M.bonus(id)), P.T(d.efeito)), 8)
+            if P.maestriaNivelMudou then pcall(P.maestriaNivelMudou, id) end
+        end
+    end
+    if mudou or primeira or (P.agora() - ultLogEsp) >= 60 then
+        ultLogEsp = P.agora()
+        local n, ps = 0, {}
+        for _, id in ipairs(D.ordem) do
+            local x = tonumber(est.xp[id]) or 0
+            if x > 0 then n = n + 1; ps[#ps + 1] = id .. "=" .. fmt(x) end
+        end
+        P.log(string.format("maestria: espelho do servidor atualizado (%d maestrias com XP: %s)", n, table.concat(ps, " ")))
+    end
+end
+-- CLIENTE (dedicado): manda os usos acumulados (arvore/pedra) e a fila de eventos pelo servcmd, no maximo 1 vez por segundo
+local ultimoUsoEnvio = -100
+function P.maestriaTick(b)
+    if not ehClienteDedicado() then
+        if #fila > 0 then fila = {} end
+        return
+    end
+    if espelhoAtivo then
+        local uid = uidCliente()
+        if uid then
+            local agora = P.agora()
+            for _, id in ipairs(D.ordem) do
+                local d, p = D.maestrias[id], pendUso[id]
+                if d and d.usosPorXp and p and p >= 1 and (p >= d.usosPorXp or (agora - ultimoUsoEnvio) >= 1) then
+                    local n = math.floor(p)
+                    pendUso[id] = p - n
+                    enfileirar(string.format("maestria %s uso %s %d", uid, id, n))
+                    ultimoUsoEnvio = agora
+                end
+            end
+        end
+    end
+    local enviados = 0
+    while #fila > 0 and enviados < 6 do
+        if not enviar(fila[1]) then break end
+        table.remove(fila, 1)
+        enviados = enviados + 1
+    end
+    if #fila == 0 then fila.cheia = nil end
+end
+-- SERVIDOR: recebe do cliente um evento de maestria (servcmd "maestria <uid> <acao> <id> [arg]")
+local relJan, relN, relLog = {}, {}, {}
+local function dentroDoLimite(uid, max)
+    local j = math.floor(os.time() / 60)
+    if relJan[uid] ~= j then relJan[uid], relN[uid] = j, 0 end
+    relN[uid] = (relN[uid] or 0) + 1
+    return relN[uid] <= max
+end
+function P.maestriaRemoto(uid, acao, id, arg)
+    local d = D.maestrias[id]
+    if not d then return "maestria desconhecida: " .. tostring(id) end
+    if acao == "xp" then
+        if not dentroDoLimite(uid, 90) then return "limite de eventos" end
+        local agora = os.clock()
+        if agora - (ultimoLocal[id] or -1e9) < janela(id) then
+            if not relLog[id] or agora - relLog[id] > 5 then
+                relLog[id] = agora
+                P.log(string.format("maestria: evento '%s' de %s ignorado (o servidor ja contou ha %.1f s)", tostring(id), tostring(uid), agora - (ultimoLocal[id] or agora)))
+            end
+            return "duplicado"
+        end
+        aplicandoRemoto = true
+        local ok, e = pcall(M.xp, id, nil, motivoLimpo(arg))
+        aplicandoRemoto = false
+        if not ok then return "erro: " .. tostring(e) end
+        ultimoRemoto[id] = os.clock()
+        return "ok"
+    elseif acao == "uso" then
+        if not d.usosPorXp then return "maestria sem uso: " .. tostring(id) end
+        if not dentroDoLimite(uid, 150) then return "limite de eventos" end
+        local n = math.floor(tonumber(arg) or 0)
+        if n < 1 then return "uso invalido: " .. tostring(arg) end
+        n = math.min(n, d.usosPorXp * 2)
+        prog.uso[id] = (prog.uso[id] or 0) + n
+        while prog.uso[id] >= d.usosPorXp do
+            prog.uso[id] = prog.uso[id] - d.usosPorXp
+            M.xp(id, d.xpPor, "uso")
+        end
+        return "ok"
+    elseif acao == "import" then
+        if not dentroDoLimite(uid, 40) then return "limite de eventos" end
+        local xp = math.floor(tonumber(arg) or 0)
+        if xp < 1 then return "import invalido: " .. tostring(arg) end
+        local teto = M.curva(id)[#M.curva(id)]
+        if xp > teto then xp = teto end
+        local atual = prog.xp[id] or 0
+        if xp <= atual then return "ok" end
+        local antes = M.nivel(id)
+        prog.xp[id] = xp
+        local depois = M.nivel(id)
+        P.log(string.format("maestria: %s importado do cliente %s: %d/%d XP, nivel %d/%d", d.nome, tostring(uid), xp, teto, depois, #M.curva(id)))
+        if depois > antes and P.maestriaNivelMudou then pcall(P.maestriaNivelMudou, id) end
+        pcall(salvar)
+        return "ok"
+    end
+    return "acao desconhecida: " .. tostring(acao)
+end
+P.aoNovoMundo(function()
+    espelhoAtivo, ultimaSig, mundoDaSig, uidCache = false, nil, nil, nil
+    pendUso, fila = {}, {}
+end)
 
 P.log("maestria: ligada (" .. #D.ordem .. " maestrias, dificuldade " .. tostring(P.dif and P.dif.atual) .. ")")

@@ -1032,6 +1032,7 @@ local function relogio()
     chama(P.sorteioTick)
     if P.questsTick then chama(P.questsTick, batida) end
     if P.servcmdTick then chama(P.servcmdTick, batida) end
+    if P.maestriaTick then chama(P.maestriaTick, batida) end
     if P.conquererTick then chama(P.conquererTick) end
     if P.cargaTick then chama(P.cargaTick) end
     if P.skillsGodTick then chama(P.skillsGodTick) end

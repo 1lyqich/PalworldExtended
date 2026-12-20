@@ -1333,8 +1333,10 @@ do
                 if ehCliente() then
                     -- no cliente nada: quem conta e o servidor
                 elseif ehServidor() and not uidAtual then
-                    paraCadaJogador(function() pcall(Q.evento, t) end)   -- evento global do servidor: vale para os jogadores online
-                else
+                    if not (M.duplicado and M.duplicado(id)) then
+                        paraCadaJogador(function() pcall(Q.evento, t) end)   -- evento global do servidor: vale para os jogadores online
+                    end
+                elseif not (M.duplicado and M.duplicado(id)) then
                     pcall(Q.evento, t)
                 end
             end
@@ -1520,6 +1522,10 @@ local function publicarEstadoJogador(uid)
         ev = eventosVivos(uid),
         si = INSTANCIA,                -- identidade desta carga do servidor (o cliente zera a contagem de avisos se mudar)
     }
+    if P.maestria and P.maestria.estado then       -- progresso das maestrias do mundo (o cliente espelha: maestrias.lua)
+        local okm, mae = pcall(P.maestria.estado)
+        if okm and type(mae) == "table" then payload.mae = mae end
+    end
     local s = serialLinha(payload)
     local caminho = SCb .. "qstate_" .. uid .. ".txt"
     local tmp = caminho .. ".tmp"
@@ -1571,6 +1577,7 @@ local function tickCliente(b)
             if ok and type(p) == "table" and type(p.est) == "table" then
                 normalizar(p.est)
                 estadoRemoto = p.est
+                if type(p.mae) == "table" and P.maestria and P.maestria.aplicarRemoto then pcall(P.maestria.aplicarRemoto, p.mae) end
                 local rt = rtAtual()
                 rt.prox = P.agora() + (tonumber(p.prox) or 0)
                 if not clienteLogado then

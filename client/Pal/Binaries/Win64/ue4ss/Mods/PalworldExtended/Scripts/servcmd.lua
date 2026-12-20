@@ -35,7 +35,10 @@ local function anexar(caminho, s)
 end
 
 -- este processo e o servidor dedicado? (a pasta do mod fica em .../PalServer/...)
-SC.ehServidor = (type(P.ROOT) == "string" and P.ROOT:find("[/\\]PalServer[/\\]", 1) ~= nil) or P.cfg.souServidor == true
+-- dedicado = a pasta e do PalServer (processo PalServer de verdade); ehServidor tambem aceita cfg.souServidor (host/single
+-- forcado a se comportar como servidor: nesse caso os ganchos de cliente rodam no proprio processo e contam localmente)
+SC.dedicado = (type(P.ROOT) == "string" and P.ROOT:find("[/\\]PalServer[/\\]", 1) ~= nil)
+SC.ehServidor = SC.dedicado or P.cfg.souServidor == true
 
 -- pasta do mod no servidor: no servidor e a propria; no cliente e a mesma trocando Palworld -> PalServer
 local raizSrv = nil
@@ -238,6 +241,20 @@ local function executar(cmd, resto, origem)
         local r = P.dropConceder(t, uid)
         P.log("servcmd: drop " .. tostring(uid) .. " tier " .. tostring(t) .. " -> " .. tostring(r))
         return r and "ok" or "falhou"
+    elseif cmd == "maestria" then
+        -- "maestria <uid> xp <id> <motivo>" | "maestria <uid> uso <id> <n>" | "maestria <uid> import <id> <xp>"
+        -- cliente de servidor dedicado: o progresso das maestrias do mundo fica no arquivo do SERVIDOR; o cliente manda
+        -- para ca os eventos que so ele ve (golpes em arvore/pedra, Gauntlet, Last Gladiator, arena...) e espelha o estado
+        local uid, acao, id, arg = resto:match("^(%S+)%s+(%S+)%s+(%S+)%s*(.-)%s*$")
+        if not (uid and acao and id) then return "maestria invalido: " .. resto end
+        if origem and origem ~= "!" and origem ~= uid then
+            P.log("servcmd: maestria negado (from=" .. tostring(origem) .. " uid=" .. tostring(uid) .. ")")
+            return "negado"
+        end
+        if not P.maestriaRemoto then return "maestrias desligadas" end
+        local r = P.maestriaRemoto(uid, acao, id, arg)
+        if r ~= "ok" then P.log("servcmd: maestria " .. tostring(acao) .. " " .. tostring(id) .. " de " .. tostring(uid) .. " -> " .. tostring(r)) end
+        return r
     end
     return "comando desconhecido: " .. cmd
 end
