@@ -1198,6 +1198,63 @@ local function liberarEntrada(motivo, forcar)
 end
 U.liberarEntrada = liberarEntrada
 
+-- Restaura o HUD do jogo (WBP_PalHUDLayout_C) depois de um Revive direto do mod (conquerer.lua): no estado de morte o
+-- jogo esconde o HUD (opacidade/visibilidade) e so o mostra de volta no fluxo normal de respawn, que o Revive direto
+-- nao passa. Nao mexe se o menu do mod ou o overlay estiverem abertos (ai o HUD fica escondido de proposito).
+-- Diagnostico: na primeira chamada registra as funcoes do PalHUDService e tenta ShowHUD/SetHUDVisible se existirem.
+local hudSvcNomes = nil
+function U.hudJogoRestaurar(rotulo)
+    if P.menu.aberto or E.overlay then return false end
+    local mudou = false
+    if not P.valid(layoutHUD) then layoutHUD = P.safe(function() return FindFirstOf("WBP_PalHUDLayout_C") end) end
+    local w = layoutHUD
+    if not P.valid(w) then
+        for _, o in ipairs(P.safe(function() return FindAllOf("WBP_PalHUDLayout_C") end) or {}) do
+            local nm = tostring(P.safe(function() return o:GetFullName() end) or "")
+            if P.valid(o) and not nm:find("Default__", 1, true) then layoutHUD = o; w = o; break end
+        end
+    end
+    local antes, depois = "sem widget", "sem widget"
+    if P.valid(w) then
+        local function est()
+            return string.format("op=%s vis=%s", tostring(P.num(P.safe(function() return w:GetRenderOpacity() end))),
+                tostring(P.num(P.safe(function() return w:GetVisibility() end))))
+        end
+        antes = est()
+        local op = P.num(P.safe(function() return w:GetRenderOpacity() end))
+        local vis = P.num(P.safe(function() return w:GetVisibility() end))
+        if op and op < 0.999 then pcall(function() w:SetRenderOpacity(1.0) end); mudou = true end
+        if vis == 1 or vis == 2 then pcall(function() w:SetVisibility(4) end); mudou = true end   -- Collapsed/Hidden -> SelfHitTestInvisible
+        depois = est()
+    end
+    E.hud = false
+    local svcInfo = "nao encontrado"
+    local svc = P.safe(function() return FindFirstOf("PalHUDService") end)
+    if P.valid(svc) then
+        if not hudSvcNomes then
+            local nomes = {}
+            pcall(function() svc:GetClass():ForEachFunction(function(f) if #nomes < 90 then nomes[#nomes + 1] = f:GetFName():ToString() end end) end)
+            hudSvcNomes = table.concat(nomes, ",")
+            P.log("entrada: PalHUDService funcoes: " .. (hudSvcNomes ~= "" and hudSvcNomes or "(nenhuma lida)"))
+        end
+        local tem = {}
+        for nm in string.gmatch(hudSvcNomes or "", "[^,]+") do tem[nm] = true end
+        local feito = {}
+        for _, nm in ipairs({ "ShowHUD", "ShowHud", "SetHUDVisible", "SetHudVisible" }) do
+            if tem[nm] then
+                local okc = pcall(function() if nm:find("Show") then svc[nm](svc) else svc[nm](svc, true) end end)
+                feito[#feito + 1] = nm .. "=" .. tostring(okc)
+                if okc then mudou = true end
+            end
+        end
+        svcInfo = #feito > 0 and table.concat(feito, " ") or "sem ShowHUD/SetHUDVisible"
+    end
+    if mudou or rotulo then
+        P.log(string.format("entrada: HUD do jogo restaurado (%s): %s -> %s; servico: %s", tostring(rotulo or "?"), antes, depois, svcInfo))
+    end
+    return mudou
+end
+
 local function modoEntrada(abrindo, overlay)
     if overlay then
         -- menu do overlay ImGui: as mesmas travas do menu do mod (camera, movimento, cursor, HUD), sem abrir a janela em canvas

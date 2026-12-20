@@ -764,6 +764,7 @@ pcall(RegisterHook, "/Script/Pal.PalCharacter:OnDeadCharacter", function(self)
                                 if P.valid(a1) then
                                     pcall(function() ac:CancelAllAction() end)
                                     P.log("conquerer: ainda havia acao; CancelAllAction -> " .. tipo())
+                                    if P.ui and P.ui.hudJogoRestaurar then pcall(P.ui.hudJogoRestaurar, "apos CancelAllAction") end
                                 end
                             end)
                         else
@@ -779,12 +780,18 @@ pcall(RegisterHook, "/Script/Pal.PalCharacter:OnDeadCharacter", function(self)
                         tostring(P.num(P.safe(function() return ip2:GetHP().Value end)) or "?"), tostring(P.num(P.safe(function() return ip2:GetMaxHP().Value end)) or "?")))
                     return true
                 end
+                -- o jogo esconde o HUD no estado de morte e so o mostra de volta no respawn normal (que o Revive direto nao
+                -- passa): depois de cancelar a acao de morte e encher a vida, restaura o HUD do jogo (ui.lua)
+                local function hudVoltar(rot)
+                    if P.ui and P.ui.hudJogoRestaurar then pcall(P.ui.hudJogoRestaurar, rot) end
+                end
                 ExecuteInGameThreadWithDelay(1500, function()
                     if P.geracao ~= g0 then return end
                     if encher("encheu a vida") then
                         mercyGasta("mercy_player")
                         pcall(function() P.aviso("Revive! You came back", 4) end)
-                        for _, ms in ipairs({ 2500, 7500 }) do ExecuteInGameThreadWithDelay(ms, function() if P.geracao == g0 then encher("reforco " .. ms) end end) end
+                        hudVoltar("vida cheia")
+                        for _, ms in ipairs({ 2500, 7500 }) do ExecuteInGameThreadWithDelay(ms, function() if P.geracao == g0 then encher("reforco " .. ms); hudVoltar("reforco " .. ms) end end) end
                     else
                         reviveJanela = 0
                         P.log("conquerer: Revive nao concluiu (IsDead); carga preservada")
