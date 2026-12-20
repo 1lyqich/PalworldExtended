@@ -47,6 +47,7 @@ using namespace Gdiplus;
 static std::wstring g_exeDir;          // папка, где лежит PWE_Setup.exe (там же payload/)
 static std::wstring g_logPath;         // install_log.txt
 static std::mutex   g_logMx;
+static std::mutex   g_logFileMx;      // запись в файл лога из нескольких потоков
 static std::vector<std::wstring> g_logLines;
 static bool g_quiet = false;
 static bool g_logStarted = false;
@@ -102,6 +103,7 @@ static void Log(const std::wstring& m)
         g_logLines.push_back(line);
         if (g_logLines.size() > 400) g_logLines.erase(g_logLines.begin());
     }
+    std::lock_guard<std::mutex> lkFile(g_logFileMx);
     FILE* f = nullptr;
     if (_wfopen_s(&f, g_logPath.c_str(), g_logStarted ? L"ab" : L"wb") == 0 && f)
     {
@@ -383,7 +385,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.2.3";
+static const wchar_t* kAppVersion = L"2.2.4";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -903,14 +905,27 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     long long doneBytes = 0;
     int dlFiles = 0;
     const int totalFiles = (int)(plan.coreDl.size() + plan.pakDl.size());
+    // Слоты прогресса: по одному на поток загрузки ядра (слот 0 — последовательные паки).
+    struct DlSlot { std::atomic<long long> got{ 0 }, total{ 0 }; };
+    const int kDlSlots = 8;
+    std::vector<DlSlot> slots(kDlSlots);
+    std::mutex dlMx;                 // защищает doneBytes, dlFiles и r между потоками
     // Общий прогресс: половина веса — файлы, половина — байты. Полоса двигается ровно и на тысяче мелких файлов ядра, и на больших паках.
-    auto reportWork = [&](long long curGot, long long curTotal)
+    auto reportWork = [&]()
     {
-        double cur = (curTotal > 0) ? (double)curGot / (double)curTotal : 0.0;
-        if (cur < 0.0) cur = 0.0;
-        if (cur > 1.0) cur = 1.0;
-        double fFiles = (totalFiles > 0) ? ((double)dlFiles + cur) / (double)totalFiles : 0.0;
-        double fBytes = (totalBytes > 0) ? (double)(doneBytes + curGot) / (double)totalBytes : 0.0;
+        long long db; int df;
+        { std::lock_guard<std::mutex> lk(dlMx); db = doneBytes; df = dlFiles; }
+        long long inflightBytes = 0;
+        double inflightFrac = 0.0;
+        for (auto& s : slots)
+        {
+            long long g = s.got.load(), t = s.total.load();
+            inflightBytes += g;
+            if (t > 0) inflightFrac += (double)g / (double)t;
+        }
+        double fFiles = (totalFiles > 0) ? ((double)df + inflightFrac) / (double)totalFiles : 0.0;
+        double fBytes = (totalBytes > 0) ? (double)(db + inflightBytes) / (double)totalBytes : 0.0;
+        if (fFiles > 1.0) fFiles = 1.0;
         if (fBytes > 1.0) fBytes = 1.0;
         double f = 0.5 * fFiles + 0.5 * fBytes;
         if (f < 0.0) f = 0.0;
@@ -919,45 +934,61 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         if (rep.info)
         {
             wchar_t ib[256];
-            swprintf_s(ib, L"%d из %d  ·  %s из %s  ·  %d%%", dlFiles, totalFiles, FmtSize(doneBytes + curGot).c_str(), FmtSize(totalBytes).c_str(), (int)(f * 100.0 + 0.5));
+            swprintf_s(ib, L"%d из %d  ·  %s из %s  ·  %d%%", df, totalFiles, FmtSize(db + inflightBytes).c_str(), FmtSize(totalBytes).c_str(), (int)(f * 100.0 + 0.5));
             rep.info(ib);
         }
     };
-    reportWork(0, 0);
-    auto applyOne = [&](const Ent& e, const std::wstring& url, const wchar_t* kind) -> bool
+    reportWork();
+    auto applyOne = [&](const Ent& e, const std::wstring& url, const wchar_t* kind, int slot = 0, Reporter* repOpt = nullptr) -> bool
     {
         std::wstring dst = JoinPath(gameDir, e.path);
         std::wstring tmp = dst + L".pwe_tmp";
         std::wstring what = e.path.substr(e.path.find_last_of(L"\\/") + 1);
         std::wstring werr;
-        if (!DownloadToFile(url, tmp, what, rep, doneBytes, totalBytes, werr, [&](long long got, long long total) { reportWork(got, total); }))
+        Reporter& rp = repOpt ? *repOpt : rep;
+        auto onProg = [&](long long got, long long total)
         {
-            r.title = L"Ошибка загрузки";
-            r.msg = L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.";
-            Log(L"ОШИБКА загрузки: " + e.path + L": " + werr);
+            slots[slot].got = got;
+            slots[slot].total = total > 0 ? total : 0;
+            reportWork();
+        };
+        auto fail = [&](const wchar_t* title, const std::wstring& msg, const std::wstring& logMsg) -> bool
+        {
+            slots[slot].got = 0; slots[slot].total = 0;
+            {
+                std::lock_guard<std::mutex> lk(dlMx);
+                if (r.title.empty()) { r.title = title; r.msg = msg; }
+            }
+            Log(logMsg);
             return false;
-        }
+        };
+        if (!DownloadToFile(url, tmp, what, rp, 0, 0, werr, onProg))
+            return fail(L"Ошибка загрузки",
+                L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.",
+                L"ОШИБКА загрузки: " + e.path + L": " + werr);
         std::string h;
         if (!Sha256File(tmp, h) || h != e.sha)
         {
             DeleteFileW(LPth(tmp).c_str());
-            r.title = L"Файл повреждён";
-            r.msg = L"Контрольная сумма не совпала после скачивания:\n" + e.path + L"\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз (возможно, сеть обрывает загрузку).";
-            Log(L"ОШИБКА sha256: " + e.path);
-            return false;
+            return fail(L"Файл повреждён",
+                L"Контрольная сумма не совпала после скачивания:\n" + e.path + L"\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз (возможно, сеть обрывает загрузку).",
+                L"ОШИБКА sha256: " + e.path);
         }
         DirCreate(ParentDir(dst));
         if (!MoveFileExW(LPth(tmp).c_str(), LPth(dst).c_str(), MOVEFILE_REPLACE_EXISTING))
         {
             DeleteFileW(LPth(tmp).c_str());
-            r.title = L"Не удалось записать файл";
-            r.msg = L"Не удалось заменить файл:\n" + e.path + L"\n\nЗакрой игру и повтори (возможно, файл занят антивирусом).";
-            Log(L"ОШИБКА MoveFile: " + e.path);
-            return false;
+            return fail(L"Не удалось записать файл",
+                L"Не удалось заменить файл:\n" + e.path + L"\n\nЗакрой игру и повтори (возможно, файл занят антивирусом).",
+                L"ОШИБКА MoveFile: " + e.path);
         }
-        doneBytes += e.size;
-        dlFiles++;
-        reportWork(0, 0);
+        {
+            std::lock_guard<std::mutex> lk(dlMx);
+            doneBytes += e.size;
+            dlFiles++;
+        }
+        slots[slot].got = 0; slots[slot].total = 0;
+        reportWork();
         Log((std::wstring(kind) + L": " + e.path));
         return true;
     };
@@ -969,7 +1000,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         std::wstring zz = tmp + L".zz";
         std::wstring what = e.path.substr(e.path.find_last_of(L"\\/") + 1);
         std::wstring werr;
-        if (!DownloadToFile(e.curl, zz, what, rep, doneBytes, totalBytes, werr, [&](long long got, long long total) { reportWork(got, total); }))
+        if (!DownloadToFile(e.curl, zz, what, rep, 0, 0, werr, [&](long long got, long long total) { slots[0].got = got; slots[0].total = total > 0 ? total : 0; reportWork(); }))
         {
             r.title = L"Ошибка загрузки";
             r.msg = L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.";
@@ -977,7 +1008,8 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             return false;
         }
         doneBytes += e.csize;
-        reportWork(0, 0);
+        slots[0].got = 0; slots[0].total = 0;
+        reportWork();
         rep.status(L"Распаковываю: " + what);
         std::wstring ierr;
         if (!InflateToFile(zz, tmp, e.usize, ierr))
@@ -1008,17 +1040,56 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             return false;
         }
         dlFiles++;
-        reportWork(0, 0);
+        slots[0].got = 0; slots[0].total = 0;
+        reportWork();
         Log((std::wstring(kind) + L": " + e.path));
         return true;
     };
-    // 1) файлы ядра
-    for (auto& e : plan.coreDl)
+    // 1) файлы ядра: пул потоков. Мелких файлов больше тысячи, и последовательно они упираются в задержку каждого запроса.
+    if (!plan.coreDl.empty())
     {
-        std::wstring url = man.rawBase;
-        if (!url.empty() && url.back() != L'/') url += L'/';
-        url += L"client/" + UrlEncodePath(e.path);
-        if (!applyOne(e, url, installMode ? L"Установлен файл ядра" : L"Обновлён файл ядра")) return r;
+        std::wstring rawBase = man.rawBase;
+        if (!rawBase.empty() && rawBase.back() != L'/') rawBase += L'/';
+        int nThreads = (std::min)(kDlSlots, (int)plan.coreDl.size());
+        if (nThreads < 1) nThreads = 1;
+        std::atomic<size_t> nextIdx{ 0 };
+        std::atomic<bool> failed{ false };
+        std::atomic<long long> lastStatusTick{ 0 };
+        std::vector<std::thread> pool;
+        pool.reserve((size_t)nThreads);
+        for (int t = 0; t < nThreads; ++t)
+        {
+            pool.emplace_back([&, t]()
+            {
+                // общий статус обновляем не чаще раза в 150 мс, чтобы строка не мигала именами файлов
+                Reporter wrep;
+                wrep.status = [&](const std::wstring& s)
+                {
+                    long long now = (long long)GetTickCount64();
+                    long long prev = lastStatusTick.load();
+                    if (now - prev < 150) return;
+                    if (!lastStatusTick.compare_exchange_strong(prev, now)) return;
+                    rep.status(s);
+                };
+                wrep.progress = [](int, int) {};
+                wrep.info = [](const std::wstring&) {};
+                for (;;)
+                {
+                    if (failed.load()) break;
+                    size_t i = nextIdx.fetch_add(1);
+                    if (i >= plan.coreDl.size()) break;
+                    const Ent& e = plan.coreDl[i];
+                    std::wstring url = rawBase + L"client/" + UrlEncodePath(e.path);
+                    if (!applyOne(e, url, installMode ? L"Установлен файл ядра" : L"Обновлён файл ядра", t, &wrep))
+                    {
+                        failed.store(true);
+                        break;
+                    }
+                }
+            });
+        }
+        for (auto& th : pool) th.join();
+        if (failed.load()) return r;
     }
     // 2) паки (только изменённые): сжатые с GitHub Release (cz=) или обычные
     for (auto& e : plan.pakDl)
@@ -2145,7 +2216,7 @@ static void PaintWindow(HWND hwnd)
         drawBtn(L.bExit, BTN_EXIT, busy ? L"Подожди…" : L"Закрыть", 2, !busy);
 
         // --- подпись
-        DrawTextLeft(g, L"v2.2.3", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
+        DrawTextLeft(g, L"v2.2.4", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
     }
 
     RECT wr; GetWindowRect(hwnd, &wr);
