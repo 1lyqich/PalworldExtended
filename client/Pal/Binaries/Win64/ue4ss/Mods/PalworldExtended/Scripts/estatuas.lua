@@ -226,6 +226,30 @@ local function reaplicarEquip(comp, dono)
     P.log(string.format("estatuas: equipamento reaplicado pelo jogo: %d slots (granters antes=%d, depois=%d)", feitos, nInfos,
         P.num(P.safe(function() return #comp:GetSkillInfos() end)) or -1))
 end
+-- Mercy Hit no PAL: o jogo le as passivas do Pal na lista salva (SaveParameter.PassiveSkillList) — pals selvagens com
+-- NonKilling funcionam por ela; so o componente de passivas nao aplicava o efeito no dano do Pal. Colocamos/triramos
+-- NonKilling na lista do pal invocado conforme P.cfg.mercy (lembrando quem recebeu para limpar ao desligar).
+local palMercyLista = {}
+local function mercyNaListaDoPal(ip, ligar)
+    if not P.valid(ip) then return end
+    local addr = P.safe(function() return ip:GetAddress() end)
+    if addr == nil then return end
+    local tem = false
+    pcall(function()
+        local arr = ip.SaveParameter.PassiveSkillList
+        for i = 1, #arr do if arr[i]:ToString() == "NonKilling" then tem = true; break end end
+    end)
+    if ligar then
+        if not tem then
+            local ok = pcall(function() ip:AddPassiveSkill(FName("NonKilling"), FName("None")) end)
+            if ok then palMercyLista[addr] = true; P.log("estatuas: mercy NonKilling na lista do pal (AddPassiveSkill)") end
+        end
+    elseif tem and palMercyLista[addr] then
+        pcall(function() ip:RemovePassiveSkill(FName("NonKilling")) end)
+        palMercyLista[addr] = nil
+        P.log("estatuas: mercy NonKilling removido da lista do pal")
+    end
+end
 local function palAtor()
     local util = P.safe(function() return StaticFindObject("/Script/Pal.Default__PalUtility") end)
     local _, eu = P.jogadorIP()
@@ -256,6 +280,7 @@ pcall(function() comp:ClearSkill(dono) end)
     local ip = P.safe(function() return a:GetCharacterParameterComponent().IndividualParameter end)
     if P.despertado and P.despertado(ip) then lista[#lista + 1] = FName("PX_Awaken_Work") end   -- ClearSkill tiraria a do despertar
     if P.cfg.mercy then lista[#lista + 1] = FName("NonKilling") end           -- Mercy Hit (F8)
+    pcall(mercyNaListaDoPal, ip, P.cfg.mercy == true)
 local ok = pcall(function() comp:AddSkillFromSelf(dono, lista) end)
     P.log(string.format("estatuas: pal invocado +%d%% ataque -> %s", 2 * ((S.niveis or {}).MoveSpeed or 0), tostring(ok)))
     pcall(reaplicarEquip, comp, dono)
@@ -263,6 +288,7 @@ end
 
 -- Mercy Hit: liga/desliga (F8 ou F10); a proxima batida reaplica no jogador e no pal
 function P.mercyAlternar()
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return end
     P.cfg.mercy = not P.cfg.mercy
     S.forcar = true
     if P.salvarCfg then P.salvarCfg() end

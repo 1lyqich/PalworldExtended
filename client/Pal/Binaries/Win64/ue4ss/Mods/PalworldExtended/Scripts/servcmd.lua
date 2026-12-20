@@ -73,6 +73,18 @@ function SC.ehDono(origem)
     if type(lista) == "table" then for _, u in ipairs(lista) do if u == origem then return true end end end
     return false
 end
+-- Parametros do MUNDO/SERVIDOR: so o dono (host) muda. Os demais jogadores (amigos no servidor dedicado) nao podem
+-- alterar (a UI mostra "so o host" e o servidor tambem recusa cfg/mercy/tempo/cerco de uid remoto).
+SC.soDonoChaves = { cerco = true, qol_base = true, coletor = true, mundo = true, mercy = true, drops_chefe = true }
+-- Este cliente pode mudar o servidor? Sim em single-player/host local, para o cliente na MESMA maquina do servidor
+-- (canal direto srvcmd.txt) e para uid autorizado em cfg.donoUid/cfg.donos. Cliente remoto sem permissao -> false.
+function SC.souDono()
+    if SC.ehServidor then return true end
+    if SC.clienteRemoto and SC.clienteRemoto() ~= true then return true end
+    if CMD_SRV and SC.servidorVivo() then return true end
+    local uid = P.uidJogador and P.uidJogador() or nil
+    return uid ~= nil and SC.ehDono(uid)
+end
 
 -- o servidor esta rodando agora? (batida em srv_alive.txt, escrita por ele a cada 1 s)
 local vivoCache, vivoT = false, -100
@@ -164,7 +176,7 @@ end
 local function executar(cmd, resto, origem)
     resto = tostring(resto or "")
     -- comandos que mudam o estado do servidor: so o dono (mesma maquina) ou uid autorizado em cfg.donoUid/cfg.donos
-    if (cmd == "tempo" or cmd == "cerco" or cmd == "mercy" or cmd == "cfg") and not SC.ehDono(origem) then
+    if (cmd == "tempo" or cmd == "cerco" or cmd == "mercy" or cmd == "cfg" or cmd == "coletor") and not SC.ehDono(origem) then
         return negado(cmd, origem)
     end
     if cmd == "tempo" then
@@ -349,12 +361,33 @@ local function tickServidor()
 end
 
 -- no cliente: manda ao servidor o nivel do coletor comprado aqui (o arquivo do nivel e local de cada processo)
+-- Dono na mesma maquina: reenvia ao servidor as chaves de SC.cfgServidor quando o servidor esta no ar (e quando mudam).
+-- Sem isso cliente e servidor podiam ficar com valores diferentes (ex.: "cerco" OFF na tela do host e ON no servidor,
+-- se o toggle foi feito com o servidor desligado) — a IA de assedio continuava rodando "desligada".
+local cfgEnviado, cfgSrvVisto = {}, false
+local function sincronizarCfg()
+    if not (SC.souDono and SC.souDono()) then return end
+    local vivo = SC.servidorVivo()
+    if not vivo then cfgSrvVisto = false; return end
+    if not cfgSrvVisto then cfgSrvVisto = true; cfgEnviado = {} end
+    for k in pairs(SC.cfgServidor) do
+        local v = P.cfg and P.cfg[k]
+        if k == "qol_viagem" or k == "qol_base" then v = (v ~= false) end
+        if v ~= nil then
+            local sv = tostring(v)
+            if cfgEnviado[k] ~= sv then
+                if SC.enviar("cfg " .. k .. " " .. sv) then cfgEnviado[k] = sv end
+            end
+        end
+    end
+end
 local function tickCliente(b)
     if not SC.uidLogado and P.uidJogador then
         local ok, u = pcall(P.uidJogador)
         if ok and u then SC.uidLogado = true; P.log("servcmd: uid do cliente = " .. tostring(u)) end
     end
     if b % 16 ~= 0 then return end
+    pcall(sincronizarCfg)
     if not (P.coletor and P.saveId) then return end
     local ok, n = pcall(P.coletor.nivel)
     if not ok or type(n) ~= "number" then return end

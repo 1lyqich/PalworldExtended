@@ -520,9 +520,14 @@ function P.dropChefe(t)
     P.dropConceder(t, nil)
 end
 
+local dgDiag = 0
 function P.dgSkinTick()
     if not P.valid(subSk) then subSk = P.safe(function() return FindFirstOf("PalDungeonWorldSubsystem") end) end
-    if not P.valid(subSk) then return end
+    if not P.valid(subSk) then
+        if dgDiag < 2 then dgDiag = dgDiag + 1; P.log("masmorra: dgSkinTick sem PalDungeonWorldSubsystem (drops de chefe nao detectados neste processo)") end
+        return
+    end
+    if dgDiag < 3 then dgDiag = dgDiag + 1; P.log("masmorra: dgSkinTick ativo (drops_chefe=true)") end
     pcall(function()
         subSk.InstanceModelMap:ForEach(function(_, v)
             local m = v:get()

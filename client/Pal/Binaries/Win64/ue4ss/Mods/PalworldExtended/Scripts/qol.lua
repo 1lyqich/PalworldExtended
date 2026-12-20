@@ -217,6 +217,7 @@ local function liberar(gen, tentativa)
     if P.valid(acao) and nomeCompleto(acao):find("BP_Action_WaitLoadingWorldPartition_C", 1, true) then
         pcall(function() ac:CancelAction(acao) end)
         S.viagem = S.viagem + 1
+        if S.viagem <= 8 then P.log("qol: viagem: acao de carregamento cancelada (" .. S.viagem .. ")") end
         V.chegou, V.fim = false, false
         return
     end
@@ -224,6 +225,7 @@ local function liberar(gen, tentativa)
 end
 gancho("/Script/Pal.PalPlayerController:RequestFastTravel_ToServer", function()
     if not ligado("viagem") then return end
+    if (V.nLog or 0) < 8 then V.nLog = (V.nLog or 0) + 1; P.log("qol: viagem: pedido de viagem rapida visto (gancho RequestFastTravel)") end
     V.gen = V.gen + 1
     V.ativa, V.chegou, V.fim = true, false, false
     local g = V.gen
@@ -258,6 +260,17 @@ gancho("/Script/Pal.PalSyncTeleportComponent:ReceiveSyncTeleportEnd_ToClient", n
     V.ativa, V.fim = false, true
     if V.chegou then liberar(V.gen, 1) end
 end)
+-- diagnostico: quais ganchos da viagem rapida existem neste build (se algum nao instalar, o log diz qual)
+do
+    local faltam = {}
+    for _, pth in ipairs({ "/Script/Pal.PalPlayerController:RequestFastTravel_ToServer", "/Script/Pal.PalSyncTeleportComponent:SyncTeleport_ToClient",
+        "/Script/Pal.PalSyncTeleportComponent:RequestSyncTeleportStart_ToServer", "/Script/Pal.PalHUDService:StartFadeOut",
+        "/Script/Pal.PalSyncTeleportComponent:ReceiveSyncTeleportMoveResult_ToClient", "/Script/Pal.PalSyncTeleportComponent:ReceiveSyncTeleportEnd_ToClient" }) do
+        if not feitos[pth] then faltam[#faltam + 1] = pth:match("([^:]+:[^:]+)$") or pth end
+    end
+    if #faltam > 0 then P.log("qol: viagem: ganchos NAO instalados: " .. table.concat(faltam, ", "))
+    else P.log("qol: viagem: 6 ganchos instalados") end
+end
 
 -- ===================================================================== 5. area da base maior
 local AREA = 3500.0 * (Q.areaBase or 1.0)

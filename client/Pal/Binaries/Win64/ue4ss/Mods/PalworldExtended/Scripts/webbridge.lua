@@ -80,6 +80,16 @@ B.acoes = {
     avisoAzul = function(v) if P.avisoAzul then pcall(P.avisoAzul, tostring(v or ""), 8) end end,
 }
 
+-- O cliente e o dono do servidor? (single/host local, mesma maquina do servidor ou uid autorizado). Amigo remoto: nao.
+local function souDono()
+    local SC = P.servcmd
+    if SC and SC.souDono then local ok, r = pcall(SC.souDono); if ok then return r == true end end
+    return true
+end
+local function soHost()
+    if P.aviso then pcall(P.aviso, P.T("Only the host can change server settings"), 4) end
+    return false
+end
 local function aplicar(linha)
     linha = tostring(linha):gsub("\r", "")
     local verb, k, v = linha:match("^(%S+)%s*(%S*)%s*(.-)%s*$")
@@ -99,6 +109,12 @@ local function aplicar(linha)
         end
     elseif verb == "set" and k and k ~= "" then
         if P.cfg then
+            -- parametros do mundo/servidor (cerco, qol_base/area da base, coletor, mundo, mercy, drops_chefe): so o host muda
+            local SC = P.servcmd
+            if SC and SC.soDonoChaves and SC.soDonoChaves[k] and not souDono() then
+                soHost()
+                return
+            end
             P.cfg[k] = conv(v or "")
             -- keys that need an immediate side effect on the client (not only a config write)
             if (k == "luzTam" or k == "luz" or k == "luzGod" or k == "luzDivine" or k == "mimog") and P.luzMudou then pcall(P.luzMudou) end
@@ -109,7 +125,7 @@ local function aplicar(linha)
             if k:sub(1, 4) == "mapa" and P.mapa and P.mapa.refazer then pcall(P.mapa.refazer) end
             if k == "cursor" and P.ui and P.ui.cursorAplicar then pcall(P.ui.cursorAplicar) end
             if P.salvarCfg then pcall(P.salvarCfg) end
-            if P.servcmd and P.servcmd.cfgServidor and P.servcmd.cfgServidor[k] and P.servcmd.enviar then
+            if P.servcmd and P.servcmd.cfgServidor and P.servcmd.cfgServidor[k] and P.servcmd.enviar and souDono() then
                 pcall(P.servcmd.enviar, "cfg " .. k .. " " .. tostring(P.cfg[k]))
             end
         end
@@ -368,13 +384,14 @@ function B.ext()
     return extCache
 end
 
-B.acoes.tempo = function(v) if P.tempo then local f = P.tempo[tostring(v or "")] if f then pcall(f) end end end
-B.acoes.cercoCancel = function() if P.cercoCancelar then pcall(P.cercoCancelar) end end
-B.acoes.cercoJa = function() if P.cercoJa then pcall(P.cercoJa) end end
-B.acoes.cercoClemencia = function() if P.cercoClemencia then pcall(P.cercoClemencia) end end
-B.acoes.cercoStart = function() if P.cercoChamar then pcall(P.cercoChamar) end end
-B.acoes.cercoBosses = function() if P.cercoChefes then pcall(P.cercoChefes) end end
+B.acoes.tempo = function(v) if not souDono() then return soHost() end; if P.tempo then local f = P.tempo[tostring(v or "")] if f then pcall(f) end end end
+B.acoes.cercoCancel = function() if not souDono() then return soHost() end; if P.cercoCancelar then pcall(P.cercoCancelar) end end
+B.acoes.cercoJa = function() if not souDono() then return soHost() end; if P.cercoJa then pcall(P.cercoJa) end end
+B.acoes.cercoClemencia = function() if not souDono() then return soHost() end; if P.cercoClemencia then pcall(P.cercoClemencia) end end
+B.acoes.cercoStart = function() if not souDono() then return soHost() end; if P.cercoChamar then pcall(P.cercoChamar) end end
+B.acoes.cercoBosses = function() if not souDono() then return soHost() end; if P.cercoChefes then pcall(P.cercoChefes) end end
 B.acoes.mercy = function()
+    if not souDono() then return soHost() end
     if P.mercyAlternar then pcall(P.mercyAlternar) else P.cfg.mercy = not P.cfg.mercy end
     if P.salvarCfg then pcall(P.salvarCfg) end
 end
@@ -411,11 +428,12 @@ B.acoes.revOk = function() if P.rev then pcall(P.rev.confirmar) end end
 B.acoes.revNo = function() if P.rev then pcall(P.rev.cancelar) end end
 -- collector
 B.acoes.colToggle = function()
+    if not souDono() then return soHost() end
     local C = P.coletor; if not C then return end
     C.alternar(); if P.salvarCfg then pcall(P.salvarCfg) end
     if P.servcmd and P.servcmd.enviar then pcall(P.servcmd.enviar, "cfg coletor " .. tostring(P.cfg.coletor ~= false)) end
 end
-B.acoes.colBuy = function() local C = P.coletor; if C then pcall(C.comprar) end end
+B.acoes.colBuy = function() if not souDono() then return soHost() end; local C = P.coletor; if C then pcall(C.comprar) end end
 B.acoes.colDest = function(v) local C = P.coletor; if C and v then C.ciclarDestino(tostring(v)); if P.salvarCfg then pcall(P.salvarCfg) end end end
 B.acoes.colReset = function() local C = P.coletor; if C then C.restaurarDestinos(); if P.salvarCfg then pcall(P.salvarCfg) end end end
 -- evolution
@@ -549,7 +567,7 @@ local function escrever()
     local mapa = '{"pts":' .. mPts .. ',"perto":' .. mPer .. ',"ocultos":' .. mOcu .. ',"cats":' .. cats .. '}'
     local ext = "{}"
     if B.ext then local ok, r = pcall(B.ext); if ok and type(r) == "string" then ext = r end end
-    local s = '{"cfg":{' .. table.concat(parts, ",") .. '},"info":{"ver":' .. esc(P.VERSAO) .. ',"level":' .. esc(nivel) .. ',"pals":' .. esc(pals) .. ',"ready":' .. esc(pronto) .. ',"luz":' .. luz .. ',"mapa":' .. mapa .. ',"ext":' .. ext .. ',"t":' .. tostring(os.time()) .. '}}'
+    local s = '{"cfg":{' .. table.concat(parts, ",") .. '},"info":{"ver":' .. esc(P.VERSAO) .. ',"level":' .. esc(nivel) .. ',"pals":' .. esc(pals) .. ',"ready":' .. esc(pronto) .. ',"host":' .. (souDono() and "true" or "false") .. ',"luz":' .. luz .. ',"mapa":' .. mapa .. ',"ext":' .. ext .. ',"t":' .. tostring(os.time()) .. '}}'
     writeFile(TMP, s)
     os.remove(STATE)
     os.rename(TMP, STATE)

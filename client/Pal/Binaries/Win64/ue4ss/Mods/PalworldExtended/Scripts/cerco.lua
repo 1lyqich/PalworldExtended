@@ -32,6 +32,8 @@ local S = P.cerco
 -- cliente de servidor dedicado: a invasao roda no servidor (autoritativo); aqui so lemos o estado que ele publica (servcmd.lua)
 local function remoto() return P.servcmd ~= nil and P.servcmd.clienteRemoto() end
 local function aoServidor(cmd)
+    -- so o dono do servidor: amigo remoto nao inicia/cancela osada nem paga clemencia
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return true end
     if P.servcmd and P.servcmd.enviar(cmd) then P.aviso(P.T("Sent to the server"), 4); return true end
     if remoto() then P.aviso(P.T("Only the server can do that"), 4); return true end
     return false

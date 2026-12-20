@@ -4206,5 +4206,7 @@ return {
   ["%s is full"] = "%s заполнена",
   ["Sent to the server"] = "Передано на сервер",
   ["Only the server can do that"] = "Это может сделать только сервер",
+  ["Only the host can do that"] = "Это может сделать только хост сервера",
+  ["Only the host can change server settings"] = "Это может менять только хост сервера",
   ["server side"] = "на сервере",
 }

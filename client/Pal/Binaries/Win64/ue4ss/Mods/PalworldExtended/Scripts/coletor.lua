@@ -174,6 +174,7 @@ local function milhar(n)
 end
 -- Compra o proximo nivel: grava o nivel novo (conferido), cobra o ouro e, se a cobranca falhar, devolve o nivel antigo.
 function C.comprar()
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return end
     -- marcas passo a passo no log (cada linha e gravada na hora): se o jogo cair no meio da compra, a ultima "compra:" mostra onde
     local function cp(msg)
         P.log(string.format("compra: %s | lua %.0f MB | desde save %s s | menu %s", msg, collectgarbage("count") / 1024,
