@@ -280,6 +280,29 @@ local function totalStatus(ip)
     end
     return livres + soma, livres, soma
 end
+-- O personagem so fica pronto um tempo DEPOIS do mapa carregar (no cliente o carregamento passa dos 25 s do aviso do menu).
+-- Escrever UnusedStatusPoint antes disso, ou decidir pela primeira leitura de totalStatus (que pode vir incompleta enquanto o
+-- save sincroniza), cria ponto "fantasma": ele aparece na tela, mas ao confirmar o jogo nao aceita o gasto e o ponto volta.
+local ESPERA_STATUS = 45              -- segundos depois do inicio do mapa antes de entregar/conferir pontos de status
+local ESTAVEL_SEG = 5                 -- totalStatus so vale se duas leituras com este intervalo forem iguais
+local leitura = nil                   -- { ger, total, t } ultima leitura do total para a conferencia de estabilidade
+local function mundoPronto()
+    if P.carregando then return false end
+    local desde = P.mundoDesde
+    if not desde or (P.t - desde) < ESPERA_STATUS then return false end
+    local ip, pawn = P.jogadorIP()
+    if not P.valid(ip) or not P.valid(pawn) then return false end
+    if not P.valid(P.controle()) then return false end
+    return true
+end
+local function totalEstavel(ip)
+    local total = totalStatus(ip)
+    if not total then leitura = nil; return nil end
+    local l = leitura
+    if l and l.ger == P.geracao and l.total == total and (P.t - l.t) >= ESTAVEL_SEG then return total end
+    if not l or l.ger ~= P.geracao or l.total ~= total then leitura = { ger = P.geracao, total = total, t = P.t } end
+    return nil
+end
 -- O arquivo do mod grava "entregue" na hora, mas o jogo so leva o ponto de status ao save no autosave. Se o jogo fechou antes disso
 -- (queda de luz, Alt+F4, crash), o save volta sem o ponto. A cada mundo carregado confere o total de pontos do save com o total
 -- gravado logo apos a entrega: o que faltar volta a ser pendente e e entregue de novo. XP e % do Conquerer nunca dependem disso.
@@ -288,12 +311,14 @@ local function reconciliar()
     local estado = get()
     if not estado then return end
     if not estado.voo then reconcGer = P.geracao; return end
-    if P.mundoDesde and (P.t - P.mundoDesde) < 20 then return end            -- o personagem ainda esta sendo carregado
+    if not mundoPronto() then return end                                     -- o personagem ainda esta sendo carregado
     local ip = P.jogadorIP()
     if not P.valid(ip) then return end
-    local total, livres, gastos = totalStatus(ip)
-    if not total or total <= 0 then return end
+    local total = totalEstavel(ip)                                           -- duas leituras iguais: so entao da para dizer que faltou ponto
+    if not total then return end
+    if total <= 0 then reconcGer = P.geracao; return end
     reconcGer = P.geracao
+    local _, livres, gastos = totalStatus(ip)
     local voo = estado.voo
     local naoSalvo = voo.t and math.min(voo.d, math.max(0, voo.t - total)) or 0
     estado.voo = nil
@@ -305,11 +330,15 @@ local function reconciliar()
     end
     salvar()
 end
+local falhasEntrega, falhasGer = 0, -1
 function C.entregarPontos()
     local estado = get()
     if not estado then return false end
     local pend = estado.pontos - estado.entregues
     if pend <= 0 and not estado.voo then return false end
+    if not mundoPronto() then return false end               -- carregando o mundo: escrever agora criaria ponto fantasma
+    if falhasGer ~= P.geracao then falhasGer, falhasEntrega = P.geracao, 0 end
+    if falhasEntrega >= 3 then return false end              -- o jogo recusou 3 vezes neste mundo: espera o proximo carregamento
     local ip = P.jogadorIP()
     if not P.valid(ip) then return false end
     if estado.voo and reconcGer ~= P.geracao then            -- primeiro confere o que ficou da sessao anterior
@@ -320,6 +349,7 @@ function C.entregarPontos()
     if pend <= 0 then return false end
     local atual = P.num(P.safe(function() return ip.SaveParameter.UnusedStatusPoint end))
     if not atual then return false end
+    local antes = totalStatus(ip)                            -- total ANTES de escrever: base do voo e da conferencia
     local novo = math.min(60000, atual + pend)
     local dado = novo - atual
     if dado <= 0 then return false end
@@ -331,13 +361,38 @@ function C.entregarPontos()
     end
     estado.entregues = estado.entregues + dado
     local depois = totalStatus(ip)
-    if depois then
-        estado.voo = { d = (estado.voo and tonumber(estado.voo.d) or 0) + dado, t = depois }
+    local totalDepois = (antes and antes > 0) and (antes + dado) or depois
+    if totalDepois then
+        estado.voo = { d = (estado.voo and tonumber(estado.voo.d) or 0) + dado, t = totalDepois }
         reconcGer = P.geracao                                -- nesta sessao o voo e nosso: so se confere no proximo mundo carregado
     end
     salvar()
     P.log(string.format("conquerer: +%d pontos de status entregues (livres %d; entregues %d/%d)", dado, novo, estado.entregues, estado.pontos))
     pcall(function() P.aviso(P.TF("World Conquerer: +%s status point(s)", dado), 4) end)
+    -- Conferencia: se o jogo sobrescrever o valor (load ainda terminando / o servidor manda o dele), o ponto nao valeu.
+    -- Nao pode ficar contado como entregue: desfaz no ledger e tenta de novo no proximo ciclo (nunca cria ponto fantasma).
+    if antes and antes > 0 then
+        local ger = P.geracao
+        ExecuteInGameThreadWithDelay(5000, function()
+            if P.geracao ~= ger then return end
+            local est = get()
+            if not est then return end
+            local ip2 = P.jogadorIP()
+            if not P.valid(ip2) then return end
+            local t2 = totalStatus(ip2)
+            if not t2 or t2 <= 0 then return end
+            if t2 >= antes + dado then falhasEntrega = 0; return end
+            est.entregues = math.max(0, est.entregues - dado)
+            if est.voo then
+                est.voo.d = (tonumber(est.voo.d) or 0) - dado
+                if est.voo.d <= 0 then est.voo = nil else est.voo.t = antes + dado end
+            end
+            if falhasGer ~= P.geracao then falhasGer, falhasEntrega = P.geracao, 0 end
+            falhasEntrega = falhasEntrega + 1
+            salvar()
+            P.log(string.format("conquerer: entrega de +%d ponto(s) de status nao pegou (total %d, esperado %d): volta a ser entregue (tentativa %d)", dado, t2, antes + dado, falhasEntrega))
+        end)
+    end
     return true
 end
 function C.registrar(categoria, id, pontos)
