@@ -330,7 +330,8 @@ struct KeyFile { const wchar_t* rel; long long size; };
 static const KeyFile kKeyFiles[] = {
     { L"Pal\\Binaries\\Win64\\dwmapi.dll", 279552 },
     { L"Pal\\Binaries\\Win64\\ue4ss\\UE4SS.dll", 20713984 },
-    { L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\PalboxUI\\dlls\\main.dll", 896512 },
+    // main.dll пересобирается вместе с оверлеем и меняет размер — проверяем только наличие файла
+    { L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\PalboxUI\\dlls\\main.dll", 0 },
     { L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\PalworldExtended\\Scripts\\main.lua", 0 },
     { L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\HUDLocator\\Scripts\\main.lua", 0 },
 };
@@ -394,7 +395,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.4";
+static const wchar_t* kAppVersion = L"2.3.5";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -770,11 +771,18 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
     {
         std::wstring low = KeyOf(e.path);
         auto it = stCore.find(low);
-        if (it != stCore.end() && !it->second.sha.empty() && it->second.sha == e.sha) continue;
+        std::wstring full = JoinPath(gameDir, e.path);
+        if (it != stCore.end() && !it->second.sha.empty() && it->second.sha == e.sha)
+        {
+            // состояние совпадает, но файл на диске могли удалить или подменить старым
+            // (например, распаковали старый офлайн-архив поверх) — сверяем размер на диске
+            if (FileExistsL(full) && FileSizeL(full) == e.size) continue;
+            p.coreDl.push_back(e);
+            continue;
+        }
         if (it == stCore.end() || it->second.sha.empty())
         {
             // локальный файл без известного хэша: считаем sha256 и сверяем
-            std::wstring full = JoinPath(gameDir, e.path);
             if (FileExistsL(full) && FileSizeL(full) == e.size)
             {
                 std::string h;
