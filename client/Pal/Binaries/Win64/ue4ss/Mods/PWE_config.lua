@@ -1,8 +1,8 @@
 -- gerado pelo Palworld Extended
 return {
-  almaLiga = "all",
-  almaPasso = 10,
-  cerco = true,
+  almaLiga = "off",
+  almaPasso = 1,
+  cerco = false,
   coletor = true,
   coletorDest = {
     food = "nearest",
