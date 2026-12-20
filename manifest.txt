@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.3.12
+version=2.3.13
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=После воскрешения (навык «Возрождение» мода) HUD игры больше не пропадает: после отмены действия смерти и восстановления здоровья мод возвращает HUD игры (WBP_PalHUDLayout: прозрачность и видимость) и, если у PalHUDService есть ShowHUD/SetHUDVisible, вызывает его.
+notes=Лаунчер v2.3.6: после установки из офлайн-архива (payload) сам сверяется с GitHub-манифестом и, если архив устарел (например, старый оверлей), докачивает свежие файлы с проверкой SHA-256; без интернета установка из архива всё равно завершается, обновление можно повторить кнопкой «Обновить».
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.3.5
-launcher_size=569144
-launcher_sha256=c3516f65ccd61976a83091859490619168c2102c0cc981ed8bd8198b10ae84c2
+launcher_version=2.3.6
+launcher_size=573240
+launcher_sha256=bcc6b87b168dfd48bd9c06889b96c523efd7f7f92b295fb44eea69eccf921a74
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE

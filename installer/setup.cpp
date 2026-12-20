@@ -395,7 +395,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.5";
+static const wchar_t* kAppVersion = L"2.3.6";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -1802,6 +1802,56 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
         }
         SaveState(gameDir, st);
         Log(L"Состояние для автообновления записано (ядро " + std::to_wstring(st.core.size()) + L", паков " + std::to_wstring(st.paks.size()) + L")");
+    }
+    // Офлайн-архив мог быть старым (payload с прошлой версией — например, старый оверлей).
+    // Сверяемся с GitHub-манифестом и, если архив отстал, докачиваем актуальные файлы.
+    {
+        std::wstring archVer;
+        {
+            std::wstring vt = ReadAllTextUtf8(JoinPath(root, L"VERSION.txt"));
+            size_t i = 0;
+            while (i < vt.size())
+            {
+                size_t j = vt.find(L'\n', i); if (j == std::wstring::npos) j = vt.size();
+                std::wstring l = Trim(vt.substr(i, j - i));
+                i = j + 1;
+                size_t b = l.find(L"Build date:");
+                if (b != std::wstring::npos) { archVer = Trim(l.substr(b + 11)); break; }
+            }
+        }
+        if (!archVer.empty()) Log(L"Архив payload: дата сборки " + archVer);
+        rep.status(L"Проверяю актуальность сборки на GitHub…");
+        std::string mtext; std::wstring merr;
+        bool online = HttpGetString(g_repoBase + L"manifest.txt", mtext, merr, 12000);
+        RemoteManifest rman;
+        if (online) rman = ParseRemoteManifest(mtext);
+        if (online && rman.valid)
+        {
+            LocalState st = LoadState(gameDir);
+            UpdatePlan plan = BuildPlan(rman, st, gameDir);
+            Log(L"Сверка с GitHub: в манифесте v" + rman.version + L", докачать ядро " + std::to_wstring(plan.coreDl.size()) + L", паков " + std::to_wstring(plan.pakDl.size()));
+            if (!plan.coreDl.empty() || !plan.pakDl.empty())
+            {
+                Log(L"Архив устарел — докачиваю актуальные файлы с GitHub (v" + rman.version + L")");
+                rep.status(L"Архив устарел — обновляю до v" + rman.version + L" с GitHub…");
+                WorkerResult ur = DoUpdate(root, gameDir, rep, false, false);
+                if (ur.ok)
+                {
+                    ur.title = L"Готово! Архив был старый — сборка обновлена до v" + rman.version;
+                    ur.msg = L"Файлы из архива установлены, а свежие докачаны с GitHub.\n" + ur.msg;
+                    return ur;
+                }
+                if (ur.cancelled) return ur;
+                ur.title = L"Архив установлен, но обновиться не удалось";
+                ur.msg = L"Модпак из старого архива установлен, но докачать свежие файлы с GitHub не получилось:\n" + ur.msg + L"\n\nПроверь интернет и нажми «Проверить», затем «Обновить».";
+                return ur;
+            }
+            Log(L"Архив актуален: версия v" + rman.version);
+        }
+        else
+        {
+            Log(L"GitHub недоступен — проверка актуальности архива пропущена: " + (online ? std::wstring(L"манифест не распознан") : merr));
+        }
     }
     rep.status(L"Готово!");
     rep.progress(1, 1);
