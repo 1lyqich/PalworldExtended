@@ -210,6 +210,8 @@ local function executar(cmd, resto, origem)
         local dado = { nivel = num, seq = (tonumber(atual.seq) or 0) + 1 }
         P.gravarArquivoLua(base, dado)
         P.gravarArquivoLua(base .. ".mirror", dado)
+        -- o tick do coletor no servidor le o arquivo pelo cache do mundo: manda reler agora (senao so pegaria no restart)
+        if P.coletor and P.coletor.recarregar then pcall(P.coletor.recarregar) end
         P.log("servcmd: coletor nivel " .. num .. " (mundo " .. id .. ")")
         return "ok"
     elseif cmd == "quest" then
@@ -279,6 +281,21 @@ local function publicarEstado()
         ptxt = table.concat(ps, "|")
     end
     linhas[#linhas + 1] = "painel=" .. ptxt
+    -- numeros do coletor do servidor (o cliente de servidor dedicado nao roda rodadas: a aba F10 le estes campos)
+    do
+        local cs = P.coletor and P.coletor.stats
+        if type(cs) == "table" then
+            local function iv(v) v = tonumber(v) or 0; if v < 0 then v = 0 end; return math.floor(v) end
+            linhas[#linhas + 1] = "colbases=" .. iv(cs.bases)
+            linhas[#linhas + 1] = "colbaus=" .. iv(cs.baus)
+            linhas[#linhas + 1] = "colcand=" .. iv(cs.candidatos)
+            linhas[#linhas + 1] = "colitens=" .. iv(cs.itens)
+            linhas[#linhas + 1] = "colu=" .. iv(cs.ultimoItens)
+            linhas[#linhas + 1] = "colms=" .. iv(cs.ultimoMs)
+            linhas[#linhas + 1] = "colrod=" .. iv(cs.rodadas)
+            linhas[#linhas + 1] = "coloff=" .. ((cs.desligado and "1") or "0")
+        end
+    end
     local tmp = ESTADO .. ".tmp"
     if gravar(tmp, table.concat(linhas, "\n") .. "\n") then
         os.remove(ESTADO)

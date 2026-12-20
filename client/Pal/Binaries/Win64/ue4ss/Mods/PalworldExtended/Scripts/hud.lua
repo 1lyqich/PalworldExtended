@@ -706,6 +706,214 @@ local function desenharAviso(hud, f)
     end
 end
 
+-- ------------------------------------------------------------------ avisos no estilo "nucleo do dragao" (conceito B)
+-- A mesma familia visual do toast (desenharAviso), do painel F10 e do overlay Aurora: placa chanfrada verde-noite ->
+-- azul-noite, aro em gradiente ouro -> teal, losango-icone com faisca escura e barra fina no rodape. O painel de
+-- cerco/invasao e o HUD de Revive (opcional) usam estes helpers; antes eram caixas retas com barra colorida.
+local function hSombraPlaca(hud, x, y, w, h, cut, s, a)
+    hChamferFill(hud, x + 2 * s, y + 4 * s, w, h, cut, { 0, 0, 0 }, { 0, 0, 0 }, 0.28 * (a or 1), 3 * s)
+    hChamferFill(hud, x + 1 * s, y + 2 * s, w, h, cut, { 0, 0, 0 }, { 0, 0, 0 }, 0.20 * (a or 1), 3 * s)
+end
+
+-- aro ciano (como no aviso de Revive da imagem de referencia): ciano claro #7ef1ff, mais forte a esquerda/topo
+local function hChamferRimCiano(hud, x, y, w, h, cut, a, th)
+    if not hPodeLinha(hud) then return end
+    local p = {
+        { x + cut, y }, { x + w - cut, y }, { x + w, y + cut }, { x + w, y + h - cut },
+        { x + w - cut, y + h }, { x + cut, y + h }, { x, y + h - cut }, { x, y + cut },
+    }
+    local al = { 0.98, 0.78, 0.60, 0.48, 0.40, 0.48, 0.66, 0.92 }
+    for i = 1, 8 do
+        local j = (i % 8) + 1
+        hLinha(hud, p[i][1], p[i][2], p[j][1], p[j][2], hRgb(126, 241, 255, ((al[i] + al[j]) * 0.5) * (a or 1)), th or 1.3)
+    end
+end
+
+-- losango-icone: halo + corpo em degrade vertical + faisca escura de 4 pontas no centro (como no toast)
+local function hLosangoIcone(hud, cx, cy, r, s, a, cT, cB, cS)
+    cT = cT or { 254, 243, 199 }
+    cB = cB or { 245, 158, 11 }
+    cS = cS or { 26, 18, 4 }
+    hDiamondFill(hud, cx, cy, r + 5 * s, cT, cB, 0.15 * (a or 1), 2.2 * s)
+    hDiamondFill(hud, cx, cy, r, cT, cB, a or 1, 1.6 * s)
+    hSparkFill(hud, cx, cy, r * 0.62, cS[1], cS[2], cS[3], a or 1)
+end
+
+-- Painel do cerco/invasao (P.cercoPainel): 3 linhas (titulo + 2 linhas de acao/estado). Tom quente (rosa) quando e o
+-- aviso "a osada se aproxima" (da para chamar agora ou pagar clemencia); ouro/teal quando a invasao ja esta rodando.
+local function desenharPainel(hud, f, painel)
+    local s = ((VH and VH > 0) and (VH / 1080) or 1.0) * (P.cfg.escala or 1.0)
+    local l1 = painel[1] and TT(tostring(painel[1])) or ""
+    local l2 = painel[2] and TT(tostring(painel[2])) or nil
+    local l3 = painel[3] and TT(tostring(painel[3])) or nil
+    if l1 == "" and not l2 then return end
+    local alerta = false
+    if P.cercoAviso then local ok, av = pcall(P.cercoAviso); alerta = ok and av ~= nil end
+    local fT, fS = 1.02 * s, 0.80 * s
+    local function larg(txt, esc)                       -- medir() quase sempre devolve nil aqui; estLargura erra ~10% para baixo
+        local m = medir(hud, txt, f, esc)
+        return m or (estLargura(txt, esc) * 1.12)
+    end
+    local tw = larg(l1, fT)
+    local w2 = 0; if l2 then w2 = larg(l2, fS) end
+    local w3 = 0; if l3 then w3 = larg(l3, fS) end
+    local linhas = 1 + (l2 and 1 or 0) + (l3 and 1 or 0)
+    local padL, padR = 68 * s, 24 * s
+    local w = math.max(tw, w2, w3) + padL + padR
+    w = math.max(280 * s, math.min(560 * s, w))
+    if VW and w > VW - 32 * s then w = VW - 32 * s end
+    local h = (48 + 15 * (linhas - 1)) * s
+    local cut = 12 * s
+    local x, y = 24 * s, 64 * s
+
+    hSombraPlaca(hud, x, y, w, h, cut, s, 1)
+    hChamferFill(hud, x, y, w, h, cut, { 7, 26, 22 }, { 6, 10, 24 }, 0.96)
+    hChamferRim(hud, x, y, w, h, cut, 1, 1.4 * s)
+
+    -- losango-icone: rosa no aviso de cerco, ouro na invasao em andamento
+    local cx, cy = x + 13 * s + 24 * s, y + h * 0.5 - 1 * s
+    if alerta then hLosangoIcone(hud, cx, cy, 23 * s, s, 1, { 254, 205, 211 }, { 244, 63, 94 }, { 46, 8, 16 })
+    else hLosangoIcone(hud, cx, cy, 23 * s, s, 1) end
+
+    -- texto (encolhe se nao couber na faixa)
+    local disp = w - padL - padR
+    local mx = math.max(tw, w2, w3)
+    local k = (mx > disp and mx > 0) and (disp / mx) or 1
+    local tx = x + padL
+    if not l2 and not l3 then
+        local th2 = 22 * fT
+        hud:DrawText(l1, hRgb(255, 248, 225, 1), tx, y + (h - th2) * 0.5 + th2 * 0.14, f, fT * k, false)
+    else
+        hud:DrawText(l1, hRgb(255, 248, 225, 1), tx, y + 7 * s, f, fT * k, false)
+        if l2 then hud:DrawText(l2, hRgb(246, 241, 228, 1), tx, y + 30 * s, f, fS * k, false) end
+        if l3 then hud:DrawText(l3, hRgb(184, 198, 214, 1), tx, y + 48 * s, f, fS * k, false) end
+    end
+
+    -- barra inferior: gradiente do tom (rosa -> ambar no aviso; ouro -> esmeralda na invasao) + brilho que varre
+    do
+        local bx0, bx1 = x + cut, x + w - cut
+        local by, bh = y + h - 2.8 * s, 2.4 * s
+        local full = bx1 - bx0
+        local agora = (P.agora and P.agora()) or 0
+        hud:DrawRect(hRgb(255, 255, 255, 0.10), bx0, by, full, bh)
+        local n = 12
+        local pul = 0.60 + 0.40 * (0.5 + 0.5 * math.sin(agora * 4.0))
+        for i = 0, n - 1 do
+            local t = (i + 0.5) / n
+            local r, g, b
+            if alerta then
+                r, g, b = 251, 113 + (191 - 113) * t, 133 + (36 - 133) * t
+            elseif t < 0.5 then
+                local q = t / 0.5
+                r, g, b = 253 + (245 - 253) * q, 230 + (158 - 230) * q, 138 + (11 - 138) * q
+            else
+                local q = (t - 0.5) / 0.5
+                r, g, b = 245 + (52 - 245) * q, 158 + (211 - 158) * q, 11 + (153 - 11) * q
+            end
+            hud:DrawRect(hRgb(r, g, b, pul), bx0 + (i / n) * full, by, full / n + 0.6, bh)
+        end
+        local ph = (agora % 2.4) / 2.4
+        local sw = full * 0.16
+        local sx = bx0 + (full + sw) * ph - sw
+        local a0, a1 = math.max(bx0, sx), math.min(bx1, sx + sw)
+        if a1 > a0 then hud:DrawRect(hRgb(255, 255, 255, 0.22), a0, by, a1 - a0, bh) end
+    end
+end
+
+-- HUD de Revive (opcional): um chip por habilidade, logo abaixo do mini-mapa (ou no canto). Placa chanfrada azul-noite
+-- com aro ciano, losango-emblema (ciano = cheio, ouro = parcial, rosa = vazio/0), "Revive 2/3", tempo da proxima carga
+-- a direita e barra de cargas no rodape. Substitui a caixa reta com moldura dourada; a largura e dividida entre as
+-- fatias na proporcao do texto de cada uma (todas ficam com a mesma fonte, sem encolher uma so).
+local function desenharReviveHud(hud, f, linhas, mapa)
+    local s = ((VH and VH > 0) and (VH / 1080) or 1.0) * (P.cfg.escala or 1.0)
+    local n = #linhas
+    if n < 1 then return end
+    local x, y, w
+    local h = 36 * s
+    local gap = 6 * s
+    if mapa and P.mapa.retangulo then
+        local mx, my, mw, mh, ms = P.mapa.retangulo(VW, VH)
+        x, w = mx - 2 * ms, mw + 4 * ms
+        y = my + mh + 2 * ms + 6 * ms
+        if y + h > (VH or 1080) - 6 * ms then y = my - 2 * ms - 6 * ms - h end   -- mini-mapa colado embaixo: vai para cima dele
+    else
+        w = 300 * s
+        x = (P.cfg.reviveHudPos == "direita") and ((VW or 1280) - w - 24 * s) or (24 * s)
+        y = (VH or 720) - h - 24 * s
+    end
+    local cut = 9 * s
+    local pad = 8 * s
+    local fixo = cut + 4 * s + 9 * s + 4 * s + pad          -- losango + folgas + recorte + margem (em px)
+    local dados, totalNeed = {}, 0
+    for i, l in ipairs(linhas) do
+        local cargas, nivel = l[2] or 0, l[3] or 0
+        local label = string.format("%s %d/%d", TT(l[1]), cargas, nivel)
+        local tempo
+        if l[4] then
+            local sg = math.ceil(l[4])
+            tempo = string.format("%d:%02d", math.floor(sg / 60), sg % 60)
+        end
+        local function larg(txt)                        -- medir() devolve nil neste UE4SS: estimativa + 12% de folga
+            return medir(hud, txt, f, 1.0) or (estLargura(txt, 1.0) * 1.12)
+        end
+        local wl, hl = larg(label), 24
+        local wt = 0
+        if tempo then wt = math.max(larg(tempo), larg("8:88")) end
+        local need = wl + (tempo and (wt + 8 * s) or 0) + fixo
+        dados[i] = { label = label, tempo = tempo, wl = wl, hl = hl, wt = wt, need = need, cargas = cargas, nivel = nivel }
+        totalNeed = totalNeed + need
+    end
+    local avail = w - gap * (n - 1)
+    local e = math.min(avail / math.max(1, totalNeed), (h - 12 * s) / 24, 0.95 * s)
+    e = math.max(e, 0.45 * s)
+    local cx0 = x
+    for i = 1, n do
+        local d = dados[i]
+        local cw = avail * d.need / totalNeed
+        local cargas, nivel = d.cargas, d.nivel
+        local cheio = nivel > 0 and cargas >= nivel
+        local corTxt = cheio and { 255, 248, 225 } or (cargas > 0 and { 251, 191, 36 } or { 251, 113, 133 })
+        -- placa + aro ciano (como no aviso de Revive)
+        hSombraPlaca(hud, cx0, y, cw, h, cut, s, 1)
+        hChamferFill(hud, cx0, y, cw, h, cut, { 12, 24, 40 }, { 6, 10, 24 }, 0.95)
+        hChamferRimCiano(hud, cx0, y, cw, h, cut, 1, 1.3 * s)
+        -- losango pequeno: ciano (cheio), ouro (parcial), rosa (sem cargas)
+        local dr = 4.5 * s
+        local dcx, dcy = cx0 + cut + 4 * s + dr, y + (h - 5 * s) * 0.5
+        local cT, cB, cS = { 165, 243, 252 }, { 34, 211, 238 }, { 8, 24, 30 }
+        if not cheio and cargas > 0 then cT, cB = { 254, 243, 199 }, { 245, 158, 11 } end
+        if cargas <= 0 then cT, cB, cS = { 254, 205, 211 }, { 244, 63, 94 }, { 46, 8, 16 } end
+        hDiamondFill(hud, dcx, dcy, dr, cT, cB, 1, 1.4 * s)
+        -- texto: "Revive 2/3" + tempo da proxima carga
+        local tx0 = dcx + dr + 4 * s
+        local ty = y + (h - 5 * s - d.hl * e) * 0.5
+        hud:DrawText(d.label, hRgb(corTxt[1], corTxt[2], corTxt[3], 1), tx0, ty, f, e, false)
+        if d.tempo then
+            hud:DrawText(d.tempo, hRgb(184, 198, 214, 1), cx0 + cw - pad - d.wt * e, ty, f, e, false)
+        end
+        -- barra de cargas no rodape (ciano -> esmeralda), encolhe conforme as cargas sao gastas
+        local frac = nivel > 0 and math.max(0, math.min(1, cargas / nivel)) or 0
+        local bx0, bx1 = cx0 + cut, cx0 + cw - cut
+        local by, bh = y + h - 5 * s, 2.2 * s
+        local full = bx1 - bx0
+        hud:DrawRect(hRgb(255, 255, 255, 0.10), bx0, by, full, bh)
+        if frac > 0 then
+            local fw = full * frac
+            local m = 8
+            for j = 0, m - 1 do
+                local xa = (j / m) * full
+                if xa < fw - 0.01 then
+                    local t = (j + 0.5) / m
+                    local r, g, b = 126 + (52 - 126) * t, 241 + (211 - 241) * t, 255 + (153 - 255) * t
+                    local xb = math.min(fw, ((j + 1) / m) * full)
+                    if xb > xa then hud:DrawRect(hRgb(r, g, b, 0.95), bx0 + xa, by, xb - xa, bh) end
+                end
+            end
+        end
+        cx0 = cx0 + cw + gap
+    end
+end
+
 local function desenhar(self, sx, sy)
     ultimaBatida = relogioHud
     local temAviso = P.toast ~= nil and P.agora() < P.toast.ate
@@ -737,64 +945,8 @@ local function desenhar(self, sx, sy)
     end
     if alvo and not P.menu.aberto then desenharOlho(hud, f, alvo) end
     if P.menu.aberto and P.ui then desenharJanela(hud, f) end
-    if painel then
-        -- painel compacto no canto superior esquerdo (fora da bussola, dos alertas e do mini-mapa)
-        local s = ((VH and VH > 0) and (VH / 1080) or 1.0) * (P.cfg.escala or 1.0)
-        local w, h = 300 * s, 62 * s
-        local x, y = 24 * s, 64 * s
-        hud:DrawRect(cor.vermelho, x, y, 4 * s, h)
-        hud:DrawRect(cor.sombra1, x + 4 * s, y, w, h)
-        hud:DrawText(painel[1], cor.titulo, x + 16 * s, y + 6 * s, f, 0.8 * s, false)
-        hud:DrawText(painel[2] .. "   |   " .. painel[3], cor.texto, x + 16 * s, y + 32 * s, f, 0.75 * s, false)
-    end
-    if rvHud and #rvHud > 0 then
-        -- HUD opcional de Revive: UMA linha logo abaixo do mini-mapa (mesma largura, lado e moldura dourada); sem mini-mapa, canto inferior.
-        -- Cada habilidade ocupa uma fatia: "Revive 2/3" a esquerda e o tempo da proxima carga a direita; a fonte se ajusta para preencher a altura sem estourar a largura.
-        local s = ((VH and VH > 0) and (VH / 1080) or 1.0) * (P.cfg.escala or 1.0)
-        local x, y, w
-        local h = 34 * s
-        local b = 2 * s
-        if mapa and P.mapa.retangulo then
-            local mx, my, mw, mh, ms = P.mapa.retangulo(VW, VH)
-            x, w = mx - 2 * ms, mw + 4 * ms
-            y = my + mh + 2 * ms + 6 * ms
-            if y + h + b > (VH or 1080) - 6 * ms then y = my - 2 * ms - 6 * ms - h - b end   -- mini-mapa colado embaixo: vai para cima dele
-        else
-            w = 300 * s
-            x = (P.cfg.reviveHudPos == "direita") and ((VW or 1280) - w - 24 * s) or (24 * s)
-            y = (VH or 720) - h - 24 * s
-        end
-        hud:DrawRect(cor.ouro, x, y, w, h + 2 * b)
-        hud:DrawRect(cor.fundo, x + b, y + b, w - 2 * b, h)
-        local n = #rvHud
-        local seg = (w - 2 * b) / n
-        local pad = 9 * s
-        for i, l in ipairs(rvHud) do
-            local sx0 = x + b + (i - 1) * seg
-            if i > 1 then hud:DrawRect(cor.borda, sx0 - 0.5 * s, y + b + 5 * s, 1.5 * s, h - 10 * s) end
-            local cheio = l[2] >= l[3]
-            local label = string.format("%s %d/%d", TT(l[1]), l[2], l[3])
-            local tempo
-            if l[4] then
-                local sg = math.ceil(l[4])
-                tempo = string.format("%d:%02d", math.floor(sg / 60), sg % 60)
-            end
-            -- medidas a escala 1.0 (cache pequeno); a largura cresce linear com a escala
-            local wl, hl = medir(hud, label, f, 1.0)
-            local wt = tempo and medir(hud, tempo, f, 1.0) or nil
-            local wr = medir(hud, "8:88", f, 1.0)
-            wl = wl or (#label * 11); hl = hl or 24; wt = wt or (tempo and #tempo * 11 or 0); wr = wr or 44
-            local precisa = wl + (tempo and (wr + 14) or 0)          -- largura em escala 1.0
-            local e = math.min((seg - 2 * pad) / precisa, (h - 8 * s) / hl, 1.0 * s)
-            e = math.max(e, 0.5 * s)
-            local ty = y + b + (h - hl * e) / 2
-            local corTxt = cheio and cor.verde or (l[2] > 0 and cor.titulo or cor.vermelho)
-            hud:DrawText(label, corTxt, sx0 + pad, ty, f, e, false)
-            if tempo then
-                hud:DrawText(tempo, cor.texto, sx0 + seg - pad - wt * e, ty, f, e, false)
-            end
-        end
-    end
+    if painel then desenharPainel(hud, f, painel) end
+    if rvHud and #rvHud > 0 then desenharReviveHud(hud, f, rvHud, mapa) end
     if temAviso then desenharAviso(hud, f) end
 end
 

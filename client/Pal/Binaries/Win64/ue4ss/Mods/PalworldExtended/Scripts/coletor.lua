@@ -106,7 +106,13 @@ function C.faixa(nivel)
 end
 
 -- ------------------------------------------------------------ nivel comprado (um arquivo por mundo, com espelho)
+-- O nivel e comprado no cliente (F10 > Coletor) e chega ao servidor pelo servcmd ("coletor nivel N"), que grava o
+-- arquivo no Mods do servidor. Por isso o arquivo e RELIDO de tempos em tempos (2 s): no servidor dedicado o tick
+-- pode ter lido o arquivo antes da compra (nivel 0) e, com o cache so por id do mundo, ficaria com o valor velho
+-- ate reiniciar (foi o que aconteceu em 20.12: nivel 1 comprado as 22:01 e o servidor seguiu em 0).
 local nivelId, nivelValor, nivelSeq, nivelBloqueado = nil, 0, 0, false
+local nivelLidoEm = -100
+local INTERVALO_NIVEL = 2
 local function caminhoNivel(id) return P.MODS .. "/PWE_coletor_" .. id .. ".lua" end
 local function existeArq(c)
     local f = io.open(c, "r")
@@ -114,24 +120,39 @@ local function existeArq(c)
     return false
 end
 local function limparNivel(v) return math.min(#FAIXAS, math.max(0, math.floor(tonumber(v) or 0))) end
-function C.nivel()
+local function lerNivel(id)
+    local base = caminhoNivel(id)
+    local a, b = P.lerArquivoLua(base), P.lerArquivoLua(base .. ".mirror")
+    if not a and not b and (existeArq(base) or existeArq(base .. ".mirror")) then
+        if not nivelBloqueado then P.log("coletor: NIVEL BLOQUEADO: arquivo do mundo ilegivel, arquivos preservados " .. id) end
+        nivelBloqueado = true                                             -- arquivos ilegiveis: nao compra por cima
+        return
+    end
+    nivelBloqueado = false
+    local v = a
+    if b and (not a or (tonumber(b.seq) or 0) > (tonumber(a.seq) or 0)) then v = b end
+    local novo, seq = 0, 0
+    if v then novo, seq = limparNivel(v.nivel), tonumber(v.seq) or 0 end
+    if nivelId == id and novo ~= nivelValor then
+        P.log(string.format("coletor: nivel do mundo mudou %d -> %d (arquivo relido)", nivelValor, novo))
+    end
+    nivelValor, nivelSeq = novo, seq
+end
+function C.nivel(forcar)
     local id = P.saveId()
     if not id then return 0 end
+    local agora = P.agora and P.agora() or os.time()
     if id ~= nivelId then
-        nivelId, nivelValor, nivelSeq, nivelBloqueado = id, 0, 0, false
-        local base = caminhoNivel(id)
-        local a, b = P.lerArquivoLua(base), P.lerArquivoLua(base .. ".mirror")
-        if not a and not b and (existeArq(base) or existeArq(base .. ".mirror")) then
-            nivelBloqueado = true                                        -- arquivos ilegiveis: nao compra por cima
-            P.log("coletor: NIVEL BLOQUEADO: arquivo do mundo ilegivel, arquivos preservados " .. id)
-        else
-            local v = a
-            if b and (not a or (tonumber(b.seq) or 0) > (tonumber(a.seq) or 0)) then v = b end
-            if v then nivelValor, nivelSeq = limparNivel(v.nivel), tonumber(v.seq) or 0 end
-        end
+        nivelId, nivelValor, nivelSeq, nivelBloqueado, nivelLidoEm = nil, 0, 0, false, agora
+        lerNivel(id)
+        nivelId = id
+    elseif forcar or (agora - nivelLidoEm) >= INTERVALO_NIVEL then
+        nivelLidoEm = agora
+        lerNivel(id)
     end
     return nivelValor
 end
+function C.recarregar() nivelLidoEm = -100 end                             -- forca a releitura na proxima chamada (servcmd depois de gravar)
 local function gravarNivel(novo)
     if not nivelId or nivelBloqueado then return false end
     local seq = nivelSeq + 1
@@ -144,6 +165,7 @@ local function gravarNivel(novo)
     b = lb and lb.seq == seq and lb.nivel == novo
     if not (a and b) then return false end
     nivelSeq, nivelValor = seq, novo
+    nivelLidoEm = P.agora and P.agora() or os.time()
     return true
 end
 local function milhar(n)
@@ -1722,6 +1744,20 @@ for _, h in ipairs({
 }) do
     pcall(RegisterHook, h[1], function() P.saveEm = os.clock(); local t = os.clock() + h[2]; if t > pausaAte then pausaAte = t end end)
 end
+-- No cliente de servidor dedicado quem coleta e o servidor: os numeros da aba Coletor vem do estado que ele publica
+-- em srv_state.txt (colbases, colbaus, colcand, colitens, colu, colms, colrod, coloff). Antes a aba ficava toda em 0
+-- no cliente mesmo com o coletor rodando no servidor.
+function C.espelharSrv()
+    local SC = P.servcmd
+    local e = SC and SC.estadoSrv and SC.estadoSrv()
+    if type(e) ~= "table" then return end
+    local s = C.stats
+    local function n(k, campo) local v = tonumber(e[campo]); if v then s[k] = v end end
+    n("bases", "colbases"); n("baus", "colbaus"); n("candidatos", "colcand"); n("itens", "colitens")
+    n("ultimoItens", "colu"); n("ultimoMs", "colms"); n("rodadas", "colrod")
+    s.desligado = (e.coloff == "1")
+end
+
 function P.coletorTick(b)
     pcall(jorGravar)
     if desligado or not C.ligado() then return end
@@ -1729,7 +1765,7 @@ function P.coletorTick(b)
     -- servcmd e mexe nos baus/drops de verdade). No cliente a rodada so alteraria copias locais (replicadas) dos baus.
     if P.servcmd and P.servcmd.clienteRemoto then
         local okr, remoto = pcall(P.servcmd.clienteRemoto)
-        if okr and remoto == true then return end
+        if okr and remoto == true then pcall(C.espelharSrv); return end
     end
     if os.clock() < pausaAte then return end
     if pendente then if (b or 0) % 4 ~= 3 then return end elseif (b or 0) % INTERVALO ~= 7 then return end   -- com trabalho acumulado: a cada 1 s
