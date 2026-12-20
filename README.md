@@ -114,7 +114,7 @@
 <summary><b>Как выпустить обновление</b></summary>
 
 ```bash
-python tools/publish.py --version 2.2.2 --notes "что нового"
+python tools/publish.py --version 2.2.3 --notes "что нового"
 ```
 
 Токен берётся из `GITHUB_TOKEN` или `C:/PalworldMods/pwe_github_token.txt` (fine-grained PAT, право Contents: Read and write). Скрипт смотрит, что изменилось: если паки не менялись, они не заливаются; если менялись — уходят в новый релиз `paks-vN`.

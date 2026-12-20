@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.2.2
+version=2.2.3
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Лаунчер v2.2.2: «Удалить» работает, даже если список установленных файлов потерялся (берёт список из state-файла), а при проверке обновлений список восстанавливается сам.
+notes=Лаунчер v2.2.3: новый значок с драконом, прогресс-бар с байтами, файлами и процентами, строка «скачано» и короткие диалоги. Лаунчер теперь сразу запускается от имени администратора.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.2.2
-launcher_size=370488
-launcher_sha256=feaa2d129c233169cbb36cc90ea1f6fea6cd6cbf3239a98ccbb51af195b69e5a
+launcher_version=2.2.3
+launcher_size=479032
+launcher_sha256=da9d9cd1afa243aab1561f98fe23c62266621de738142cd000488f0ff7784af8
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE
