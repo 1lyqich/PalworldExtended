@@ -236,7 +236,13 @@ local function refazer(modelo, origem, ator)
     local camp, tes = (DB.acampamento or {})[campo], (DB.tesouro or {})[campo]
     if camp then mult = camp end                                          -- acampamento: gold/dog coins = 5x um bau do mundo do tier
     if tes then mult = 1 end                                              -- tesouro: N baus do mundo (abaixo)
-    local mestre = P.maestria and P.maestria.mult("masmorra") or 1         -- maestria Dungeon Master
+    local mestre = 1                                                       -- maestria Dungeon Master (do jogador que abriu o bau)
+    if P.maestria then
+        local uid
+        if P.maestria.uidDeAtor then uid = P.maestria.uidDeAtor(ator) end
+        if not uid and P.maestria.uidPerto then uid = P.maestria.uidPerto(modelo) end
+        mestre = (P.maestria.multDe and P.maestria.multDe(uid, "masmorra")) or (P.maestria.mult and P.maestria.mult("masmorra")) or 1
+    end
     mult = mult * mestre
     if k then elementais[k] = nil end
     local soEsferas, temEsfera = true, false

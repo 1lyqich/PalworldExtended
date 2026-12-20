@@ -1522,8 +1522,8 @@ local function publicarEstadoJogador(uid)
         ev = eventosVivos(uid),
         si = INSTANCIA,                -- identidade desta carga do servidor (o cliente zera a contagem de avisos se mudar)
     }
-    if P.maestria and P.maestria.estado then       -- progresso das maestrias do mundo (o cliente espelha: maestrias.lua)
-        local okm, mae = pcall(P.maestria.estado)
+    if P.maestria and P.maestria.estado then       -- progresso das maestrias DESTE jogador no servidor (o cliente espelha: maestrias.lua)
+        local okm, mae = pcall(P.maestria.estado, uid)
         if okm and type(mae) == "table" then payload.mae = mae end
     end
     local s = serialLinha(payload)

@@ -67,19 +67,22 @@ function P.maestriaNivelMudou(id)
 end
 
 -- Chamar quando uma pesquisa for concluida (+1 XP, multiplicado pela dificuldade dentro de M.xp).
-local ultima = -1000
-function P.laboratorioConcluida(motivo)
-    if os.clock() - ultima < 2 then return end
-    ultima = os.clock()
-    P.noJogo(function() P.maestria.xp("laboratorio", 1, motivo or "pesquisa concluida") end)
+-- uid = dono do laboratorio (servidor: progresso por jogador); nil = jogador em foco / unico online.
+local ultimas = {}
+function P.laboratorioConcluida(motivo, uid)
+    local k = uid or "*"
+    local agora = os.clock()
+    if agora - (ultimas[k] or -1000) < 2 then return end
+    ultimas[k] = agora
+    P.noJogo(function() P.maestria.xp("laboratorio", 1, motivo or "pesquisa concluida", uid) end)
 end
 
--- Gancho PREPARADO: tenta registrar candidatos e so loga. Quando o log mostrar qual dispara ao concluir uma pesquisa,
--- basta trocar o corpo do hook por P.laboratorioConcluida("...").
 -- Gancho real (descoberto no log): PalMapObjectLabModel:OnFinishResearchWork_ServerInternal
-local okH = pcall(RegisterHook, "/Script/Pal.PalMapObjectLabModel:OnFinishResearchWork_ServerInternal", function()
+local okH = pcall(RegisterHook, "/Script/Pal.PalMapObjectLabModel:OnFinishResearchWork_ServerInternal", function(self)
     P.log("lab: pesquisa concluida (OnFinishResearchWork)")
-    P.laboratorioConcluida("pesquisa concluida")
+    local o = P.safe(function() return self:get() end)
+    local uid = (P.maestria and P.maestria.uidPerto) and P.maestria.uidPerto(o) or nil
+    P.laboratorioConcluida("pesquisa concluida", uid)
 end)
 P.log("maestria lab: gancho OnFinishResearchWork " .. (okH and "instalado" or "FALHOU"))
 local ok_, falhou = 0, 0

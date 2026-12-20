@@ -730,7 +730,13 @@ pcall(RegisterHook, "/Script/Pal.PalInvaderManager:BroadcastInvaderEnd", functio
     if S.ativo and (S.i or 1) > 1 then return end
     if os.clock() - ultimaInvasaoXp < 120 then return end
     ultimaInvasaoXp = os.clock()
-    if P.maestria then P.noJogo(function() P.maestria.xp("invasao", nil, "invasao vencida") end) end
+    if P.maestria then
+        local c = ctx
+        P.noJogo(function()
+            local uid = (c and P.maestria.uidPerto) and P.maestria.uidPerto(c) or nil   -- quem esta na base invadida
+            P.maestria.xp("invasao", nil, "invasao vencida", uid)
+        end)
+    end
 end)
 -- mundo trocado: esquece premios, cerco em andamento e tema armado; o mundo novo recalcula tudo
 P.aoNovoMundo(function()

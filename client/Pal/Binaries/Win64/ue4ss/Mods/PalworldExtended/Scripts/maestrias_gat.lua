@@ -7,12 +7,26 @@ local DENTRO_Z = -30000
 local visita = { dentro = false, xp = false, reg = false, fx = nil, fy = nil, ix = nil, iy = nil, maxD = 0, morreu = false, t0 = 0,
     baus = 0, bausV = {}, pedra = false, polls = 0, diag = false, mdl = nil, motivo = nil }
 -- chefe de masmorra derrotado (gancho) ou CAPTURADO (alfas.lua detecta): mesmo XP, com trava de 10 s contra duplicar
-function P.chefeMasmorraXP(motivo)
+-- No servidor o XP vai para o(s) jogador(es) que estao DENTRO da masmorra (ou, se nenhum, o mais proximo do modelo).
+function P.chefeMasmorraXP(motivo, modelo)
     if os.clock() - ultimoChefe < 10 then return end
     if visita.dentro and visita.xp then return end                          -- esta visita ja deu o XP
     ultimoChefe = os.clock()
     visita.xp = true
-    P.noJogo(function() P.maestria.xp("masmorra", nil, motivo) end)
+    P.noJogo(function()
+        local M = P.maestria
+        if not M then return end
+        local alvos = {}
+        if M.uidsNoSubsolo then
+            alvos = M.uidsNoSubsolo(DENTRO_Z) or {}
+            if #alvos == 0 and modelo and M.uidPerto then
+                local u = M.uidPerto(modelo)
+                if u then alvos = { u } end
+            end
+        end
+        if #alvos == 0 then M.xp("masmorra", nil, motivo)
+        else for _, u in ipairs(alvos) do M.xp("masmorra", nil, motivo, u) end end
+    end)
     if type(motivo) == "string" and motivo:find("captur") then            -- captura: acha o modelo da masmorra aberta (so se for um)
         P.noJogo(function()
             local ms = P.safe(function() return FindAllOf("PalDungeonInstanceModel") end) or {}
@@ -56,7 +70,7 @@ end
 function P.masmorraConcluida(motivo, modelo)
     if not visita.dentro then return false end
     if visita.reg then
-        if not visita.xp then P.chefeMasmorraXP(motivo) end
+        if not visita.xp then P.chefeMasmorraXP(motivo, modelo) end
         return false
     end
     visita.reg = true
@@ -64,14 +78,15 @@ function P.masmorraConcluida(motivo, modelo)
     local ok = false
     if modelo and P.dungeonConcluidaDoModelo then ok = P.dungeonConcluidaDoModelo(modelo, motivo) end
     if not ok then pcall(function() ok = P.dungeonConcluidaPorPosicao(motivo) end) end
-    P.chefeMasmorraXP(motivo)
+    P.chefeMasmorraXP(motivo, modelo)
     return ok
 end
 local okDB, errDB = pcall(RegisterHook, "/Script/Pal.PalDungeonInstanceModel:OnDeadBoss_ServerInternal", function(self)
     P.log("maestrias: chefe de masmorra morreu (gancho OnDeadBoss disparou)")
     visita.reg = true
-    if P.dungeonConcluidaDoModelo then pcall(P.dungeonConcluidaDoModelo, P.safe(function() return self:get() end), "derrotado") end
-    P.chefeMasmorraXP("chefe da masmorra derrotado")
+    local mdl = P.safe(function() return self:get() end)
+    if P.dungeonConcluidaDoModelo then pcall(P.dungeonConcluidaDoModelo, mdl, "derrotado") end
+    P.chefeMasmorraXP("chefe da masmorra derrotado", mdl)
 end)
 P.log("maestrias: gancho OnDeadBoss " .. (okDB and "instalado" or ("FALHOU: " .. tostring(errDB))))
 
@@ -559,7 +574,8 @@ pcall(RegisterHook, "/Script/Pal.PalMapObjectCharacterTeamMissionModel:OnUpdateI
     if P.cfg.conquererTeste then
         P.log("conquerer TESTE expedition: " .. tostring(id))
     end
-    P.noJogo(function() P.maestria.xp("expedicao", nil, "expedicao concluida (recompensa coletada)") end)
+    local uid = (P.maestria and P.maestria.uidPerto) and P.maestria.uidPerto(o) or nil   -- quem esta no posto de expedicao
+    P.noJogo(function() P.maestria.xp("expedicao", nil, "expedicao concluida (recompensa coletada)", uid) end)
 end)
 
 local function varreMissoes()
@@ -690,5 +706,6 @@ pcall(RegisterHook, "/Script/Pal.PalArenaSequencer:OnArenaSequenceEnd", function
             else pcall(P.conquerer.registrarProximo, "arena", 7, 1) end
         end)
     end
-    P.noJogo(function() P.maestria.xp("arenareal", nil, "vitoria na arena") end)
+    local uid = (P.maestria and P.maestria.uidPerto) and P.maestria.uidPerto(o) or nil     -- quem esta na arena
+    P.noJogo(function() P.maestria.xp("arenareal", nil, "vitoria na arena", uid) end)
 end)

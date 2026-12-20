@@ -188,7 +188,11 @@ local function extraRecursos(self)
     local id = idDe(P.safe(function() return o:GetProductItemId() end))
     if not id then return end
     local n = 0
-    if eMadeira(id) then n = M.nivel("arvores") // 3 elseif eMinerio(id) then n = M.nivel("mineracao") // 3 end
+    if eMadeira(id) or eMinerio(id) then
+        local uid = M.uidPerto and M.uidPerto(o) or nil      -- jogador mais proximo da estrutura (dono do trabalho)
+        if eMadeira(id) then n = (M.nivelDe and M.nivelDe(uid, "arvores") or M.nivel("arvores")) // 3
+        else n = (M.nivelDe and M.nivelDe(uid, "mineracao") or M.nivel("mineracao")) // 3 end
+    end
     if n <= 0 then return end
     local cont = P.safe(function() return o:GetItemContainer() end)
     if not P.valid(cont) then return end
@@ -397,7 +401,8 @@ local function produziu(origem, getter)
         if vistos <= 12 then P.log(string.format("prod: %s concluiu item=%s (comida=%s)", origem, tostring(id), tostring(id and comida[id] or false))) end
         if eRecurso(id) then return end                      -- Logging Site/Stone Pit etc. nao dao XP de Artisan
         local qual = (id and comida[id]) and "cozinha" or "criacao"
-        P.noJogo(function() M.xp(qual, 1, origem) end)
+        local uid = M.uidPerto and M.uidPerto(o) or nil      -- jogador mais proximo da bancada (servidor: progresso por jogador)
+        P.noJogo(function() M.xp(qual, 1, origem, uid) end)
     end
 end
 hook("/Script/Pal.PalMapObjectProductItemModel:OnFinishWorkInServer", produziu("ProductItem", "GetProductItemId"))
@@ -413,21 +418,26 @@ hook("/Script/Pal.PalMapObjectConvertItemModel:OnFinishWorkInServer", function(s
     local eComida = prod and comida[prod] or false
     nConv = nConv + 1
     if nConv <= 12 then P.log(string.format("prod: ConvertItem concluiu receita=%s produto=%s comida=%s", tostring(rec), tostring(prod), tostring(eComida))) end
-    P.noJogo(function() M.xp(eComida and "cozinha" or "criacao", 1, "ConvertItem") end)
+    local uid = M.uidPerto and M.uidPerto(o) or nil
+    P.noJogo(function() M.xp(eComida and "cozinha" or "criacao", 1, "ConvertItem", uid) end)
 end)
 
 -- fazenda: colheita concluida
-hook("/Script/Pal.PalMapObjectFarmBlockV2ModelStateBehaviourHarvestable:OnFinishWorkInServer", function()
+hook("/Script/Pal.PalMapObjectFarmBlockV2ModelStateBehaviourHarvestable:OnFinishWorkInServer", function(self)
     P.log("prod: colheita concluida (fazenda)")
-    P.noJogo(function() M.xp("fazenda", 1, "colheita") end)
+    local o = modelo(self)
+    local uid = M.uidPerto and M.uidPerto(o) or nil
+    P.noJogo(function() M.xp("fazenda", 1, "colheita", uid) end)
 end)
 
 -- rancho: o pal do rancho entrega o item (PalActionSpawnItem:SpawnItemInServer)
 local nRancho = 0
-hook("/Script/Pal.PalActionSpawnItem:SpawnItemInServer", function()
+hook("/Script/Pal.PalActionSpawnItem:SpawnItemInServer", function(self)
     nRancho = nRancho + 1
     if nRancho <= 8 then P.log("prod: rancho produziu (SpawnItemInServer) #" .. nRancho) end
-    P.noJogo(function() M.xp("rancho", 1, "producao do rancho") end)
+    local o = modelo(self)
+    local uid = (M.uidDeAtor and M.uidDeAtor(o)) or (M.uidPerto and M.uidPerto(o)) or nil   -- dono do pal / jogador mais proximo
+    P.noJogo(function() M.xp("rancho", 1, "producao do rancho", uid) end)
 end)
 
 P.log("prod: maestrias de producao ligadas")
