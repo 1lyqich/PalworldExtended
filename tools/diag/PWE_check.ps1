@@ -22,6 +22,64 @@ function Describe-Dll([string]$p) {
     return ("{0} байт | md5 {1} | sha256 {2} | изменён {3} | {4}" -f $sz, (Short $md5 12), (Short $sha 16), $fi.LastWriteTime.ToString('yyyy-MM-dd HH:mm:ss'), $v)
 }
 
+function Find-StrayBridge([string]$G, [string]$ExcludeDir) {
+    # ищем overlay.txt / palboxui.log вне штатной папки bridge (вдруг оверлей писал не туда)
+    $hits = @()
+    $common = Split-Path -Parent $G
+    $bin = Join-Path $G 'Pal\Binaries\Win64'
+    $jobs = @(
+        @{ Root = $bin; Depth = 5 },
+        @{ Root = $common; Depth = 4 },
+        @{ Root = $env:TEMP; Depth = 0 }
+    )
+    $ex = ""
+    if ($ExcludeDir) { $ex = $ExcludeDir.TrimEnd('\').ToLower() + '\' }
+    foreach ($j in $jobs) {
+        $r = $j.Root
+        if (-not $r) { continue }
+        if (-not (Test-Path -LiteralPath $r)) { continue }
+        foreach ($fn in @('overlay.txt', 'palboxui.log')) {
+            $found = @(Get-ChildItem -LiteralPath $r -Recurse -Depth $j.Depth -File -Filter $fn -ErrorAction SilentlyContinue)
+            foreach ($f in $found) {
+                if ($ex -and $f.FullName.ToLower().StartsWith($ex)) { continue }
+                $hits += $f
+            }
+        }
+    }
+    return $hits
+}
+
+function Check-AV {
+    Head "ЗАЩИТА WINDOWS / АНТИВИРУС"
+    try {
+        $avs = @(Get-CimInstance -Namespace 'root/SecurityCenter2' -ClassName 'AntiVirusProduct' -ErrorAction Stop)
+        if ($avs.Count -eq 0) { Out "  антивирусы не опознаны (SecurityCenter2 пуст)" }
+        foreach ($a in $avs) { Out ("  антивирус: " + $a.displayName + " | состояние(hex) 0x" + ([Convert]::ToString([int]$a.productState, 16))) }
+    } catch { Out "  не удалось опросить SecurityCenter2" }
+    $mpOk = $false
+    try {
+        $mp = Get-MpComputerStatus -ErrorAction Stop
+        $mpOk = $true
+        Out ("  Defender: AntivirusEnabled=" + $mp.AntivirusEnabled + " RealTimeProtectionEnabled=" + $mp.RealTimeProtectionEnabled + " BehaviorMonitorEnabled=" + $mp.BehaviorMonitorEnabled + " TamperProtected=" + $mp.IsTamperProtected)
+    } catch { Out "  статус Defender недоступен (не Windows Defender или нет прав)" }
+    if ($mpOk) {
+        try {
+            $pref = Get-MpPreference -ErrorAction Stop
+            $exl = @($pref.ExclusionPath | Where-Object { $_ })
+            if ($exl.Count -gt 0) { Out ("  Defender: исключения (" + $exl.Count + "): " + (Short (($exl | Select-Object -First 6) -join ' ; ') 220)) }
+            else { Out "  Defender: исключений НЕТ (папку игры стоит добавить в исключения)" }
+        } catch { }
+        try {
+            $det = @(Get-MpThreatDetection -ErrorAction Stop | Sort-Object InitialDetectionTime -Descending | Select-Object -First 6)
+            if ($det.Count -eq 0) { Out "  Defender: обнаружений в журнале нет" }
+            else {
+                Out "  Defender: последние обнаружения (что блокировал):"
+                foreach ($d in $det) { Out ("    " + $d.InitialDetectionTime.ToString('yyyy-MM-dd HH:mm:ss') + " | ThreatID " + $d.ThreatID + " | " + (Short (($d.Resources -join '; ')) 150)) }
+            }
+        } catch { }
+    }
+}
+
 function Tail([string]$p, [int]$n) {
     if (-not (Test-Path -LiteralPath $p)) { return @() }
     return @(Get-Content -LiteralPath $p -Tail $n -ErrorAction SilentlyContinue)
@@ -114,6 +172,16 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
             $ttf = @(Get-ChildItem -LiteralPath $assets -Filter '*.ttf' -ErrorAction SilentlyContinue)
             Out ("  assets: " + $ttf.Count + " шрифт(ов): " + (($ttf | ForEach-Object { $_.Name }) -join ', '))
         } else { Out "  assets: ПАПКА ОТСУТСТВУЕТ" }
+        $ddir = Join-Path $pui 'dlls'
+        if (Test-Path -LiteralPath $ddir) {
+            $df = @(Get-ChildItem -LiteralPath $ddir -File -ErrorAction SilentlyContinue | ForEach-Object { $_.Name + " (" + $_.Length + ")" })
+            Out ("  dlls: " + ($df -join ', '))
+        } else { Out "  dlls: ПАПКА ОТСУТСТВУЕТ" }
+        $mainDll = Join-Path $pui 'dlls\main.dll'
+        if (Test-Path -LiteralPath $mainDll) {
+            $st = @(Get-Item -LiteralPath $mainDll -Stream * -ErrorAction SilentlyContinue | Where-Object { $_.Stream -ne ':$DATA' } | ForEach-Object { $_.Stream })
+            if ($st.Count -gt 0) { Out ("  main.dll: есть доп. потоки (метка из интернета?): " + ($st -join ', ')) } else { Out "  main.dll: доп. потоков (Zone.Identifier) нет" }
+        }
     }
 
     Out "  --- mods.txt (строки про моды) ---"
@@ -122,19 +190,53 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
         $ml = @(Get-Content -LiteralPath $mt -ErrorAction SilentlyContinue | Where-Object { $_ -match 'PalboxUI|PalworldExtended|PalSchema|HUDLocator|BPModLoaderMod' })
         foreach ($l in $ml) { Out ("    " + $l.Trim()) }
     } else { Out "    mods.txt НЕ НАЙДЕН" }
+    $mdirs = @(Get-ChildItem -LiteralPath $mods -Directory -ErrorAction SilentlyContinue | ForEach-Object { $_.Name })
+    Out ("  папки в Mods: " + ($mdirs -join ', '))
+    Out "  --- UE4SS-settings.ini (ключевое) ---"
+    $ini = Join-Path $ue 'UE4SS-settings.ini'
+    if (Test-Path -LiteralPath $ini) {
+        $il = @(Get-Content -LiteralPath $ini -ErrorAction SilentlyContinue | Where-Object { $_ -match '^\s*(ModsFolderPath|ControllingModsTxt|ConsoleEnabled|GuiConsoleEnabled|GuiConsoleVisible|SecondsToScanBeforeGivingUp|UseCache|InvalidateCacheIfDLLDiffers)\s*=' })
+        foreach ($l in $il) { Out ("    " + $l.Trim()) }
+    } else { Out "    UE4SS-settings.ini НЕ НАЙДЕН" }
 
     Out "  --- UE4SS.log: что писал про PalboxUI (последние строки) ---"
     $ulog = Join-Path $ue 'UE4SS.log'
     if (-not (Test-Path -LiteralPath $ulog)) { Out "    UE4SS.log не найден" }
     else {
-        $hits = @(Select-String -LiteralPath $ulog -Pattern "PalboxUI|Failed to load|failed to start|could not load|LoadLibrary" -ErrorAction SilentlyContinue | Select-Object -Last 10)
+        $patU = "PalboxUI|Failed to load|failed to start|could not load|LoadLibrary|installable|unable to install|lifecycle functions|dlls folder|Starting C\+\+ mod"
+        $hits = @(Select-String -LiteralPath $ulog -Pattern $patU -ErrorAction SilentlyContinue | Select-Object -Last 10)
         if ($hits.Count -eq 0) { Out "    упоминаний PalboxUI нет" }
         foreach ($h in $hits) { Out ("    " + (Short ($h.Line.Trim()) 190)) }
         Out ("    (UE4SS.log изменён " + (Get-Item -LiteralPath $ulog).LastWriteTime.ToString('yyyy-MM-dd HH:mm:ss') + ")")
+        $ul = @(Get-Content -LiteralPath $ulog -ErrorAction SilentlyContinue)
+        Out ("    всего строк в UE4SS.log: " + $ul.Count + " (разбор подробный, v2):")
+        foreach ($l in ($ul | Select-Object -First 8)) { Out ("      НАЧАЛО| " + (Short $l.Trim() 175)) }
+        $idx = -1
+        for ($i = 0; $i -lt $ul.Count; $i++) { if ($ul[$i] -match "PalboxUI") { $idx = $i } }
+        if ($idx -ge 0) {
+            $a = [Math]::Max(0, $idx - 6); $b = [Math]::Min($ul.Count - 1, $idx + 8)
+            Out ("      КОНТЕКСТ PalboxUI (строки " + ($a + 1) + "-" + ($b + 1) + "):")
+            for ($i = $a; $i -le $b; $i++) { Out ("        " + (Short $ul[$i].Trim() 175)) }
+        } else { Out "      строк с PalboxUI в логе нет вообще" }
+        $bad = @($ul | Where-Object { $_ -match "Failed to load|failed to start|could not load|LoadLibrary|installable|unable to install|lifecycle functions|dlls folder|Starting C\+\+ mod|Warning|warning|Error|error|Exception|exception" -and $_ -notmatch "\[PalSchema\]|\[Lua\]" } | Select-Object -Last 12)
+        if ($bad.Count -gt 0) {
+            Out "      строки про загрузку C++-модов / предупреждения (без PalSchema и Lua):"
+            foreach ($l in $bad) { Out ("        " + (Short $l.Trim() 175)) }
+        }
     }
 
     Out "  --- bridge: пульс оверлея и его лог ---"
     $br = Join-Path $pwe 'bridge'
+    if (Test-Path -LiteralPath $br) {
+        $bf = @(Get-ChildItem -LiteralPath $br -File -ErrorAction SilentlyContinue | ForEach-Object { $_.Name + " (" + $_.Length + " б, " + $_.LastWriteTime.ToString('MM-dd HH:mm') + ")" })
+        Out ("  файлы в bridge: " + (($bf | Select-Object -First 14) -join ', '))
+        try {
+            $wt = Join-Path $br '_pwe_write_test.tmp'
+            Set-Content -LiteralPath $wt -Value 'ok' -ErrorAction Stop
+            Remove-Item -LiteralPath $wt -Force -ErrorAction SilentlyContinue
+            Out "  запись в bridge: OK"
+        } catch { Out "  запись в bridge: НЕ УДАЁТСЯ (нет прав на запись!) - оверлей не сможет писать overlay.txt/palboxui.log" }
+    } else { Out "  папки bridge НЕТ" }
     $ov = Join-Path $br 'overlay.txt'
     if (Test-Path -LiteralPath $ov) {
         $raw = (Get-Content -LiteralPath $ov -Raw -ErrorAction SilentlyContinue)
@@ -162,6 +264,13 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
         Out ("    открытий по F10: " + @($opens | Where-Object { $_ -match 'F10 -> open' }).Count + ", 'F10 ignored': " + @($opens | Where-Object { $_ -match 'F10 ignored' }).Count)
         foreach ($l in (Tail $plog 6)) { Out ("    | " + (Short $l.Trim() 150)) }
     } else { Out "  palboxui.log НЕТ (оверлей Aurora ни разу не запускался в этой папке)" }
+
+    Out "  --- поиск следов оверлея вне штатной bridge (overlay.txt / palboxui.log) ---"
+    $stray = @(Find-StrayBridge $G $br)
+    if ($stray.Count -eq 0) { Out "    вне штатной папки bridge следов нет" }
+    else {
+        foreach ($f in ($stray | Select-Object -First 8)) { Out ("    НАЙДЕНО ВНЕ BRIDGE: " + $f.FullName + " (" + $f.Length + " байт, " + $f.LastWriteTime.ToString('yyyy-MM-dd HH:mm:ss') + ")") }
+    }
 
     Out "  --- log.txt мода: открытие оверлея ---"
     $mlog = Join-Path $pwe 'log.txt'
@@ -212,7 +321,7 @@ function Check-GameDir([string]$G, [bool]$isRunning) {
         $dllNew = ($sz -eq 888320 -and $sha -eq $NEW_SHA)
         $hasOvLog = Test-Path -LiteralPath $plog
         if ($dllNew -and $hasOvLog) { Out "  DLL новый, оверлей Aurora запускался (есть palboxui.log)." }
-        elseif ($dllNew -and -not $hasOvLog) { Out "  DLL новый, но palboxui.log НЕТ -> оверлей Aurora не стартовал (UE4SS не загрузил DLL / антивирус / ошибка). F10 -> синее резервное меню." }
+        elseif ($dllNew -and -not $hasOvLog) { Out "  DLL новый, но palboxui.log НЕТ -> оверлей Aurora не стартовал. Смотри разделы: КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS, поиск вне bridge. F10 -> синее резервное меню." }
         else { Out "  DLL СТАРЫЙ (до v2.3.5) -> нужен «Обновить» в лаунчере (или свежий офлайн-архив)." }
     }
 }
@@ -282,7 +391,7 @@ function Check-Launchers {
 }
 
 # ===================== MAIN =====================
-Out "PWE_check - диагностика Palworld Extended"
+Out "PWE_check v2 - диагностика Palworld Extended (расширенная: UE4SS.log, антивирус, поиск следов оверлея)"
 Out ("Время: " + (Get-Date).ToString('yyyy-MM-dd HH:mm:ss') + " | ПК: " + $env:COMPUTERNAME + " | пользователь: " + $env:USERNAME)
 Out ("Windows: " + [System.Environment]::OSVersion.VersionString + " | PowerShell: " + $PSVersionTable.PSVersion.ToString())
 
@@ -317,6 +426,8 @@ foreach ($g in $games) { Out ("  " + $g + $(if ($runningDirs.ContainsKey($g.ToLo
 foreach ($g in $games) { Check-GameDir $g ($runningDirs.ContainsKey($g.ToLower())) }
 Check-Launchers
 
+Check-AV
+
 Head "ИТОГ (коротко, для отправки)"
 if ($games.Count -eq 0) {
     Out "  Папки Palworld не найдены. Если игра установлена нестандартно - запусти игру и повтори скрипт."
@@ -332,7 +443,7 @@ if ($games.Count -eq 0) {
             $sz = (Get-Item -LiteralPath $main).Length; $sha = Get-Sha $main
             if ($sz -eq 888320 -and $sha -eq $NEW_SHA) {
                 if (Test-Path -LiteralPath $plog) { Out ("  " + $g + $tag + " -> DLL НОВЫЙ, Aurora запускалась") }
-                else { Out ("  " + $g + $tag + " -> DLL НОВЫЙ, но Aurora НЕ запускалась (palboxui.log нет): проверить антивирус / UE4SS.log") }
+                else { Out ("  " + $g + $tag + " -> DLL НОВЫЙ, но Aurora НЕ запускалась (palboxui.log нет): смотри КОНТЕКСТ PalboxUI в UE4SS.log, ЗАЩИТА WINDOWS и поиск вне bridge") }
             } else {
                 Out ("  " + $g + $tag + " -> DLL СТАРЫЙ (" + $sz + " байт) -> нужно «Обновить» в лаунчере")
             }
