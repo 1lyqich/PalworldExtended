@@ -382,7 +382,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.2.1";
+static const wchar_t* kAppVersion = L"2.2.2";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -884,6 +884,15 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         LocalState ns; ns.valid = true; ns.version = man.version; ns.paksVersion = man.paksVersion;
         ns.core = man.core; ns.paks = man.paks;
         SaveState(gameDir, ns);
+        {
+            // самолечение: список установленных файлов для «Удалить» мог потеряться (старые версии/ручное удаление)
+            std::wstring instPath = JoinPath(gameDir, L"_PWE_ClientPack_installed.txt");
+            std::set<std::wstring> inst;
+            for (auto& e : man.core) inst.insert(e.path);
+            for (auto& e : man.paks) inst.insert(e.path);
+            if (!FileExistsL(instPath)) Log(L"Список установленных файлов отсутствовал — восстановлен (" + std::to_wstring(inst.size()) + L" файлов)");
+            SaveManifest(instPath, inst);
+        }
         rep.status(L"Готово!"); rep.progress(1, 1);
         r.ok = true; r.title = installMode ? L"Уже установлено" : L"Обновлений нет"; r.msg = L"Установлена последняя версия — v" + man.version + L".";
         Log(installMode ? L"Установка не требуется: уже установлена последняя версия." : L"Обновление не требуется: установлена последняя версия.");
@@ -1374,7 +1383,27 @@ static WorkerResult DoUninstall(const std::wstring& root, const std::wstring& ga
         return r;
     }
     std::wstring manifestPath = JoinPath(gameDir, L"_PWE_ClientPack_installed.txt");
-    if (!FileExistsL(manifestPath))
+    std::set<std::wstring> manifest;
+    if (FileExistsL(manifestPath)) manifest = LoadManifest(manifestPath);
+    if (manifest.empty())
+    {
+        // список мог потеряться (например, остался только _PWE_ClientPack_state.txt) — восстанавливаем из состояния
+        LocalState st = LoadState(gameDir);
+        if (st.valid)
+        {
+            auto addPath = [&](const std::wstring& rel)
+            {
+                if (rel.empty()) return;
+                std::wstring q = rel; for (auto& c : q) if (c == L'/') c = L'\\';
+                manifest.insert(q);
+            };
+            for (auto& e : st.core) addPath(e.path);
+            for (auto& e : st.paks) addPath(e.path);
+        }
+        if (!manifest.empty())
+            Log(L"Список установленных файлов не найден — восстановлен из состояния (" + std::to_wstring(manifest.size()) + L" файлов)");
+    }
+    if (manifest.empty())
     {
         r.title = L"Модпак не установлен";
         r.msg = L"Не найден список установленных файлов (_PWE_ClientPack_installed.txt) — похоже, модпак в эту папку не ставился через установщик.\n\nЕсли нужно снести все моды и мусор целиком — нажми «Очистить игру» (вернёт папку к ванильному состоянию).";
@@ -1387,7 +1416,6 @@ static WorkerResult DoUninstall(const std::wstring& root, const std::wstring& ga
         r.msg = L"Нет прав на запись в папку игры. Запусти установщик от имени администратора и повтори удаление.";
         return r;
     }
-    std::set<std::wstring> manifest = LoadManifest(manifestPath);
     int total = (int)manifest.size(), i = 0, removed = 0, lastPct = -1;
     for (auto& rel : manifest)
     {
@@ -2086,7 +2114,7 @@ static void PaintWindow(HWND hwnd)
 
         // --- подпись
         DrawTextLeft(g, L"Игра должна быть закрыта  ·  F10 — меню Aurora  ·  Alt+F6 — HUD Locator  ·  лог: install_log.txt", fFoot, brFoot, L.content.X + S(30), L.footerY, L.content.Width - S(130), S(16), StringAlignmentNear, StringTrimmingEllipsisCharacter);
-        DrawTextLeft(g, L"v2.2.1", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
+        DrawTextLeft(g, L"v2.2.2", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
     }
 
     RECT wr; GetWindowRect(hwnd, &wr);

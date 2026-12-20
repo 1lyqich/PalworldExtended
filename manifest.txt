@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.2.1
+version=2.2.2
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Лаунчер v2.2.1: понятное окно про права администратора (UAC) при установке в Program Files, отмена запроса больше не закрывает лаунчер.
+notes=Лаунчер v2.2.2: «Удалить» работает, даже если список установленных файлов потерялся (берёт список из state-файла), а при проверке обновлений список восстанавливается сам.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.2.1
-launcher_size=367416
-launcher_sha256=b5c5ea2c5e7fc2ed0e07e07d23dea2a2ac343d30cea7cee6ce3029d275d050a0
+launcher_version=2.2.2
+launcher_size=370488
+launcher_sha256=feaa2d129c233169cbb36cc90ea1f6fea6cd6cbf3239a98ccbb51af195b69e5a
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE
