@@ -238,18 +238,32 @@ def main():
     core = {}
     if not opt["skip_client"]:
         src = core_sources(game)
-        if os.path.isdir(client_dir):
-            shutil.rmtree(client_dir)
+        os.makedirs(client_dir, exist_ok=True)
         copied = 0
         total = 0
+        wanted = set()
         for rel, absp in src.items():
             dst = os.path.join(client_dir, rel.replace("/", os.sep))
+            wanted.add(os.path.normcase(os.path.abspath(dst)))
             os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copy2(absp, dst)
+            if not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(absp) or sha256_file(dst) != sha256_file(absp):
+                shutil.copy2(absp, dst)
             copied += 1
             total += os.path.getsize(dst)
-        log("client synced: %d files, %.1f MB" % (copied, total / 1048576.0))
-        core = {rel: (absp, os.path.getsize(absp)) for rel, absp in src.items()}
+        removed = 0
+        for dp, dn, fn in os.walk(client_dir, topdown=False):
+            for f in fn:
+                ap = os.path.abspath(os.path.join(dp, f))
+                if os.path.normcase(ap) not in wanted:
+                    os.remove(ap)
+                    removed += 1
+            for d in dn:
+                try:
+                    os.rmdir(os.path.join(dp, d))
+                except OSError:
+                    pass
+        log("client synced: %d files, %.1f MB (stale removed: %d)" % (copied, total / 1048576.0, removed))
+        core = {rel: (os.path.join(client_dir, rel.replace("/", os.sep)), os.path.getsize(absp)) for rel, absp in src.items()}
     else:
         for dp, dn, fn in os.walk(client_dir):
             for f in fn:
@@ -258,7 +272,7 @@ def main():
                 core[rel] = (ap, os.path.getsize(ap))
         log("client kept as is: %d files" % len(core))
 
-    # ---- paks
+    # ---- paks: hash + decide version (upload happens after the first push: GitHub rejects releases in an empty repo)
     state_path = os.path.join(REPO_DIR, "paks_state.json")
     pv_path = os.path.join(REPO_DIR, "paks_version.txt")
     old_state = json.load(open(state_path, encoding="utf-8")) if os.path.exists(state_path) else {"version": 0, "files": {}}
@@ -276,27 +290,9 @@ def main():
         first = not old_state.get("files")
         new_pv = int(opt["paks_version"]) if opt["paks_version"] else (pv if first else pv + 1)
         log("paks CHANGED -> paks-v%d (%d files, %.1f MB)" % (new_pv, len(pak_hashes), sum(pak_sizes.values()) / 1048576.0))
-        if not opt["no_push"]:
-            if not tok:
-                raise SystemExit("GITHUB_TOKEN missing (env or %s)" % TOKEN_FILE)
-            rel = ensure_release(repo_slug, tok, "paks-v%d" % new_pv, "Paks v%d" % new_pv,
-                                 "Пак-моды клиента Palworld Extended (версия паков %d)" % new_pv)
-            have = release_asset_names(repo_slug, tok, rel["id"])
-            up = 0
-            for nm, ap in pak_files.items():
-                if nm in have:
-                    log("  skip (already uploaded):", nm)
-                    continue
-                upload_asset(rel["upload_url"], tok, nm, ap)
-                up += 1
-                log("  uploaded %3d/%d  %s (%.1f MB)" % (up, len(pak_files), nm, pak_sizes[nm] / 1048576.0))
         pv = new_pv
-        open(pv_path, "w", encoding="utf-8").write(str(pv))
-        json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
     else:
         log("paks unchanged (paks-v%d)" % pv)
-        if not os.path.exists(state_path):
-            json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
 
     asset_base = (opt["asset_base"] or "https://github.com/%s/releases/download/paks-v%d" % (repo_slug, pv)).rstrip("/")
 
@@ -318,10 +314,14 @@ def main():
     open(man_path, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
     log("manifest.txt: %d core, %d paks, version %s, paks-v%d, %.1f KB" % (len(core), len(pak_hashes), version, pv, os.path.getsize(man_path) / 1024.0))
 
-    # ---- git
     if opt["no_push"]:
-        log("--no-push: skipping git commit/push")
+        if changed:
+            open(pv_path, "w", encoding="utf-8").write(str(pv))
+            json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+        log("--no-push: skipping git commit/push and pak upload")
         return
+
+    # ---- git commit + push (first, so the repo is non-empty)
     if not tok:
         raise SystemExit("GITHUB_TOKEN missing (env or %s)" % TOKEN_FILE)
     subprocess.run(["git", "-C", REPO_DIR, "add", "-A"], check=True)
@@ -338,6 +338,24 @@ def main():
         err = (r.stderr or "").replace(tok, "***")
         raise SystemExit("git push failed: " + err[-600:])
     log("pushed to %s (%s)" % (repo_slug, branch))
+
+    # ---- paks upload (idempotent: skips assets that already exist in the release)
+    rel = ensure_release(repo_slug, tok, "paks-v%d" % pv, "Paks v%d" % pv,
+                         "Пак-моды клиента Palworld Extended (версия паков %d)" % pv)
+    have = release_asset_names(repo_slug, tok, rel["id"])
+    missing = [nm for nm in sorted(pak_files) if nm not in have]
+    if missing:
+        log("uploading %d pak(s) to paks-v%d (%.1f MB)" % (len(missing), pv, sum(pak_sizes[n] for n in missing) / 1048576.0))
+        up = 0
+        for nm in missing:
+            upload_asset(rel["upload_url"], tok, nm, pak_files[nm])
+            up += 1
+            log("  uploaded %3d/%d  %s (%.1f MB)" % (up, len(missing), nm, pak_sizes[nm] / 1048576.0))
+    else:
+        log("release paks-v%d already has all %d assets" % (pv, len(pak_files)))
+    open(pv_path, "w", encoding="utf-8").write(str(pv))
+    json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+    log("DONE: v%s, paks-v%d" % (version, pv))
 
 
 if __name__ == "__main__":
