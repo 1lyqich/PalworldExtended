@@ -2,7 +2,7 @@
 --   F10  abre/fecha o menu (setas sobe/desce, esquerda/direita/Enter mudam)
 --   Funcoes: uso rapido de elixires e gemas (x10/x100), luz sobre pals com as passivas que voce quer,
 --            evolucao automatica das passivas do pal invocado, status das armas/armaduras God (antigo PalGodArmas).
---   Configuracao salva em ue4ss/Mods/PWE_config.lua; progresso da evolucao em ue4ss/Mods/PWE_evolucao.lua
+--   Configuracao do jogador em ue4ss/Mods/PWE_settings.lua (PWE_config.lua = padroes do pacote); progresso da evolucao em ue4ss/Mods/PWE_evolucao.lua
 --   (fora da pasta do mod, para sobreviver a reinstalacoes). Log: PalworldExtended/log.txt
 -- Tudo o que mexe no jogo fica dentro de pcall: um erro aqui nunca derruba o jogo nem os outros modulos.
 
@@ -195,7 +195,11 @@ function P.aviso(texto, segundos, mesmo)
 end
 
 -- ------------------------------------------------------------------ configuracao
+-- PWE_config.lua   = padroes que vem junto com o mod (esta no pacote; o launcher pode sobrescrever nas atualizacoes).
+-- PWE_settings.lua = o que o jogador escolheu no F10 (mini-mapa, escala, cursor, elixir...). NAO faz parte do pacote:
+--                    o launcher e o arquivo offline nunca tocam nele -> atualizar o mod nao apaga mais a configuracao.
 P.CFG_FILE = P.MODS .. "/PWE_config.lua"
+P.SETTINGS_FILE = P.MODS .. "/PWE_settings.lua"
 P.cfg = { elixir = 0, luz = true, luzGrupos = {}, mimog = true, evolucao = true, evoVel = 1, repetir = true, escala = 1.0, luzTam = 3, olho = true, mundo = true, cerco = true, almaPasso = 1, almaLiga = "off", drops_chefe = true }
 
 local function serial(v, ind)
@@ -291,21 +295,37 @@ for _, nome in ipairs({ "PWE_config.lua", "PWE_evolucao.lua" }) do
     end
 end
 
+local function aplicarCfg(t)
+    if type(t) ~= "table" then return end
+    for k, v in pairs(t) do
+        -- chaves sem padrao aqui (mini-mapa, cerco, baus...) tambem voltam; com padrao, so se o tipo bater
+        if P.cfg[k] == nil or type(P.cfg[k]) == type(v) then P.cfg[k] = v end
+    end
+    -- lista antiga (uma cor so) vira o grupo de prioridade 1
+    if type(t.luzLista) == "table" and next(P.cfg.luzGrupos) == nil then
+        for _, id in ipairs(t.luzLista) do P.cfg.luzGrupos[id] = 1 end
+    end
+    if type(t.escala) == "number" and t.escala > 1.3 and t.luzGrupos == nil then P.cfg.escala = 1.0 end
+end
 do
-    local t = P.lerArquivoLua(P.CFG_FILE)
-    if t then
-        for k, v in pairs(t) do
-            -- chaves sem padrao aqui (mini-mapa, cerco, baus...) tambem voltam; com padrao, so se o tipo bater
-            if P.cfg[k] == nil or type(P.cfg[k]) == type(v) then P.cfg[k] = v end
+    local padrao = P.lerArquivoLua(P.CFG_FILE)              -- padroes do pacote (podem ser sobrescritos pela atualizacao)
+    if padrao then aplicarCfg(padrao) end
+    local pessoal = P.lerArquivoLua(P.SETTINGS_FILE)        -- escolhas do jogador: tem prioridade
+    if pessoal then
+        aplicarCfg(pessoal)
+    else
+        local f = io.open(P.SETTINGS_FILE, "r")
+        local existe = f ~= nil
+        if f then f:close() end
+        if not existe and padrao then
+            -- primeira vez com o arquivo do jogador: leva para ele a configuracao antiga (que morava no PWE_config.lua)
+            if P.gravarArquivoLua(P.SETTINGS_FILE, padrao) then
+                P.log("config: PWE_settings.lua criado a partir do PWE_config.lua (ajustes do jogador nao somem mais nas atualizacoes)")
+            end
         end
-        -- lista antiga (uma cor so) vira o grupo de prioridade 1
-        if type(t.luzLista) == "table" and next(P.cfg.luzGrupos) == nil then
-            for _, id in ipairs(t.luzLista) do P.cfg.luzGrupos[id] = 1 end
-        end
-        if type(t.escala) == "number" and t.escala > 1.3 and t.luzGrupos == nil then P.cfg.escala = 1.0 end
     end
 end
-function P.salvarCfg() P.gravarArquivoLua(P.CFG_FILE, P.cfg) end
+function P.salvarCfg() return P.gravarArquivoLua(P.SETTINGS_FILE, P.cfg) end
 
 -- ------------------------------------------------------------------ dados gerados pelo launcher
 do

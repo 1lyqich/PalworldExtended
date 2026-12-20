@@ -1000,7 +1000,7 @@ local E = { ativa = false, pawn = nil, move = 0, look = 0, hud = false, cursor =
 U.entrada = E
 -- O jogo ja caiu (ACCESS_VIOLATION) dentro do DisableInput ao abrir o menu. Antes das duas chamadas grava-se um marcador e logo
 -- depois ele e apagado; se sobrou na sessao seguinte, o jogo caiu ali: o mod passa a NAO usar DisableInput (config
--- semDisableInput; as travas de movimento, camera e interacao continuam). Para voltar a usar: apagar a linha do PWE_config.lua.
+-- semDisableInput; as travas de movimento, camera e interacao continuam). Para voltar a usar: apagar a linha do PWE_settings.lua.
 local MARCA_ENTRADA = tostring(P.ROOT or ".") .. "/entrada_marca.txt"
 local function marcaEntrada(ligar)
     if ligar then
@@ -1018,7 +1018,7 @@ do
         f:close()
         pcall(os.remove, MARCA_ENTRADA)
         if P.cfg then P.cfg.semDisableInput = true; pcall(P.salvarCfg) end
-        P.log("entrada: o jogo caiu no DisableInput na sessao anterior; DisableInput DESLIGADO (semDisableInput=true no PWE_config.lua)")
+        P.log("entrada: o jogo caiu no DisableInput na sessao anterior; DisableInput DESLIGADO (semDisableInput=true no PWE_settings.lua)")
     end
 end
 -- interacao com estruturas/objetos do jogo ("aperte B/Y"): o proprio jogo tem uma trava por NOME no PalInteractComponent do

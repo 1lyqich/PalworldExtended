@@ -407,7 +407,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.9";
+static const wchar_t* kAppVersion = L"2.3.10";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -677,6 +677,14 @@ static std::vector<std::wstring> SplitChar(const std::wstring& s, wchar_t sep)
 
 static std::wstring NormKey(std::wstring q) { for (auto& c : q) if (c == L'\\') c = L'/'; return Lower(q); }
 
+// Конфигурация игрока (PWE_config.lua / PWE_settings.lua): лаунчер только создаёт файл, если его нет, и НИКОГДА не
+// перезаписывает существующий — иначе каждое обновление сбрасывает настройки мини-карты, масштаба и прочего.
+static bool IsUserConfigPath(const std::wstring& rel)
+{
+    std::wstring k = NormKey(rel);
+    return k == L"pal/binaries/win64/ue4ss/mods/pwe_config.lua" || k == L"pal/binaries/win64/ue4ss/mods/pwe_settings.lua";
+}
+
 static RemoteManifest ParseRemoteManifest(const std::string& text)
 {
     RemoteManifest m;
@@ -784,6 +792,7 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
         std::wstring low = KeyOf(e.path);
         auto it = stCore.find(low);
         std::wstring full = JoinPath(gameDir, e.path);
+        if (IsUserConfigPath(e.path) && FileExistsL(full)) continue;   // конфиг игрока: не трогаем, даже если отличается от манифеста
         if (it != stCore.end() && !it->second.sha.empty() && it->second.sha == e.sha)
         {
             // состояние совпадает, но файл на диске могли удалить или подменить старым
@@ -803,7 +812,7 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
         }
         p.coreDl.push_back(e);
     }
-    for (auto& e : st.core) if (!manCore.count(KeyOf(e.path))) p.removePaths.push_back(e.path);
+    for (auto& e : st.core) if (!manCore.count(KeyOf(e.path)) && !IsUserConfigPath(e.path)) p.removePaths.push_back(e.path);
 
     bool paksSame = st.valid && !st.paksVersion.empty() && st.paksVersion == man.paksVersion && st.paks.size() == man.paks.size();
     if (!paksSame)
@@ -1197,6 +1206,11 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     auto applyOne = [&](const Ent& e, const std::wstring& url, const wchar_t* kind, int slot = 0, Reporter* repOpt = nullptr) -> bool
     {
         std::wstring dst = JoinPath(gameDir, e.path);
+        if (IsUserConfigPath(e.path) && FileExistsL(dst))
+        {
+            Log(L"Конфиг игрока сохранён (не перезаписываю): " + e.path);
+            return true;
+        }
         std::wstring tmp = dst + L".pwe_tmp";
         std::wstring what = e.path.substr(e.path.find_last_of(L"\\/") + 1);
         std::wstring werr;
@@ -1723,9 +1737,16 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
         std::wstring dst = JoinPath(gameDir, rel);
         try
         {
-            if (!DirCreate(ParentDir(dst))) throw std::runtime_error("не удалось создать папку");
-            if (FileExistsL(dst) && !manifest.count(rel)) { backupFile(rel); backed++; }   // свои же файлы с прошлой установки не бэкапим
-            if (!CopyLong(src, dst)) throw std::runtime_error("ошибка копирования");
+            if (IsUserConfigPath(rel) && FileExistsL(dst))
+            {
+                Log(L"Конфиг игрока сохранён (не перезаписываю): " + rel);   // настройки не сбрасываются при переустановке из архива
+            }
+            else
+            {
+                if (!DirCreate(ParentDir(dst))) throw std::runtime_error("не удалось создать папку");
+                if (FileExistsL(dst) && !manifest.count(rel)) { backupFile(rel); backed++; }   // свои же файлы с прошлой установки не бэкапим
+                if (!CopyLong(src, dst)) throw std::runtime_error("ошибка копирования");
+            }
         }
         catch (const std::exception& e)
         {
