@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.3.1
+version=2.3.3
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Лаунчер v2.3.1: паки качаются в 6 потоков параллельно (как в браузере), медленные соединения автоматически переподключаются, в строке прогресса показывается скорость загрузки, распаковка .zz потоковая.
+notes=Лаунчер v2.3.3: пауза и отмена загрузки, ядро качается в 16 потоков, паки — в 12. В карточке «Папка игры» осталась одна кнопка «Обзор…» — папку открывает клик по пути, а дублирующая кнопка «Закрыть» убрана: окно закрывается крестиком в шапке.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.3.1
-launcher_size=543544
-launcher_sha256=27080682a4f26cec81d65d0281f4011a86c8452172431690957614df5ded06ba
+launcher_version=2.3.3
+launcher_size=550712
+launcher_sha256=045fecf5eb58b4e9822adf7de9ccf56d99d24c6e86dab49aa2b4ea4c26b46486
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE

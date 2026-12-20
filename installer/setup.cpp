@@ -28,6 +28,7 @@
 #include <bcrypt.h>
 #include <map>
 #include <atomic>
+#include <condition_variable>
 #include "repo_config.h"
 #include "miniz.h"
 
@@ -322,7 +323,7 @@ struct Reporter
     std::function<void(int, int)> progress;   // done, total; total <= 0 -> спрятать полосу
     std::function<void(const std::wstring&)> info;   // строка «сколько скачано/установлено» справа от статуса
 };
-struct WorkerResult { bool ok = false; std::wstring title, msg; };
+struct WorkerResult { bool ok = false, cancelled = false; std::wstring title, msg; };
 
 struct KeyFile { const wchar_t* rel; long long size; };
 static const KeyFile kKeyFiles[] = {
@@ -385,7 +386,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.1";
+static const wchar_t* kAppVersion = L"2.3.3";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -433,9 +434,32 @@ static std::wstring UrlEncodePath(const std::wstring& path)
 
 // ---- скорость потоков: каждый активный поток публикует свою скорость (КБ/с),
 // чтобы отсеивать «медленные» соединения и переподключаться к более быстрому узлу.
-static std::atomic<long long> g_streamSpeed[16] = {};
+static std::atomic<long long> g_streamSpeed[32] = {};
 static std::atomic<long long> g_peakAggKBps{ 0 };
-static std::atomic<int> g_streamsNow{ 8 };
+static std::atomic<int> g_streamsNow{ 12 };
+
+// ---- управление ходом операции: 0 — работаем, 1 — пауза, 2 — отмена
+static std::atomic<int> g_runMode{ 0 };
+static std::mutex g_runMx;
+static std::condition_variable g_runCv;
+static std::atomic<unsigned> g_pauseEpoch{ 0 };
+static bool RunCancelled() { return g_runMode.load() == 2; }
+static bool RunPaused() { return g_runMode.load() == 1; }
+static void SetRunMode(int m)
+{
+    int prev = g_runMode.exchange(m);
+    if ((prev == 1) != (m == 1)) g_pauseEpoch.fetch_add(1);
+    g_runCv.notify_all();
+}
+// ждёт, пока пауза не снята; false — если операцию отменили
+static bool WaitWhilePaused()
+{
+    if (g_runMode.load() == 2) return false;
+    if (g_runMode.load() != 1) return true;
+    std::unique_lock<std::mutex> lk(g_runMx);
+    g_runCv.wait(lk, [] { return g_runMode.load() != 1; });
+    return g_runMode.load() != 2;
+}
 
 // HTTP GET (WinHTTP): редиректы, таймауты, потоковая отдача через sink
 static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::function<bool(const char*, size_t)>& sink,
@@ -450,6 +474,7 @@ static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::f
     bool ok = false;
     for (int hop = 0; hop < 6; hop++)
     {
+        if (!WaitWhilePaused()) { err = L"__cancelled"; break; }
         URL_COMPONENTS uc{}; uc.dwStructSize = sizeof(uc);
         wchar_t host[256] = {}, path[8192] = {};
         uc.lpszHostName = host; uc.dwHostNameLength = 255;
@@ -498,6 +523,7 @@ static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::f
         std::vector<char> buf(65536);
         for (;;)
         {
+            if (!WaitWhilePaused()) { err = L"__cancelled"; break; }
             DWORD rd = 0;
             if (!WinHttpReadData(hReq, buf.data(), (DWORD)buf.size(), &rd)) { err = L"обрыв соединения"; break; }
             if (rd == 0) { ok = true; break; }
@@ -519,7 +545,7 @@ static bool HttpGetString(const std::wstring& url, std::string& out, std::wstrin
     {
         out.clear();
         if (HttpGetTo(url, err, [&](const char* d, size_t n) { if (out.size() + n > (8u << 20)) return false; out.append(d, n); return true; }, nullptr, nullptr, timeoutMs)) return true;
-        if (err.rfind(L"HTTP ", 0) == 0) break;
+        if (err.rfind(L"HTTP ", 0) == 0 || err == L"__cancelled") break;
         if (attempt < 2) { Log(L"Повтор запроса manifest (" + std::to_wstring(attempt + 1) + L"/2): " + err); Sleep(300); }
     }
     return false;
@@ -775,11 +801,11 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
     return p;
 }
 
-static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, const std::wstring& what, Reporter& rep, long long baseBytes, long long totalBytes, std::wstring& err, const std::function<void(long long, long long)>& onProg = nullptr)
+static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, const std::wstring& what, Reporter& rep, long long baseBytes, long long totalBytes, std::wstring& err, const std::function<void(long long, long long)>& onProg = nullptr, int sidHint = -1)
 {
     // каждому активному потоку — свой слот скорости; сумма скоростей всех потоков = общая скорость загрузки
     static std::atomic<int> s_streamSeq{ 0 };
-    const int sid = (int)(s_streamSeq.fetch_add(1) % 16);
+    const int sid = (sidHint >= 0) ? (sidHint % 32) : (int)(s_streamSeq.fetch_add(1) % 32);
     const int kMaxSlow = 3;          // сколько раз переподключаем «медленное» соединение
     int slowUsed = 0, netRetry = 0;
     bool ok = false;
@@ -791,6 +817,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
         HANDLE h = CreateFileW(LPth(dst).c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
         if (h == INVALID_HANDLE_VALUE) { err = L"не удалось создать файл на диске"; break; }
         ULONGLONG lastTick = 0, tStart = GetTickCount64(), tSample = 0;
+        unsigned myEpoch = g_pauseEpoch.load();
         long long gotNow = 0;
         struct Pt { ULONGLONG t; long long got; };
         Pt ring[8]; int ringN = 0, ringHead = 0;
@@ -818,20 +845,33 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
         // Если поток сильно отстаёт от остальных (попал на медленный узел CDN/прокси) — рвём и подключаемся заново.
         auto watchdog = [&](long long got, long long total) -> bool
         {
+            if (RunCancelled()) { err = L"__cancelled"; return false; }
             gotNow = got;
             ULONGLONG now = GetTickCount64();
+            unsigned ep = g_pauseEpoch.load();
+            if (ep != myEpoch)
+            {
+                // после паузы скорость считаем заново, чтобы простой не приняли за медленное соединение
+                myEpoch = ep; ringN = 0; ringHead = 0; tStart = now; tSample = now;
+                return true;
+            }
             if (now - tSample < 400) return true;
             tSample = now;
             ring[ringHead].t = now; ring[ringHead].got = got;
             ringHead = (ringHead + 1) % 8; if (ringN < 8) ringN++;
             long long sp = curSpeed();
             g_streamSpeed[sid].store(sp);
-            long long agg = 0;
-            for (auto& s : g_streamSpeed) agg += s.load();
+            long long agg = 0; int active = 0;
+            for (auto& s : g_streamSpeed) { long long v = s.load(); agg += v; if (v > 0) active++; }
             long long peak = g_peakAggKBps.load();
             if (agg > peak) { peak = agg; g_peakAggKBps.store(agg); }
-            long long base = (agg > peak / 2) ? agg : peak / 2;
-            long long thr = base * 12 / 100;
+            // порог ~30% от типичной скорости одного потока (средняя среди активных или пик / число потоков):
+            // при большем числе потоков средняя на поток падает, и фиксированный процент от суммы давал бы ложные переподключения
+            int ns = g_streamsNow.load(); if (ns < 1) ns = 1;
+            long long ref1 = active > 0 ? agg / active : 0;
+            long long ref2 = peak / ns;
+            long long ref = ref1 > ref2 ? ref1 : ref2;
+            long long thr = ref * 30 / 100;
             if (thr < 150) thr = 150;
             bool bigLeft = (total <= 0) || (total - got) > (256 * 1024);
             if (slowUsed < kMaxSlow && bigLeft && now - tStart > 5000 && ((sp > 0 && sp < thr) || (sp == 0 && now - tStart > 9000)))
@@ -848,6 +888,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
         g_streamSpeed[sid].store(0);
         if (ok) break;
         DeleteFileW(LPth(dst).c_str());
+        if (err == L"__cancelled") break;                    // отмена — выходим без повторов
         if (err == L"__slow") continue;                      // переподключаемся к другому узлу
         if (netRetry == 0 && err.rfind(L"HTTP ", 0) != 0) { netRetry = 1; Sleep(250); continue; }  // одна повторная попытка при обрыве
         break;
@@ -894,6 +935,7 @@ static bool InflateToFile(const std::wstring& srcZz, const std::wstring& dst, lo
     long long written = 0;
     while (ok && !done)
     {
+        if (RunCancelled()) { ok = false; ierr = L"__cancelled"; break; }
         DWORD rd = 0;
         if (!ReadFile(hin, inbuf.data(), (DWORD)inbuf.size(), &rd, nullptr)) { ok = false; ierr = L"ошибка чтения сжатого файла"; break; }
         st.next_in = inbuf.data(); st.avail_in = rd;
@@ -937,6 +979,16 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
 {
     WorkerResult r;
     (void)root;
+    auto cancelledResult = [&]() -> WorkerResult
+    {
+        WorkerResult cr;
+        cr.cancelled = true;
+        cr.title = L"Отменено";
+        cr.msg = L"Операция отменена. Скачанные файлы остались на месте — при следующем запуске установка продолжится с места остановки.";
+        Log(L"Операция отменена пользователем.");
+        rep.status(L"Отменено");
+        return cr;
+    };
     std::wstring gameDir = CleanPath(gameDirIn);
     Log(std::wstring(installMode ? L"Запуск установки из интернета (" : L"Запуск обновления с GitHub (") + g_repoBase + L"). Установщик: " + ExePath());
     Log(L"Лог: " + g_logPath);
@@ -967,6 +1019,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     std::string mtext; std::wstring err;
     if (!HttpGetString(g_repoBase + L"manifest.txt", mtext, err))
     {
+        if (RunCancelled()) return cancelledResult();
         r.title = L"GitHub недоступен";
         r.msg = L"Не удалось получить manifest.txt с GitHub:\n" + err + (installMode ? L"\n\nПроверь интернет и повтори позже." : L"\n\nПроверь интернет и повтори позже — текущая версия модпака продолжает работать.");
         Log(L"ОШИБКА: manifest.txt: " + err);
@@ -1009,7 +1062,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     const int totalFiles = (int)(plan.coreDl.size() + plan.pakDl.size());
     // Слоты прогресса: по одному на поток загрузки ядра (слот 0 — последовательные паки).
     struct DlSlot { std::atomic<long long> got{ 0 }, total{ 0 }; };
-    const int kDlSlots = 8;
+    const int kDlSlots = 16;
     std::vector<DlSlot> slots(kDlSlots);
     std::mutex dlMx;                 // защищает doneBytes, dlFiles и r между потоками
     std::atomic<long long> lastReportTick{ 0 };
@@ -1074,10 +1127,14 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             Log(logMsg);
             return false;
         };
-        if (!DownloadToFile(url, tmp, what, rp, 0, 0, werr, onProg))
+        if (!DownloadToFile(url, tmp, what, rp, 0, 0, werr, onProg, slot))
+        {
+            if (werr == L"__cancelled") { slots[slot].got = 0; slots[slot].total = 0; return false; }
             return fail(L"Ошибка загрузки",
                 L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.",
                 L"ОШИБКА загрузки: " + e.path + L": " + werr);
+        }
+        if (RunCancelled()) { DeleteFileW(LPth(tmp).c_str()); slots[slot].got = 0; slots[slot].total = 0; return false; }
         std::string h;
         if (!Sha256File(tmp, h) || h != e.sha)
         {
@@ -1122,14 +1179,18 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             Log(logMsg);
             return false;
         };
-        if (!DownloadToFile(e.curl, zz, what, rp, 0, 0, werr, [&](long long got, long long total) { slots[slot].got = got; slots[slot].total = total > 0 ? total : 0; reportWork(); }))
+        if (!DownloadToFile(e.curl, zz, what, rp, 0, 0, werr, [&](long long got, long long total) { slots[slot].got = got; slots[slot].total = total > 0 ? total : 0; reportWork(); }, slot))
+        {
+            if (werr == L"__cancelled") { slots[slot].got = 0; slots[slot].total = 0; return false; }
             return fail(L"Ошибка загрузки",
                 L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.",
                 L"ОШИБКА загрузки: " + e.path + L": " + werr);
+        }
         {
             std::lock_guard<std::mutex> lk(dlMx);
             doneBytes += e.csize;
         }
+        if (RunCancelled()) { DeleteFileW(LPth(zz).c_str()); slots[slot].got = 0; slots[slot].total = 0; return false; }
         slots[slot].got = 0; slots[slot].total = 0;
         reportWork();
         rp.status(L"Распаковываю: " + what);
@@ -1137,11 +1198,13 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         if (!InflateToFile(zz, tmp, e.usize, ierr))
         {
             DeleteFileW(LPth(zz).c_str());
+            if (ierr == L"__cancelled") { slots[slot].got = 0; slots[slot].total = 0; return false; }
             return fail(L"Ошибка распаковки",
                 L"Не удалось распаковать файл:\n" + e.path + L"\n(" + ierr + L")\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.",
                 L"ОШИБКА распаковки: " + e.path + L": " + ierr);
         }
         DeleteFileW(LPth(zz).c_str());
+        if (RunCancelled()) { DeleteFileW(LPth(tmp).c_str()); slots[slot].got = 0; slots[slot].total = 0; return false; }
         std::string h;
         if (!Sha256File(tmp, h) || h != e.sha)
         {
@@ -1198,7 +1261,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
                 wrep.info = [](const std::wstring&) {};
                 for (;;)
                 {
-                    if (failed.load()) break;
+                    if (failed.load() || RunCancelled()) break;
                     size_t i = nextIdx.fetch_add(1);
                     if (i >= plan.coreDl.size()) break;
                     const Ent& e = plan.coreDl[i];
@@ -1212,13 +1275,14 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             });
         }
         for (auto& th : pool) th.join();
+        if (RunCancelled()) return cancelledResult();
         if (failed.load()) return r;
     }
     // 2) паки (только изменённые): сжатые с GitHub Release (cz=) или обычные — пул потоков,
     //    как в браузере: несколько соединений параллельно, иначе один поток упирается в скорость одного узла CDN.
     if (!plan.pakDl.empty())
     {
-        const int kPakThreads = 6;
+        const int kPakThreads = 12;
         int nThreads = (std::min)(kPakThreads, (int)plan.pakDl.size());
         if (nThreads < 1) nThreads = 1;
         g_streamsNow.store(nThreads);
@@ -1244,7 +1308,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
                 wrep.info = [](const std::wstring&) {};
                 for (;;)
                 {
-                    if (failed.load()) break;
+                    if (failed.load() || RunCancelled()) break;
                     size_t i = nextIdx.fetch_add(1);
                     if (i >= plan.pakDl.size()) break;
                     const Ent& e = plan.pakDl[i];
@@ -1256,8 +1320,10 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             });
         }
         for (auto& th : pool) th.join();
+        if (RunCancelled()) return cancelledResult();
         if (failed.load()) return r;
     }
+    if (RunCancelled()) return cancelledResult();
     rep.progress(1000, 1000);
     if (rep.info) rep.info(L"");
     // 3) устаревшие файлы
@@ -1300,6 +1366,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             else Log(L"Лаунчер: не скачался: " + werr);
         }
     }
+    if (RunCancelled()) return cancelledResult();
     rep.status(L"Готово!");
     rep.progress(1, 1);
     if (installMode)
@@ -1463,6 +1530,15 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
     int copied = 0, backed = 0, lastPct = -1;
     for (int i = 0; i < total; i++)
     {
+        if (RunCancelled())
+        {
+            r.cancelled = true;
+            r.title = L"Отменено";
+            r.msg = L"Установка отменена. Запусти установку ещё раз — файлы перезапишутся полностью.";
+            Log(L"Установка отменена пользователем (скопировано " + std::to_wstring(copied) + L" из " + std::to_wstring(total) + L").");
+            rep.status(L"Отменено");
+            return r;
+        }
         const std::wstring& src = files[i].first;
         const std::wstring& rel = files[i].second;
         std::wstring dst = JoinPath(gameDir, rel);
@@ -1933,9 +2009,16 @@ static bool g_autoStart = false;
 static std::thread g_worker;
 
 static int g_lastOp = 0;
+static bool g_closeAfterCancel = false;
 enum { BTN_INSTALL = 1, BTN_UNINSTALL = 2, BTN_BROWSE = 3, BTN_EXIT = 4, BTN_CLEAN = 5, BTN_MIN = 6, BTN_CLOSE = 7, BTN_UPDATE = 8,
-       BTN_NAV0 = 9, BTN_NAV1 = 10, BTN_NAV2 = 11, BTN_GITHUB = 12, BTN_OPEN = 13, BTN_OPENLOG = 14 };
+       BTN_NAV0 = 9, BTN_NAV1 = 10, BTN_NAV2 = 11, BTN_GITHUB = 12, BTN_OPEN = 13, BTN_OPENLOG = 14, BTN_PAUSE = 15, BTN_CANCEL = 16 };
 enum { OP_INSTALL = 0, OP_UNINSTALL = 1, OP_CLEAN = 2, OP_UPDATE = 3, OP_ONLINE = 4 };
+
+// пауза и отмена доступны для операций с загрузкой/копированием файлов
+static bool CanControlRun()
+{
+    return g_state == 1 && (g_lastOp == OP_UPDATE || g_lastOp == OP_ONLINE || g_lastOp == OP_INSTALL);
+}
 
 static const wchar_t* kClassName = L"PWESetupWindow";
 
@@ -2082,6 +2165,18 @@ static void IconFolder(Graphics& g, const RectF& b, const Color& c)
     g.DrawLine(&p, b.X + b.Width * 0.14f, b.Y + b.Height * 0.22f, b.X + b.Width * 0.44f, b.Y + b.Height * 0.22f);
     g.DrawLine(&p, b.X + b.Width * 0.44f, b.Y + b.Height * 0.22f, b.X + b.Width * 0.52f, b.Y + b.Height * 0.30f);
 }
+static void IconExternal(Graphics& g, const RectF& b, const Color& c)
+{
+    Pen p(c, S(1.7f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
+    PointF box[8] = { PointF(b.X + b.Width * 0.54f, b.Y + b.Height * 0.14f), PointF(b.X + b.Width * 0.26f, b.Y + b.Height * 0.14f),
+                      PointF(b.X + b.Width * 0.14f, b.Y + b.Height * 0.26f), PointF(b.X + b.Width * 0.14f, b.Y + b.Height * 0.74f),
+                      PointF(b.X + b.Width * 0.26f, b.Y + b.Height * 0.86f), PointF(b.X + b.Width * 0.74f, b.Y + b.Height * 0.86f),
+                      PointF(b.X + b.Width * 0.86f, b.Y + b.Height * 0.74f), PointF(b.X + b.Width * 0.86f, b.Y + b.Height * 0.46f) };
+    g.DrawLines(&p, box, 8);
+    g.DrawLine(&p, b.X + b.Width * 0.40f, b.Y + b.Height * 0.60f, b.X + b.Width * 0.88f, b.Y + b.Height * 0.12f);
+    g.DrawLine(&p, b.X + b.Width * 0.54f, b.Y + b.Height * 0.12f, b.X + b.Width * 0.88f, b.Y + b.Height * 0.12f);
+    g.DrawLine(&p, b.X + b.Width * 0.88f, b.Y + b.Height * 0.12f, b.X + b.Width * 0.88f, b.Y + b.Height * 0.46f);
+}
 static void IconDownload(Graphics& g, const RectF& b, const Color& c)
 {
     Pen p(c, S(2.0f)); p.SetStartCap(LineCapRound); p.SetEndCap(LineCapRound); p.SetLineJoin(LineJoinRound);
@@ -2147,7 +2242,7 @@ struct Layout
 {
     RectF content, side, bMin, bClose;
     RectF nav[3], gh;
-    RectF hero, stat[4], strip, bStrip, folder, field, browse, openFolder;
+    RectF hero, stat[4], strip, bStrip, folder, field, browse;
     RectF primary, bUninstall, bClean, bExit;
     RectF logCard, logOpen;
     RectF aboutList, aboutKv, bGh, bOpenGame;
@@ -2170,12 +2265,11 @@ static Layout GetLayout(int W, int H)
     L.strip = R(mx, 360, mw, 50);
     L.bStrip = R(mx + mw - 9 - 136, 369, 136, 32);
     L.folder = R(mx, 420, mw, 80);
-    L.openFolder = R(mx + mw - 16 - 38, 454, 38, 38);
-    L.browse = R(mx + mw - 16 - 38 - 8 - 118, 454, 118, 38);
-    L.field = R(mx + 16, 454, mw - 32 - 38 - 8 - 118 - 8, 38);
+    L.browse = R(mx + mw - 16 - 118, 454, 118, 38);
+    L.field = R(mx + 16, 454, mw - 32 - 8 - 118, 38);
     L.primary = R(mx, 516, 280, 52);
-    L.bUninstall = R(mx + 290, 516, 118, 52);
-    L.bClean = R(mx + 290 + 128, 516, 150, 52);
+    L.bClean = R(mx + mw - 150, 516, 150, 52);
+    L.bUninstall = R(mx + mw - 150 - 8 - 118, 516, 118, 52);
     L.bExit = R(mx + mw - 104, 516, 104, 52);
     L.logCard = R(mx, 76, mw, 462);
     L.logOpen = R(mx + mw - 140, 548, 140, 38);
@@ -2200,12 +2294,20 @@ static int HitTest(const Layout& L, POINT pt)
     if (InRect(L.gh, pt.x, pt.y)) return BTN_GITHUB;
     if (g_page == 0)
     {
-        if (g_state != 1 && InRect(L.primary, pt.x, pt.y)) return PrimaryBtnId();
+        if (g_state == 1)
+        {
+            if (CanControlRun())
+            {
+                if (InRect(L.primary, pt.x, pt.y)) return BTN_PAUSE;
+                if (InRect(L.bExit, pt.x, pt.y)) return BTN_CANCEL;
+            }
+            return -1;
+        }
+        if (InRect(L.primary, pt.x, pt.y)) return PrimaryBtnId();
         if (InRect(L.bUninstall, pt.x, pt.y)) return BTN_UNINSTALL;
         if (InRect(L.bClean, pt.x, pt.y)) return BTN_CLEAN;
-        if (InRect(L.bExit, pt.x, pt.y)) return BTN_EXIT;
         if (InRect(L.browse, pt.x, pt.y)) return BTN_BROWSE;
-        if (InRect(L.openFolder, pt.x, pt.y)) return BTN_OPEN;
+        if (!g_gameDir.empty() && InRect(L.field, pt.x, pt.y)) return BTN_OPEN;
         if (InRect(L.bStrip, pt.x, pt.y)) return BTN_UPDATE;
     }
     else if (g_page == 1)
@@ -2320,6 +2422,8 @@ static void PaintWindow(HWND hwnd)
         const FontFamily* pDisp = hasDisp ? &famDisp : &fam;
 
         bool busy = (g_state == 1);
+        bool paused = busy && (g_runMode.load() == 1);
+        bool cancelling = busy && (g_runMode.load() == 2);
         bool updReady = g_upd.done && !g_upd.error;
         bool updAvail = updReady && g_upd.available;
         bool checking = g_checking.load() || !g_upd.done;
@@ -2442,7 +2546,7 @@ static void PaintWindow(HWND hwnd)
 
             auto drawCap = [&](const RectF& r, int id, bool close)
             {
-                bool hov = (g_hover == id) && (close ? g_state != 1 : true);
+                bool hov = (g_hover == id) && (close ? (g_state != 1 || CanControlRun()) : true);
                 if (hov)
                 {
                     SolidBrush hb(close ? Color(235, 232, 72, 86) : Color(24, 255, 255, 255));
@@ -2476,14 +2580,28 @@ static void PaintWindow(HWND hwnd)
             DrawTextLeft(g, label, f, tb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
         };
 
-        auto drawPrimary = [&](const RectF& r, int id, const std::wstring& label, bool enabled, bool working)
+        auto drawPrimary = [&](const RectF& r, int id, const std::wstring& label, bool enabled, bool working, int icon = 0)
         {
+            // icon: 0 — скачать (обычная кнопка), 1 — пауза, 2 — продолжить, 3 — спиннер (идёт операция)
             bool hov = (g_hover == id) && enabled;
             if (working)
             {
-                SolidBrush b(Color(255, 26, 46, 80));
-                Pen p(Color(30, 255, 255, 255), S(1));
+                SolidBrush b(hov ? Color(255, 40, 62, 100) : Color(255, 26, 46, 80));
+                Pen p(Color(hov ? 54 : 30, 255, 255, 255), S(1));
                 FillRound(g, r, S(14), &b, &p);
+                if (icon == 1)
+                {
+                    // значок «пауза»: две вертикальные полоски
+                    SolidBrush ib(Color(255, 253, 230, 138));
+                    float bw = S(4.5f), bh = S(16);
+                    float cx = r.X + S(34), cy = r.Y + r.Height * 0.5f;
+                    FillRound(g, RectF(cx - S(6), cy - bh * 0.5f, bw, bh), S(1.6f), &ib);
+                    FillRound(g, RectF(cx + S(1.5f), cy - bh * 0.5f, bw, bh), S(1.6f), &ib);
+                    Font f(pDisp, S(16), FontStyleBold, UnitPixel);
+                    SolidBrush tb(Color(255, 244, 248, 255));
+                    DrawTextLeft(g, label, f, tb, r.X + S(54), r.Y, r.Width - S(70), r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
+                    return;
+                }
                 float sz = S(18);
                 float sx = r.X + S(28), sy = r.Y + (r.Height - sz) * 0.5f;
                 Pen sp(Color(56, 255, 255, 255), S(2.4f)); sp.SetStartCap(LineCapRound); sp.SetEndCap(LineCapRound);
@@ -2505,7 +2623,14 @@ static void PaintWindow(HWND hwnd)
             g.DrawPath(&hl, &hp);
             Color ink(255, 28, 19, 5);
             RectF ib(r.X + S(22), r.Y + (r.Height - S(20)) * 0.5f, S(20), S(20));
-            IconDownload(g, ib, ink);
+            if (icon == 2)
+            {
+                // «продолжить»: треугольник
+                PointF tri[3] = { PointF(ib.X + S(4), ib.Y + S(1)), PointF(ib.X + S(18), ib.Y + S(10)), PointF(ib.X + S(4), ib.Y + S(19)) };
+                SolidBrush tb2(ink);
+                g.FillPolygon(&tb2, tri, 3);
+            }
+            else IconDownload(g, ib, ink);
             Font f(pDisp, S(16), FontStyleBold, UnitPixel);
             SolidBrush tb(ink);
             DrawTextLeft(g, label, f, tb, r.X + S(50), r.Y, r.Width - S(64), r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
@@ -2541,9 +2666,24 @@ static void PaintWindow(HWND hwnd)
                 std::wstring chipTxt, h1, hsub; Color chipC;
                 if (busy)
                 {
-                    chipTxt = L"ВЫПОЛНЯЕТСЯ"; chipC = Color(255, 196, 181, 253);
-                    h1 = g_status;
-                    hsub = L"Файлы сверяются по SHA-256. Игру не запускай до конца установки.";
+                    if (paused)
+                    {
+                        chipTxt = L"ПАУЗА"; chipC = Color(255, 252, 211, 77);
+                        h1 = L"Операция на паузе";
+                        hsub = L"Загрузка приостановлена. Нажми «Продолжить», чтобы вернуться.";
+                    }
+                    else if (cancelling)
+                    {
+                        chipTxt = L"ОТМЕНА"; chipC = Color(255, 253, 164, 175);
+                        h1 = L"Отменяю операцию…";
+                        hsub = L"Завершаю текущие загрузки, скачанные файлы останутся на месте.";
+                    }
+                    else
+                    {
+                        chipTxt = L"ВЫПОЛНЯЕТСЯ"; chipC = Color(255, 196, 181, 253);
+                        h1 = g_status;
+                        hsub = L"Файлы сверяются по SHA-256. Игру не запускай до конца установки.";
+                    }
                 }
                 else if (g_state == 2)
                 {
@@ -2598,7 +2738,7 @@ static void PaintWindow(HWND hwnd)
                     SolidBrush cb(Tint(chipC, 34));
                     Pen cp(Tint(chipC, 96), S(1));
                     FillRound(g, cr, S(13), &cb, &cp);
-                    float pulse = (busy || (g_state == 0 && haveGame && checking)) ? (0.55f + 0.45f * sinf(phase * 6.2831853f)) : 1.0f;
+                    float pulse = ((busy && !paused) || (g_state == 0 && haveGame && checking)) ? (0.55f + 0.45f * sinf(phase * 6.2831853f)) : 1.0f;
                     float dx = cr.X + S(12.5f), dy = cr.Y + ch * 0.5f, ds = S(7);
                     FillRadial(g, dx, dy, S(11), S(11), Tint(chipC, (int)(96 * pulse)), Tint(chipC, 0));
                     SolidBrush db(Tint(chipC, (int)(255 * pulse)));
@@ -2623,6 +2763,7 @@ static void PaintWindow(HWND hwnd)
                     {
                         if (g_total > 0) frac = (float)g_done / (float)g_total;
                         info = g_progInfo.empty() ? L"Подготовка…" : g_progInfo;
+                        if (paused) info = L"Пауза  ·  " + info;
                         if (g_total > 0) { wchar_t b[24]; swprintf_s(b, L"%d%%", (int)(frac * 100 + 0.5f)); pct = b; }
                     }
                     else if (g_state == 2) { frac = 1.0f; info = L"Операция завершена"; pct = L"100%"; }
@@ -2666,7 +2807,7 @@ static void PaintWindow(HWND hwnd)
                             REAL pos[] = { 0.0f, 0.35f, 0.70f, 1.0f };
                             fill.SetInterpolationColors(cols, pos, 4);
                             g.FillRectangle(&fill, bar.X, bar.Y, w, bar.Height);
-                            if (busy)
+                            if (busy && !paused)
                             {
                                 float sw = S(70);
                                 float sx = bar.X + (bar.Width + sw) * phase - sw;
@@ -2805,42 +2946,67 @@ static void PaintWindow(HWND hwnd)
                     SolidBrush tb(pc);
                     DrawTextLeft(g, ptxt, fP, tb, pr.X + S(19), pr.Y, pw - S(24), ph, StringAlignmentNear, StringTrimmingNone);
                 }
-                // поле пути
+                // поле пути: клик по нему открывает папку игры в проводнике
                 {
-                    SolidBrush fbg(Color(160, 4, 8, 20));
-                    Pen fpen(Color(22, 255, 255, 255), S(1));
+                    bool hovF = (g_hover == BTN_OPEN) && haveGame && !busy;
+                    SolidBrush fbg(hovF ? Color(190, 9, 22, 36) : Color(160, 4, 8, 20));
+                    Pen fpen(hovF ? Color(150, 94, 234, 212) : Color(22, 255, 255, 255), S(1));
                     FillRound(g, L.field, S(11), &fbg, &fpen);
                     RectF ib(L.field.X + S(12), L.field.Y + (L.field.Height - S(15)) * 0.5f, S(15), S(15));
                     IconFolder(g, ib, Color(255, 94, 234, 212));
                     std::wstring shown = haveGame ? g_gameDir : L"Palworld не найден — нажми «Обзор…»";
                     Font fF(&fam, S(12.5f), FontStyleRegular, UnitPixel);
-                    SolidBrush tb(haveGame ? Color(255, 230, 236, 251) : Color(255, 139, 157, 196));
-                    DrawTextLeft(g, shown, fF, tb, L.field.X + S(36), L.field.Y, L.field.Width - S(48), L.field.Height, StringAlignmentNear, haveGame ? StringTrimmingEllipsisPath : StringTrimmingEllipsisCharacter);
+                    SolidBrush tb(haveGame ? (hovF ? Color(255, 242, 255, 252) : Color(255, 230, 236, 251)) : Color(255, 139, 157, 196));
+                    float fw = L.field.Width - S(36) - (haveGame ? S(44) : S(14));
+                    DrawTextLeft(g, shown, fF, tb, L.field.X + S(36), L.field.Y, fw, L.field.Height, StringAlignmentNear, haveGame ? StringTrimmingEllipsisPath : StringTrimmingEllipsisCharacter);
+                    if (haveGame)
+                    {
+                        RectF eb(L.field.X + L.field.Width - S(13) - S(17), L.field.Y + (L.field.Height - S(17)) * 0.5f, S(17), S(17));
+                        IconExternal(g, eb, hovF ? Color(255, 94, 234, 212) : Color(255, 142, 162, 200));
+                    }
                 }
                 drawGhost(L.browse, BTN_BROWSE, L"Обзор…", !busy, 11, 12.5f, false);
-                // кнопка «открыть папку» со значком
-                {
-                    bool hov = (g_hover == BTN_OPEN) && haveGame;
-                    SolidBrush b(Color(hov ? 24 : 12, 255, 255, 255));
-                    Pen p(Color(hov ? 36 : 28, 255, 255, 255), S(1));
-                    FillRound(g, L.openFolder, S(11), &b, &p);
-                    Color ic = hov ? Color(255, 240, 246, 255) : (haveGame ? Color(255, 185, 200, 232) : Color(255, 110, 126, 162));
-                    RectF ib(L.openFolder.X + (L.openFolder.Width - S(16)) * 0.5f, L.openFolder.Y + (L.openFolder.Height - S(16)) * 0.5f, S(16), S(16));
-                    IconFolder(g, ib, ic);
-                }
             }
 
             // ---- кнопки действий
             {
                 std::wstring lab;
                 int pid = PrimaryBtnId();
-                if (busy) lab = (g_lastOp == OP_UPDATE) ? L"Обновляю…" : (g_lastOp == OP_UNINSTALL) ? L"Удаляю…" : (g_lastOp == OP_CLEAN) ? L"Чищу…" : L"Устанавливаю…";
-                else if (updAvail) lab = L"Обновить до v" + g_upd.version;
-                else lab = L"Установить";
-                drawPrimary(L.primary, pid, lab, !busy, busy);
-                drawGhost(L.bUninstall, BTN_UNINSTALL, L"Удалить", !busy, 14, 12.5f, false);
-                drawGhost(L.bClean, BTN_CLEAN, L"Очистить игру", !busy, 14, 12.5f, true);
-                drawGhost(L.bExit, BTN_EXIT, busy ? L"Подожди…" : L"Закрыть", !busy, 14, 12.5f, false);
+                if (busy)
+                {
+                    if (CanControlRun())
+                    {
+                        if (cancelling)
+                        {
+                            drawPrimary(L.primary, BTN_PAUSE, L"Отменяю…", false, true, 3);
+                            drawGhost(L.bExit, BTN_CANCEL, L"Отменяю…", false, 14, 12.5f, true);
+                        }
+                        else if (paused)
+                        {
+                            drawPrimary(L.primary, BTN_PAUSE, L"Продолжить", true, false, 2);
+                            drawGhost(L.bExit, BTN_CANCEL, L"Отмена", true, 14, 12.5f, true);
+                        }
+                        else
+                        {
+                            drawPrimary(L.primary, BTN_PAUSE, L"Пауза", true, true, 1);
+                            drawGhost(L.bExit, BTN_CANCEL, L"Отмена", true, 14, 12.5f, true);
+                        }
+                    }
+                    else
+                    {
+                        lab = (g_lastOp == OP_UPDATE) ? L"Обновляю…" : (g_lastOp == OP_UNINSTALL) ? L"Удаляю…" : (g_lastOp == OP_CLEAN) ? L"Чищу…" : L"Устанавливаю…";
+                        drawPrimary(L.primary, pid, lab, false, true, 3);
+                        drawGhost(L.bExit, BTN_EXIT, L"Подожди…", false, 14, 12.5f, false);
+                    }
+                }
+                else
+                {
+                    if (updAvail) lab = L"Обновить до v" + g_upd.version;
+                    else lab = L"Установить";
+                    drawPrimary(L.primary, pid, lab, true, false, 0);
+                    drawGhost(L.bUninstall, BTN_UNINSTALL, L"Удалить", true, 14, 12.5f, false);
+                    drawGhost(L.bClean, BTN_CLEAN, L"Очистить игру", true, 14, 12.5f, true);
+                }
             }
         }
         // ============================================================ СТРАНИЦА: ЖУРНАЛ
@@ -3082,6 +3248,9 @@ static void StartWorker(int op, bool elevated)
             MessageBoxW(g_hwnd, L"Не удалось запросить права администратора.\nЗапусти PWE_Setup.exe от имени администратора.", L"Palworld Extended", MB_ICONERROR | MB_OK);
         return;
     }
+    if (g_worker.joinable()) g_worker.join();     // предыдущая операция уже завершилась (WM_APP_DONE отправлен последним действием)
+    SetRunMode(0);
+    g_closeAfterCancel = false;
     g_state = 1;
     g_lastOp = op;
     g_status = (op == OP_UNINSTALL) ? L"Удаляю модпак…" : (op == OP_CLEAN) ? L"Чищу папку игры…" : (op == OP_UPDATE) ? L"Обновляю модпак с GitHub…" : (op == OP_ONLINE) ? L"Устанавливаю модпак из интернета…" : L"Устанавливаю модпак…";
@@ -3202,7 +3371,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         RECT rc; GetClientRect(hwnd, &rc);
         int h = HitTest(GetLayout(rc.right, rc.bottom), pt);
         if (h == BTN_MIN) { ShowWindow(hwnd, SW_MINIMIZE); return 0; }
-        if (h == BTN_CLOSE) { if (g_state != 1) PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }
+        if (h == BTN_CLOSE) { PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }
         if (h == BTN_NAV0 || h == BTN_NAV1 || h == BTN_NAV2) { g_page = h - BTN_NAV0; g_hover = -1; InvalidateRect(hwnd, nullptr, FALSE); return 0; }
         if (h == BTN_GITHUB)
         {
@@ -3215,7 +3384,35 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             else if (!g_exeDir.empty()) ShellExecuteW(nullptr, L"open", g_exeDir.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
             return 0;
         }
-        if (g_state == 1) return 0;
+        if (g_state == 1)
+        {
+            if (h == BTN_PAUSE && CanControlRun())
+            {
+                int rm = g_runMode.load();
+                if (rm == 2) return 0;                       // уже отменяем
+                if (rm == 1) SetRunMode(0);                  // продолжить
+                else
+                {
+                    SetRunMode(1);                           // пауза
+                    for (auto& s : g_streamSpeed) s.store(0);
+                    g_peakAggKBps.store(0);
+                }
+                InvalidateRect(hwnd, nullptr, FALSE);
+                return 0;
+            }
+            if (h == BTN_CANCEL && CanControlRun())
+            {
+                if (g_runMode.load() != 2 && MessageBoxW(hwnd,
+                    L"Отменить операцию?\nУже скачанные файлы останутся на месте — при следующем запуске установка продолжится.",
+                    L"Palworld Extended — отмена", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) == IDYES)
+                {
+                    SetRunMode(2);
+                    InvalidateRect(hwnd, nullptr, FALSE);
+                }
+                return 0;
+            }
+            return 0;
+        }
         if (h == BTN_OPEN)
         {
             if (!g_gameDir.empty()) ShellExecuteW(nullptr, L"open", g_gameDir.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
@@ -3272,7 +3469,6 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             else StartCheck();
             return 0;
         }
-        else if (h == BTN_EXIT) PostMessageW(hwnd, WM_CLOSE, 0, 0);
         return 0;
     }
     case WM_APP_PROG:
@@ -3299,8 +3495,23 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
     {
         auto* r = (WorkerResult*)lp;
         KillTimer(hwnd, 1);
+        SetRunMode(0);
         if (r)
         {
+            if (r->cancelled)
+            {
+                // отменено пользователем: без модального окна, возвращаемся в исходное состояние
+                g_state = 0;
+                g_status = L"Готов к установке";
+                g_lastMsg.clear();
+                g_done = 0; g_total = 0;
+                g_progInfo.clear();
+                delete r;
+                InvalidateRect(hwnd, nullptr, FALSE);
+                if (g_closeAfterCancel) { g_closeAfterCancel = false; DestroyWindow(hwnd); return 0; }
+                StartCheck();
+                return 0;
+            }
             g_state = r->ok ? 2 : 3;
             g_status = r->title;
             g_lastMsg = r->msg;
@@ -3310,11 +3521,24 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             MessageBoxW(hwnd, r->msg.c_str(), (L"Palworld Extended — " + r->title).c_str(), (r->ok ? MB_ICONINFORMATION : MB_ICONERROR) | MB_OK);
             delete r;
         }
+        if (g_closeAfterCancel) { g_closeAfterCancel = false; DestroyWindow(hwnd); return 0; }
         StartCheck();
         return 0;
     }
     case WM_CLOSE:
-        if (g_state == 1) return 0;   // не закрывать во время работы
+        if (g_state == 1)
+        {
+            // во время работы крестик предлагает отменить операцию и закрыть лаунчер
+            if (CanControlRun() && g_runMode.load() != 2 &&
+                MessageBoxW(hwnd, L"Идёт операция. Отменить её и закрыть лаунчер?\nУже скачанные файлы останутся на месте.",
+                    L"Palworld Extended", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) == IDYES)
+            {
+                g_closeAfterCancel = true;
+                SetRunMode(2);
+                InvalidateRect(hwnd, nullptr, FALSE);
+            }
+            return 0;
+        }
         DestroyWindow(hwnd);
         return 0;
     case WM_DESTROY:
