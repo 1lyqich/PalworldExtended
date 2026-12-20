@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "Anillo dorado divino",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "Planos del anillo dorado divino",
+    "ITEM_NAME_Accessory_God_Gaia": "Anillo de Gaia",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "Planos del anillo de Gaia",
+    "ITEM_NAME_Accessory_God_Cursed": "Anillo maldito",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "Planos del anillo maldito",
+    "ITEM_NAME_Accessory_God_Warrior": "Anillo de guerrero",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "Planos del anillo de guerrero"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "Un anillo de poder divino.",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "Desbloquea la receta del anillo dorado divino.",
+    "ITEM_DESC_Accessory_God_Gaia": "Un anillo de poder divino.",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "Desbloquea la receta del anillo de Gaia.",
+    "ITEM_DESC_Accessory_God_Cursed": "Un anillo de poder divino.",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "Desbloquea la receta del anillo maldito.",
+    "ITEM_DESC_Accessory_God_Warrior": "Un anillo de poder divino.",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "Desbloquea la receta del anillo de guerrero."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "Maestría de Pals de dragón",
+    "PASSIVE_Pas_God_Golden_Leaf": "Maestría de Pals de planta",
+    "PASSIVE_Pas_God_Golden_Electricity": "Maestría de Pals de rayo",
+    "PASSIVE_Pas_God_Golden_AllAtk": "Poder de todos los Pals",
+    "PASSIVE_Pas_God_Gaia_Earth": "Maestría de Pals de tierra",
+    "PASSIVE_Pas_God_Gaia_Normal": "Maestría de Pals neutrales",
+    "PASSIVE_Pas_God_Gaia_Fire": "Maestría de Pals de fuego",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "Poder de todos los Pals",
+    "PASSIVE_Pas_God_Cursed_Dark": "Maestría de Pals de oscuridad",
+    "PASSIVE_Pas_God_Cursed_Ice": "Maestría de Pals de hielo",
+    "PASSIVE_Pas_God_Cursed_Water": "Maestría de Pals de agua",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "Poder de todos los Pals",
+    "PASSIVE_Pas_God_Warrior_Atk": "Poder del guerrero",
+    "PASSIVE_Pas_God_Warrior_Carry": "Carga del guerrero",
+    "PASSIVE_Pas_God_Warrior_Speed": "Furia del guerrero",
+    "PASSIVE_Pas_God_Warrior_Drain": "Sed del guerrero"
+  }
+}

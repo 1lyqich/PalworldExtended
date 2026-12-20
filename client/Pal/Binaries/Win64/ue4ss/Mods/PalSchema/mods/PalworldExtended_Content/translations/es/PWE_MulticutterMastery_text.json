@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "Ventaja del erudito I",
+    "PASSIVE_NAME_PWEMultiMastery2": "Ventaja del erudito II",
+    "PASSIVE_NAME_PWEMultiMastery3": "Ventaja del erudito III",
+    "PASSIVE_NAME_PWEMultiMastery4": "Ventaja del erudito IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "Ventaja del erudito V",
+    "PASSIVE_NAME_PWEMultiMastery6": "Ventaja del erudito VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "Ventaja del erudito VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "Ventaja del erudito VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "Ventaja del erudito IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "PX de Maestro minero y Maestro leñador +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "PX de Maestro minero y Maestro leñador +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "PX de Maestro minero y Maestro leñador +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "PX de Maestro minero y Maestro leñador +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "PX de Maestro minero y Maestro leñador +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "PX de Maestro minero y Maestro leñador +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "PX de Maestro minero y Maestro leñador +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "PX de Maestro minero y Maestro leñador +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "PX de Maestro minero y Maestro leñador +1300%"
+  }
+}

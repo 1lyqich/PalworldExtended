@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "Göttlicher Plasma-Multicutter",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "Bauplan: Göttlicher Plasma-Multicutter",
+    "ITEM_NAME_LaserMiningTool_God2": "Multiplasmaschneider II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "Bauplan: Multiplasmaschneider II",
+    "ITEM_NAME_LaserMiningTool_God3": "Multiplasmaschneider III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "Bauplan: Multiplasmaschneider III",
+    "ITEM_NAME_LaserMiningTool_God4": "Multiplasmaschneider IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "Bauplan: Multiplasmaschneider IV",
+    "ITEM_NAME_LaserMiningTool_God5": "Multiplasmaschneider V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "Bauplan: Multiplasmaschneider V",
+    "ITEM_NAME_LaserMiningTool_God6": "Multiplasmaschneider VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "Bauplan: Multiplasmaschneider VI",
+    "ITEM_NAME_LaserMiningTool_God7": "Multiplasmaschneider VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "Bauplan: Multiplasmaschneider VII",
+    "ITEM_NAME_LaserMiningTool_God8": "Multiplasmaschneider VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "Bauplan: Multiplasmaschneider VIII"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "Eine göttliche Version des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God2": "Stufe II des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God3": "Stufe III des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God4": "Stufe IV des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God5": "Stufe V des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God6": "Stufe VI des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God7": "Stufe VII des Plasma-Multicutters.",
+    "ITEM_DESC_LaserMiningTool_God8": "Stufe VIII des Plasma-Multicutters."
+  }
+}

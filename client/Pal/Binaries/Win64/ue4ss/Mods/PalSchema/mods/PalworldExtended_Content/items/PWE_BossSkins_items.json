@@ -1,0 +1,26 @@
+{
+  "GYM_Head_Grass": {
+    "TypeB": "ArmorBody"
+  },
+  "GYM_Head_Forest": {
+    "TypeB": "ArmorBody"
+  },
+  "GYM_Head_Desert": {
+    "TypeB": "ArmorBody"
+  },
+  "GYM_Head_Electric": {
+    "TypeB": "ArmorBody"
+  },
+  "GYM_Head_Snow": {
+    "TypeB": "ArmorBody"
+  },
+  "GYM_Head_Sakurajima": {
+    "TypeB": "ArmorBody"
+  },
+  "HeadEquip048": {
+    "TypeB": "ArmorBody"
+  },
+  "HeadEquip049": {
+    "TypeB": "ArmorBody"
+  }
+}

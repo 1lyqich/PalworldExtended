@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "像の祝福：探検家",
+    "PASSIVE_NAME_PXRelicB": "像の祝福：狩人",
+    "PASSIVE_NAME_PXRelicM": "熟達の祝福",
+    "PASSIVE_NAME_PXRelicP": "像の祝福：狩人（パル）",
+    "PASSIVE_NAME_PXRelicC": "像の祝福：開拓地",
+    "PASSIVE_NAME_PXConquerCD": "征服者：迅速回復",
+    "PASSIVE_NAME_PXAwakenWork": "覚醒した労働者"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "落下ダメージ -{EffectValue1}%\r\n斧による木へのダメージ +{EffectValue2}%\r\nツルハシによる岩へのダメージ +{EffectValue3}%\r\n最大所持重量 +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "攻撃+{EffectValue1}%\r\nパートナーパルの攻撃 +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "斧による木へのダメージ +{EffectValue1}%\r\nツルハシによる岩へのダメージ +{EffectValue2}%\r\n木材と石の産出量 +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "攻撃+{EffectValue1}%",
+    "PASSIVE_DESC_PXRelicC": "拠点のパル：攻撃 +{EffectValue1}%、防御 +{EffectValue2}%、\r\n最大HP +{EffectValue3}%、作業速度 +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "キャラクターのアクティブスキルのクールタイム -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "作業速度 +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "スフィア使用時の捕獲力を高める。\r\nExtended：拠点のパル：レベルごとに攻撃 +1%",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "プレイヤーが空腹になりにくくなる。\r\nExtended：レベルごとに最大所持重量 +1,000",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "プレイヤーの泳ぐ速度を上げ、泳いでいる間のスタミナ消費を減らす。\r\nExtended：レベルごとに敵からのアイテムドロップ +2.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "インベントリ内の食料が腐りにくくなる。\r\nExtended：拠点のパル：レベルごとに防御 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "プレイヤーのジャンプ力を高める。\r\nExtended：拠点のパル：レベルごとに最大HP +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "プレイヤーの滑空速度を上げ、滑空中のスタミナ消費を減らす。\r\nExtended：拠点のパル：レベルごとに作業速度 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "プレイヤーの登攀速度を上げ、登攀中のスタミナ消費を減らす。\r\nExtended：レベルごとに落下ダメージ -5%",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "プレイヤーが状態異常になりにくくなる。\r\nExtended：レベルごとに斧による木へのダメージ +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "騎乗して走るときのスタミナ消費を減らす。\r\nExtended：レベルごとにツルハシによる岩へのダメージ +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "投げたスフィアが対象を追尾する。\r\nExtended：レベルごとにラッキーパルの確率 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "獲得経験値が増える。（一部のボーナス経験値は例外）\r\nExtended：レベルごとにプレデターパルの確率 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "野生のパルがより良いパッシブスキルを持つ確率が上がる。\r\nExtended：レベルごとにプレデターパルのドロップ +5%",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "プレイヤーの移動速度を上げる。\r\nExtended：レベルごとにあなたとパートナーパルの攻撃 +2%"
+  }
+}

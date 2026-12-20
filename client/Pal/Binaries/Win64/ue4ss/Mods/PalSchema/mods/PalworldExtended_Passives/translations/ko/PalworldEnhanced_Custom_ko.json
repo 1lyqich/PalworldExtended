@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "신의 축복 II",
+    "PASSIVE_NAME_GodBlessingG3": "신의 축복 III",
+    "PASSIVE_NAME_GodBlessingG4": "신의 축복 IV",
+    "PASSIVE_NAME_GodBlessing": "신의 축복",
+    "PASSIVE_NAME_EvolutionG2": "진화 II",
+    "PASSIVE_NAME_EvolutionG3": "진화 III",
+    "PASSIVE_NAME_EvolutionG4": "진화 IV",
+    "PASSIVE_NAME_Evolution": "진화",
+    "PASSIVE_NAME_MasterOfMastersG2": "달인 중의 달인 II",
+    "PASSIVE_NAME_MasterOfMastersG3": "달인 중의 달인 III",
+    "PASSIVE_NAME_MasterOfMastersG4": "달인 중의 달인 IV",
+    "PASSIVE_NAME_MasterOfMasters": "달인 중의 달인"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "공격+{EffectValue1}%\r\n방어+{EffectValue2}%\r\n최대 HP +{EffectValue3}%\r\n작업 속도 +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "공격+{EffectValue1}%\r\n방어+{EffectValue2}%\r\n이동 속도 +{EffectValue3}%\r\n최대 기력 +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "플레이어 공격력 +{EffectValue1}%\r\n플레이어 방어력 +{EffectValue2}%\r\n플레이어 최대 HP +{EffectValue3}%\r\n플레이어 공격 속도 +{EffectValue4}% (활 충전 속도 / 근접 공격 속도)"
+  }
+}

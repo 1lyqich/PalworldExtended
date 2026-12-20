@@ -1,0 +1,323 @@
+-- servcmd.lua: canal de comandos do cliente para o servidor dedicado (e estado do cerco do servidor de volta para o cliente).
+-- O servidor (PalServer) nao tem o overlay: o webbridge so roda no cliente. Aqui o cliente grava as acoes que precisam
+-- rodar no processo autoritativo (tempo, cerco, mercy, cfg, nivel do coletor) em <servidor>/bridge/srvcmd.txt e o servidor
+-- le esse arquivo no proprio relogio. O servidor publica bridge/srv_alive.txt (batida) e bridge/srv_state.txt (estado do cerco).
+-- Funciona quando o servidor esta na MESMA maquina do cliente (pasta PalServer ao lado de Palworld). Em cliente remoto
+-- nada e enviado e tudo continua como antes (local). Config opcional: P.cfg.servidorMods = "caminho da pasta do mod no servidor".
+local P = PWE
+if type(P) ~= "table" then return end
+local SC = {}
+P.servcmd = SC
+
+local function ler(caminho)
+    if not caminho then return nil end
+    local f = io.open(caminho, "r")
+    if not f then return nil end
+    local ok, s = pcall(f.read, f, "*a")
+    f:close()
+    return ok and s or nil
+end
+local function gravar(caminho, s)
+    if not caminho then return false end
+    local f = io.open(caminho, "w")
+    if not f then return false end
+    local ok = pcall(f.write, f, s)
+    f:close()
+    return ok
+end
+local function anexar(caminho, s)
+    if not caminho then return false end
+    local f = io.open(caminho, "a")
+    if not f then return false end
+    local ok = pcall(f.write, f, s)
+    f:close()
+    return ok
+end
+
+-- este processo e o servidor dedicado? (a pasta do mod fica em .../PalServer/...)
+SC.ehServidor = (type(P.ROOT) == "string" and P.ROOT:find("[/\\]PalServer[/\\]", 1) ~= nil) or P.cfg.souServidor == true
+
+-- pasta do mod no servidor: no servidor e a propria; no cliente e a mesma trocando Palworld -> PalServer
+local raizSrv = nil
+if SC.ehServidor then
+    raizSrv = P.ROOT
+elseif type(P.ROOT) == "string" then
+    local trocada, n = P.ROOT:gsub("([/\\])[Pp]al[Ww]orld([/\\])", "%1PalServer%2", 1)
+    if n > 0 then raizSrv = trocada end
+end
+if type(P.cfg.servidorMods) == "string" and P.cfg.servidorMods ~= "" then raizSrv = P.cfg.servidorMods end
+SC.raizSrv = raizSrv
+
+local BR = raizSrv and (raizSrv .. "/bridge/") or nil
+SC.bridge = BR                      -- pasta bridge do servidor (no servidor = a propria; no cliente = a do PalServer na mesma maquina)
+local CMD_SRV = BR and (BR .. "srvcmd.txt") or nil
+local ALIVE = BR and (BR .. "srv_alive.txt") or nil
+local ESTADO = BR and (BR .. "srv_state.txt") or nil
+
+-- chaves de configuracao que tambem valem no servidor (as demais sao so do cliente: tela, mapa, idioma...)
+SC.cfgServidor = { mundo = true, cerco = true, coletor = true, mercy = true, qol_viagem = true, qol_base = true, mimog = true,
+    olho = true, drops_chefe = true, almaPasso = true, almaLiga = true, elixir = true, evolucao = true, evoVel = true, repetir = true }
+
+-- quem pode mudar o servidor (cfg, mercy, tempo, cerco): escrita direta no srvcmd.txt (mesma maquina -> origem nil) ou
+-- uid permitido em cfg.donoUid (string) / cfg.donos (lista). Linhas que chegam pela ponte (PWEnetSrv) vem com
+-- "from=<uid>": amigos sem permissao sao recusados e o log do servidor registra quem tentou.
+function SC.ehDono(origem)
+    if origem == nil or origem == "" then return true end
+    if origem == "!" then return false end
+    local d = P.cfg and P.cfg.donoUid
+    if type(d) == "string" and d ~= "" and d == origem then return true end
+    local lista = P.cfg and P.cfg.donos
+    if type(lista) == "table" then for _, u in ipairs(lista) do if u == origem then return true end end end
+    return false
+end
+
+-- o servidor esta rodando agora? (batida em srv_alive.txt, escrita por ele a cada 1 s)
+local vivoCache, vivoT = false, -100
+function SC.servidorVivo()
+    if SC.ehServidor then return true end
+    if not ALIVE then return false end
+    local agora = os.time()
+    if agora - vivoT < 1 then return vivoCache end
+    vivoT = agora
+    local ts = tonumber(ler(ALIVE) or "")
+    vivoCache = (ts ~= nil and (agora - ts) <= 6)
+    return vivoCache
+end
+
+-- envia um comando para o servidor (linha "<hora> <comando>"). Devolve true se foi gravado.
+-- 1) servidor na MESMA maquina: anexa direto em <PalServer>/bridge/srvcmd.txt
+-- 2) cliente REMOTO (amigo): grava em bridge/netout.txt; o PalboxUI.dll leva por TCP ate o PWEnetSrv.exe, que anexa a
+--    linha com o horario em srvcmd.txt do servidor (o servidor le o mesmo formato) -> comandos do menu funcionam para amigos
+function SC.enviar(cmd)
+    if SC.ehServidor then return false end
+    if type(cmd) ~= "string" or cmd == "" then return false end
+    cmd = cmd:gsub("[\r\n]", " ")
+    if CMD_SRV and SC.servidorVivo() then
+        return anexar(CMD_SRV, string.format("%d %s\n", os.time(), cmd))
+    end
+    local b = P.ROOT and (P.ROOT .. "/bridge/") or nil
+    if b and ler(b .. "net.txt") then
+        return anexar(b .. "netout.txt", cmd .. "\n")
+    end
+    return false
+end
+
+-- este processo e autoritativo para o mundo? (servidor dedicado, host ou single-player: true; cliente de servidor: false; sem resposta: nil)
+-- usa o GameMode do mundo: no cliente remoto ele nao existe; no servidor/host/single-player existe.
+local autCache, autGer, autT = nil, -1, -100
+function SC.autoridade()
+    if SC.ehServidor then return true end
+    local agora = P.agora and P.agora() or os.time()
+    if autGer == P.geracao and (autCache ~= nil or (agora - autT) < 2) then return autCache end
+    autGer, autT, autCache = P.geracao, agora, nil
+    local _, eu = P.jogadorIP()
+    local w = eu and P.safe(function() return eu:GetWorld() end)
+    if not P.valid(w) then return nil end
+    local gs = P.safe(function() return StaticFindObject("/Script/Engine.Default__GameplayStatics") end)
+    if not P.valid(gs) then return nil end
+    local ok, gm = pcall(function() return gs:GetGameMode(w) end)
+    if not ok then return nil end                     -- funcao indisponivel: nao da para saber, segue o comportamento antigo
+    autCache = (gm ~= nil and P.valid(gm) == true)
+    return autCache
+end
+function SC.clienteRemoto()
+    if SC.ehServidor then return false end
+    return SC.autoridade() == false
+end
+
+-- estado do cerco publicado pelo servidor (msg, ativo, aviso, falta, custo, painel). nil se o servidor nao esta na mesma maquina/parado.
+local estCache, estT = nil, -100
+function SC.estadoSrv()
+    if SC.ehServidor or not ESTADO then return nil end
+    local agora = P.agora and P.agora() or os.time()
+    if agora - estT < 0.5 then return estCache end
+    estT = agora
+    local s = ler(ESTADO)
+    if not s or s == "" then estCache = nil; return nil end
+    local t = {}
+    for linha in s:gmatch("[^\r\n]+") do
+        local k, v = linha:match("^(%w+)=(.*)$")
+        if k then t[k] = v end
+    end
+    local ts = tonumber(t.t)
+    if not ts or os.time() - ts > 6 then estCache = nil; return nil end
+    estCache = t
+    return t
+end
+
+local function conv(v)
+    if v == "true" then return true end
+    if v == "false" then return false end
+    local n = tonumber(v)
+    if n then return n end
+    return v
+end
+
+-- ------------------------------------------------------------ lado do servidor
+local function negado(cmd, origem)
+    P.log("servcmd: " .. tostring(cmd) .. " negado para uid " .. tostring(origem or "?") .. " (nao e o dono; use cfg.donoUid no servidor)")
+    return "negado"
+end
+local function executar(cmd, resto, origem)
+    resto = tostring(resto or "")
+    -- comandos que mudam o estado do servidor: so o dono (mesma maquina) ou uid autorizado em cfg.donoUid/cfg.donos
+    if (cmd == "tempo" or cmd == "cerco" or cmd == "mercy" or cmd == "cfg") and not SC.ehDono(origem) then
+        return negado(cmd, origem)
+    end
+    if cmd == "tempo" then
+        local T = P.tempo
+        local f = T and T[resto]
+        if not f then return "tempo invalido: " .. resto end
+        pcall(f)
+        P.log("servcmd: tempo " .. resto)
+        return "ok"
+    elseif cmd == "cerco" then
+        local mapa = { start = "cercoChamar", cancel = "cercoCancelar", clemencia = "cercoClemencia", boss = "cercoChefes", ja = "cercoJa" }
+        local fn = mapa[resto]
+        if not (fn and P[fn]) then return "cerco invalido: " .. resto end
+        pcall(P[fn])
+        P.log("servcmd: cerco " .. resto)
+        return "ok"
+    elseif cmd == "mercy" then
+        local on = (resto == "on" or resto == "true")
+        P.cfg.mercy = on
+        if P.estatuas then P.estatuas.forcar = true end
+        if P.salvarCfg then pcall(P.salvarCfg) end
+        P.log("servcmd: mercy " .. (on and "on" or "off"))
+        return "ok"
+    elseif cmd == "cfg" then
+        local k, v = resto:match("^(%S+)%s*(.-)%s*$")
+        if not (k and SC.cfgServidor[k]) then return "cfg invalido: " .. resto end
+        P.cfg[k] = conv(v)
+        if k == "mercy" and P.estatuas then P.estatuas.forcar = true end
+        if k == "qol_base" and P.qolBaseDefinir then pcall(P.qolBaseDefinir, P.cfg[k] == true) end   -- renomeia o json do PalSchema e ajusta as bases vivas no servidor
+        if P.salvarCfg then pcall(P.salvarCfg) end
+        P.log("servcmd: cfg " .. k .. " = " .. tostring(P.cfg[k]))
+        return "ok"
+    elseif cmd == "coletor" then
+        local sub, n = resto:match("^(%S+)%s*(%S*)")
+        if sub ~= "nivel" or not P.saveId then return "coletor invalido: " .. resto end
+        local id = P.saveId()
+        local num = math.floor(tonumber(n) or 0)
+        if not id or num < 0 then return "coletor: sem mundo" end
+        local base = P.MODS .. "/PWE_coletor_" .. id .. ".lua"
+        local atual = P.lerArquivoLua(base) or P.lerArquivoLua(base .. ".mirror") or {}
+        local velho = tonumber(atual.nivel) or 0
+        if num <= velho then return "coletor ja em " .. velho end
+        local dado = { nivel = num, seq = (tonumber(atual.seq) or 0) + 1 }
+        P.gravarArquivoLua(base, dado)
+        P.gravarArquivoLua(base .. ".mirror", dado)
+        P.log("servcmd: coletor nivel " .. num .. " (mundo " .. id .. ")")
+        return "ok"
+    elseif cmd == "quest" then
+        -- "quest <uid> deliver <n>" / "quest <uid> abandon <n>": pedido do cliente para as quests do servidor (quests.lua)
+        local uid, acao, arg = resto:match("^(%S+)%s+(%S+)%s*(%S*)")
+        if not (uid and acao) then return "quest invalido: " .. resto end
+        if origem and origem ~= "!" and origem ~= uid then
+            P.log("servcmd: quest negado (from=" .. tostring(origem) .. " uid=" .. tostring(uid) .. ")")
+            return "negado"
+        end
+        if P.questsPedido then pcall(P.questsPedido, uid, acao, arg) else return "quests desligadas" end
+        P.log("servcmd: quest " .. tostring(uid) .. " " .. tostring(acao) .. " " .. tostring(arg or ""))
+        return "ok"
+    elseif cmd == "drop" then
+        -- "drop <uid> <tier>": o cliente avisa que o chefe da masmorra DELE morreu; o servidor valida (gate de transicao
+        -- vista pelo servidor) e entrega as recompensas no contexto desse jogador (masmorra.lua: P.dropConceder)
+        local uid, t = resto:match("^(%S+)%s+(%S+)")
+        t = math.floor(tonumber(t) or 0)
+        if not uid or t < 1 then return "drop invalido: " .. resto end
+        if origem and origem ~= "!" and origem ~= uid then
+            P.log("servcmd: drop negado (from=" .. tostring(origem) .. " uid=" .. tostring(uid) .. ")")
+            return "negado"
+        end
+        if not P.dropConceder then return "drops desligados" end
+        if P.dropPendente and not P.dropPendente(t) then
+            P.log("servcmd: drop ignorado (sem chefe derrotado recente) uid=" .. tostring(uid) .. " tier=" .. tostring(t))
+            return "sem chefe"
+        end
+        local r = P.dropConceder(t, uid)
+        P.log("servcmd: drop " .. tostring(uid) .. " tier " .. tostring(t) .. " -> " .. tostring(r))
+        return r and "ok" or "falhou"
+    end
+    return "comando desconhecido: " .. cmd
+end
+
+local ultimoHb = 0
+local function publicarEstado()
+    local C = P.cerco
+    if not C or not ESTADO then return end
+    local av = P.safe(function() return P.cercoAviso and P.cercoAviso() end)
+    local pn = P.safe(function() return P.cercoPainel and P.cercoPainel() end)
+    local linhas = {}
+    linhas[#linhas + 1] = "t=" .. tostring(os.time())
+    linhas[#linhas + 1] = "msg=" .. tostring(C.msg or ""):gsub("[\r\n]", " ")
+    linhas[#linhas + 1] = "ativo=" .. (C.ativo and "1" or "0")
+    linhas[#linhas + 1] = "aviso=" .. (av and "1" or "0")
+    linhas[#linhas + 1] = "falta=" .. tostring(av and math.floor(av.falta or 0) or 0)
+    linhas[#linhas + 1] = "custo=" .. tostring(av and math.floor(av.custo or 0) or 0)
+    local ptxt = ""
+    if type(pn) == "table" and #pn > 0 then
+        local ps = {}
+        for i = 1, #pn do ps[#ps + 1] = (tostring(pn[i]):gsub("[\r\n|]", " ")) end
+        ptxt = table.concat(ps, "|")
+    end
+    linhas[#linhas + 1] = "painel=" .. ptxt
+    local tmp = ESTADO .. ".tmp"
+    if gravar(tmp, table.concat(linhas, "\n") .. "\n") then
+        os.remove(ESTADO)
+        os.rename(tmp, ESTADO)
+    end
+end
+
+local function tickServidor()
+    local agora = os.time()
+    if agora ~= ultimoHb then
+        ultimoHb = agora
+        gravar(ALIVE, tostring(agora))
+        pcall(publicarEstado)
+    end
+    if not CMD_SRV then return end
+    local s = ler(CMD_SRV)
+    if not s or s == "" then return end
+    gravar(CMD_SRV, "")
+    for linha in s:gmatch("[^\r\n]+") do
+        local ts, cmd, resto = linha:match("^(%d+)%s+(%S+)%s*(.-)%s*$")
+        if cmd then
+            local origem = nil
+            if cmd:sub(1, 5) == "from=" then          -- linha veio da ponte (cliente remoto): "from=<uid> <comando> ..."
+                origem = cmd:sub(6)
+                if origem == "" then origem = "!" end
+                cmd, resto = tostring(resto):match("^(%S+)%s*(.-)%s*$")
+            end
+            if not cmd then
+                P.log("servcmd: linha malformada: " .. linha)
+            elseif os.time() - (tonumber(ts) or 0) > 30 then
+                P.log("servcmd: ignorado (velho): " .. linha)
+            else
+                local ok, r = pcall(executar, cmd, resto or "", origem)
+                if not ok then P.log("servcmd: erro em '" .. linha .. "': " .. tostring(r)) end
+            end
+        end
+    end
+end
+
+-- no cliente: manda ao servidor o nivel do coletor comprado aqui (o arquivo do nivel e local de cada processo)
+local function tickCliente(b)
+    if not SC.uidLogado and P.uidJogador then
+        local ok, u = pcall(P.uidJogador)
+        if ok and u then SC.uidLogado = true; P.log("servcmd: uid do cliente = " .. tostring(u)) end
+    end
+    if b % 16 ~= 0 then return end
+    if not (P.coletor and P.saveId) then return end
+    local ok, n = pcall(P.coletor.nivel)
+    if not ok or type(n) ~= "number" then return end
+    if n > (SC.nivelEnviado or -1) then
+        if SC.enviar("coletor nivel " .. math.floor(n)) then SC.nivelEnviado = math.floor(n) end
+    end
+end
+
+function P.servcmdTick(b)
+    if SC.ehServidor then pcall(tickServidor) else pcall(tickCliente, b) end
+end
+P.log("servcmd: " .. (SC.ehServidor and "servidor" or "cliente") .. ", servidor em " .. tostring(raizSrv or "?"))
+if SC.ehServidor then P.log("servcmd: dono remoto (cfg.donoUid) = " .. tostring((P.cfg and P.cfg.donoUid) or "(nao definido: so a mesma maquina)")) end

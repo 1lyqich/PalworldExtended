@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "Bendición de la estatua: explorador",
+    "PASSIVE_NAME_PXRelicB": "Bendición de la estatua: cazador",
+    "PASSIVE_NAME_PXRelicM": "Bendición de maestría",
+    "PASSIVE_NAME_PXRelicP": "Bendición de la estatua: cazador (Pal)",
+    "PASSIVE_NAME_PXRelicC": "Bendición de la estatua: hogar",
+    "PASSIVE_NAME_PXConquerCD": "Conquistador: recuperación rápida",
+    "PASSIVE_NAME_PXAwakenWork": "Trabajador despierto"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "Daño por caída -{EffectValue1}%\r\nDaño del hacha a los árboles +{EffectValue2}%\r\nDaño del pico a las rocas +{EffectValue3}%\r\nPeso máx. de carga +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "Aumenta el ataque en un {EffectValue1} %,\r\nAtaque del Pal compañero +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "Daño del hacha a los árboles +{EffectValue1}%\r\nDaño del pico a las rocas +{EffectValue2}%\r\nProducción de madera y piedra +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "Aumenta el ataque en un {EffectValue1} %,",
+    "PASSIVE_DESC_PXRelicC": "Pals de la base: ataque +{EffectValue1}%, defensa +{EffectValue2}%,\r\nPS máx. +{EffectValue3}%, velocidad de trabajo +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "Enfriamiento de técnicas activas del personaje -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "Velocidad de trabajo +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "Mejora la potencia de captura al usar esferas.\r\nExtended: Pals de la base: +1% de ataque por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "Hace al jugador menos propenso al hambre.\r\nExtended: +1.000 de peso máx. de carga por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "Aumenta la velocidad de nado del jugador y reduce el gasto de energía al nadar.\r\nExtended: +2,5% de botín de enemigos por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "Hace que la comida del inventario se estropee con menos probabilidad.\r\nExtended: Pals de la base: +4% de defensa por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "Aumenta la potencia de salto del jugador.\r\nExtended: Pals de la base: +4% de PS máx. por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "Aumenta la velocidad de planeo del jugador y reduce el gasto de energía al planear.\r\nExtended: Pals de la base: +4% de velocidad de trabajo por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "Aumenta la velocidad de escalada del jugador y reduce el gasto de energía al escalar.\r\nExtended: -5% de daño por caída por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "Hace al jugador menos propenso a las alteraciones de estado.\r\nExtended: +10% de daño del hacha a los árboles por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "Reduce el gasto de energía al correr montado.\r\nExtended: +10% de daño del pico a las rocas por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "Las esferas lanzadas persiguen a sus objetivos.\r\nExtended: +1,5% de probabilidad de Pals insólitos por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "Aumenta la PX obtenida. (Se aplican algunas excepciones de PX extra)\r\nExtended: +1,5% de probabilidad de Pals depredadores por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "Aumenta la probabilidad de que los Pals salvajes tengan mejores pasivas.\r\nExtended: +5% de botín de Pals depredadores por nivel",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "Aumenta la velocidad de movimiento del jugador.\r\nExtended: +2% de ataque para ti y tu Pal compañero por nivel"
+  }
+}

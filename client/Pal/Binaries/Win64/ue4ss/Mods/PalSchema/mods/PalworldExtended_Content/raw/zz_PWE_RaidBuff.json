@@ -1,0 +1,96 @@
+{
+  "DT_PalMonsterParameter": {
+    "RAID_NightLady": {
+      "ShotAttack": 350.0,
+      "MeleeAttack": 250.0,
+      "Defense": 250.0
+    },
+    "RAID_NightLady_Dark": {
+      "ShotAttack": 375.0,
+      "MeleeAttack": 250.0,
+      "Defense": 250.0
+    },
+    "RAID_NightLady_Dark_2": {
+      "ShotAttack": 675.0,
+      "MeleeAttack": 450.0,
+      "Defense": 450.0
+    },
+    "RAID_KingBahamut_Dragon": {
+      "ShotAttack": 325.0,
+      "MeleeAttack": 375.0,
+      "Defense": 312.5
+    },
+    "RAID_KingBahamut_Dragon_2": {
+      "ShotAttack": 585.0,
+      "MeleeAttack": 675.0,
+      "Defense": 562.5
+    },
+    "RAID_DarkMechaDragon": {
+      "ShotAttack": 300.0,
+      "MeleeAttack": 250.0,
+      "Defense": 300.0
+    },
+    "RAID_DarkMechaDragon_2": {
+      "ShotAttack": 540.0,
+      "MeleeAttack": 450.0,
+      "Defense": 540.0
+    },
+    "RAID_LegendDeer": {
+      "ShotAttack": 300.0,
+      "MeleeAttack": 250.0,
+      "Defense": 300.0
+    },
+    "RAID_LegendDeer_2": {
+      "ShotAttack": 540.0,
+      "MeleeAttack": 450.0,
+      "Defense": 540.0
+    }
+  },
+  "DT_PalMonsterParameter_Common": {
+    "RAID_NightLady": {
+      "ShotAttack": 350.0,
+      "MeleeAttack": 250.0,
+      "Defense": 250.0
+    },
+    "RAID_NightLady_Dark": {
+      "ShotAttack": 375.0,
+      "MeleeAttack": 250.0,
+      "Defense": 250.0
+    },
+    "RAID_NightLady_Dark_2": {
+      "ShotAttack": 675.0,
+      "MeleeAttack": 450.0,
+      "Defense": 450.0
+    },
+    "RAID_KingBahamut_Dragon": {
+      "ShotAttack": 325.0,
+      "MeleeAttack": 375.0,
+      "Defense": 312.5
+    },
+    "RAID_KingBahamut_Dragon_2": {
+      "ShotAttack": 585.0,
+      "MeleeAttack": 675.0,
+      "Defense": 562.5
+    },
+    "RAID_DarkMechaDragon": {
+      "ShotAttack": 300.0,
+      "MeleeAttack": 250.0,
+      "Defense": 300.0
+    },
+    "RAID_DarkMechaDragon_2": {
+      "ShotAttack": 540.0,
+      "MeleeAttack": 450.0,
+      "Defense": 540.0
+    },
+    "RAID_LegendDeer": {
+      "ShotAttack": 300.0,
+      "MeleeAttack": 250.0,
+      "Defense": 300.0
+    },
+    "RAID_LegendDeer_2": {
+      "ShotAttack": 540.0,
+      "MeleeAttack": 450.0,
+      "Defense": 540.0
+    }
+  }
+}

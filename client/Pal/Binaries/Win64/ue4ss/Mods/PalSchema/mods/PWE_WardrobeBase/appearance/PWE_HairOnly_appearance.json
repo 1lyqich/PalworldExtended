@@ -1,0 +1,202 @@
+{
+  "PWE_Hair_Zoe": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip035.ABP_HeadEquip035_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip035.ABP_HeadEquip035_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip035/SK_HeadEquip035.SK_HeadEquip035"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip035/SK_HeadEquip035.SK_HeadEquip035"
+      }
+    ]
+  },
+  "PWE_Hair_Lily": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip037.ABP_HeadEquip037_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip037.ABP_HeadEquip037_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip037/SK_HeadEquip037.SK_HeadEquip037"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip037/SK_HeadEquip037.SK_HeadEquip037"
+      }
+    ]
+  },
+  "PWE_Hair_Marcus": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip039.ABP_HeadEquip039_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip039.ABP_HeadEquip039_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip039/SK_HeadEquip039.SK_HeadEquip039"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip039/SK_HeadEquip039.SK_HeadEquip039"
+      }
+    ]
+  },
+  "PWE_Hair_Axel": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip036.ABP_HeadEquip036_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip036.ABP_HeadEquip036_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip036/SK_HeadEquip036.SK_HeadEquip036"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip036/SK_HeadEquip036.SK_HeadEquip036"
+      }
+    ]
+  },
+  "PWE_Hair_Victor": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip038.ABP_HeadEquip038_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip038.ABP_HeadEquip038_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip038/SK_HeadEquip038.SK_HeadEquip038"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip038/SK_HeadEquip038.SK_HeadEquip038"
+      }
+    ]
+  },
+  "PWE_Hair_Saya": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip040.ABP_HeadEquip040_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip040.ABP_HeadEquip040_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip040/SK_HeadEquip040.SK_HeadEquip040"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip040/SK_HeadEquip040.SK_HeadEquip040"
+      }
+    ]
+  },
+  "PWE_Hair_Auri": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip048.ABP_HeadEquip048_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip048.ABP_HeadEquip048_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip048/SK_HeadEquip048.SK_HeadEquip048"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip048/SK_HeadEquip048.SK_HeadEquip048"
+      }
+    ]
+  },
+  "PWE_Hair_Zenara": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip049.ABP_HeadEquip049_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip049.ABP_HeadEquip049_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip049/SK_HeadEquip049.SK_HeadEquip049"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/Player/HeadEquip/HeadEquip049/SK_HeadEquip049.SK_HeadEquip049"
+      }
+    ]
+  }
+}

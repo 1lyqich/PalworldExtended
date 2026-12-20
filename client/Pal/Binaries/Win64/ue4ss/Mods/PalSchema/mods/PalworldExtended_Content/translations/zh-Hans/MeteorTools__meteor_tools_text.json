@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "陨石镐",
+    "ITEM_NAME_Axe_Meteor": "陨石斧",
+    "ITEM_NAME_Spear_Meteor": "陨石矛",
+    "ITEM_NAME_Armor_Meteor": "陨石盔甲",
+    "ITEM_NAME_Helmet_Meteor": "陨石头盔",
+    "ITEM_NAME_Accessory_Meteor": "陨石戒指"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "用陨石碎片锻造的镐。轻松凿开岩石和矿石。",
+    "ITEM_DESC_Axe_Meteor": "用陨石碎片锻造的斧头。轻松砍倒树木。",
+    "ITEM_DESC_Spear_Meteor": "用 750 块陨石碎片锻造的矛。远胜此阶段的其他任何装备。",
+    "ITEM_DESC_Armor_Meteor": "用 750 块陨石碎片锻造的轻甲。",
+    "ITEM_DESC_Helmet_Meteor": "用 750 块陨石碎片锻造的头盔。瞄准野生帕鲁可查看其真实数值、才能和被动技能。",
+    "ITEM_DESC_Accessory_Meteor": "用 750 块陨石碎片锻造的戒指。攻击、掉落和工作速度。"
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "陨石矿工",
+    "PASSIVE_NAME_PWELogging": "陨石伐木工",
+    "PASSIVE_NAME_PWEGather2": "采集者 II",
+    "PASSIVE_NAME_PWEGather3": "采集者 III",
+    "PASSIVE_NAME_PWEGather4": "采集者 IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "陨石采集者",
+    "PASSIVE_NAME_PWEGatherLaser": "激光采集者",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "陨石背包",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "陨石之力",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "陨石好运",
+    "PASSIVE_NAME_PWEMeteorRingWork": "陨石工匠"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "采矿伤害 +1000%",
+    "PASSIVE_DESC_PWELogging": "伐木伤害 +1000%",
+    "PASSIVE_DESC_PWEGather2": "木材和石头产量 +50%",
+    "PASSIVE_DESC_PWEGather3": "木材和石头产量 +150%",
+    "PASSIVE_DESC_PWEGather4": "木材和石头产量 +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "木材和石头产量 +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "木材和石头产量 +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "伙伴帕鲁攻击 +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "攻击+{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "物品掉落 +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "工作速度 +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "陨石镐",
+    "NAME_RECIPE_Axe_Meteor": "陨石斧",
+    "NAME_RECIPE_Spear_Meteor": "陨石矛",
+    "NAME_RECIPE_Armor_Meteor": "陨石盔甲",
+    "NAME_RECIPE_Helmet_Meteor": "陨石头盔",
+    "NAME_RECIPE_Accessory_Meteor": "陨石戒指"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "用 100 块陨石碎片锻造的镐。采矿伤害 +1000%。",
+    "DESC_RECIPE_Axe_Meteor": "用 100 块陨石碎片锻造的斧头。伐木伤害 +1000%。",
+    "DESC_RECIPE_Spear_Meteor": "用 750 块陨石碎片锻造的矛。远胜此阶段的其他任何装备。",
+    "DESC_RECIPE_Armor_Meteor": "用 750 块陨石碎片锻造的轻甲。",
+    "DESC_RECIPE_Helmet_Meteor": "用 750 块陨石碎片锻造的头盔。瞄准野生帕鲁可查看其真实数值、才能和被动技能。",
+    "DESC_RECIPE_Accessory_Meteor": "用 750 块陨石碎片锻造的戒指。攻击、掉落和工作速度。"
+  }
+}

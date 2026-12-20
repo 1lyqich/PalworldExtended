@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "학자의 우위 I",
+    "PASSIVE_NAME_PWEMultiMastery2": "학자의 우위 II",
+    "PASSIVE_NAME_PWEMultiMastery3": "학자의 우위 III",
+    "PASSIVE_NAME_PWEMultiMastery4": "학자의 우위 IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "학자의 우위 V",
+    "PASSIVE_NAME_PWEMultiMastery6": "학자의 우위 VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "학자의 우위 VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "학자의 우위 VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "학자의 우위 IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "광부 달인·벌목꾼 달인 경험치 +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "광부 달인·벌목꾼 달인 경험치 +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "광부 달인·벌목꾼 달인 경험치 +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "광부 달인·벌목꾼 달인 경험치 +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "광부 달인·벌목꾼 달인 경험치 +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "광부 달인·벌목꾼 달인 경험치 +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "광부 달인·벌목꾼 달인 경험치 +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "광부 달인·벌목꾼 달인 경험치 +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "광부 달인·벌목꾼 달인 경험치 +1300%"
+  }
+}

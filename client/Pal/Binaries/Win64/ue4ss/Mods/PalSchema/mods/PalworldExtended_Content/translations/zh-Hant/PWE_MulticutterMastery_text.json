@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "學者之鋒 I",
+    "PASSIVE_NAME_PWEMultiMastery2": "學者之鋒 II",
+    "PASSIVE_NAME_PWEMultiMastery3": "學者之鋒 III",
+    "PASSIVE_NAME_PWEMultiMastery4": "學者之鋒 IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "學者之鋒 V",
+    "PASSIVE_NAME_PWEMultiMastery6": "學者之鋒 VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "學者之鋒 VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "學者之鋒 VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "學者之鋒 IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "採礦大師和伐木大師經驗 +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "採礦大師和伐木大師經驗 +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "採礦大師和伐木大師經驗 +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "採礦大師和伐木大師經驗 +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "採礦大師和伐木大師經驗 +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "採礦大師和伐木大師經驗 +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "採礦大師和伐木大師經驗 +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "採礦大師和伐木大師經驗 +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "採礦大師和伐木大師經驗 +1300%"
+  }
+}

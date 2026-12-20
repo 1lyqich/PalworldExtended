@@ -1,0 +1,5061 @@
+{
+  "DT_PalExpTable": {
+    "1": {
+      "DropEXP": 10,
+      "NextEXP": 0,
+      "PalNextEXP": 0,
+      "TotalEXP": 0,
+      "PalTotalEXP": 0,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "2": {
+      "DropEXP": 11,
+      "NextEXP": 65,
+      "PalNextEXP": 32,
+      "TotalEXP": 65,
+      "PalTotalEXP": 32,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "3": {
+      "DropEXP": 12,
+      "NextEXP": 195,
+      "PalNextEXP": 40,
+      "TotalEXP": 260,
+      "PalTotalEXP": 72,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "4": {
+      "DropEXP": 14,
+      "NextEXP": 260,
+      "PalNextEXP": 48,
+      "TotalEXP": 520,
+      "PalTotalEXP": 120,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "5": {
+      "DropEXP": 15,
+      "NextEXP": 442,
+      "PalNextEXP": 58,
+      "TotalEXP": 962,
+      "PalTotalEXP": 178,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "6": {
+      "DropEXP": 22,
+      "NextEXP": 676,
+      "PalNextEXP": 90,
+      "TotalEXP": 1638,
+      "PalTotalEXP": 268,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "7": {
+      "DropEXP": 29,
+      "NextEXP": 910,
+      "PalNextEXP": 129,
+      "TotalEXP": 2548,
+      "PalTotalEXP": 397,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "8": {
+      "DropEXP": 36,
+      "NextEXP": 1170,
+      "PalNextEXP": 174,
+      "TotalEXP": 3718,
+      "PalTotalEXP": 571,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "9": {
+      "DropEXP": 45,
+      "NextEXP": 1495,
+      "PalNextEXP": 229,
+      "TotalEXP": 5213,
+      "PalTotalEXP": 800,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "10": {
+      "DropEXP": 56,
+      "NextEXP": 1950,
+      "PalNextEXP": 295,
+      "TotalEXP": 7163,
+      "PalTotalEXP": 1095,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "11": {
+      "DropEXP": 69,
+      "NextEXP": 2470,
+      "PalNextEXP": 374,
+      "TotalEXP": 9633,
+      "PalTotalEXP": 1469,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "12": {
+      "DropEXP": 85,
+      "NextEXP": 3120,
+      "PalNextEXP": 469,
+      "TotalEXP": 12753,
+      "PalTotalEXP": 1938,
+      "BuildEXP": 5,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "13": {
+      "DropEXP": 103,
+      "NextEXP": 3900,
+      "PalNextEXP": 584,
+      "TotalEXP": 16653,
+      "PalTotalEXP": 2522,
+      "BuildEXP": 5,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "14": {
+      "DropEXP": 126,
+      "NextEXP": 4940,
+      "PalNextEXP": 720,
+      "TotalEXP": 21593,
+      "PalTotalEXP": 3242,
+      "BuildEXP": 5,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "15": {
+      "DropEXP": 150,
+      "NextEXP": 6080,
+      "PalNextEXP": 884,
+      "TotalEXP": 27673,
+      "PalTotalEXP": 4126,
+      "BuildEXP": 6,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "16": {
+      "DropEXP": 167,
+      "NextEXP": 6959,
+      "PalNextEXP": 1082,
+      "TotalEXP": 34632,
+      "PalTotalEXP": 5208,
+      "BuildEXP": 6,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "17": {
+      "DropEXP": 177,
+      "NextEXP": 7618,
+      "PalNextEXP": 1318,
+      "TotalEXP": 42250,
+      "PalTotalEXP": 6526,
+      "BuildEXP": 6,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "18": {
+      "DropEXP": 186,
+      "NextEXP": 8277,
+      "PalNextEXP": 1602,
+      "TotalEXP": 50527,
+      "PalTotalEXP": 8128,
+      "BuildEXP": 6,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "19": {
+      "DropEXP": 243,
+      "NextEXP": 11133,
+      "PalNextEXP": 1942,
+      "TotalEXP": 61660,
+      "PalTotalEXP": 10070,
+      "BuildEXP": 7,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "20": {
+      "DropEXP": 259,
+      "NextEXP": 12232,
+      "PalNextEXP": 2350,
+      "TotalEXP": 73892,
+      "PalTotalEXP": 12420,
+      "BuildEXP": 7,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "21": {
+      "DropEXP": 318,
+      "NextEXP": 15527,
+      "PalNextEXP": 2840,
+      "TotalEXP": 89419,
+      "PalTotalEXP": 15260,
+      "BuildEXP": 8,
+      "CraftEXP": 7,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "22": {
+      "DropEXP": 330,
+      "NextEXP": 16626,
+      "PalNextEXP": 3429,
+      "TotalEXP": 106045,
+      "PalTotalEXP": 18689,
+      "BuildEXP": 8,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "23": {
+      "DropEXP": 396,
+      "NextEXP": 20580,
+      "PalNextEXP": 4135,
+      "TotalEXP": 126625,
+      "PalTotalEXP": 22824,
+      "BuildEXP": 9,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "24": {
+      "DropEXP": 429,
+      "NextEXP": 22997,
+      "PalNextEXP": 4983,
+      "TotalEXP": 149622,
+      "PalTotalEXP": 27807,
+      "BuildEXP": 9,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "25": {
+      "DropEXP": 495,
+      "NextEXP": 27391,
+      "PalNextEXP": 6000,
+      "TotalEXP": 177013,
+      "PalTotalEXP": 33807,
+      "BuildEXP": 10,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "26": {
+      "DropEXP": 518,
+      "NextEXP": 29588,
+      "PalNextEXP": 7220,
+      "TotalEXP": 206601,
+      "PalTotalEXP": 41027,
+      "BuildEXP": 10,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "27": {
+      "DropEXP": 576,
+      "NextEXP": 33982,
+      "PalNextEXP": 8684,
+      "TotalEXP": 240583,
+      "PalTotalEXP": 49711,
+      "BuildEXP": 10,
+      "CraftEXP": 6,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "28": {
+      "DropEXP": 595,
+      "NextEXP": 36179,
+      "PalNextEXP": 10440,
+      "TotalEXP": 276762,
+      "PalTotalEXP": 60151,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "29": {
+      "DropEXP": 611,
+      "NextEXP": 38376,
+      "PalNextEXP": 12549,
+      "TotalEXP": 315138,
+      "PalTotalEXP": 72700,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "30": {
+      "DropEXP": 626,
+      "NextEXP": 40573,
+      "PalNextEXP": 15079,
+      "TotalEXP": 355711,
+      "PalTotalEXP": 87779,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "31": {
+      "DropEXP": 672,
+      "NextEXP": 44910,
+      "PalNextEXP": 18114,
+      "TotalEXP": 400621,
+      "PalTotalEXP": 105893,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "32": {
+      "DropEXP": 720,
+      "NextEXP": 49698,
+      "PalNextEXP": 21758,
+      "TotalEXP": 450319,
+      "PalTotalEXP": 127651,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "33": {
+      "DropEXP": 772,
+      "NextEXP": 54984,
+      "PalNextEXP": 26129,
+      "TotalEXP": 505303,
+      "PalTotalEXP": 153780,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "34": {
+      "DropEXP": 827,
+      "NextEXP": 60818,
+      "PalNextEXP": 31376,
+      "TotalEXP": 566121,
+      "PalTotalEXP": 185156,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "35": {
+      "DropEXP": 887,
+      "NextEXP": 67259,
+      "PalNextEXP": 37670,
+      "TotalEXP": 633380,
+      "PalTotalEXP": 222826,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "36": {
+      "DropEXP": 950,
+      "NextEXP": 74369,
+      "PalNextEXP": 45224,
+      "TotalEXP": 707749,
+      "PalTotalEXP": 268050,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "37": {
+      "DropEXP": 1018,
+      "NextEXP": 82218,
+      "PalNextEXP": 54289,
+      "TotalEXP": 789967,
+      "PalTotalEXP": 322339,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 5,
+      "PalCraftEXP": 4
+    },
+    "38": {
+      "DropEXP": 1090,
+      "NextEXP": 90883,
+      "PalNextEXP": 65168,
+      "TotalEXP": 880850,
+      "PalTotalEXP": 387507,
+      "BuildEXP": 10,
+      "CraftEXP": 5,
+      "PalBuildEXP": 6,
+      "PalCraftEXP": 4
+    },
+    "39": {
+      "DropEXP": 1168,
+      "NextEXP": 100447,
+      "PalNextEXP": 78222,
+      "TotalEXP": 981297,
+      "PalTotalEXP": 465729,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 6,
+      "PalCraftEXP": 4
+    },
+    "40": {
+      "DropEXP": 1250,
+      "NextEXP": 111006,
+      "PalNextEXP": 93886,
+      "TotalEXP": 1092303,
+      "PalTotalEXP": 559615,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 7,
+      "PalCraftEXP": 4
+    },
+    "41": {
+      "DropEXP": 1339,
+      "NextEXP": 122662,
+      "PalNextEXP": 112684,
+      "TotalEXP": 1214965,
+      "PalTotalEXP": 672299,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 8,
+      "PalCraftEXP": 4
+    },
+    "42": {
+      "DropEXP": 1433,
+      "NextEXP": 135530,
+      "PalNextEXP": 135240,
+      "TotalEXP": 1350495,
+      "PalTotalEXP": 807539,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 8,
+      "PalCraftEXP": 4
+    },
+    "43": {
+      "DropEXP": 1534,
+      "NextEXP": 149737,
+      "PalNextEXP": 162309,
+      "TotalEXP": 1500232,
+      "PalTotalEXP": 969848,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 9,
+      "PalCraftEXP": 4
+    },
+    "44": {
+      "DropEXP": 1643,
+      "NextEXP": 165418,
+      "PalNextEXP": 194791,
+      "TotalEXP": 1665650,
+      "PalTotalEXP": 1164639,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 10,
+      "PalCraftEXP": 4
+    },
+    "45": {
+      "DropEXP": 1758,
+      "NextEXP": 182729,
+      "PalNextEXP": 233770,
+      "TotalEXP": 1848379,
+      "PalTotalEXP": 1398409,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 11,
+      "PalCraftEXP": 4
+    },
+    "46": {
+      "DropEXP": 1882,
+      "NextEXP": 201838,
+      "PalNextEXP": 280544,
+      "TotalEXP": 2050217,
+      "PalTotalEXP": 1678953,
+      "BuildEXP": 11,
+      "CraftEXP": 5,
+      "PalBuildEXP": 12,
+      "PalCraftEXP": 4
+    },
+    "47": {
+      "DropEXP": 2014,
+      "NextEXP": 222933,
+      "PalNextEXP": 336673,
+      "TotalEXP": 2273150,
+      "PalTotalEXP": 2015626,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 13,
+      "PalCraftEXP": 4
+    },
+    "48": {
+      "DropEXP": 2156,
+      "NextEXP": 246220,
+      "PalNextEXP": 404027,
+      "TotalEXP": 2519370,
+      "PalTotalEXP": 2419653,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 14,
+      "PalCraftEXP": 4
+    },
+    "49": {
+      "DropEXP": 2307,
+      "NextEXP": 271926,
+      "PalNextEXP": 484852,
+      "TotalEXP": 2791296,
+      "PalTotalEXP": 2904505,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 16,
+      "PalCraftEXP": 4
+    },
+    "50": {
+      "DropEXP": 2468,
+      "NextEXP": 300278,
+      "PalNextEXP": 581842,
+      "TotalEXP": 3091574,
+      "PalTotalEXP": 3486347,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 17,
+      "PalCraftEXP": 4
+    },
+    "51": {
+      "DropEXP": 2641,
+      "NextEXP": 331577,
+      "PalNextEXP": 698231,
+      "TotalEXP": 3423151,
+      "PalTotalEXP": 4184578,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 19,
+      "PalCraftEXP": 4
+    },
+    "52": {
+      "DropEXP": 2826,
+      "NextEXP": 366126,
+      "PalNextEXP": 837898,
+      "TotalEXP": 3789277,
+      "PalTotalEXP": 5022476,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 20,
+      "PalCraftEXP": 4
+    },
+    "53": {
+      "DropEXP": 3024,
+      "NextEXP": 404264,
+      "PalNextEXP": 1005498,
+      "TotalEXP": 4193541,
+      "PalTotalEXP": 6027974,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 22,
+      "PalCraftEXP": 4
+    },
+    "54": {
+      "DropEXP": 3235,
+      "NextEXP": 446363,
+      "PalNextEXP": 1206617,
+      "TotalEXP": 4639904,
+      "PalTotalEXP": 7234591,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 24,
+      "PalCraftEXP": 4
+    },
+    "55": {
+      "DropEXP": 3452,
+      "NextEXP": 491535,
+      "PalNextEXP": 1447961,
+      "TotalEXP": 5131439,
+      "PalTotalEXP": 8682552,
+      "BuildEXP": 12,
+      "CraftEXP": 5,
+      "PalBuildEXP": 27,
+      "PalCraftEXP": 4
+    },
+    "56": {
+      "DropEXP": 3694,
+      "NextEXP": 542845,
+      "PalNextEXP": 1737574,
+      "TotalEXP": 5674284,
+      "PalTotalEXP": 10420126,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 29,
+      "PalCraftEXP": 4
+    },
+    "57": {
+      "DropEXP": 3945,
+      "NextEXP": 598186,
+      "PalNextEXP": 2085108,
+      "TotalEXP": 6272470,
+      "PalTotalEXP": 12505234,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 32,
+      "PalCraftEXP": 4
+    },
+    "58": {
+      "DropEXP": 4205,
+      "NextEXP": 658111,
+      "PalNextEXP": 2502150,
+      "TotalEXP": 6930581,
+      "PalTotalEXP": 15007384,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 35,
+      "PalCraftEXP": 4
+    },
+    "59": {
+      "DropEXP": 4478,
+      "NextEXP": 723236,
+      "PalNextEXP": 3002600,
+      "TotalEXP": 7653817,
+      "PalTotalEXP": 18009984,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 39,
+      "PalCraftEXP": 4
+    },
+    "60": {
+      "DropEXP": 4765,
+      "NextEXP": 794278,
+      "PalNextEXP": 3603140,
+      "TotalEXP": 8448095,
+      "PalTotalEXP": 21613124,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 43,
+      "PalCraftEXP": 4
+    },
+    "61": {
+      "DropEXP": 5070,
+      "NextEXP": 872062,
+      "PalNextEXP": 4323788,
+      "TotalEXP": 9320157,
+      "PalTotalEXP": 25936912,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 47,
+      "PalCraftEXP": 4
+    },
+    "62": {
+      "DropEXP": 5394,
+      "NextEXP": 957532,
+      "PalNextEXP": 5188566,
+      "TotalEXP": 10277689,
+      "PalTotalEXP": 31125478,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 51,
+      "PalCraftEXP": 5
+    },
+    "63": {
+      "DropEXP": 5742,
+      "NextEXP": 1051796,
+      "PalNextEXP": 6226299,
+      "TotalEXP": 11329485,
+      "PalTotalEXP": 37351777,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 56,
+      "PalCraftEXP": 5
+    },
+    "64": {
+      "DropEXP": 6115,
+      "NextEXP": 1156059,
+      "PalNextEXP": 7471580,
+      "TotalEXP": 12485544,
+      "PalTotalEXP": 44823357,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 62,
+      "PalCraftEXP": 5
+    },
+    "65": {
+      "DropEXP": 6516,
+      "NextEXP": 1271335,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 13756879,
+      "PalTotalEXP": 53789272,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 68,
+      "PalCraftEXP": 5
+    },
+    "66": {
+      "DropEXP": 6946,
+      "NextEXP": 1398563,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 15155442,
+      "PalTotalEXP": 62755187,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 62,
+      "PalCraftEXP": 4
+    },
+    "67": {
+      "DropEXP": 7431,
+      "NextEXP": 1544014,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 16699456,
+      "PalTotalEXP": 71721102,
+      "BuildEXP": 13,
+      "CraftEXP": 5,
+      "PalBuildEXP": 57,
+      "PalCraftEXP": 4
+    },
+    "68": {
+      "DropEXP": 7949,
+      "NextEXP": 1704577,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 18404033,
+      "PalTotalEXP": 80687017,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 52,
+      "PalCraftEXP": 4
+    },
+    "69": {
+      "DropEXP": 8504,
+      "NextEXP": 1881828,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 20285861,
+      "PalTotalEXP": 89652932,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 48,
+      "PalCraftEXP": 4
+    },
+    "70": {
+      "DropEXP": 9097,
+      "NextEXP": 2077504,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 22363365,
+      "PalTotalEXP": 98618847,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 44,
+      "PalCraftEXP": 4
+    },
+    "71": {
+      "DropEXP": 9732,
+      "NextEXP": 2293517,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 24656882,
+      "PalTotalEXP": 107584762,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 40,
+      "PalCraftEXP": 4
+    },
+    "72": {
+      "DropEXP": 10411,
+      "NextEXP": 2531983,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 27188865,
+      "PalTotalEXP": 116550677,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 37,
+      "PalCraftEXP": 4
+    },
+    "73": {
+      "DropEXP": 11137,
+      "NextEXP": 2795237,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 29984102,
+      "PalTotalEXP": 125516592,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 33,
+      "PalCraftEXP": 4
+    },
+    "74": {
+      "DropEXP": 11913,
+      "NextEXP": 3085854,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 33069956,
+      "PalTotalEXP": 134482507,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 31,
+      "PalCraftEXP": 4
+    },
+    "75": {
+      "DropEXP": 12744,
+      "NextEXP": 3406681,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 36476637,
+      "PalTotalEXP": 143448422,
+      "BuildEXP": 14,
+      "CraftEXP": 5,
+      "PalBuildEXP": 28,
+      "PalCraftEXP": 4
+    },
+    "76": {
+      "DropEXP": 13633,
+      "NextEXP": 3760848,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 40237485,
+      "PalTotalEXP": 152414337,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 26,
+      "PalCraftEXP": 4
+    },
+    "77": {
+      "DropEXP": 14584,
+      "NextEXP": 4151807,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 44389292,
+      "PalTotalEXP": 161380252,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 24,
+      "PalCraftEXP": 4
+    },
+    "78": {
+      "DropEXP": 15601,
+      "NextEXP": 4583361,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 48972653,
+      "PalTotalEXP": 170346167,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 22,
+      "PalCraftEXP": 4
+    },
+    "79": {
+      "DropEXP": 16688,
+      "NextEXP": 5059714,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 54032367,
+      "PalTotalEXP": 179312082,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 20,
+      "PalCraftEXP": 4
+    },
+    "80": {
+      "DropEXP": 17851,
+      "NextEXP": 5585515,
+      "PalNextEXP": 8965915,
+      "TotalEXP": 59617882,
+      "PalTotalEXP": 188277997,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "81": {
+      "DropEXP": 18026,
+      "NextEXP": 5640375,
+      "PalNextEXP": 8985415,
+      "TotalEXP": 65258257,
+      "PalTotalEXP": 197263412,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "82": {
+      "DropEXP": 18202,
+      "NextEXP": 5695235,
+      "PalNextEXP": 9004915,
+      "TotalEXP": 70953492,
+      "PalTotalEXP": 206268327,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "83": {
+      "DropEXP": 18377,
+      "NextEXP": 5750095,
+      "PalNextEXP": 9024415,
+      "TotalEXP": 76703587,
+      "PalTotalEXP": 215292742,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "84": {
+      "DropEXP": 18552,
+      "NextEXP": 5804955,
+      "PalNextEXP": 9043915,
+      "TotalEXP": 82508542,
+      "PalTotalEXP": 224336657,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "85": {
+      "DropEXP": 18728,
+      "NextEXP": 5859815,
+      "PalNextEXP": 9063415,
+      "TotalEXP": 88368357,
+      "PalTotalEXP": 233400072,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "86": {
+      "DropEXP": 18903,
+      "NextEXP": 5914675,
+      "PalNextEXP": 9082915,
+      "TotalEXP": 94283032,
+      "PalTotalEXP": 242482987,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "87": {
+      "DropEXP": 19078,
+      "NextEXP": 5969535,
+      "PalNextEXP": 9102415,
+      "TotalEXP": 100252567,
+      "PalTotalEXP": 251585402,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "88": {
+      "DropEXP": 19254,
+      "NextEXP": 6024395,
+      "PalNextEXP": 9121915,
+      "TotalEXP": 106276962,
+      "PalTotalEXP": 260707317,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "89": {
+      "DropEXP": 19429,
+      "NextEXP": 6079255,
+      "PalNextEXP": 9141415,
+      "TotalEXP": 112356217,
+      "PalTotalEXP": 269848732,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "90": {
+      "DropEXP": 19604,
+      "NextEXP": 6134115,
+      "PalNextEXP": 9160915,
+      "TotalEXP": 118490332,
+      "PalTotalEXP": 279009647,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "91": {
+      "DropEXP": 19780,
+      "NextEXP": 6188975,
+      "PalNextEXP": 9180415,
+      "TotalEXP": 124679307,
+      "PalTotalEXP": 288190062,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "92": {
+      "DropEXP": 19955,
+      "NextEXP": 6243835,
+      "PalNextEXP": 9199915,
+      "TotalEXP": 130923142,
+      "PalTotalEXP": 297389977,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "93": {
+      "DropEXP": 20130,
+      "NextEXP": 6298695,
+      "PalNextEXP": 9219415,
+      "TotalEXP": 137221837,
+      "PalTotalEXP": 306609392,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "94": {
+      "DropEXP": 20306,
+      "NextEXP": 6353555,
+      "PalNextEXP": 9238915,
+      "TotalEXP": 143575392,
+      "PalTotalEXP": 315848307,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "95": {
+      "DropEXP": 20481,
+      "NextEXP": 6408415,
+      "PalNextEXP": 9258415,
+      "TotalEXP": 149983807,
+      "PalTotalEXP": 325106722,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "96": {
+      "DropEXP": 20656,
+      "NextEXP": 6463275,
+      "PalNextEXP": 9277915,
+      "TotalEXP": 156447082,
+      "PalTotalEXP": 334384637,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "97": {
+      "DropEXP": 20832,
+      "NextEXP": 6518135,
+      "PalNextEXP": 9297415,
+      "TotalEXP": 162965217,
+      "PalTotalEXP": 343682052,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "98": {
+      "DropEXP": 21007,
+      "NextEXP": 6572995,
+      "PalNextEXP": 9316915,
+      "TotalEXP": 169538212,
+      "PalTotalEXP": 352998967,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "99": {
+      "DropEXP": 21182,
+      "NextEXP": 6627855,
+      "PalNextEXP": 9336415,
+      "TotalEXP": 176166067,
+      "PalTotalEXP": 362335382,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "100": {
+      "DropEXP": 21358,
+      "NextEXP": 6682715,
+      "PalNextEXP": 9355915,
+      "TotalEXP": 182848782,
+      "PalTotalEXP": 371691297,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "101": {
+      "DropEXP": 21533,
+      "NextEXP": 6737575,
+      "PalNextEXP": 9375415,
+      "TotalEXP": 189586357,
+      "PalTotalEXP": 381066712,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "102": {
+      "DropEXP": 21708,
+      "NextEXP": 6792435,
+      "PalNextEXP": 9394915,
+      "TotalEXP": 196378792,
+      "PalTotalEXP": 390461627,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "103": {
+      "DropEXP": 21884,
+      "NextEXP": 6847295,
+      "PalNextEXP": 9414415,
+      "TotalEXP": 203226087,
+      "PalTotalEXP": 399876042,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "104": {
+      "DropEXP": 22059,
+      "NextEXP": 6902155,
+      "PalNextEXP": 9433915,
+      "TotalEXP": 210128242,
+      "PalTotalEXP": 409309957,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "105": {
+      "DropEXP": 22234,
+      "NextEXP": 6957015,
+      "PalNextEXP": 9453415,
+      "TotalEXP": 217085257,
+      "PalTotalEXP": 418763372,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "106": {
+      "DropEXP": 22410,
+      "NextEXP": 7011875,
+      "PalNextEXP": 9472915,
+      "TotalEXP": 224097132,
+      "PalTotalEXP": 428236287,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "107": {
+      "DropEXP": 22585,
+      "NextEXP": 7066735,
+      "PalNextEXP": 9492415,
+      "TotalEXP": 231163867,
+      "PalTotalEXP": 437728702,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "108": {
+      "DropEXP": 22760,
+      "NextEXP": 7121595,
+      "PalNextEXP": 9511915,
+      "TotalEXP": 238285462,
+      "PalTotalEXP": 447240617,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "109": {
+      "DropEXP": 22936,
+      "NextEXP": 7176455,
+      "PalNextEXP": 9531415,
+      "TotalEXP": 245461917,
+      "PalTotalEXP": 456772032,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "110": {
+      "DropEXP": 23111,
+      "NextEXP": 7231315,
+      "PalNextEXP": 9550915,
+      "TotalEXP": 252693232,
+      "PalTotalEXP": 466322947,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "111": {
+      "DropEXP": 23286,
+      "NextEXP": 7286175,
+      "PalNextEXP": 9570415,
+      "TotalEXP": 259979407,
+      "PalTotalEXP": 475893362,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "112": {
+      "DropEXP": 23462,
+      "NextEXP": 7341035,
+      "PalNextEXP": 9589915,
+      "TotalEXP": 267320442,
+      "PalTotalEXP": 485483277,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "113": {
+      "DropEXP": 23637,
+      "NextEXP": 7395895,
+      "PalNextEXP": 9609415,
+      "TotalEXP": 274716337,
+      "PalTotalEXP": 495092692,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "114": {
+      "DropEXP": 23812,
+      "NextEXP": 7450755,
+      "PalNextEXP": 9628915,
+      "TotalEXP": 282167092,
+      "PalTotalEXP": 504721607,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "115": {
+      "DropEXP": 23988,
+      "NextEXP": 7505615,
+      "PalNextEXP": 9648415,
+      "TotalEXP": 289672707,
+      "PalTotalEXP": 514370022,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "116": {
+      "DropEXP": 24163,
+      "NextEXP": 7560475,
+      "PalNextEXP": 9667915,
+      "TotalEXP": 297233182,
+      "PalTotalEXP": 524037937,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "117": {
+      "DropEXP": 24338,
+      "NextEXP": 7615335,
+      "PalNextEXP": 9687415,
+      "TotalEXP": 304848517,
+      "PalTotalEXP": 533725352,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "118": {
+      "DropEXP": 24514,
+      "NextEXP": 7670195,
+      "PalNextEXP": 9706915,
+      "TotalEXP": 312518712,
+      "PalTotalEXP": 543432267,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "119": {
+      "DropEXP": 24689,
+      "NextEXP": 7725055,
+      "PalNextEXP": 9726415,
+      "TotalEXP": 320243767,
+      "PalTotalEXP": 553158682,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "120": {
+      "DropEXP": 24864,
+      "NextEXP": 7779915,
+      "PalNextEXP": 9745915,
+      "TotalEXP": 328023682,
+      "PalTotalEXP": 562904597,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "121": {
+      "DropEXP": 25040,
+      "NextEXP": 7834775,
+      "PalNextEXP": 9765415,
+      "TotalEXP": 335858457,
+      "PalTotalEXP": 572670012,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "122": {
+      "DropEXP": 25215,
+      "NextEXP": 7889635,
+      "PalNextEXP": 9784915,
+      "TotalEXP": 343748092,
+      "PalTotalEXP": 582454927,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "123": {
+      "DropEXP": 25390,
+      "NextEXP": 7944495,
+      "PalNextEXP": 9804415,
+      "TotalEXP": 351692587,
+      "PalTotalEXP": 592259342,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "124": {
+      "DropEXP": 25566,
+      "NextEXP": 7999355,
+      "PalNextEXP": 9823915,
+      "TotalEXP": 359691942,
+      "PalTotalEXP": 602083257,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "125": {
+      "DropEXP": 25741,
+      "NextEXP": 8054215,
+      "PalNextEXP": 9843415,
+      "TotalEXP": 367746157,
+      "PalTotalEXP": 611926672,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "126": {
+      "DropEXP": 25916,
+      "NextEXP": 8109075,
+      "PalNextEXP": 9862915,
+      "TotalEXP": 375855232,
+      "PalTotalEXP": 621789587,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "127": {
+      "DropEXP": 26091,
+      "NextEXP": 8163935,
+      "PalNextEXP": 9882415,
+      "TotalEXP": 384019167,
+      "PalTotalEXP": 631672002,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "128": {
+      "DropEXP": 26267,
+      "NextEXP": 8218795,
+      "PalNextEXP": 9901915,
+      "TotalEXP": 392237962,
+      "PalTotalEXP": 641573917,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "129": {
+      "DropEXP": 26442,
+      "NextEXP": 8273655,
+      "PalNextEXP": 9921415,
+      "TotalEXP": 400511617,
+      "PalTotalEXP": 651495332,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "130": {
+      "DropEXP": 26617,
+      "NextEXP": 8328515,
+      "PalNextEXP": 9940915,
+      "TotalEXP": 408840132,
+      "PalTotalEXP": 661436247,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "131": {
+      "DropEXP": 26793,
+      "NextEXP": 8383375,
+      "PalNextEXP": 9960415,
+      "TotalEXP": 417223507,
+      "PalTotalEXP": 671396662,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "132": {
+      "DropEXP": 26968,
+      "NextEXP": 8438235,
+      "PalNextEXP": 9979915,
+      "TotalEXP": 425661742,
+      "PalTotalEXP": 681376577,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "133": {
+      "DropEXP": 27143,
+      "NextEXP": 8493095,
+      "PalNextEXP": 9999415,
+      "TotalEXP": 434154837,
+      "PalTotalEXP": 691375992,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "134": {
+      "DropEXP": 27319,
+      "NextEXP": 8547955,
+      "PalNextEXP": 10018915,
+      "TotalEXP": 442702792,
+      "PalTotalEXP": 701394907,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "135": {
+      "DropEXP": 27494,
+      "NextEXP": 8602815,
+      "PalNextEXP": 10038415,
+      "TotalEXP": 451305607,
+      "PalTotalEXP": 711433322,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "136": {
+      "DropEXP": 27669,
+      "NextEXP": 8657675,
+      "PalNextEXP": 10057915,
+      "TotalEXP": 459963282,
+      "PalTotalEXP": 721491237,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "137": {
+      "DropEXP": 27845,
+      "NextEXP": 8712535,
+      "PalNextEXP": 10077415,
+      "TotalEXP": 468675817,
+      "PalTotalEXP": 731568652,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "138": {
+      "DropEXP": 28020,
+      "NextEXP": 8767395,
+      "PalNextEXP": 10096915,
+      "TotalEXP": 477443212,
+      "PalTotalEXP": 741665567,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "139": {
+      "DropEXP": 28195,
+      "NextEXP": 8822255,
+      "PalNextEXP": 10116415,
+      "TotalEXP": 486265467,
+      "PalTotalEXP": 751781982,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "140": {
+      "DropEXP": 28371,
+      "NextEXP": 8877115,
+      "PalNextEXP": 10135915,
+      "TotalEXP": 495142582,
+      "PalTotalEXP": 761917897,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "141": {
+      "DropEXP": 28546,
+      "NextEXP": 8931975,
+      "PalNextEXP": 10155415,
+      "TotalEXP": 504074557,
+      "PalTotalEXP": 772073312,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "142": {
+      "DropEXP": 28721,
+      "NextEXP": 8986835,
+      "PalNextEXP": 10174915,
+      "TotalEXP": 513061392,
+      "PalTotalEXP": 782248227,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "143": {
+      "DropEXP": 28897,
+      "NextEXP": 9041695,
+      "PalNextEXP": 10194415,
+      "TotalEXP": 522103087,
+      "PalTotalEXP": 792442642,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "144": {
+      "DropEXP": 29072,
+      "NextEXP": 9096555,
+      "PalNextEXP": 10213915,
+      "TotalEXP": 531199642,
+      "PalTotalEXP": 802656557,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "145": {
+      "DropEXP": 29247,
+      "NextEXP": 9151415,
+      "PalNextEXP": 10233415,
+      "TotalEXP": 540351057,
+      "PalTotalEXP": 812889972,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "146": {
+      "DropEXP": 29423,
+      "NextEXP": 9206275,
+      "PalNextEXP": 10252915,
+      "TotalEXP": 549557332,
+      "PalTotalEXP": 823142887,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "147": {
+      "DropEXP": 29598,
+      "NextEXP": 9261135,
+      "PalNextEXP": 10272415,
+      "TotalEXP": 558818467,
+      "PalTotalEXP": 833415302,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "148": {
+      "DropEXP": 29773,
+      "NextEXP": 9315995,
+      "PalNextEXP": 10291915,
+      "TotalEXP": 568134462,
+      "PalTotalEXP": 843707217,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "149": {
+      "DropEXP": 29949,
+      "NextEXP": 9370855,
+      "PalNextEXP": 10311415,
+      "TotalEXP": 577505317,
+      "PalTotalEXP": 854018632,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "150": {
+      "DropEXP": 30124,
+      "NextEXP": 9425715,
+      "PalNextEXP": 10330915,
+      "TotalEXP": 586931032,
+      "PalTotalEXP": 864349547,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "151": {
+      "DropEXP": 30299,
+      "NextEXP": 9480575,
+      "PalNextEXP": 10350415,
+      "TotalEXP": 596411607,
+      "PalTotalEXP": 874699962,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "152": {
+      "DropEXP": 30475,
+      "NextEXP": 9535435,
+      "PalNextEXP": 10369915,
+      "TotalEXP": 605947042,
+      "PalTotalEXP": 885069877,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "153": {
+      "DropEXP": 30650,
+      "NextEXP": 9590295,
+      "PalNextEXP": 10389415,
+      "TotalEXP": 615537337,
+      "PalTotalEXP": 895459292,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "154": {
+      "DropEXP": 30825,
+      "NextEXP": 9645155,
+      "PalNextEXP": 10408915,
+      "TotalEXP": 625182492,
+      "PalTotalEXP": 905868207,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "155": {
+      "DropEXP": 31001,
+      "NextEXP": 9700015,
+      "PalNextEXP": 10428415,
+      "TotalEXP": 634882507,
+      "PalTotalEXP": 916296622,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "156": {
+      "DropEXP": 31176,
+      "NextEXP": 9754875,
+      "PalNextEXP": 10447915,
+      "TotalEXP": 644637382,
+      "PalTotalEXP": 926744537,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "157": {
+      "DropEXP": 31351,
+      "NextEXP": 9809735,
+      "PalNextEXP": 10467415,
+      "TotalEXP": 654447117,
+      "PalTotalEXP": 937211952,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "158": {
+      "DropEXP": 31527,
+      "NextEXP": 9864595,
+      "PalNextEXP": 10486915,
+      "TotalEXP": 664311712,
+      "PalTotalEXP": 947698867,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "159": {
+      "DropEXP": 31702,
+      "NextEXP": 9919455,
+      "PalNextEXP": 10506415,
+      "TotalEXP": 674231167,
+      "PalTotalEXP": 958205282,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "160": {
+      "DropEXP": 31877,
+      "NextEXP": 9974315,
+      "PalNextEXP": 10525915,
+      "TotalEXP": 684205482,
+      "PalTotalEXP": 968731197,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "161": {
+      "DropEXP": 32053,
+      "NextEXP": 10029175,
+      "PalNextEXP": 10545415,
+      "TotalEXP": 694234657,
+      "PalTotalEXP": 979276612,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "162": {
+      "DropEXP": 32228,
+      "NextEXP": 10084035,
+      "PalNextEXP": 10564915,
+      "TotalEXP": 704318692,
+      "PalTotalEXP": 989841527,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "163": {
+      "DropEXP": 32403,
+      "NextEXP": 10138895,
+      "PalNextEXP": 10584415,
+      "TotalEXP": 714457587,
+      "PalTotalEXP": 1000425942,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "164": {
+      "DropEXP": 32579,
+      "NextEXP": 10193755,
+      "PalNextEXP": 10603915,
+      "TotalEXP": 724651342,
+      "PalTotalEXP": 1011029857,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "165": {
+      "DropEXP": 32754,
+      "NextEXP": 10248615,
+      "PalNextEXP": 10623415,
+      "TotalEXP": 734899957,
+      "PalTotalEXP": 1021653272,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "166": {
+      "DropEXP": 32929,
+      "NextEXP": 10303475,
+      "PalNextEXP": 10642915,
+      "TotalEXP": 745203432,
+      "PalTotalEXP": 1032296187,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "167": {
+      "DropEXP": 33105,
+      "NextEXP": 10358335,
+      "PalNextEXP": 10662415,
+      "TotalEXP": 755561767,
+      "PalTotalEXP": 1042958602,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "168": {
+      "DropEXP": 33280,
+      "NextEXP": 10413195,
+      "PalNextEXP": 10681915,
+      "TotalEXP": 765974962,
+      "PalTotalEXP": 1053640517,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "169": {
+      "DropEXP": 33455,
+      "NextEXP": 10468055,
+      "PalNextEXP": 10701415,
+      "TotalEXP": 776443017,
+      "PalTotalEXP": 1064341932,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "170": {
+      "DropEXP": 33631,
+      "NextEXP": 10522915,
+      "PalNextEXP": 10720915,
+      "TotalEXP": 786965932,
+      "PalTotalEXP": 1075062847,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "171": {
+      "DropEXP": 33806,
+      "NextEXP": 10577775,
+      "PalNextEXP": 10740415,
+      "TotalEXP": 797543707,
+      "PalTotalEXP": 1085803262,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "172": {
+      "DropEXP": 33981,
+      "NextEXP": 10632635,
+      "PalNextEXP": 10759915,
+      "TotalEXP": 808176342,
+      "PalTotalEXP": 1096563177,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "173": {
+      "DropEXP": 34157,
+      "NextEXP": 10687495,
+      "PalNextEXP": 10779415,
+      "TotalEXP": 818863837,
+      "PalTotalEXP": 1107342592,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "174": {
+      "DropEXP": 34332,
+      "NextEXP": 10742355,
+      "PalNextEXP": 10798915,
+      "TotalEXP": 829606192,
+      "PalTotalEXP": 1118141507,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "175": {
+      "DropEXP": 34507,
+      "NextEXP": 10797215,
+      "PalNextEXP": 10818415,
+      "TotalEXP": 840403407,
+      "PalTotalEXP": 1128959922,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "176": {
+      "DropEXP": 34683,
+      "NextEXP": 10852075,
+      "PalNextEXP": 10837915,
+      "TotalEXP": 851255482,
+      "PalTotalEXP": 1139797837,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "177": {
+      "DropEXP": 34858,
+      "NextEXP": 10906935,
+      "PalNextEXP": 10857415,
+      "TotalEXP": 862162417,
+      "PalTotalEXP": 1150655252,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "178": {
+      "DropEXP": 35033,
+      "NextEXP": 10961795,
+      "PalNextEXP": 10876915,
+      "TotalEXP": 873124212,
+      "PalTotalEXP": 1161532167,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "179": {
+      "DropEXP": 35209,
+      "NextEXP": 11016655,
+      "PalNextEXP": 10896415,
+      "TotalEXP": 884140867,
+      "PalTotalEXP": 1172428582,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "180": {
+      "DropEXP": 35384,
+      "NextEXP": 11071515,
+      "PalNextEXP": 10915915,
+      "TotalEXP": 895212382,
+      "PalTotalEXP": 1183344497,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "181": {
+      "DropEXP": 35559,
+      "NextEXP": 11126375,
+      "PalNextEXP": 10935415,
+      "TotalEXP": 906338757,
+      "PalTotalEXP": 1194279912,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "182": {
+      "DropEXP": 35735,
+      "NextEXP": 11181235,
+      "PalNextEXP": 10954915,
+      "TotalEXP": 917519992,
+      "PalTotalEXP": 1205234827,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "183": {
+      "DropEXP": 35910,
+      "NextEXP": 11236095,
+      "PalNextEXP": 10974415,
+      "TotalEXP": 928756087,
+      "PalTotalEXP": 1216209242,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "184": {
+      "DropEXP": 36085,
+      "NextEXP": 11290955,
+      "PalNextEXP": 10993915,
+      "TotalEXP": 940047042,
+      "PalTotalEXP": 1227203157,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "185": {
+      "DropEXP": 36261,
+      "NextEXP": 11345815,
+      "PalNextEXP": 11013415,
+      "TotalEXP": 951392857,
+      "PalTotalEXP": 1238216572,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "186": {
+      "DropEXP": 36436,
+      "NextEXP": 11400675,
+      "PalNextEXP": 11032915,
+      "TotalEXP": 962793532,
+      "PalTotalEXP": 1249249487,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "187": {
+      "DropEXP": 36611,
+      "NextEXP": 11455535,
+      "PalNextEXP": 11052415,
+      "TotalEXP": 974249067,
+      "PalTotalEXP": 1260301902,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "188": {
+      "DropEXP": 36787,
+      "NextEXP": 11510395,
+      "PalNextEXP": 11071915,
+      "TotalEXP": 985759462,
+      "PalTotalEXP": 1271373817,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "189": {
+      "DropEXP": 36962,
+      "NextEXP": 11565255,
+      "PalNextEXP": 11091415,
+      "TotalEXP": 997324717,
+      "PalTotalEXP": 1282465232,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "190": {
+      "DropEXP": 37137,
+      "NextEXP": 11620115,
+      "PalNextEXP": 11110915,
+      "TotalEXP": 1008944832,
+      "PalTotalEXP": 1293576147,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "191": {
+      "DropEXP": 37313,
+      "NextEXP": 11674975,
+      "PalNextEXP": 11130415,
+      "TotalEXP": 1020619807,
+      "PalTotalEXP": 1304706562,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "192": {
+      "DropEXP": 37488,
+      "NextEXP": 11729835,
+      "PalNextEXP": 11149915,
+      "TotalEXP": 1032349642,
+      "PalTotalEXP": 1315856477,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "193": {
+      "DropEXP": 37663,
+      "NextEXP": 11784695,
+      "PalNextEXP": 11169415,
+      "TotalEXP": 1044134337,
+      "PalTotalEXP": 1327025892,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "194": {
+      "DropEXP": 37839,
+      "NextEXP": 11839555,
+      "PalNextEXP": 11188915,
+      "TotalEXP": 1055973892,
+      "PalTotalEXP": 1338214807,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "195": {
+      "DropEXP": 38014,
+      "NextEXP": 11894415,
+      "PalNextEXP": 11208415,
+      "TotalEXP": 1067868307,
+      "PalTotalEXP": 1349423222,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "196": {
+      "DropEXP": 38189,
+      "NextEXP": 11949275,
+      "PalNextEXP": 11227915,
+      "TotalEXP": 1079817582,
+      "PalTotalEXP": 1360651137,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "197": {
+      "DropEXP": 38365,
+      "NextEXP": 12004135,
+      "PalNextEXP": 11247415,
+      "TotalEXP": 1091821717,
+      "PalTotalEXP": 1371898552,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "198": {
+      "DropEXP": 38540,
+      "NextEXP": 12058995,
+      "PalNextEXP": 11266915,
+      "TotalEXP": 1103880712,
+      "PalTotalEXP": 1383165467,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "199": {
+      "DropEXP": 38715,
+      "NextEXP": 12113855,
+      "PalNextEXP": 11286415,
+      "TotalEXP": 1115994567,
+      "PalTotalEXP": 1394451882,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "200": {
+      "DropEXP": 38891,
+      "NextEXP": 12168715,
+      "PalNextEXP": 11305915,
+      "TotalEXP": 1128163282,
+      "PalTotalEXP": 1405757797,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "201": {
+      "DropEXP": 39066,
+      "NextEXP": 12223575,
+      "PalNextEXP": 11325415,
+      "TotalEXP": 1140386857,
+      "PalTotalEXP": 1417083212,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "202": {
+      "DropEXP": 39241,
+      "NextEXP": 12278435,
+      "PalNextEXP": 11344915,
+      "TotalEXP": 1152665292,
+      "PalTotalEXP": 1428428127,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "203": {
+      "DropEXP": 39417,
+      "NextEXP": 12333295,
+      "PalNextEXP": 11364415,
+      "TotalEXP": 1164998587,
+      "PalTotalEXP": 1439792542,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "204": {
+      "DropEXP": 39592,
+      "NextEXP": 12388155,
+      "PalNextEXP": 11383915,
+      "TotalEXP": 1177386742,
+      "PalTotalEXP": 1451176457,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "205": {
+      "DropEXP": 39767,
+      "NextEXP": 12443015,
+      "PalNextEXP": 11403415,
+      "TotalEXP": 1189829757,
+      "PalTotalEXP": 1462579872,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "206": {
+      "DropEXP": 39943,
+      "NextEXP": 12497875,
+      "PalNextEXP": 11422915,
+      "TotalEXP": 1202327632,
+      "PalTotalEXP": 1474002787,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "207": {
+      "DropEXP": 40118,
+      "NextEXP": 12552735,
+      "PalNextEXP": 11442415,
+      "TotalEXP": 1214880367,
+      "PalTotalEXP": 1485445202,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "208": {
+      "DropEXP": 40293,
+      "NextEXP": 12607595,
+      "PalNextEXP": 11461915,
+      "TotalEXP": 1227487962,
+      "PalTotalEXP": 1496907117,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "209": {
+      "DropEXP": 40469,
+      "NextEXP": 12662455,
+      "PalNextEXP": 11481415,
+      "TotalEXP": 1240150417,
+      "PalTotalEXP": 1508388532,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "210": {
+      "DropEXP": 40644,
+      "NextEXP": 12717315,
+      "PalNextEXP": 11500915,
+      "TotalEXP": 1252867732,
+      "PalTotalEXP": 1519889447,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "211": {
+      "DropEXP": 40819,
+      "NextEXP": 12772175,
+      "PalNextEXP": 11520415,
+      "TotalEXP": 1265639907,
+      "PalTotalEXP": 1531409862,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "212": {
+      "DropEXP": 40995,
+      "NextEXP": 12827035,
+      "PalNextEXP": 11539915,
+      "TotalEXP": 1278466942,
+      "PalTotalEXP": 1542949777,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "213": {
+      "DropEXP": 41170,
+      "NextEXP": 12881895,
+      "PalNextEXP": 11559415,
+      "TotalEXP": 1291348837,
+      "PalTotalEXP": 1554509192,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "214": {
+      "DropEXP": 41345,
+      "NextEXP": 12936755,
+      "PalNextEXP": 11578915,
+      "TotalEXP": 1304285592,
+      "PalTotalEXP": 1566088107,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "215": {
+      "DropEXP": 41520,
+      "NextEXP": 12991615,
+      "PalNextEXP": 11598415,
+      "TotalEXP": 1317277207,
+      "PalTotalEXP": 1577686522,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "216": {
+      "DropEXP": 41696,
+      "NextEXP": 13046475,
+      "PalNextEXP": 11617915,
+      "TotalEXP": 1330323682,
+      "PalTotalEXP": 1589304437,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "217": {
+      "DropEXP": 41871,
+      "NextEXP": 13101335,
+      "PalNextEXP": 11637415,
+      "TotalEXP": 1343425017,
+      "PalTotalEXP": 1600941852,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "218": {
+      "DropEXP": 42046,
+      "NextEXP": 13156195,
+      "PalNextEXP": 11656915,
+      "TotalEXP": 1356581212,
+      "PalTotalEXP": 1612598767,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "219": {
+      "DropEXP": 42222,
+      "NextEXP": 13211055,
+      "PalNextEXP": 11676415,
+      "TotalEXP": 1369792267,
+      "PalTotalEXP": 1624275182,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "220": {
+      "DropEXP": 42397,
+      "NextEXP": 13265915,
+      "PalNextEXP": 11695915,
+      "TotalEXP": 1383058182,
+      "PalTotalEXP": 1635971097,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "221": {
+      "DropEXP": 42572,
+      "NextEXP": 13320775,
+      "PalNextEXP": 11715415,
+      "TotalEXP": 1396378957,
+      "PalTotalEXP": 1647686512,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "222": {
+      "DropEXP": 42748,
+      "NextEXP": 13375635,
+      "PalNextEXP": 11734915,
+      "TotalEXP": 1409754592,
+      "PalTotalEXP": 1659421427,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "223": {
+      "DropEXP": 42923,
+      "NextEXP": 13430495,
+      "PalNextEXP": 11754415,
+      "TotalEXP": 1423185087,
+      "PalTotalEXP": 1671175842,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "224": {
+      "DropEXP": 43098,
+      "NextEXP": 13485355,
+      "PalNextEXP": 11773915,
+      "TotalEXP": 1436670442,
+      "PalTotalEXP": 1682949757,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "225": {
+      "DropEXP": 43274,
+      "NextEXP": 13540215,
+      "PalNextEXP": 11793415,
+      "TotalEXP": 1450210657,
+      "PalTotalEXP": 1694743172,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "226": {
+      "DropEXP": 43449,
+      "NextEXP": 13595075,
+      "PalNextEXP": 11812915,
+      "TotalEXP": 1463805732,
+      "PalTotalEXP": 1706556087,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "227": {
+      "DropEXP": 43624,
+      "NextEXP": 13649935,
+      "PalNextEXP": 11832415,
+      "TotalEXP": 1477455667,
+      "PalTotalEXP": 1718388502,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "228": {
+      "DropEXP": 43800,
+      "NextEXP": 13704795,
+      "PalNextEXP": 11851915,
+      "TotalEXP": 1491160462,
+      "PalTotalEXP": 1730240417,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "229": {
+      "DropEXP": 43975,
+      "NextEXP": 13759655,
+      "PalNextEXP": 11871415,
+      "TotalEXP": 1504920117,
+      "PalTotalEXP": 1742111832,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "230": {
+      "DropEXP": 44150,
+      "NextEXP": 13814515,
+      "PalNextEXP": 11890915,
+      "TotalEXP": 1518734632,
+      "PalTotalEXP": 1754002747,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "231": {
+      "DropEXP": 44326,
+      "NextEXP": 13869375,
+      "PalNextEXP": 11910415,
+      "TotalEXP": 1532604007,
+      "PalTotalEXP": 1765913162,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "232": {
+      "DropEXP": 44501,
+      "NextEXP": 13924235,
+      "PalNextEXP": 11929915,
+      "TotalEXP": 1546528242,
+      "PalTotalEXP": 1777843077,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "233": {
+      "DropEXP": 44676,
+      "NextEXP": 13979095,
+      "PalNextEXP": 11949415,
+      "TotalEXP": 1560507337,
+      "PalTotalEXP": 1789792492,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "234": {
+      "DropEXP": 44852,
+      "NextEXP": 14033955,
+      "PalNextEXP": 11968915,
+      "TotalEXP": 1574541292,
+      "PalTotalEXP": 1801761407,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "235": {
+      "DropEXP": 45027,
+      "NextEXP": 14088815,
+      "PalNextEXP": 11988415,
+      "TotalEXP": 1588630107,
+      "PalTotalEXP": 1813749822,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "236": {
+      "DropEXP": 45202,
+      "NextEXP": 14143675,
+      "PalNextEXP": 12007915,
+      "TotalEXP": 1602773782,
+      "PalTotalEXP": 1825757737,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "237": {
+      "DropEXP": 45378,
+      "NextEXP": 14198535,
+      "PalNextEXP": 12027415,
+      "TotalEXP": 1616972317,
+      "PalTotalEXP": 1837785152,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "238": {
+      "DropEXP": 45553,
+      "NextEXP": 14253395,
+      "PalNextEXP": 12046915,
+      "TotalEXP": 1631225712,
+      "PalTotalEXP": 1849832067,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "239": {
+      "DropEXP": 45728,
+      "NextEXP": 14308255,
+      "PalNextEXP": 12066415,
+      "TotalEXP": 1645533967,
+      "PalTotalEXP": 1861898482,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "240": {
+      "DropEXP": 45904,
+      "NextEXP": 14363115,
+      "PalNextEXP": 12085915,
+      "TotalEXP": 1659897082,
+      "PalTotalEXP": 1873984397,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "241": {
+      "DropEXP": 46079,
+      "NextEXP": 14417975,
+      "PalNextEXP": 12105415,
+      "TotalEXP": 1674315057,
+      "PalTotalEXP": 1886089812,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "242": {
+      "DropEXP": 46254,
+      "NextEXP": 14472835,
+      "PalNextEXP": 12124915,
+      "TotalEXP": 1688787892,
+      "PalTotalEXP": 1898214727,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "243": {
+      "DropEXP": 46430,
+      "NextEXP": 14527695,
+      "PalNextEXP": 12144415,
+      "TotalEXP": 1703315587,
+      "PalTotalEXP": 1910359142,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "244": {
+      "DropEXP": 46605,
+      "NextEXP": 14582555,
+      "PalNextEXP": 12163915,
+      "TotalEXP": 1717898142,
+      "PalTotalEXP": 1922523057,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "245": {
+      "DropEXP": 46780,
+      "NextEXP": 14637415,
+      "PalNextEXP": 12183415,
+      "TotalEXP": 1732535557,
+      "PalTotalEXP": 1934706472,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "246": {
+      "DropEXP": 46956,
+      "NextEXP": 14692275,
+      "PalNextEXP": 12202915,
+      "TotalEXP": 1747227832,
+      "PalTotalEXP": 1946909387,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "247": {
+      "DropEXP": 47131,
+      "NextEXP": 14747135,
+      "PalNextEXP": 12222415,
+      "TotalEXP": 1761974967,
+      "PalTotalEXP": 1959131802,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "248": {
+      "DropEXP": 47306,
+      "NextEXP": 14801995,
+      "PalNextEXP": 12241915,
+      "TotalEXP": 1776776962,
+      "PalTotalEXP": 1971373717,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "249": {
+      "DropEXP": 47482,
+      "NextEXP": 14856855,
+      "PalNextEXP": 12261415,
+      "TotalEXP": 1791633817,
+      "PalTotalEXP": 1983635132,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "250": {
+      "DropEXP": 47657,
+      "NextEXP": 14911715,
+      "PalNextEXP": 12280915,
+      "TotalEXP": 1806545532,
+      "PalTotalEXP": 1995916047,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "251": {
+      "DropEXP": 47832,
+      "NextEXP": 14966575,
+      "PalNextEXP": 12300415,
+      "TotalEXP": 1821512107,
+      "PalTotalEXP": 2008216462,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "252": {
+      "DropEXP": 48008,
+      "NextEXP": 15021435,
+      "PalNextEXP": 12319915,
+      "TotalEXP": 1836533542,
+      "PalTotalEXP": 2020536377,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "253": {
+      "DropEXP": 48183,
+      "NextEXP": 15076295,
+      "PalNextEXP": 12339415,
+      "TotalEXP": 1851609837,
+      "PalTotalEXP": 2032875792,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "254": {
+      "DropEXP": 48358,
+      "NextEXP": 15131155,
+      "PalNextEXP": 12358915,
+      "TotalEXP": 1866740992,
+      "PalTotalEXP": 2045234707,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    },
+    "255": {
+      "DropEXP": 48534,
+      "NextEXP": 15186015,
+      "PalNextEXP": 12378415,
+      "TotalEXP": 1881927007,
+      "PalTotalEXP": 2057613122,
+      "BuildEXP": 15,
+      "CraftEXP": 5,
+      "PalBuildEXP": 18,
+      "PalCraftEXP": 4
+    }
+  },
+  "DT_PalPlayerParameter": {
+    "1": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "2": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "3": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "4": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "5": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "6": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "7": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "8": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "9": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "10": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "11": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "12": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "13": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "14": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "15": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "16": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "17": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "18": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "19": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "20": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "21": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "22": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "23": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "24": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "25": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "26": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "27": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "28": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "29": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "30": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "31": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "32": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "33": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "34": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "35": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "36": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "37": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "38": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "39": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "40": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "41": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "42": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "43": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "44": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "45": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "46": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "47": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "48": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "49": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "50": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "51": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "52": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "53": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "54": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "55": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "56": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "57": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "58": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "59": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "60": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "61": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "62": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "63": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "64": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "65": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "66": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "67": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "68": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "69": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "70": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "71": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "72": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "73": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "74": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "75": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "76": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "77": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "78": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "79": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "80": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "81": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "82": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "83": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "84": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "85": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "86": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "87": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "88": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "89": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "90": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "91": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "92": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "93": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "94": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "95": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "96": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "97": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "98": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "99": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "100": {
+      "Hp": 150,
+      "Stamina": 50,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "CraftSpeed": 50
+    },
+    "101": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "102": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "103": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "104": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "105": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "106": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "107": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "108": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "109": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "110": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "111": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "112": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "113": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "114": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "115": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "116": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "117": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "118": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "119": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "120": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "121": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "122": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "123": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "124": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "125": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "126": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "127": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "128": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "129": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "130": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "131": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "132": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "133": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "134": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "135": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "136": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "137": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "138": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "139": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "140": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "141": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "142": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "143": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "144": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "145": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "146": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "147": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "148": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "149": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "150": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "151": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "152": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "153": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "154": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "155": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "156": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "157": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "158": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "159": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "160": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "161": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "162": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "163": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "164": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "165": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "166": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "167": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "168": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "169": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "170": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "171": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "172": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "173": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "174": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "175": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "176": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "177": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "178": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "179": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "180": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "181": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "182": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "183": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "184": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "185": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "186": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "187": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "188": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "189": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "190": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "191": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "192": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "193": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "194": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "195": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "196": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "197": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "198": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "199": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "200": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "201": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "202": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "203": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "204": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "205": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "206": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "207": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "208": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "209": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "210": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "211": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "212": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "213": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "214": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "215": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "216": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "217": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "218": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "219": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "220": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "221": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "222": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "223": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "224": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "225": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "226": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "227": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "228": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "229": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "230": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "231": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "232": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "233": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "234": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "235": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "236": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "237": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "238": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "239": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "240": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "241": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "242": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "243": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "244": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "245": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "246": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "247": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "248": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "249": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "250": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "251": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "252": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "253": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "254": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    },
+    "255": {
+      "Stamina": 50,
+      "Hp": 150,
+      "MeleeAttack": 50,
+      "ShotAttack": 50,
+      "Defense": 100,
+      "Support": 100,
+      "CraftSpeed": 50,
+      "Satiety": 100
+    }
+  }
+}

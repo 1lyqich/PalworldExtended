@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "Bénédiction divine II",
+    "PASSIVE_NAME_GodBlessingG3": "Bénédiction divine III",
+    "PASSIVE_NAME_GodBlessingG4": "Bénédiction divine IV",
+    "PASSIVE_NAME_GodBlessing": "Bénédiction divine",
+    "PASSIVE_NAME_EvolutionG2": "Évolution II",
+    "PASSIVE_NAME_EvolutionG3": "Évolution III",
+    "PASSIVE_NAME_EvolutionG4": "Évolution IV",
+    "PASSIVE_NAME_Evolution": "Évolution",
+    "PASSIVE_NAME_MasterOfMastersG2": "Maître des maîtres II",
+    "PASSIVE_NAME_MasterOfMastersG3": "Maître des maîtres III",
+    "PASSIVE_NAME_MasterOfMastersG4": "Maître des maîtres IV",
+    "PASSIVE_NAME_MasterOfMasters": "Maître des maîtres"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "Attaque +{EffectValue1} %\r\nDéfense +{EffectValue2} %\r\nPV max +{EffectValue3}%\r\nVitesse de travail +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "Attaque +{EffectValue1} %\r\nDéfense +{EffectValue2} %\r\nVitesse de déplacement +{EffectValue3}%\r\nEndurance max +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "Attaque du joueur +{EffectValue1}%\r\nDéfense du joueur +{EffectValue2}%\r\nPV max du joueur +{EffectValue3}%\r\nVitesse d'attaque du joueur +{EffectValue4}% (charge de l'arc / attaque au corps à corps)"
+  }
+}

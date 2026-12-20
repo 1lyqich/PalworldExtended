@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "神之祝福 II",
+    "PASSIVE_NAME_GodBlessingG3": "神之祝福 III",
+    "PASSIVE_NAME_GodBlessingG4": "神之祝福 IV",
+    "PASSIVE_NAME_GodBlessing": "神之祝福",
+    "PASSIVE_NAME_EvolutionG2": "进化 II",
+    "PASSIVE_NAME_EvolutionG3": "进化 III",
+    "PASSIVE_NAME_EvolutionG4": "进化 IV",
+    "PASSIVE_NAME_Evolution": "进化",
+    "PASSIVE_NAME_MasterOfMastersG2": "大师中的大师 II",
+    "PASSIVE_NAME_MasterOfMastersG3": "大师中的大师 III",
+    "PASSIVE_NAME_MasterOfMastersG4": "大师中的大师 IV",
+    "PASSIVE_NAME_MasterOfMasters": "大师中的大师"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "攻击+{EffectValue1}%\r\n防御+{EffectValue2}%\r\n最大HP +{EffectValue3}%\r\n工作速度 +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "攻击+{EffectValue1}%\r\n防御+{EffectValue2}%\r\n移动速度 +{EffectValue3}%\r\n最大精力 +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "玩家攻击 +{EffectValue1}%\r\n玩家防御 +{EffectValue2}%\r\n玩家最大HP +{EffectValue3}%\r\n玩家攻击速度 +{EffectValue4}%（弓蓄力速度/近战攻击速度）"
+  }
+}

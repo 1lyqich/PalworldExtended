@@ -1,0 +1,3366 @@
+{
+  "DT_ArenaSoloRewardTable": {
+    "Bronze": {
+      "Rank": "EPalArenaRank::Bronze",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 250,
+          "Max": 250
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 450,
+          "Max": 450
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 450,
+          "Max": 450
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 450,
+          "Max": 450
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 450,
+          "Max": 450
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 50,
+          "Max": 50
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 150,
+          "Max": 150
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 150,
+          "Max": 150
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 150,
+          "Max": 150
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 150,
+          "Max": 150
+        }
+      ]
+    },
+    "Silver": {
+      "Rank": "EPalArenaRank::Silver",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "Blueprint_HandGun_Default_2"
+          },
+          "Rate": 100.0,
+          "Min": 1,
+          "Max": 1
+        },
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 500,
+          "Max": 500
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 100,
+          "Max": 100
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 600,
+          "Max": 600
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 600,
+          "Max": 600
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 600,
+          "Max": 600
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 600,
+          "Max": 600
+        }
+      ]
+    },
+    "Gold": {
+      "Rank": "EPalArenaRank::Gold",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "Blueprint_IronArmorHeat_2"
+          },
+          "Rate": 100.0,
+          "Min": 1,
+          "Max": 1
+        },
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 750,
+          "Max": 750
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 5400,
+          "Max": 5400
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 5400,
+          "Max": 5400
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 5400,
+          "Max": 5400
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 5400,
+          "Max": 5400
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 200,
+          "Max": 200
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 1800,
+          "Max": 1800
+        }
+      ]
+    },
+    "Platinum": {
+      "Rank": "EPalArenaRank::Platinum",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "Blueprint_Launcher_Meteor_5"
+          },
+          "Rate": 100.0,
+          "Min": 1,
+          "Max": 1
+        },
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 1000,
+          "Max": 1000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 300,
+          "Max": 300
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 4000,
+          "Max": 4000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 4000,
+          "Max": 4000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 4000,
+          "Max": 4000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 4000,
+          "Max": 4000
+        }
+      ]
+    },
+    "Diamond": {
+      "Rank": "EPalArenaRank::Diamond",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 1250,
+          "Max": 1250
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 36000,
+          "Max": 36000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 36000,
+          "Max": 36000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 36000,
+          "Max": 36000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 36000,
+          "Max": 36000
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 400,
+          "Max": 400
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 12000,
+          "Max": 12000
+        }
+      ]
+    },
+    "Master": {
+      "Rank": "EPalArenaRank::Master",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 5000,
+          "Max": 5000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 165000,
+          "Max": 165000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 165000,
+          "Max": 165000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 165000,
+          "Max": 165000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 165000,
+          "Max": 165000
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 500,
+          "Max": 1000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 55000,
+          "Max": 55000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 55000,
+          "Max": 55000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 55000,
+          "Max": 55000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 55000,
+          "Max": 55000
+        }
+      ]
+    },
+    "Legend": {
+      "Rank": "EPalArenaRank::Legend",
+      "FirstClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 10000,
+          "Max": 10000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 750000,
+          "Max": 750000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 750000,
+          "Max": 750000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 750000,
+          "Max": 750000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 750000,
+          "Max": 750000
+        }
+      ],
+      "RepeatClearReward": [
+        {
+          "ItemName": {
+            "Key": "BattleTicket"
+          },
+          "Rate": 100.0,
+          "Min": 750,
+          "Max": 1250
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone"
+          },
+          "Rate": 100.0,
+          "Min": 250000,
+          "Max": 250000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone2"
+          },
+          "Rate": 100.0,
+          "Min": 250000,
+          "Max": 250000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone3"
+          },
+          "Rate": 100.0,
+          "Min": 250000,
+          "Max": 250000
+        },
+        {
+          "ItemName": {
+            "Key": "PalUpgradeStone4"
+          },
+          "Rate": 100.0,
+          "Min": 250000,
+          "Max": 250000
+        }
+      ]
+    }
+  },
+  "DT_PalDropItem": {
+    "BOSS_Hunter_Rifle000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Hunter_Fat_GatlingGun000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Believer_CrossBow000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Believer_Fat_GiantClub000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Police_Rifle000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_FireCult_FlameThrower000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Scientist_LaserRifle000": {
+      "min1": 90,
+      "Max1": 90
+    },
+    "BOSS_Ninja000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_NinjaElite000": {
+      "min1": 90,
+      "Max1": 90
+    },
+    "BOSS_Viking000": {
+      "min1": 120,
+      "Max1": 120
+    },
+    "BOSS_VikingElite000": {
+      "min1": 120,
+      "Max1": 120
+    },
+    "BOSS_Female_Soldier000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Female_Soldier02000": {
+      "min1": 120,
+      "Max1": 120
+    },
+    "BOSS_Female_Soldier03000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Female_Soldier04000": {
+      "min1": 90,
+      "Max1": 90
+    },
+    "BOSS_Male_Soldier000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_Soldier02000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_Soldier03000": {
+      "min1": 90,
+      "Max1": 90
+    },
+    "BOSS_Male_Soldier04000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Female_People000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Female_People02000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Female_People03000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_People000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_People2000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_People02000": {
+      "min1": 90,
+      "Max1": 90
+    },
+    "BOSS_Male_People03000": {
+      "min1": 30,
+      "Max1": 30
+    },
+    "BOSS_Male_DesertPeople000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Female_DesertPeople000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_Police_old000": {
+      "min1": 120,
+      "Max1": 120
+    },
+    "BOSS_DarkTrader000": {
+      "min1": 150,
+      "Max1": 150
+    },
+    "BOSS_Male_Trader01000": {
+      "min1": 90,
+      "Max1": 90
+    },
+    "BOSS_Male_Trader02000": {
+      "min1": 120,
+      "Max1": 120
+    },
+    "BOSS_Male_Trader03000": {
+      "min1": 120,
+      "Max1": 120
+    },
+    "BOSS_Hunter_Fat_GatlingGun_Quest_StrongOldMan000": {
+      "min1": 60,
+      "Max1": 60
+    },
+    "BOSS_FengyunDeeper000": {
+      "Rate5": 25.0
+    },
+    "BOSS_Manticore000": {
+      "Rate5": 25.0
+    },
+    "BOSS_BlackMetalDragon000": {
+      "Rate5": 25.0
+    },
+    "BOSS_BlueDragon000": {
+      "Rate5": 25.0
+    },
+    "BOSS_IceHorse000": {
+      "Rate5": 25.0
+    },
+    "BOSS_QueenBee000": {
+      "Rate5": 25.0
+    },
+    "BOSS_BlackCentaur000": {
+      "Rate5": 25.0
+    },
+    "BOSS_VioletFairy000": {
+      "Rate5": 25.0
+    },
+    "BOSS_SaintCentaur000": {
+      "Rate5": 25.0
+    },
+    "BOSS_DarkScorpion000": {
+      "Rate5": 25.0
+    },
+    "BOSS_PoseidonOrca000": {
+      "Rate9": 25.0
+    },
+    "BOSS_ThunderBird000": {
+      "Rate5": 25.0
+    },
+    "BOSS_BlueThunderHorse000": {
+      "Rate3": 25.0
+    },
+    "BOSS_IceHorse_Dark000": {
+      "Rate5": 25.0
+    },
+    "BOSS_Suzaku000": {
+      "Rate5": 25.0
+    },
+    "BOSS_JetDragon000": {
+      "Rate5": 25.0
+    },
+    "BOSS_Ronin000": {
+      "Rate5": 25.0
+    },
+    "BOSS_HerculesBeetle000": {
+      "Rate5": 25.0
+    },
+    "BOSS_CaptainPenguin000": {
+      "Rate5": 25.0
+    },
+    "BOSS_KingBahamut000": {
+      "Rate5": 25.0
+    },
+    "BOSS_LilyQueen_Dark000": {
+      "Rate5": 25.0
+    },
+    "BOSS_KingAlpaca000": {
+      "Rate5": 25.0
+    },
+    "BOSS_GrassRabbitMan000": {
+      "Rate5": 25.0
+    },
+    "BOSS_WeaselDragon000": {
+      "Rate5": 25.0
+    }
+  },
+  "DT_ItemLotteryDataTable": {
+    "1530": {
+      "WeightInSlot": 0.8
+    },
+    "4952": {
+      "WeightInSlot": 16.0
+    },
+    "3429": {
+      "WeightInSlot": 4.0
+    },
+    "3530": {
+      "WeightInSlot": 2.4
+    },
+    "1729": {
+      "WeightInSlot": 4.0
+    },
+    "1401": {
+      "WeightInSlot": 50.0
+    },
+    "4594": {
+      "WeightInSlot": 5.0
+    },
+    "1781": {
+      "WeightInSlot": 2.4
+    },
+    "3781": {
+      "WeightInSlot": 2.4
+    },
+    "5852": {
+      "WeightInSlot": 4.0
+    },
+    "1892": {
+      "WeightInSlot": 4.0
+    },
+    "3654": {
+      "WeightInSlot": 4.0
+    },
+    "1601": {
+      "WeightInSlot": 2.4
+    },
+    "1681": {
+      "WeightInSlot": 4.0
+    },
+    "4937": {
+      "WeightInSlot": 16.0
+    },
+    "5029": {
+      "WeightInSlot": 16.0
+    },
+    "4181": {
+      "WeightInSlot": 8.0
+    },
+    "5181": {
+      "WeightInSlot": 4.0
+    },
+    "4141": {
+      "WeightInSlot": 1.6
+    },
+    "5066": {
+      "WeightInSlot": 16.0
+    },
+    "4329": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5081": {
+      "WeightInSlot": 16.0
+    },
+    "3352": {
+      "WeightInSlot": 3.2
+    },
+    "2352": {
+      "WeightInSlot": 2.4
+    },
+    "4559": {
+      "WeightInSlot": 4.0
+    },
+    "6129": {
+      "WeightInSlot": 4.0
+    },
+    "3492": {
+      "WeightInSlot": 2.4
+    },
+    "2492": {
+      "WeightInSlot": 2.4
+    },
+    "4452": {
+      "WeightInSlot": 12.0
+    },
+    "2452": {
+      "WeightInSlot": 2.4
+    },
+    "5243": {
+      "WeightInSlot": 3.2
+    },
+    "3868": {
+      "WeightInSlot": 4.0
+    },
+    "5166": {
+      "WeightInSlot": 4.0
+    },
+    "3152": {
+      "WeightInSlot": 85.0
+    },
+    "4983": {
+      "WeightInSlot": 16.0
+    },
+    "1366": {
+      "WeightInSlot": 4.0
+    },
+    "4366": {
+      "WeightInSlot": 32.0
+    },
+    "3277": {
+      "WeightInSlot": 3.2
+    },
+    "4668": {
+      "WeightInSlot": 2.4
+    },
+    "3265": {
+      "WeightInSlot": 4.8
+    },
+    "4265": {
+      "WeightInSlot": 1.2
+    },
+    "7265": {
+      "WeightInSlot": 85.0
+    },
+    "1741": {
+      "WeightInSlot": 2.4
+    },
+    "3666": {
+      "WeightInSlot": 2.4
+    },
+    "5154": {
+      "WeightInSlot": 8.0
+    },
+    "2299": {
+      "WeightInSlot": 0.8
+    },
+    "4092": {
+      "WeightInSlot": 4.0
+    },
+    "4054": {
+      "WeightInSlot": 1.2
+    },
+    "3970": {
+      "WeightInSlot": 2.4
+    },
+    "4901": {
+      "WeightInSlot": 48.0
+    },
+    "5583": {
+      "WeightInSlot": 4.0
+    },
+    "2368": {
+      "WeightInSlot": 1.2
+    },
+    "3441": {
+      "WeightInSlot": 1.6
+    },
+    "3583": {
+      "WeightInSlot": 1.6
+    },
+    "6268": {
+      "WeightInSlot": 6.4
+    },
+    "5341": {
+      "WeightInSlot": 1.6
+    },
+    "4341": {
+      "WeightInSlot": 1.6
+    },
+    "5715": {
+      "WeightInSlot": 4.0
+    },
+    "3395": {
+      "WeightInSlot": 1.6
+    },
+    "3966": {
+      "WeightInSlot": 4.0
+    },
+    "7973": {
+      "WeightInSlot": 85.0
+    },
+    "4495": {
+      "WeightInSlot": 2.4
+    },
+    "2480": {
+      "WeightInSlot": 1.6
+    },
+    "3480": {
+      "WeightInSlot": 4.0
+    },
+    "247": {
+      "WeightInSlot": 4.0
+    },
+    "5814": {
+      "WeightInSlot": 0.8
+    },
+    "3712": {
+      "WeightInSlot": 1.2
+    },
+    "3755": {
+      "WeightInSlot": 3.2
+    },
+    "157": {
+      "WeightInSlot": 4.0
+    },
+    "5373": {
+      "WeightInSlot": 1.2
+    },
+    "5109": {
+      "WeightInSlot": 16.0
+    },
+    "3109": {
+      "WeightInSlot": 1.6
+    },
+    "4189": {
+      "WeightInSlot": 2.4
+    },
+    "4955": {
+      "WeightInSlot": 16.0
+    },
+    "4627": {
+      "WeightInSlot": 4.0
+    },
+    "6170": {
+      "WeightInSlot": 0.4
+    },
+    "6049": {
+      "WeightInSlot": 2.4
+    },
+    "3101": {
+      "WeightInSlot": 2.4
+    },
+    "3314": {
+      "WeightInSlot": 2.4
+    },
+    "4415": {
+      "WeightInSlot": 4.0
+    },
+    "5727": {
+      "WeightInSlot": 2.4
+    },
+    "5255": {
+      "WeightInSlot": 4.0
+    },
+    "343": {
+      "WeightInSlot": 2.4
+    },
+    "5130": {
+      "WeightInSlot": 16.0
+    },
+    "243": {
+      "WeightInSlot": 4.0
+    },
+    "5001": {
+      "WeightInSlot": 16.0
+    },
+    "5414": {
+      "WeightInSlot": 3.2
+    },
+    "4515": {
+      "WeightInSlot": 8.0
+    },
+    "1773": {
+      "WeightInSlot": 4.0
+    },
+    "153": {
+      "WeightInSlot": 2.4
+    },
+    "5133": {
+      "WeightInSlot": 16.0
+    },
+    "4133": {
+      "WeightInSlot": 2.4
+    },
+    "1609": {
+      "WeightInSlot": 2.4
+    },
+    "3609": {
+      "WeightInSlot": 4.0
+    },
+    "3773": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5127": {
+      "WeightInSlot": 16.0
+    },
+    "5968": {
+      "WeightInSlot": 6.4
+    },
+    "4455": {
+      "WeightInSlot": 6.0
+    },
+    "1673": {
+      "WeightInSlot": 4.8
+    },
+    "1370": {
+      "WeightInSlot": 4.0
+    },
+    "4016": {
+      "WeightInSlot": 3.2
+    },
+    "4992": {
+      "WeightInSlot": 16.0
+    },
+    "5267": {
+      "WeightInSlot": 1.6
+    },
+    "4004": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5004": {
+      "WeightInSlot": 16.0
+    },
+    "4449": {
+      "WeightInSlot": 8.0
+    },
+    "5333": {
+      "WeightInSlot": 1.6
+    },
+    "4333": {
+      "WeightInSlot": 4.0
+    },
+    "1409": {
+      "WeightInSlot": 50.0
+    },
+    "4349": {
+      "WeightInSlot": 1.2
+    },
+    "5349": {
+      "WeightInSlot": 1.6
+    },
+    "4427": {
+      "WeightInSlot": 3.2
+    },
+    "1526": {
+      "WeightInSlot": 0.8
+    },
+    "5115": {
+      "WeightInSlot": 16.0
+    },
+    "3940": {
+      "WeightInSlot": 1.2
+    },
+    "5526": {
+      "WeightInSlot": 1.6
+    },
+    "4249": {
+      "WeightInSlot": 4.0
+    },
+    "7249": {
+      "WeightInSlot": 85.0
+    },
+    "6104": {
+      "WeightInSlot": 6.4
+    },
+    "4567": {
+      "WeightInSlot": 60.0
+    },
+    "8567": {
+      "WeightInSlot": 32.0
+    },
+    "4527": {
+      "WeightInSlot": 3.0
+    },
+    "1426": {
+      "WeightInSlot": 85.0
+    },
+    "5426": {
+      "WeightInSlot": 2.4
+    },
+    "4149": {
+      "WeightInSlot": 1.6
+    },
+    "3149": {
+      "WeightInSlot": 85.0
+    },
+    "3433": {
+      "WeightInSlot": 2.4
+    },
+    "6202": {
+      "WeightInSlot": 2.4
+    },
+    "3155": {
+      "WeightInSlot": 85.0
+    },
+    "4794": {
+      "WeightInSlot": 3.2
+    },
+    "5794": {
+      "WeightInSlot": 2.4
+    },
+    "7981": {
+      "WeightInSlot": 85.0
+    },
+    "4809": {
+      "WeightInSlot": 3.2
+    },
+    "3692": {
+      "WeightInSlot": 4.0
+    },
+    "4940": {
+      "WeightInSlot": 16.0
+    },
+    "1629": {
+      "WeightInSlot": 4.0
+    },
+    "5926": {
+      "WeightInSlot": 2.4
+    },
+    "3827": {
+      "WeightInSlot": 4.0
+    },
+    "1967": {
+      "WeightInSlot": 4.0
+    },
+    "1549": {
+      "WeightInSlot": 3.2
+    },
+    "3340": {
+      "WeightInSlot": 4.0
+    },
+    "3751": {
+      "WeightInSlot": 2.4
+    },
+    "5976": {
+      "WeightInSlot": 4.0
+    },
+    "3962": {
+      "WeightInSlot": 6.4
+    },
+    "403": {
+      "WeightInSlot": 4.8
+    },
+    "5864": {
+      "WeightInSlot": 2.4
+    },
+    "4864": {
+      "WeightInSlot": 85.0
+    },
+    "3864": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "3876": {
+      "WeightInSlot": 2.4
+    },
+    "8451": {
+      "WeightInSlot": 32.0
+    },
+    "5178": {
+      "WeightInSlot": 4.0
+    },
+    "1362": {
+      "WeightInSlot": 4.8
+    },
+    "323": {
+      "WeightInSlot": 3.2
+    },
+    "4664": {
+      "WeightInSlot": 4.0
+    },
+    "6218": {
+      "WeightInSlot": 2.4
+    },
+    "3318": {
+      "WeightInSlot": 4.0
+    },
+    "3251": {
+      "WeightInSlot": 1.2
+    },
+    "5251": {
+      "WeightInSlot": 4.0
+    },
+    "5078": {
+      "WeightInSlot": 16.0
+    },
+    "4038": {
+      "WeightInSlot": 4.0
+    },
+    "5038": {
+      "WeightInSlot": 16.0
+    },
+    "3476": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "3662": {
+      "WeightInSlot": 1.6
+    },
+    "2662": {
+      "WeightInSlot": 3.2
+    },
+    "5151": {
+      "WeightInSlot": 8.0
+    },
+    "3151": {
+      "WeightInSlot": 85.0
+    },
+    "5118": {
+      "WeightInSlot": 16.0
+    },
+    "5662": {
+      "WeightInSlot": 1.6
+    },
+    "8351": {
+      "WeightInSlot": 85.0
+    },
+    "6264": {
+      "WeightInSlot": 6.4
+    },
+    "1589": {
+      "WeightInSlot": 4.0
+    },
+    "4676": {
+      "WeightInSlot": 1.6
+    },
+    "6222": {
+      "WeightInSlot": 1.2
+    },
+    "4378": {
+      "WeightInSlot": 12.0
+    },
+    "5711": {
+      "WeightInSlot": 3.2
+    },
+    "3138": {
+      "WeightInSlot": 85.0
+    },
+    "5860": {
+      "WeightInSlot": 2.4
+    },
+    "2795": {
+      "WeightInSlot": 4.0
+    },
+    "5136": {
+      "WeightInSlot": 8.0
+    },
+    "707": {
+      "WeightInSlot": 4.0
+    },
+    "407": {
+      "WeightInSlot": 4.0
+    },
+    "4895": {
+      "WeightInSlot": 48.0
+    },
+    "2436": {
+      "WeightInSlot": 4.0
+    },
+    "7611": {
+      "WeightInSlot": 85.0
+    },
+    "3336": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "727": {
+      "WeightInSlot": 2.4
+    },
+    "3538": {
+      "WeightInSlot": 1.2
+    },
+    "327": {
+      "WeightInSlot": 3.2
+    },
+    "137": {
+      "WeightInSlot": 4.0
+    },
+    "6891": {
+      "WeightInSlot": 85.0
+    },
+    "630": {
+      "WeightInSlot": 1.6
+    },
+    "3924": {
+      "WeightInSlot": 2.4
+    },
+    "5217": {
+      "WeightInSlot": 2.4
+    },
+    "2770": {
+      "WeightInSlot": 6.4
+    },
+    "2679": {
+      "WeightInSlot": 4.0
+    },
+    "1685": {
+      "WeightInSlot": 2.4
+    },
+    "3670": {
+      "WeightInSlot": 1.2
+    },
+    "5670": {
+      "WeightInSlot": 1.2
+    },
+    "5938": {
+      "WeightInSlot": 0.8
+    },
+    "5591": {
+      "WeightInSlot": 2.4
+    },
+    "3591": {
+      "WeightInSlot": 1.2
+    },
+    "5723": {
+      "WeightInSlot": 2.4
+    },
+    "5345": {
+      "WeightInSlot": 1.6
+    },
+    "4345": {
+      "WeightInSlot": 2.4
+    },
+    "4879": {
+      "WeightInSlot": 85.0
+    },
+    "5057": {
+      "WeightInSlot": 16.0
+    },
+    "4020": {
+      "WeightInSlot": 3.2
+    },
+    "4623": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "1617": {
+      "WeightInSlot": 2.4
+    },
+    "1405": {
+      "WeightInSlot": 50.0
+    },
+    "5563": {
+      "WeightInSlot": 3.2
+    },
+    "4563": {
+      "WeightInSlot": 2.4
+    },
+    "1717": {
+      "WeightInSlot": 4.8
+    },
+    "4523": {
+      "WeightInSlot": 5.0
+    },
+    "1545": {
+      "WeightInSlot": 3.2
+    },
+    "4185": {
+      "WeightInSlot": 1.6
+    },
+    "2279": {
+      "WeightInSlot": 2.4
+    },
+    "686": {
+      "WeightInSlot": 1.2
+    },
+    "4291": {
+      "WeightInSlot": 12.0
+    },
+    "7257": {
+      "WeightInSlot": 85.0
+    },
+    "4423": {
+      "WeightInSlot": 3.2
+    },
+    "4257": {
+      "WeightInSlot": 1.6
+    },
+    "1423": {
+      "WeightInSlot": 85.0
+    },
+    "4285": {
+      "WeightInSlot": 20.0
+    },
+    "7245": {
+      "WeightInSlot": 85.0
+    },
+    "4245": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "1605": {
+      "WeightInSlot": 2.4
+    },
+    "5026": {
+      "WeightInSlot": 16.0
+    },
+    "3605": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5579": {
+      "WeightInSlot": 4.0
+    },
+    "4197": {
+      "WeightInSlot": 1.2
+    },
+    "5160": {
+      "WeightInSlot": 8.0
+    },
+    "6117": {
+      "WeightInSlot": 4.0
+    },
+    "2364": {
+      "WeightInSlot": 2.0
+    },
+    "4639": {
+      "WeightInSlot": 1.6
+    },
+    "5112": {
+      "WeightInSlot": 16.0
+    },
+    "6112": {
+      "WeightInSlot": 3.2
+    },
+    "4297": {
+      "WeightInSlot": 8.0
+    },
+    "666": {
+      "WeightInSlot": 2.4
+    },
+    "1397": {
+      "WeightInSlot": 50.0
+    },
+    "5163": {
+      "WeightInSlot": 4.0
+    },
+    "5157": {
+      "WeightInSlot": 8.0
+    },
+    "780": {
+      "WeightInSlot": 1.6
+    },
+    "776": {
+      "WeightInSlot": 1.2
+    },
+    "3105": {
+      "WeightInSlot": 2.4
+    },
+    "5145": {
+      "WeightInSlot": 8.0
+    },
+    "5422": {
+      "WeightInSlot": 2.4
+    },
+    "4145": {
+      "WeightInSlot": 1.6
+    },
+    "1422": {
+      "WeightInSlot": 85.0
+    },
+    "5023": {
+      "WeightInSlot": 16.0
+    },
+    "4497": {
+      "WeightInSlot": 40.0
+    },
+    "6214": {
+      "WeightInSlot": 2.4
+    },
+    "2376": {
+      "WeightInSlot": 0.8
+    },
+    "690": {
+      "WeightInSlot": 1.2
+    },
+    "5522": {
+      "WeightInSlot": 1.6
+    },
+    "1522": {
+      "WeightInSlot": 1.6
+    },
+    "6276": {
+      "WeightInSlot": 3.2
+    },
+    "4012": {
+      "WeightInSlot": 2.4
+    },
+    "1597": {
+      "WeightInSlot": 2.4
+    },
+    "756": {
+      "WeightInSlot": 2.4
+    },
+    "5357": {
+      "WeightInSlot": 1.6
+    },
+    "760": {
+      "WeightInSlot": 2.4
+    },
+    "5239": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5930": {
+      "WeightInSlot": 1.2
+    },
+    "4928": {
+      "WeightInSlot": 32.0
+    },
+    "3928": {
+      "WeightInSlot": 1.6
+    },
+    "5139": {
+      "WeightInSlot": 8.0
+    },
+    "8551": {
+      "WeightInSlot": 32.0
+    },
+    "1557": {
+      "WeightInSlot": 3.2
+    },
+    "3797": {
+      "WeightInSlot": 1.2
+    },
+    "8439": {
+      "WeightInSlot": 32.0
+    },
+    "1817": {
+      "WeightInSlot": 2.4
+    },
+    "5063": {
+      "WeightInSlot": 16.0
+    },
+    "5922": {
+      "WeightInSlot": 2.4
+    },
+    "4922": {
+      "WeightInSlot": 32.0
+    },
+    "3851": {
+      "WeightInSlot": 1.2
+    },
+    "8339": {
+      "WeightInSlot": 85.0
+    },
+    "772": {
+      "WeightInSlot": 2.4
+    },
+    "4874": {
+      "WeightInSlot": 85.0
+    },
+    "1661": {
+      "WeightInSlot": 3.2
+    },
+    "4986": {
+      "WeightInSlot": 16.0
+    },
+    "1418": {
+      "WeightInSlot": 50.0
+    },
+    "5121": {
+      "WeightInSlot": 16.0
+    },
+    "3974": {
+      "WeightInSlot": 2.4
+    },
+    "1561": {
+      "WeightInSlot": 1.6
+    },
+    "3306": {
+      "WeightInSlot": 2.4
+    },
+    "6061": {
+      "WeightInSlot": 1.6
+    },
+    "6108": {
+      "WeightInSlot": 6.4
+    },
+    "4108": {
+      "WeightInSlot": 1.2
+    },
+    "4046": {
+      "WeightInSlot": 1.6
+    },
+    "5707": {
+      "WeightInSlot": 3.2
+    },
+    "5410": {
+      "WeightInSlot": 4.0
+    },
+    "1518": {
+      "WeightInSlot": 1.2
+    },
+    "3518": {
+      "WeightInSlot": 4.0
+    },
+    "3407": {
+      "WeightInSlot": 1.2
+    },
+    "5518": {
+      "WeightInSlot": 1.6
+    },
+    "3310": {
+      "WeightInSlot": 4.0
+    },
+    "4261": {
+      "WeightInSlot": 2.4
+    },
+    "7261": {
+      "WeightInSlot": 85.0
+    },
+    "6272": {
+      "WeightInSlot": 3.2
+    },
+    "4008": {
+      "WeightInSlot": 4.0
+    },
+    "2372": {
+      "WeightInSlot": 1.6
+    },
+    "5674": {
+      "WeightInSlot": 1.2
+    },
+    "3674": {
+      "WeightInSlot": 1.2
+    },
+    "2786": {
+      "WeightInSlot": 3.2
+    },
+    "3872": {
+      "WeightInSlot": 4.0
+    },
+    "2774": {
+      "WeightInSlot": 6.4
+    },
+    "5972": {
+      "WeightInSlot": 6.4
+    },
+    "602": {
+      "WeightInSlot": 1.6
+    },
+    "2348": {
+      "WeightInSlot": 2.4
+    },
+    "3348": {
+      "WeightInSlot": 3.2
+    },
+    "3445": {
+      "WeightInSlot": 1.6
+    },
+    "2646": {
+      "WeightInSlot": 6.4
+    },
+    "5646": {
+      "WeightInSlot": 4.0
+    },
+    "2488": {
+      "WeightInSlot": 4.0
+    },
+    "3488": {
+      "WeightInSlot": 1.6
+    },
+    "3148": {
+      "WeightInSlot": 85.0
+    },
+    "4288": {
+      "WeightInSlot": 20.0
+    },
+    "2448": {
+      "WeightInSlot": 2.4
+    },
+    "3785": {
+      "WeightInSlot": 1.6
+    },
+    "1621": {
+      "WeightInSlot": 2.4
+    },
+    "3621": {
+      "WeightInSlot": 3.2
+    },
+    "1988": {
+      "WeightInSlot": 85.0
+    },
+    "4088": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "4521": {
+      "WeightInSlot": 7.000000000000001
+    },
+    "1888": {
+      "WeightInSlot": 6.4
+    },
+    "3888": {
+      "WeightInSlot": 1.6
+    },
+    "1821": {
+      "WeightInSlot": 2.4
+    },
+    "5072": {
+      "WeightInSlot": 16.0
+    },
+    "1721": {
+      "WeightInSlot": 4.8
+    },
+    "5172": {
+      "WeightInSlot": 4.0
+    },
+    "4446": {
+      "WeightInSlot": 12.0
+    },
+    "5848": {
+      "WeightInSlot": 4.8
+    },
+    "5654": {
+      "WeightInSlot": 1.6
+    },
+    "3688": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "339": {
+      "WeightInSlot": 2.4
+    },
+    "5069": {
+      "WeightInSlot": 16.0
+    },
+    "1713": {
+      "WeightInSlot": 3.2
+    },
+    "331": {
+      "WeightInSlot": 4.0
+    },
+    "1541": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "2667": {
+      "WeightInSlot": 4.0
+    },
+    "149": {
+      "WeightInSlot": 2.4
+    },
+    "141": {
+      "WeightInSlot": 3.2
+    },
+    "4934": {
+      "WeightInSlot": 16.0
+    },
+    "5934": {
+      "WeightInSlot": 1.6
+    },
+    "5209": {
+      "WeightInSlot": 4.0
+    },
+    "42": {
+      "WeightInSlot": 3.2
+    },
+    "4372": {
+      "WeightInSlot": 32.0
+    },
+    "3273": {
+      "WeightInSlot": 3.2
+    },
+    "1975": {
+      "WeightInSlot": 1.6
+    },
+    "4660": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "251": {
+      "WeightInSlot": 4.0
+    },
+    "3421": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "1421": {
+      "WeightInSlot": 85.0
+    },
+    "5802": {
+      "WeightInSlot": 2.4
+    },
+    "3437": {
+      "WeightInSlot": 3.2
+    },
+    "4946": {
+      "WeightInSlot": 16.0
+    },
+    "1413": {
+      "WeightInSlot": 50.0
+    },
+    "3793": {
+      "WeightInSlot": 1.2
+    },
+    "319": {
+      "WeightInSlot": 3.2
+    },
+    "161": {
+      "WeightInSlot": 4.0
+    },
+    "1514": {
+      "WeightInSlot": 2.4
+    },
+    "6887": {
+      "WeightInSlot": 85.0
+    },
+    "4916": {
+      "WeightInSlot": 32.0
+    },
+    "3150": {
+      "WeightInSlot": 85.0
+    },
+    "614": {
+      "WeightInSlot": 1.6
+    },
+    "4635": {
+      "WeightInSlot": 2.4
+    },
+    "5587": {
+      "WeightInSlot": 2.4
+    },
+    "5329": {
+      "WeightInSlot": 2.4
+    },
+    "165": {
+      "WeightInSlot": 2.4
+    },
+    "4819": {
+      "WeightInSlot": 3.2
+    },
+    "4989": {
+      "WeightInSlot": 16.0
+    },
+    "4904": {
+      "WeightInSlot": 48.0
+    },
+    "3613": {
+      "WeightInSlot": 2.4
+    },
+    "1613": {
+      "WeightInSlot": 2.4
+    },
+    "4337": {
+      "WeightInSlot": 2.4
+    },
+    "1633": {
+      "WeightInSlot": 2.4
+    },
+    "3587": {
+      "WeightInSlot": 1.2
+    },
+    "3534": {
+      "WeightInSlot": 1.2
+    },
+    "6174": {
+      "WeightInSlot": 0.4
+    },
+    "3526": {
+      "WeightInSlot": 1.6
+    },
+    "3575": {
+      "WeightInSlot": 2.4
+    },
+    "419": {
+      "WeightInSlot": 2.4
+    },
+    "5148": {
+      "WeightInSlot": 8.0
+    },
+    "3484": {
+      "WeightInSlot": 2.4
+    },
+    "2675": {
+      "WeightInSlot": 2.4
+    },
+    "3093": {
+      "WeightInSlot": 4.0
+    },
+    "3708": {
+      "WeightInSlot": 1.2
+    },
+    "7619": {
+      "WeightInSlot": 85.0
+    },
+    "235": {
+      "WeightInSlot": 4.0
+    },
+    "4804": {
+      "WeightInSlot": 3.2
+    },
+    "4588": {
+      "WeightInSlot": 8.0
+    },
+    "6178": {
+      "WeightInSlot": 0.4
+    },
+    "1506": {
+      "WeightInSlot": 2.4
+    },
+    "3884": {
+      "WeightInSlot": 1.6
+    },
+    "3153": {
+      "WeightInSlot": 85.0
+    },
+    "4869": {
+      "WeightInSlot": 85.0
+    },
+    "2782": {
+      "WeightInSlot": 6.4
+    },
+    "4907": {
+      "WeightInSlot": 48.0
+    },
+    "3847": {
+      "WeightInSlot": 1.2
+    },
+    "5175": {
+      "WeightInSlot": 4.0
+    },
+    "255": {
+      "WeightInSlot": 2.4
+    },
+    "4501": {
+      "WeightInSlot": 30.0
+    },
+    "3243": {
+      "WeightInSlot": 2.4
+    },
+    "3235": {
+      "WeightInSlot": 8.0
+    },
+    "4440": {
+      "WeightInSlot": 28.000000000000004
+    },
+    "7969": {
+      "WeightInSlot": 85.0
+    },
+    "6053": {
+      "WeightInSlot": 2.4
+    },
+    "145": {
+      "WeightInSlot": 3.2
+    },
+    "4213": {
+      "WeightInSlot": 16.0
+    },
+    "5213": {
+      "WeightInSlot": 1.6
+    },
+    "4381": {
+      "WeightInSlot": 12.0
+    },
+    "4647": {
+      "WeightInSlot": 2.4
+    },
+    "606": {
+      "WeightInSlot": 1.6
+    },
+    "3920": {
+      "WeightInSlot": 4.0
+    },
+    "411": {
+      "WeightInSlot": 4.0
+    },
+    "4294": {
+      "WeightInSlot": 16.0
+    },
+    "731": {
+      "WeightInSlot": 1.2
+    },
+    "752": {
+      "WeightInSlot": 2.4
+    },
+    "5124": {
+      "WeightInSlot": 16.0
+    },
+    "4555": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "4569": {
+      "WeightInSlot": 30.0
+    },
+    "315": {
+      "WeightInSlot": 3.2
+    },
+    "415": {
+      "WeightInSlot": 2.4
+    },
+    "3747": {
+      "WeightInSlot": 4.0
+    },
+    "1374": {
+      "WeightInSlot": 2.4
+    },
+    "5075": {
+      "WeightInSlot": 16.0
+    },
+    "3344": {
+      "WeightInSlot": 2.4
+    },
+    "3135": {
+      "WeightInSlot": 85.0
+    },
+    "1378": {
+      "WeightInSlot": 2.4
+    },
+    "7615": {
+      "WeightInSlot": 85.0
+    },
+    "2432": {
+      "WeightInSlot": 6.4
+    },
+    "682": {
+      "WeightInSlot": 2.4
+    },
+    "7623": {
+      "WeightInSlot": 85.0
+    },
+    "5032": {
+      "WeightInSlot": 16.0
+    },
+    "3147": {
+      "WeightInSlot": 85.0
+    },
+    "5538": {
+      "WeightInSlot": 1.2
+    },
+    "5818": {
+      "WeightInSlot": 0.8
+    },
+    "5369": {
+      "WeightInSlot": 1.2
+    },
+    "4369": {
+      "WeightInSlot": 32.0
+    },
+    "4487": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "1992": {
+      "WeightInSlot": 85.0
+    },
+    "5247": {
+      "WeightInSlot": 4.0
+    },
+    "4949": {
+      "WeightInSlot": 16.0
+    },
+    "7607": {
+      "WeightInSlot": 85.0
+    },
+    "3269": {
+      "WeightInSlot": 3.2
+    },
+    "4269": {
+      "WeightInSlot": 1.2
+    },
+    "4050": {
+      "WeightInSlot": 2.4
+    },
+    "4586": {
+      "WeightInSlot": 8.0
+    },
+    "7269": {
+      "WeightInSlot": 85.0
+    },
+    "8347": {
+      "WeightInSlot": 85.0
+    },
+    "2778": {
+      "WeightInSlot": 6.4
+    },
+    "5575": {
+      "WeightInSlot": 4.0
+    },
+    "1813": {
+      "WeightInSlot": 4.0
+    },
+    "5263": {
+      "WeightInSlot": 1.6
+    },
+    "3932": {
+      "WeightInSlot": 2.4
+    },
+    "6057": {
+      "WeightInSlot": 1.2
+    },
+    "626": {
+      "WeightInSlot": 1.6
+    },
+    "3514": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5918": {
+      "WeightInSlot": 2.4
+    },
+    "239": {
+      "WeightInSlot": 4.0
+    },
+    "4491": {
+      "WeightInSlot": 4.0
+    },
+    "4931": {
+      "WeightInSlot": 16.0
+    },
+    "5942": {
+      "WeightInSlot": 0.8
+    },
+    "4913": {
+      "WeightInSlot": 32.0
+    },
+    "4282": {
+      "WeightInSlot": 28.000000000000004
+    },
+    "4898": {
+      "WeightInSlot": 48.0
+    },
+    "8355": {
+      "WeightInSlot": 85.0
+    },
+    "4519": {
+      "WeightInSlot": 8.0
+    },
+    "5506": {
+      "WeightInSlot": 4.0
+    },
+    "8427": {
+      "WeightInSlot": 32.0
+    },
+    "3831": {
+      "WeightInSlot": 4.0
+    },
+    "1884": {
+      "WeightInSlot": 6.4
+    },
+    "3839": {
+      "WeightInSlot": 1.6
+    },
+    "2287": {
+      "WeightInSlot": 1.6
+    },
+    "4058": {
+      "WeightInSlot": 1.2
+    },
+    "3835": {
+      "WeightInSlot": 2.4
+    },
+    "5782": {
+      "WeightInSlot": 2.4
+    },
+    "5984": {
+      "WeightInSlot": 2.4
+    },
+    "2344": {
+      "WeightInSlot": 2.4
+    },
+    "4300": {
+      "WeightInSlot": 8.0
+    },
+    "5406": {
+      "WeightInSlot": 4.0
+    },
+    "3777": {
+      "WeightInSlot": 4.0
+    },
+    "38": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "58": {
+      "WeightInSlot": 3.2
+    },
+    "3789": {
+      "WeightInSlot": 2.4
+    },
+    "5719": {
+      "WeightInSlot": 4.0
+    },
+    "5844": {
+      "WeightInSlot": 4.8
+    },
+    "2291": {
+      "WeightInSlot": 0.8
+    },
+    "8447": {
+      "WeightInSlot": 32.0
+    },
+    "1625": {
+      "WeightInSlot": 4.0
+    },
+    "1979": {
+      "WeightInSlot": 1.6
+    },
+    "4799": {
+      "WeightInSlot": 3.2
+    },
+    "4104": {
+      "WeightInSlot": 2.4
+    },
+    "4998": {
+      "WeightInSlot": 16.0
+    },
+    "5514": {
+      "WeightInSlot": 2.4
+    },
+    "8571": {
+      "WeightInSlot": 32.0
+    },
+    "5084": {
+      "WeightInSlot": 16.0
+    },
+    "5442": {
+      "WeightInSlot": 2.4
+    },
+    "3391": {
+      "WeightInSlot": 2.4
+    },
+    "4443": {
+      "WeightInSlot": 20.0
+    },
+    "1689": {
+      "WeightInSlot": 2.4
+    },
+    "2295": {
+      "WeightInSlot": 0.8
+    },
+    "2671": {
+      "WeightInSlot": 2.4
+    },
+    "4499": {
+      "WeightInSlot": 60.0
+    },
+    "670": {
+      "WeightInSlot": 1.6
+    },
+    "5798": {
+      "WeightInSlot": 2.4
+    },
+    "1382": {
+      "WeightInSlot": 1.6
+    },
+    "3571": {
+      "WeightInSlot": 2.4
+    },
+    "5571": {
+      "WeightInSlot": 4.0
+    },
+    "3156": {
+      "WeightInSlot": 85.0
+    },
+    "3617": {
+      "WeightInSlot": 3.2
+    },
+    "231": {
+      "WeightInSlot": 3.2
+    },
+    "5365": {
+      "WeightInSlot": 2.4
+    },
+    "711": {
+      "WeightInSlot": 3.2
+    },
+    "5221": {
+      "WeightInSlot": 1.2
+    },
+    "3097": {
+      "WeightInSlot": 4.0
+    },
+    "5035": {
+      "WeightInSlot": 16.0
+    },
+    "3425": {
+      "WeightInSlot": 4.0
+    },
+    "3579": {
+      "WeightInSlot": 1.2
+    },
+    "4219": {
+      "WeightInSlot": 16.0
+    },
+    "4096": {
+      "WeightInSlot": 2.4
+    },
+    "6096": {
+      "WeightInSlot": 6.4
+    },
+    "1805": {
+      "WeightInSlot": 6.4
+    },
+    "1733": {
+      "WeightInSlot": 4.0
+    },
+    "2356": {
+      "WeightInSlot": 2.4
+    },
+    "4643": {
+      "WeightInSlot": 2.4
+    },
+    "62": {
+      "WeightInSlot": 1.6
+    },
+    "5142": {
+      "WeightInSlot": 8.0
+    },
+    "6210": {
+      "WeightInSlot": 2.4
+    },
+    "1424": {
+      "WeightInSlot": 85.0
+    },
+    "11": {
+      "WeightInSlot": 1.6
+    },
+    "5438": {
+      "WeightInSlot": 2.4
+    },
+    "1809": {
+      "WeightInSlot": 4.0
+    },
+    "5434": {
+      "WeightInSlot": 4.0
+    },
+    "5418": {
+      "WeightInSlot": 3.2
+    },
+    "19": {
+      "WeightInSlot": 1.2
+    },
+    "4590": {
+      "WeightInSlot": 7.000000000000001
+    },
+    "50": {
+      "WeightInSlot": 4.0
+    },
+    "4353": {
+      "WeightInSlot": 1.2
+    },
+    "5353": {
+      "WeightInSlot": 1.6
+    },
+    "4596": {
+      "WeightInSlot": 3.0
+    },
+    "2658": {
+      "WeightInSlot": 6.4
+    },
+    "3658": {
+      "WeightInSlot": 2.4
+    },
+    "5658": {
+      "WeightInSlot": 1.6
+    },
+    "7993": {
+      "WeightInSlot": 85.0
+    },
+    "4112": {
+      "WeightInSlot": 1.2
+    },
+    "2275": {
+      "WeightInSlot": 2.4
+    },
+    "5106": {
+      "WeightInSlot": 16.0
+    },
+    "610": {
+      "WeightInSlot": 1.6
+    },
+    "4253": {
+      "WeightInSlot": 2.4
+    },
+    "7253": {
+      "WeightInSlot": 85.0
+    },
+    "3496": {
+      "WeightInSlot": 1.2
+    },
+    "1669": {
+      "WeightInSlot": 4.8
+    },
+    "4042": {
+      "WeightInSlot": 2.4
+    },
+    "1553": {
+      "WeightInSlot": 4.0
+    },
+    "4375": {
+      "WeightInSlot": 20.0
+    },
+    "66": {
+      "WeightInSlot": 1.6
+    },
+    "46": {
+      "WeightInSlot": 4.0
+    },
+    "125": {
+      "WeightInSlot": 4.0
+    },
+    "3880": {
+      "WeightInSlot": 3.2
+    },
+    "4458": {
+      "WeightInSlot": 6.0
+    },
+    "1510": {
+      "WeightInSlot": 2.4
+    },
+    "3696": {
+      "WeightInSlot": 2.4
+    },
+    "4925": {
+      "WeightInSlot": 32.0
+    },
+    "3322": {
+      "WeightInSlot": 4.0
+    },
+    "3144": {
+      "WeightInSlot": 85.0
+    },
+    "15": {
+      "WeightInSlot": 2.4
+    },
+    "3387": {
+      "WeightInSlot": 4.0
+    },
+    "1358": {
+      "WeightInSlot": 4.8
+    },
+    "4034": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "4977": {
+      "WeightInSlot": 16.0
+    },
+    "3700": {
+      "WeightInSlot": 1.6
+    },
+    "4129": {
+      "WeightInSlot": 4.0
+    },
+    "1593": {
+      "WeightInSlot": 3.2
+    },
+    "133": {
+      "WeightInSlot": 4.0
+    },
+    "54": {
+      "WeightInSlot": 4.0
+    },
+    "399": {
+      "WeightInSlot": 4.8
+    },
+    "3239": {
+      "WeightInSlot": 1.6
+    },
+    "6895": {
+      "WeightInSlot": 85.0
+    },
+    "7627": {
+      "WeightInSlot": 85.0
+    },
+    "2650": {
+      "WeightInSlot": 6.4
+    },
+    "23": {
+      "WeightInSlot": 1.2
+    },
+    "1896": {
+      "WeightInSlot": 2.4
+    },
+    "3154": {
+      "WeightInSlot": 85.0
+    },
+    "5856": {
+      "WeightInSlot": 4.0
+    },
+    "2476": {
+      "WeightInSlot": 6.4
+    },
+    "4980": {
+      "WeightInSlot": 16.0
+    },
+    "4592": {
+      "WeightInSlot": 5.0
+    },
+    "4571": {
+      "WeightInSlot": 30.0
+    },
+    "5980": {
+      "WeightInSlot": 2.4
+    },
+    "3522": {
+      "WeightInSlot": 2.4
+    },
+    "1900": {
+      "WeightInSlot": 2.4
+    },
+    "2654": {
+      "WeightInSlot": 6.4
+    },
+    "6280": {
+      "WeightInSlot": 4.0
+    },
+    "3650": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "5650": {
+      "WeightInSlot": 3.2
+    },
+    "2283": {
+      "WeightInSlot": 1.2
+    },
+    "129": {
+      "WeightInSlot": 4.0
+    },
+    "3500": {
+      "WeightInSlot": 1.2
+    },
+    "4943": {
+      "WeightInSlot": 16.0
+    },
+    "7977": {
+      "WeightInSlot": 85.0
+    },
+    "6903": {
+      "WeightInSlot": 85.0
+    },
+    "4419": {
+      "WeightInSlot": 2.4
+    },
+    "764": {
+      "WeightInSlot": 2.4
+    },
+    "6899": {
+      "WeightInSlot": 85.0
+    },
+    "6883": {
+      "WeightInSlot": 85.0
+    },
+    "3141": {
+      "WeightInSlot": 85.0
+    },
+    "3843": {
+      "WeightInSlot": 2.4
+    },
+    "634": {
+      "WeightInSlot": 2.4
+    },
+    "1904": {
+      "WeightInSlot": 4.0
+    },
+    "259": {
+      "WeightInSlot": 2.4
+    },
+    "5402": {
+      "WeightInSlot": 4.0
+    },
+    "3399": {
+      "WeightInSlot": 2.4
+    },
+    "6100": {
+      "WeightInSlot": 6.4
+    },
+    "4100": {
+      "WeightInSlot": 1.6
+    },
+    "5790": {
+      "WeightInSlot": 2.4
+    },
+    "5988": {
+      "WeightInSlot": 4.0
+    },
+    "2790": {
+      "WeightInSlot": 3.2
+    },
+    "5703": {
+      "WeightInSlot": 3.2
+    },
+    "169": {
+      "WeightInSlot": 2.4
+    },
+    "5530": {
+      "WeightInSlot": 2.4
+    },
+    "5534": {
+      "WeightInSlot": 1.2
+    },
+    "5567": {
+      "WeightInSlot": 4.0
+    },
+    "1425": {
+      "WeightInSlot": 85.0
+    },
+    "5666": {
+      "WeightInSlot": 2.4
+    },
+    "662": {
+      "WeightInSlot": 3.2
+    },
+    "4503": {
+      "WeightInSlot": 30.0
+    },
+    "1565": {
+      "WeightInSlot": 1.6
+    },
+    "5430": {
+      "WeightInSlot": 4.0
+    },
+    "788": {
+      "WeightInSlot": 0.8
+    },
+    "4565": {
+      "WeightInSlot": 40.0
+    },
+    "4525": {
+      "WeightInSlot": 5.0
+    },
+    "5361": {
+      "WeightInSlot": 1.6
+    },
+    "735": {
+      "WeightInSlot": 1.2
+    },
+    "1677": {
+      "WeightInSlot": 4.0
+    },
+    "4517": {
+      "WeightInSlot": 8.0
+    },
+    "8443": {
+      "WeightInSlot": 32.0
+    },
+    "598": {
+      "WeightInSlot": 2.4
+    },
+    "3403": {
+      "WeightInSlot": 1.2
+    },
+    "8563": {
+      "WeightInSlot": 32.0
+    },
+    "1665": {
+      "WeightInSlot": 4.8
+    },
+    "8555": {
+      "WeightInSlot": 32.0
+    },
+    "8575": {
+      "WeightInSlot": 32.0
+    },
+    "2799": {
+      "WeightInSlot": 4.0
+    },
+    "1777": {
+      "WeightInSlot": 2.4
+    },
+    "4995": {
+      "WeightInSlot": 16.0
+    },
+    "8343": {
+      "WeightInSlot": 85.0
+    },
+    "3383": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "4210": {
+      "WeightInSlot": 24.0
+    },
+    "5060": {
+      "WeightInSlot": 16.0
+    },
+    "768": {
+      "WeightInSlot": 2.4
+    },
+    "8435": {
+      "WeightInSlot": 32.0
+    },
+    "1765": {
+      "WeightInSlot": 6.4
+    },
+    "2360": {
+      "WeightInSlot": 2.0
+    },
+    "5699": {
+      "WeightInSlot": 3.2
+    },
+    "3743": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "4958": {
+      "WeightInSlot": 16.0
+    },
+    "3958": {
+      "WeightInSlot": 6.4
+    },
+    "4193": {
+      "WeightInSlot": 1.2
+    },
+    "1637": {
+      "WeightInSlot": 2.4
+    },
+    "3936": {
+      "WeightInSlot": 1.2
+    },
+    "678": {
+      "WeightInSlot": 1.6
+    },
+    "4814": {
+      "WeightInSlot": 3.2
+    },
+    "6065": {
+      "WeightInSlot": 0.8
+    },
+    "3759": {
+      "WeightInSlot": 3.2
+    },
+    "4672": {
+      "WeightInSlot": 1.6
+    },
+    "7989": {
+      "WeightInSlot": 85.0
+    },
+    "7985": {
+      "WeightInSlot": 85.0
+    },
+    "8559": {
+      "WeightInSlot": 32.0
+    },
+    "5103": {
+      "WeightInSlot": 16.0
+    },
+    "4411": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "1737": {
+      "WeightInSlot": 2.4
+    },
+    "642": {
+      "WeightInSlot": 1.2
+    },
+    "8335": {
+      "WeightInSlot": 85.0
+    },
+    "5398": {
+      "WeightInSlot": 4.0
+    },
+    "6125": {
+      "WeightInSlot": 2.4
+    },
+    "4125": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "4910": {
+      "WeightInSlot": 48.0
+    },
+    "1971": {
+      "WeightInSlot": 3.2
+    },
+    "658": {
+      "WeightInSlot": 4.0
+    },
+    "715": {
+      "WeightInSlot": 1.6
+    },
+    "5225": {
+      "WeightInSlot": 1.2
+    },
+    "4631": {
+      "WeightInSlot": 2.4
+    },
+    "3954": {
+      "WeightInSlot": 6.4
+    },
+    "723": {
+      "WeightInSlot": 1.6
+    },
+    "4137": {
+      "WeightInSlot": 1.6
+    },
+    "7631": {
+      "WeightInSlot": 85.0
+    },
+    "638": {
+      "WeightInSlot": 1.2
+    },
+    "3247": {
+      "WeightInSlot": 1.2
+    },
+    "3704": {
+      "WeightInSlot": 2.4
+    },
+    "4919": {
+      "WeightInSlot": 32.0
+    },
+    "335": {
+      "WeightInSlot": 4.0
+    },
+    "5169": {
+      "WeightInSlot": 4.0
+    },
+    "622": {
+      "WeightInSlot": 1.6
+    },
+    "2484": {
+      "WeightInSlot": 4.0
+    },
+    "618": {
+      "WeightInSlot": 1.6
+    },
+    "2440": {
+      "WeightInSlot": 4.0
+    },
+    "6206": {
+      "WeightInSlot": 2.4
+    },
+    "5337": {
+      "WeightInSlot": 1.6
+    },
+    "6907": {
+      "WeightInSlot": 85.0
+    },
+    "4584": {
+      "WeightInSlot": 8.0
+    },
+    "5806": {
+      "WeightInSlot": 1.2
+    },
+    "5259": {
+      "WeightInSlot": 3.2
+    },
+    "3567": {
+      "WeightInSlot": 2.4
+    },
+    "8431": {
+      "WeightInSlot": 32.0
+    },
+    "5510": {
+      "WeightInSlot": 3.2
+    },
+    "3916": {
+      "WeightInSlot": 5.6000000000000005
+    },
+    "6121": {
+      "WeightInSlot": 2.4
+    },
+    "6226": {
+      "WeightInSlot": 1.6
+    },
+    "1769": {
+      "WeightInSlot": 4.0
+    },
+    "2444": {
+      "WeightInSlot": 2.4
+    },
+    "5810": {
+      "WeightInSlot": 1.6
+    },
+    "8331": {
+      "WeightInSlot": 85.0
+    },
+    "6069": {
+      "WeightInSlot": 0.8
+    },
+    "4216": {
+      "WeightInSlot": 16.0
+    },
+    "784": {
+      "WeightInSlot": 0.8
+    },
+    "6284": {
+      "WeightInSlot": 4.0
+    },
+    "1725": {
+      "WeightInSlot": 4.8
+    },
+    "5786": {
+      "WeightInSlot": 2.4
+    },
+    "6469": {
+      "StaticItemId": "AffectionFruit_01"
+    }
+  },
+  "DT_PalSpawnerPlacement": {
+    "54": {
+      "RespawnCoolTime": 2.5
+    },
+    "160": {
+      "RespawnCoolTime": 2.5
+    },
+    "358": {
+      "RespawnCoolTime": 2.5
+    },
+    "428": {
+      "RespawnCoolTime": 2.5
+    },
+    "483": {
+      "RespawnCoolTime": 2.5
+    },
+    "910": {
+      "RespawnCoolTime": 2.5
+    },
+    "921": {
+      "RespawnCoolTime": 2.5
+    },
+    "983": {
+      "RespawnCoolTime": 2.5
+    },
+    "985": {
+      "RespawnCoolTime": 2.5
+    },
+    "990": {
+      "RespawnCoolTime": 2.5
+    },
+    "1237": {
+      "RespawnCoolTime": 2.5
+    },
+    "1239": {
+      "RespawnCoolTime": 2.5
+    },
+    "1376": {
+      "RespawnCoolTime": 2.5
+    },
+    "1396": {
+      "RespawnCoolTime": 2.5
+    },
+    "1485": {
+      "RespawnCoolTime": 2.5
+    },
+    "1558": {
+      "RespawnCoolTime": 2.5
+    },
+    "1565": {
+      "RespawnCoolTime": 2.5
+    },
+    "1619": {
+      "RespawnCoolTime": 2.5
+    },
+    "1667": {
+      "RespawnCoolTime": 2.5
+    },
+    "1678": {
+      "RespawnCoolTime": 2.5
+    },
+    "1694": {
+      "RespawnCoolTime": 2.5
+    },
+    "1821": {
+      "RespawnCoolTime": 2.5
+    },
+    "1940": {
+      "RespawnCoolTime": 2.5
+    },
+    "2165": {
+      "RespawnCoolTime": 2.5
+    },
+    "2205": {
+      "RespawnCoolTime": 2.5
+    },
+    "2386": {
+      "RespawnCoolTime": 2.5
+    },
+    "2404": {
+      "RespawnCoolTime": 2.5
+    },
+    "2415": {
+      "RespawnCoolTime": 2.5
+    },
+    "2428": {
+      "RespawnCoolTime": 2.5
+    },
+    "2588": {
+      "RespawnCoolTime": 2.5
+    },
+    "2651": {
+      "RespawnCoolTime": 2.5
+    },
+    "2723": {
+      "RespawnCoolTime": 2.5
+    },
+    "2748": {
+      "RespawnCoolTime": 2.5
+    },
+    "2939": {
+      "RespawnCoolTime": 2.5
+    },
+    "2972": {
+      "RespawnCoolTime": 2.5
+    },
+    "3162": {
+      "RespawnCoolTime": 2.5
+    },
+    "3358": {
+      "RespawnCoolTime": 2.5
+    },
+    "3587": {
+      "RespawnCoolTime": 2.5
+    },
+    "3670": {
+      "RespawnCoolTime": 2.5
+    },
+    "3940": {
+      "RespawnCoolTime": 2.5
+    },
+    "4098": {
+      "RespawnCoolTime": 2.5
+    },
+    "4149": {
+      "RespawnCoolTime": 2.5
+    },
+    "4220": {
+      "RespawnCoolTime": 2.5
+    },
+    "4385": {
+      "RespawnCoolTime": 2.5
+    },
+    "4411": {
+      "RespawnCoolTime": 2.5
+    },
+    "4531": {
+      "RespawnCoolTime": 2.5
+    },
+    "4540": {
+      "RespawnCoolTime": 2.5
+    },
+    "4603": {
+      "RespawnCoolTime": 2.5
+    },
+    "4619": {
+      "RespawnCoolTime": 2.5
+    },
+    "4638": {
+      "RespawnCoolTime": 2.5
+    },
+    "4730": {
+      "RespawnCoolTime": 2.5
+    },
+    "4800": {
+      "RespawnCoolTime": 2.5
+    },
+    "4902": {
+      "RespawnCoolTime": 2.5
+    },
+    "5147": {
+      "RespawnCoolTime": 2.5
+    },
+    "5148": {
+      "RespawnCoolTime": 2.5
+    },
+    "5233": {
+      "RespawnCoolTime": 2.5
+    },
+    "5235": {
+      "RespawnCoolTime": 2.5
+    },
+    "5403": {
+      "RespawnCoolTime": 2.5
+    },
+    "5584": {
+      "RespawnCoolTime": 2.5
+    },
+    "5691": {
+      "RespawnCoolTime": 2.5
+    },
+    "5756": {
+      "RespawnCoolTime": 2.5
+    },
+    "5780": {
+      "RespawnCoolTime": 2.5
+    },
+    "5789": {
+      "RespawnCoolTime": 2.5
+    },
+    "6032": {
+      "RespawnCoolTime": 2.5
+    },
+    "6069": {
+      "RespawnCoolTime": 2.5
+    },
+    "6490": {
+      "RespawnCoolTime": 2.5
+    },
+    "6520": {
+      "RespawnCoolTime": 2.5
+    },
+    "6742": {
+      "RespawnCoolTime": 2.5
+    },
+    "6796": {
+      "RespawnCoolTime": 2.5
+    },
+    "7245": {
+      "RespawnCoolTime": 2.5
+    },
+    "7307": {
+      "RespawnCoolTime": 2.5
+    },
+    "7443": {
+      "RespawnCoolTime": 2.5
+    },
+    "7546": {
+      "RespawnCoolTime": 5.0
+    },
+    "7547": {
+      "RespawnCoolTime": 5.0
+    },
+    "7548": {
+      "RespawnCoolTime": 5.0
+    },
+    "7549": {
+      "RespawnCoolTime": 5.0
+    },
+    "7550": {
+      "RespawnCoolTime": 5.0
+    },
+    "7551": {
+      "RespawnCoolTime": 5.0
+    },
+    "7552": {
+      "RespawnCoolTime": 5.0
+    },
+    "7553": {
+      "RespawnCoolTime": 5.0
+    },
+    "7554": {
+      "RespawnCoolTime": 5.0
+    },
+    "7555": {
+      "RespawnCoolTime": 5.0
+    },
+    "7556": {
+      "RespawnCoolTime": 5.0
+    },
+    "7557": {
+      "RespawnCoolTime": 5.0
+    },
+    "7558": {
+      "RespawnCoolTime": 5.0
+    },
+    "7559": {
+      "RespawnCoolTime": 5.0
+    },
+    "7560": {
+      "RespawnCoolTime": 5.0
+    },
+    "7561": {
+      "RespawnCoolTime": 5.0
+    },
+    "7562": {
+      "RespawnCoolTime": 5.0
+    },
+    "7563": {
+      "RespawnCoolTime": 5.0
+    }
+  },
+  "DT_PassiveSkill_Main": {
+    "PalExp_Increase_1_Otomo_Only_Equip": {
+      "EffectValue1": 60.0
+    },
+    "PalExp_Increase_2_Otomo_Only_Equip": {
+      "EffectValue1": 80.0
+    },
+    "PalExp_Increase_3_Otomo_Only_Equip": {
+      "EffectValue1": 100.0
+    },
+    "PalExp_Increase_1": {
+      "EffectValue1": 80.0
+    },
+    "PalExp_Increase_2": {
+      "EffectValue1": 88.0
+    },
+    "PalExp_Increase_3": {
+      "EffectValue1": 104.0
+    },
+    "PalExp_Increase_4": {
+      "EffectValue1": 128.0
+    },
+    "PalExp_Increase_5": {
+      "EffectValue1": 160.0
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_1": {
+      "EffectValue1": 22.5
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_2": {
+      "EffectValue1": 27.0
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_3": {
+      "EffectValue1": 31.5
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_4": {
+      "EffectValue1": 36.0
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_5": {
+      "EffectValue1": 45.0
+    }
+  },
+  "DT_PassiveSkill_Main_Common": {
+    "PalExp_Increase_1_Otomo_Only_Equip": {
+      "EffectValue1": 60.0
+    },
+    "PalExp_Increase_2_Otomo_Only_Equip": {
+      "EffectValue1": 80.0
+    },
+    "PalExp_Increase_3_Otomo_Only_Equip": {
+      "EffectValue1": 100.0
+    },
+    "PalExp_Increase_1": {
+      "EffectValue1": 80.0
+    },
+    "PalExp_Increase_2": {
+      "EffectValue1": 88.0
+    },
+    "PalExp_Increase_3": {
+      "EffectValue1": 104.0
+    },
+    "PalExp_Increase_4": {
+      "EffectValue1": 128.0
+    },
+    "PalExp_Increase_5": {
+      "EffectValue1": 160.0
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_1": {
+      "EffectValue1": 22.5
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_2": {
+      "EffectValue1": 27.0
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_3": {
+      "EffectValue1": 31.5
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_4": {
+      "EffectValue1": 36.0
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_5": {
+      "EffectValue1": 45.0
+    }
+  }
+}

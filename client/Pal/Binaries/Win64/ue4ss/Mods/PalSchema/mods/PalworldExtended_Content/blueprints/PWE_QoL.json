@@ -1,0 +1,571 @@
+{
+  "BP_PalGameSetting_C": {
+    "Combi_BossPalRate": 1.0,
+    "BuildSimulationFoundationFloatingAllowance": 100000000.0,
+    "BuildSimulationLeanAngleMax": 90.0,
+    "PlayerRecord_BuildingObjectMaxNum": 100000000,
+    "BuildingMaxZ": 100000000.0
+  },
+  "BP_BuildObject_MultiElectricHatchingPalEgg_C": {
+    "PalMapObjectHatchingEggParameter": {
+      "AutoWorkAmountBySec": 10000000.0
+    }
+  },
+  "BP_BuildObject_MultiElectricHatchingPalEggWithBreed_C": {
+    "PalMapObjectHatchingEggParameter": {
+      "AutoWorkAmountBySec": 10000000.0
+    }
+  },
+  "BP_BuildObject_AncientRelicRecycler_C": {
+    "RecyclerParameter": {
+      "OutputSlotCount": 180,
+      "OutputSlotCountDisplayCount": 180
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Berries_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.4333,
+        "Y": 0.4333,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 123.33,
+        "Y": 123.33,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 166.67,
+        "Y": 166.67,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Carrot_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Grade01_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Grade02_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Grade03_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Lettuce_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Onion_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_Potato_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_tomato_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_FarmBlockV2_wheet_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 4.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.15,
+        "Y": 115.15,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_BuildObject_Farm_SkillFruits_C": {
+    "Mesh": {
+      "RelativeScale3D": {
+        "X": 0.404,
+        "Y": 0.404,
+        "Z": 1.0
+      }
+    },
+    "CheckOverlapCollision": {
+      "BoxExtent": {
+        "X": 100.0,
+        "Y": 100.0,
+        "Z": 190.0
+      }
+    },
+    "VirtualMeshCollision": {
+      "BoxExtent": {
+        "X": 115.0,
+        "Y": 115.0,
+        "Z": 18.0
+      }
+    },
+    "BP_InteractableBox": {
+      "BoxExtent": {
+        "X": 141.41,
+        "Y": 141.41,
+        "Z": 12.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Berries_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Carrot_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Corn_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Lettuce_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Onion_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Potato_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Pumpkin_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Tomato_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmCrop_Wheat_C": {
+    "CropISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrassISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    },
+    "GrowupISM": {
+      "RelativeScale3D": {
+        "X": 0.42,
+        "Y": 0.42,
+        "Z": 1.0
+      }
+    }
+  },
+  "BP_PalMapObjectFarmSkillFruitsTree_C": {
+    "DefaultSceneRoot": {
+      "RelativeScale3D": {
+        "X": 0.5,
+        "Y": 0.5,
+        "Z": 0.5
+      }
+    }
+  }
+}

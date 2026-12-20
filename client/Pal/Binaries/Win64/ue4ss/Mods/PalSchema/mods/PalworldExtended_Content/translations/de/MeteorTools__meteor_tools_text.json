@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "Meteoriten-Spitzhacke",
+    "ITEM_NAME_Axe_Meteor": "Meteoriten-Axt",
+    "ITEM_NAME_Spear_Meteor": "Meteoriten-Speer",
+    "ITEM_NAME_Armor_Meteor": "Meteoriten-Rüstung",
+    "ITEM_NAME_Helmet_Meteor": "Meteoriten-Helm",
+    "ITEM_NAME_Accessory_Meteor": "Meteoriten-Ring"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "Eine aus Meteoritenbruchstücken geschmiedete Spitzhacke. Bricht Fels und Erz mühelos.",
+    "ITEM_DESC_Axe_Meteor": "Eine aus Meteoritenbruchstücken geschmiedete Axt. Fällt Bäume mühelos.",
+    "ITEM_DESC_Spear_Meteor": "Ein aus 750 Meteoritenbruchstücken geschmiedeter Speer. Weit stärker als alles andere in dieser Phase.",
+    "ITEM_DESC_Armor_Meteor": "Leichte Rüstung, geschmiedet aus 750 Meteoritenbruchstücken.",
+    "ITEM_DESC_Helmet_Meteor": "Ein aus 750 Meteoritenbruchstücken geschmiedeter Helm. Ziele auf einen wilden Pal, um seine echten Werte, Talente und Passivfähigkeiten zu sehen.",
+    "ITEM_DESC_Accessory_Meteor": "Ein aus 750 Meteoritenbruchstücken geschmiedeter Ring. Angriff, Beute und Arbeitstempo."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "Meteor-Bergmann",
+    "PASSIVE_NAME_PWELogging": "Meteor-Holzfäller",
+    "PASSIVE_NAME_PWEGather2": "Pflücker II",
+    "PASSIVE_NAME_PWEGather3": "Pflücker III",
+    "PASSIVE_NAME_PWEGather4": "Pflücker IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "Meteor-Sammler",
+    "PASSIVE_NAME_PWEGatherLaser": "Laser-Sammler",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "Meteor-Rudel",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "Meteor-Macht",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "Meteor-Glück",
+    "PASSIVE_NAME_PWEMeteorRingWork": "Meteor-Handwerker"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "Abbauschaden +1000%",
+    "PASSIVE_DESC_PWELogging": "Fäll-Schaden +1000%",
+    "PASSIVE_DESC_PWEGather2": "Holz- und Steinertrag +50%",
+    "PASSIVE_DESC_PWEGather3": "Holz- und Steinertrag +150%",
+    "PASSIVE_DESC_PWEGather4": "Holz- und Steinertrag +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "Holz- und Steinertrag +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "Holz- und Steinertrag +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "Angriff des Partner-Pals +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "Angriff +{EffectValue1} %",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "Item-Beute +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "Arbeitstempo +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "Meteoriten-Spitzhacke",
+    "NAME_RECIPE_Axe_Meteor": "Meteoriten-Axt",
+    "NAME_RECIPE_Spear_Meteor": "Meteoriten-Speer",
+    "NAME_RECIPE_Armor_Meteor": "Meteoriten-Rüstung",
+    "NAME_RECIPE_Helmet_Meteor": "Meteoriten-Helm",
+    "NAME_RECIPE_Accessory_Meteor": "Meteoriten-Ring"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "Eine aus 100 Meteoritenbruchstücken geschmiedete Spitzhacke. Abbauschaden +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "Eine aus 100 Meteoritenbruchstücken geschmiedete Axt. Fäll-Schaden +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "Ein aus 750 Meteoritenbruchstücken geschmiedeter Speer. Weit stärker als alles andere in dieser Phase.",
+    "DESC_RECIPE_Armor_Meteor": "Leichte Rüstung, geschmiedet aus 750 Meteoritenbruchstücken.",
+    "DESC_RECIPE_Helmet_Meteor": "Ein aus 750 Meteoritenbruchstücken geschmiedeter Helm. Ziele auf einen wilden Pal, um seine echten Werte, Talente und Passivfähigkeiten zu sehen.",
+    "DESC_RECIPE_Accessory_Meteor": "Ein aus 750 Meteoritenbruchstücken geschmiedeter Ring. Angriff, Beute und Arbeitstempo."
+  }
+}

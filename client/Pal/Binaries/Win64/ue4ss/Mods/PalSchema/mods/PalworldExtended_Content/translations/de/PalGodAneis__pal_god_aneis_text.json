@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "Göttlicher Goldener Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "Bauplan: Göttlicher Goldener Ring",
+    "ITEM_NAME_Accessory_God_Gaia": "Gaia-Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "Bauplan: Gaia-Ring",
+    "ITEM_NAME_Accessory_God_Cursed": "Verfluchter Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "Bauplan: Verfluchter Ring",
+    "ITEM_NAME_Accessory_God_Warrior": "Kriegerring",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "Bauplan: Kriegerring"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "Ein göttlicher Ring der Macht.",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "Schaltet das Rezept für den Göttlichen Goldenen Ring frei.",
+    "ITEM_DESC_Accessory_God_Gaia": "Ein göttlicher Ring der Macht.",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "Schaltet das Rezept für den Gaia-Ring frei.",
+    "ITEM_DESC_Accessory_God_Cursed": "Ein göttlicher Ring der Macht.",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "Schaltet das Rezept für den Verfluchten Ring frei.",
+    "ITEM_DESC_Accessory_God_Warrior": "Ein göttlicher Ring der Macht.",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "Schaltet das Rezept für den Kriegerring frei."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "Meisterschaft: Drachen-Pals",
+    "PASSIVE_Pas_God_Golden_Leaf": "Meisterschaft: Gras-Pals",
+    "PASSIVE_Pas_God_Golden_Electricity": "Meisterschaft: Elektro-Pals",
+    "PASSIVE_Pas_God_Golden_AllAtk": "Macht aller Pals",
+    "PASSIVE_Pas_God_Gaia_Earth": "Meisterschaft: Erd-Pals",
+    "PASSIVE_Pas_God_Gaia_Normal": "Meisterschaft: Neutrale Pals",
+    "PASSIVE_Pas_God_Gaia_Fire": "Meisterschaft: Feuer-Pals",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "Macht aller Pals",
+    "PASSIVE_Pas_God_Cursed_Dark": "Meisterschaft: Schatten-Pals",
+    "PASSIVE_Pas_God_Cursed_Ice": "Meisterschaft: Eis-Pals",
+    "PASSIVE_Pas_God_Cursed_Water": "Meisterschaft: Wasser-Pals",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "Macht aller Pals",
+    "PASSIVE_Pas_God_Warrior_Atk": "Macht des Kriegers",
+    "PASSIVE_Pas_God_Warrior_Carry": "Last des Kriegers",
+    "PASSIVE_Pas_God_Warrior_Speed": "Wut des Kriegers",
+    "PASSIVE_Pas_God_Warrior_Drain": "Durst des Kriegers"
+  }
+}

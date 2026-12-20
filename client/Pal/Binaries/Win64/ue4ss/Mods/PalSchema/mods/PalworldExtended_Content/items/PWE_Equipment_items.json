@@ -1,0 +1,1062 @@
+{
+  "HeadEquip025_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_HeadEquip025_5"
+  },
+  "HeadEquip026_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_HeadEquip026_5"
+  },
+  "HeadEquip028_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_HeadEquip028_5"
+  },
+  "HeadEquip031_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_HeadEquip031_5"
+  },
+  "HeadEquip032_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_HeadEquip032_5"
+  },
+  "FurHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_FurHelmet_5"
+  },
+  "Head011_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_1",
+    "PassiveSkill2": "PX_Eq_Eye_1",
+    "PassiveSkill3": "PX_Eq_Capture_1",
+    "PassiveSkill4": "PX_Eq_Carry_1",
+    "OverrideDescMsgID": "ITEM_DESC_Head011_5"
+  },
+  "CopperHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_CopperHelmet_5"
+  },
+  "Head003_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head003_5"
+  },
+  "Head004_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head004_5"
+  },
+  "Head012_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head012_5"
+  },
+  "Head013_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head013_5"
+  },
+  "Head014_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head014_5"
+  },
+  "Head015_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head015_5"
+  },
+  "Head016_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head016_5"
+  },
+  "Head017_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_2",
+    "PassiveSkill2": "PX_Eq_Eye_2",
+    "PassiveSkill3": "PX_Eq_Capture_2",
+    "PassiveSkill4": "PX_Eq_Carry_2",
+    "OverrideDescMsgID": "ITEM_DESC_Head017_5"
+  },
+  "Head005_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head005_5"
+  },
+  "Head007_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head007_5"
+  },
+  "Head008_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head008_5"
+  },
+  "Head009_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head009_5"
+  },
+  "Head001_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head001_5"
+  },
+  "Head002_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head002_5"
+  },
+  "Head006_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head006_5"
+  },
+  "Head010_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_3",
+    "PassiveSkill2": "PX_Eq_Eye_3",
+    "PassiveSkill3": "PX_Eq_Capture_3",
+    "PassiveSkill4": "PX_Eq_Carry_3",
+    "OverrideDescMsgID": "ITEM_DESC_Head010_5"
+  },
+  "IronHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_4",
+    "PassiveSkill2": "PX_Eq_Eye_4",
+    "PassiveSkill3": "PX_Eq_Capture_4",
+    "PassiveSkill4": "PX_Eq_Carry_4",
+    "OverrideDescMsgID": "ITEM_DESC_IronHelmet_5"
+  },
+  "YakushimaHeadEquip001_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_4",
+    "PassiveSkill2": "PX_Eq_Eye_4",
+    "PassiveSkill3": "PX_Eq_Capture_4",
+    "PassiveSkill4": "PX_Eq_Carry_4",
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaHeadEquip001_5"
+  },
+  "YakushimaHeadEquip002_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_4",
+    "PassiveSkill2": "PX_Eq_Eye_4",
+    "PassiveSkill3": "PX_Eq_Capture_4",
+    "PassiveSkill4": "PX_Eq_Carry_4",
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaHeadEquip002_5"
+  },
+  "YakushimaHeadEquip003_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_4",
+    "PassiveSkill2": "PX_Eq_Eye_4",
+    "PassiveSkill3": "PX_Eq_Capture_4",
+    "PassiveSkill4": "PX_Eq_Carry_4",
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaHeadEquip003_5"
+  },
+  "YakushimaHeadEquip004_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_4",
+    "PassiveSkill2": "PX_Eq_Eye_4",
+    "PassiveSkill3": "PX_Eq_Capture_4",
+    "PassiveSkill4": "PX_Eq_Carry_4",
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaHeadEquip004_5"
+  },
+  "StealHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_5",
+    "PassiveSkill2": "PX_Eq_Eye_5",
+    "PassiveSkill3": "PX_Eq_Capture_5",
+    "PassiveSkill4": "PX_Eq_Carry_5",
+    "OverrideDescMsgID": "ITEM_DESC_StealHelmet_5"
+  },
+  "PlasticHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_6",
+    "PassiveSkill2": "PX_Eq_Eye_6",
+    "PassiveSkill3": "PX_Eq_Capture_6",
+    "PassiveSkill4": "PX_Eq_Carry_6",
+    "OverrideDescMsgID": "ITEM_DESC_PlasticHelmet_5"
+  },
+  "SFHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_7",
+    "PassiveSkill2": "PX_Eq_Eye_7",
+    "PassiveSkill3": "PX_Eq_Capture_7",
+    "PassiveSkill4": "PX_Eq_Carry_7",
+    "OverrideDescMsgID": "ITEM_DESC_SFHelmet_5"
+  },
+  "AncientHelmet_5": {
+    "PassiveSkill": "PX_Eq_PalAtk_8",
+    "PassiveSkill2": "PX_Eq_Eye_8",
+    "PassiveSkill3": "PX_Eq_Capture_8",
+    "PassiveSkill4": "PX_Eq_Carry_8",
+    "OverrideDescMsgID": "ITEM_DESC_AncientHelmet_5"
+  },
+  "ClothArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_1",
+    "PassiveSkill3": "PX_Eq_Might_1",
+    "PassiveSkill4": "PX_Eq_Fortune_1",
+    "OverrideDescMsgID": "ITEM_DESC_ClothArmor_5"
+  },
+  "ClothArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_1",
+    "PassiveSkill3": "PX_Eq_Might_1",
+    "PassiveSkill4": "PX_Eq_Fortune_1",
+    "OverrideDescMsgID": "ITEM_DESC_ClothArmorHeat_5"
+  },
+  "ClothArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_1",
+    "PassiveSkill3": "PX_Eq_Might_1",
+    "PassiveSkill4": "PX_Eq_Fortune_1",
+    "OverrideDescMsgID": "ITEM_DESC_ClothArmorCold_5"
+  },
+  "FurArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_2",
+    "PassiveSkill3": "PX_Eq_Might_2",
+    "PassiveSkill4": "PX_Eq_Fortune_2",
+    "OverrideDescMsgID": "ITEM_DESC_FurArmor_5"
+  },
+  "FurArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_2",
+    "PassiveSkill3": "PX_Eq_Might_2",
+    "PassiveSkill4": "PX_Eq_Fortune_2",
+    "OverrideDescMsgID": "ITEM_DESC_FurArmorHeat_5"
+  },
+  "FurArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_2",
+    "PassiveSkill3": "PX_Eq_Might_2",
+    "PassiveSkill4": "PX_Eq_Fortune_2",
+    "OverrideDescMsgID": "ITEM_DESC_FurArmorCold_5"
+  },
+  "CopperArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_3",
+    "PassiveSkill3": "PX_Eq_Might_3",
+    "PassiveSkill4": "PX_Eq_Fortune_3",
+    "OverrideDescMsgID": "ITEM_DESC_CopperArmor_5"
+  },
+  "CopperArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_3",
+    "PassiveSkill3": "PX_Eq_Might_3",
+    "PassiveSkill4": "PX_Eq_Fortune_3",
+    "OverrideDescMsgID": "ITEM_DESC_CopperArmorHeat_5"
+  },
+  "CopperArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_3",
+    "PassiveSkill3": "PX_Eq_Might_3",
+    "PassiveSkill4": "PX_Eq_Fortune_3",
+    "OverrideDescMsgID": "ITEM_DESC_CopperArmorCold_5"
+  },
+  "IronArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_4",
+    "PassiveSkill3": "PX_Eq_Might_4",
+    "PassiveSkill4": "PX_Eq_Fortune_4",
+    "OverrideDescMsgID": "ITEM_DESC_IronArmor_5"
+  },
+  "IronArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_4",
+    "PassiveSkill3": "PX_Eq_Might_4",
+    "PassiveSkill4": "PX_Eq_Fortune_4",
+    "OverrideDescMsgID": "ITEM_DESC_IronArmorHeat_5"
+  },
+  "IronArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_4",
+    "PassiveSkill3": "PX_Eq_Might_4",
+    "PassiveSkill4": "PX_Eq_Fortune_4",
+    "OverrideDescMsgID": "ITEM_DESC_IronArmorCold_5"
+  },
+  "YakushimaArmor001_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_4",
+    "PassiveSkill3": "PX_Eq_Might_4",
+    "PassiveSkill4": "PX_Eq_Fortune_4",
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaArmor001_5"
+  },
+  "StealArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_5",
+    "PassiveSkill3": "PX_Eq_Might_5",
+    "PassiveSkill4": "PX_Eq_Fortune_5",
+    "OverrideDescMsgID": "ITEM_DESC_StealArmor_5"
+  },
+  "StealArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_5",
+    "PassiveSkill3": "PX_Eq_Might_5",
+    "PassiveSkill4": "PX_Eq_Fortune_5",
+    "OverrideDescMsgID": "ITEM_DESC_StealArmorHeat_5"
+  },
+  "StealArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_5",
+    "PassiveSkill3": "PX_Eq_Might_5",
+    "PassiveSkill4": "PX_Eq_Fortune_5",
+    "OverrideDescMsgID": "ITEM_DESC_StealArmorCold_5"
+  },
+  "PlasticArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_6",
+    "PassiveSkill3": "PX_Eq_Might_6",
+    "PassiveSkill4": "PX_Eq_Fortune_6",
+    "OverrideDescMsgID": "ITEM_DESC_PlasticArmor_5"
+  },
+  "PlasticArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_6",
+    "PassiveSkill3": "PX_Eq_Might_6",
+    "PassiveSkill4": "PX_Eq_Fortune_6",
+    "OverrideDescMsgID": "ITEM_DESC_PlasticArmorHeat_5"
+  },
+  "PlasticArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_6",
+    "PassiveSkill3": "PX_Eq_Might_6",
+    "PassiveSkill4": "PX_Eq_Fortune_6",
+    "OverrideDescMsgID": "ITEM_DESC_PlasticArmorCold_5"
+  },
+  "PlasticArmorWeight_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_6",
+    "PassiveSkill3": "PX_Eq_Might_6",
+    "PassiveSkill4": "PX_Eq_Fortune_6",
+    "OverrideDescMsgID": "ITEM_DESC_PlasticArmorWeight_5"
+  },
+  "Octavia001_Armor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_6",
+    "PassiveSkill3": "PX_Eq_Might_6",
+    "PassiveSkill4": "PX_Eq_Fortune_6",
+    "OverrideDescMsgID": "ITEM_DESC_Octavia001_Armor_5"
+  },
+  "Octavia002_Armor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_7",
+    "PassiveSkill3": "PX_Eq_Might_7",
+    "PassiveSkill4": "PX_Eq_Fortune_7",
+    "OverrideDescMsgID": "ITEM_DESC_Octavia002_Armor_5"
+  },
+  "SFArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_7",
+    "PassiveSkill3": "PX_Eq_Might_7",
+    "PassiveSkill4": "PX_Eq_Fortune_7",
+    "OverrideDescMsgID": "ITEM_DESC_SFArmor_5"
+  },
+  "SFArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_7",
+    "PassiveSkill3": "PX_Eq_Might_7",
+    "PassiveSkill4": "PX_Eq_Fortune_7",
+    "OverrideDescMsgID": "ITEM_DESC_SFArmorHeat_5"
+  },
+  "SFArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_7",
+    "PassiveSkill3": "PX_Eq_Might_7",
+    "PassiveSkill4": "PX_Eq_Fortune_7",
+    "OverrideDescMsgID": "ITEM_DESC_SFArmorCold_5"
+  },
+  "SFArmorWeight_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_7",
+    "PassiveSkill3": "PX_Eq_Might_7",
+    "PassiveSkill4": "PX_Eq_Fortune_7",
+    "OverrideDescMsgID": "ITEM_DESC_SFArmorWeight_5"
+  },
+  "AncientArmor_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_8",
+    "PassiveSkill3": "PX_Eq_Might_8",
+    "PassiveSkill4": "PX_Eq_Fortune_8",
+    "OverrideDescMsgID": "ITEM_DESC_AncientArmor_5"
+  },
+  "AncientArmorHeat_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_8",
+    "PassiveSkill3": "PX_Eq_Might_8",
+    "PassiveSkill4": "PX_Eq_Fortune_8",
+    "OverrideDescMsgID": "ITEM_DESC_AncientArmorHeat_5"
+  },
+  "AncientArmorCold_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_8",
+    "PassiveSkill3": "PX_Eq_Might_8",
+    "PassiveSkill4": "PX_Eq_Fortune_8",
+    "OverrideDescMsgID": "ITEM_DESC_AncientArmorCold_5"
+  },
+  "AncientArmorWeight_5": {
+    "PassiveSkill": "PX_Eq_Climate",
+    "PassiveSkill2": "PX_Eq_Def_8",
+    "PassiveSkill3": "PX_Eq_Might_8",
+    "PassiveSkill4": "PX_Eq_Fortune_8",
+    "OverrideDescMsgID": "ITEM_DESC_AncientArmorWeight_5"
+  },
+  "SphereModule_Heavy": {
+    "PassiveSkill2": "PX_Mod_Capture_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereModule_Curve": {
+    "PassiveSkill2": "PX_Mod_Capture_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereLauncher_Once": {
+    "PassiveSkill2": "PX_Mod_Capture_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereModule_Sniper": {
+    "PassiveSkill2": "PX_Mod_Capture_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereModule_Curve2": {
+    "PassiveSkill2": "PX_Mod_Capture_4",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereLauncher": {
+    "PassiveSkill2": "PX_Mod_Capture_4",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereModule_Sniper2": {
+    "PassiveSkill2": "PX_Mod_Capture_5",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "SphereModule_Homing": {
+    "PassiveSkill2": "PX_Mod_Capture_6",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "HomingSphereLauncher": {
+    "PassiveSkill2": "PX_Mod_Capture_6",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_HP_1": {
+    "PassiveSkill2": "PX_Acc_Regen_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_HP_1"
+  },
+  "Accessory_HP_2": {
+    "PassiveSkill2": "PX_Acc_Regen_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_HP_3": {
+    "PassiveSkill2": "PX_Acc_Regen_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_HP_3"
+  },
+  "Accessory_AT_1": {
+    "PassiveSkill2": "PX_Acc_Leech_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_AT_1"
+  },
+  "Accessory_AT_2": {
+    "PassiveSkill2": "PX_Acc_Leech_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_AT_3": {
+    "PassiveSkill2": "PX_Acc_Leech_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_AT_3"
+  },
+  "Accessory_defense_1": {
+    "PassiveSkill2": "PX_Acc_Blast_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_defense_1"
+  },
+  "Accessory_defense_2": {
+    "PassiveSkill2": "PX_Acc_Blast_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_defense_3": {
+    "PassiveSkill2": "PX_Acc_Blast_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_defense_3"
+  },
+  "Accessory_WorkSpeed_1": {
+    "PassiveSkill2": "PX_Acc_Gather_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_WorkSpeed_1"
+  },
+  "Accessory_WorkSpeed_2": {
+    "PassiveSkill2": "PX_Acc_Gather_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_WorkSpeed_3": {
+    "PassiveSkill2": "PX_Acc_Gather_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_WorkSpeed_3"
+  },
+  "Accessory_HeatResist_1": {
+    "PassiveSkill2": "PX_Acc_FireSkin_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_HeatResist_1"
+  },
+  "Accessory_HeatResist_2": {
+    "PassiveSkill2": "PX_Acc_FireSkin_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_HeatResist_3": {
+    "PassiveSkill2": "PX_Acc_FireSkin_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_HeatResist_3"
+  },
+  "Accessory_CoolResist_1": {
+    "PassiveSkill2": "PX_Acc_FrostSkin_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_CoolResist_1"
+  },
+  "Accessory_CoolResist_2": {
+    "PassiveSkill2": "PX_Acc_FrostSkin_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_CoolResist_3": {
+    "PassiveSkill2": "PX_Acc_FrostSkin_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_CoolResist_3"
+  },
+  "Accessory_HeatColdResist_1": {
+    "PassiveSkill2": "PX_Acc_Wayfarer_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_HeatColdResist_1"
+  },
+  "Accessory_HeatColdResist_2": {
+    "PassiveSkill2": "PX_Acc_Wayfarer_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_HeatColdResist_3": {
+    "PassiveSkill2": "PX_Acc_Wayfarer_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_HeatColdResist_3"
+  },
+  "Accessory_NormalResist_1": {
+    "PassiveSkill2": "PX_Acc_WardNormal_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_NormalResist_1"
+  },
+  "Accessory_NormalResist_2": {
+    "PassiveSkill2": "PX_Acc_WardNormal_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_NormalResist_3": {
+    "PassiveSkill2": "PX_Acc_WardNormal_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_NormalResist_3"
+  },
+  "Accessory_FireResist_1": {
+    "PassiveSkill2": "PX_Acc_WardFire_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_FireResist_1"
+  },
+  "Accessory_FireResist_2": {
+    "PassiveSkill2": "PX_Acc_WardFire_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_FireResist_3": {
+    "PassiveSkill2": "PX_Acc_WardFire_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_FireResist_3"
+  },
+  "Accessory_AquaResist_1": {
+    "PassiveSkill2": "PX_Acc_WardWater_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_AquaResist_1"
+  },
+  "Accessory_AquaResist_2": {
+    "PassiveSkill2": "PX_Acc_WardWater_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_AquaResist_3": {
+    "PassiveSkill2": "PX_Acc_WardWater_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_AquaResist_3"
+  },
+  "Accessory_ThunderResist_1": {
+    "PassiveSkill2": "PX_Acc_WardElectricity_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_ThunderResist_1"
+  },
+  "Accessory_ThunderResist_2": {
+    "PassiveSkill2": "PX_Acc_WardElectricity_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_ThunderResist_3": {
+    "PassiveSkill2": "PX_Acc_WardElectricity_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_ThunderResist_3"
+  },
+  "Accessory_LeafResist_1": {
+    "PassiveSkill2": "PX_Acc_WardLeaf_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_LeafResist_1"
+  },
+  "Accessory_LeafResist_2": {
+    "PassiveSkill2": "PX_Acc_WardLeaf_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_LeafResist_3": {
+    "PassiveSkill2": "PX_Acc_WardLeaf_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_LeafResist_3"
+  },
+  "Accessory_IceResist_1": {
+    "PassiveSkill2": "PX_Acc_WardIce_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_IceResist_1"
+  },
+  "Accessory_IceResist_2": {
+    "PassiveSkill2": "PX_Acc_WardIce_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_IceResist_3": {
+    "PassiveSkill2": "PX_Acc_WardIce_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_IceResist_3"
+  },
+  "Accessory_EarthResist_1": {
+    "PassiveSkill2": "PX_Acc_WardEarth_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_EarthResist_1"
+  },
+  "Accessory_EarthResist_2": {
+    "PassiveSkill2": "PX_Acc_WardEarth_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_EarthResist_3": {
+    "PassiveSkill2": "PX_Acc_WardEarth_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_EarthResist_3"
+  },
+  "Accessory_DarkResist_1": {
+    "PassiveSkill2": "PX_Acc_WardDark_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_DarkResist_1"
+  },
+  "Accessory_DarkResist_2": {
+    "PassiveSkill2": "PX_Acc_WardDark_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_DarkResist_3": {
+    "PassiveSkill2": "PX_Acc_WardDark_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_DarkResist_3"
+  },
+  "Accessory_DragonResist_1": {
+    "PassiveSkill2": "PX_Acc_WardDragon_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_DragonResist_1"
+  },
+  "Accessory_DragonResist_2": {
+    "PassiveSkill2": "PX_Acc_WardDragon_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_DragonResist_3": {
+    "PassiveSkill2": "PX_Acc_WardDragon_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_DragonResist_3"
+  },
+  "Accessory_MaxWeightUp_01": {
+    "PassiveSkill2": "PX_Acc_Mule_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_MaxWeightUp_01"
+  },
+  "Accessory_MaxWeightUp_02": {
+    "PassiveSkill2": "PX_Acc_Mule_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_MaxWeightUp_03": {
+    "PassiveSkill2": "PX_Acc_Mule_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Accessory_MaxWeightUp_03"
+  },
+  "Otomo_ElementBoost_Normal_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Normal_1"
+  },
+  "Otomo_ElementBoost_Normal_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Normal_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Normal_3"
+  },
+  "Otomo_ElementBoost_Fire_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Fire_1"
+  },
+  "Otomo_ElementBoost_Fire_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Fire_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Fire_3"
+  },
+  "Otomo_ElementBoost_Water_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Water_1"
+  },
+  "Otomo_ElementBoost_Water_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Water_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Water_3"
+  },
+  "Otomo_ElementBoost_Electricity_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Electricity_1"
+  },
+  "Otomo_ElementBoost_Electricity_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Electricity_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Electricity_3"
+  },
+  "Otomo_ElementBoost_Leaf_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Leaf_1"
+  },
+  "Otomo_ElementBoost_Leaf_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Leaf_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Leaf_3"
+  },
+  "Otomo_ElementBoost_Ice_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Ice_1"
+  },
+  "Otomo_ElementBoost_Ice_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Ice_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Ice_3"
+  },
+  "Otomo_ElementBoost_Earth_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Earth_1"
+  },
+  "Otomo_ElementBoost_Earth_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Earth_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Earth_3"
+  },
+  "Otomo_ElementBoost_Dark_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Dark_1"
+  },
+  "Otomo_ElementBoost_Dark_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Dark_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Dark_3"
+  },
+  "Otomo_ElementBoost_Dragon_1": {
+    "PassiveSkill2": "PX_Acc_Drill_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Dragon_1"
+  },
+  "Otomo_ElementBoost_Dragon_2": {
+    "PassiveSkill2": "PX_Acc_Drill_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_ElementBoost_Dragon_3": {
+    "PassiveSkill2": "PX_Acc_Drill_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_ElementBoost_Dragon_3"
+  },
+  "Otomo_Attack_up1": {
+    "PassiveSkill2": "PX_Acc_FuryLink_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_Attack_up1"
+  },
+  "Otomo_Attack_up2": {
+    "PassiveSkill2": "PX_Acc_FuryLink_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_Attack_up3": {
+    "PassiveSkill2": "PX_Acc_FuryLink_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_Attack_up3"
+  },
+  "Otomo_Defense_up1": {
+    "PassiveSkill2": "PX_Acc_GuardLink_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_Defense_up1"
+  },
+  "Otomo_Defense_up2": {
+    "PassiveSkill2": "PX_Acc_GuardLink_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_Defense_up3": {
+    "PassiveSkill2": "PX_Acc_GuardLink_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_Defense_up3"
+  },
+  "Otomo_PalExp_Increase_1": {
+    "PassiveSkill2": "PX_Acc_Kinship_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_PalExp_Increase_1"
+  },
+  "Otomo_PalExp_Increase_2": {
+    "PassiveSkill2": "PX_Acc_Kinship_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_PalExp_Increase_3": {
+    "PassiveSkill2": "PX_Acc_Kinship_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None",
+    "OverrideDescMsgID": "ITEM_DESC_Otomo_PalExp_Increase_3"
+  },
+  "Accessory_Nonkilling": {
+    "PassiveSkill2": "PX_Acc_Gentle_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_NonkChecker_1": {
+    "PassiveSkill2": "PX_Acc_Keen_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_TalentChecker": {
+    "PassiveSkill": "PX_Acc_Study_1",
+    "PassiveSkill2": "None",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "GasMask": {
+    "PassiveSkill2": "PX_Acc_Filter_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_ExplosionResist": {
+    "PassiveSkill2": "PX_Acc_Shock_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_Avoid_1": {
+    "PassiveSkill2": "PX_Acc_Afterimage_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_PalConfidence_Increase_1": {
+    "PassiveSkill2": "PX_Acc_Devotion_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_JumpPower_Increase": {
+    "PassiveSkill2": "PX_Acc_Light_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_JumpCount_Increase1": {
+    "PassiveSkill2": "PX_Acc_Grace_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_JumpCount_Increase2": {
+    "PassiveSkill2": "PX_Acc_Grace_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_JumpCount_Increase3": {
+    "PassiveSkill2": "PX_Acc_Grace_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_AirDash1": {
+    "PassiveSkill2": "PX_Acc_Tailwind_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_AirDash2": {
+    "PassiveSkill2": "PX_Acc_Tailwind_2",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_AirDash3": {
+    "PassiveSkill2": "PX_Acc_Tailwind_3",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Accessory_AirDash4": {
+    "PassiveSkill2": "PX_Acc_Tailwind_4",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  },
+  "Otomo_MoveSpeed_up_1": {
+    "PassiveSkill2": "PX_Acc_Pace_1",
+    "PassiveSkill3": "None",
+    "PassiveSkill4": "None"
+  }
+}

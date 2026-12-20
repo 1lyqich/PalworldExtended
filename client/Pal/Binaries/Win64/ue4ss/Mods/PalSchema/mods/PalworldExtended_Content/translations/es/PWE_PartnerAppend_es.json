@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(Velocidad de movimiento sobre montura: aumento del <Status_Up>30 %</>)",
+    "RideSpeedUp_Rank_3": "(Velocidad de movimiento sobre montura: aumento del <Status_Up>36 %</>)",
+    "RideSpeedUp_Rank_4": "(Velocidad de movimiento sobre montura: aumento del <Status_Up>45 %</>)",
+    "RideSpeedUp_Rank_5": "(Velocidad de movimiento sobre montura: aumento del <Status_Up>60 %</>)",
+    "SwimSpeedUp_Rank_2": "(Velocidad de movimiento en el agua: aumento del <Status_Up>30 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(Velocidad de movimiento en el agua: aumento del <Status_Up>30 %</>/Reducción del tiempo de espera: <Status_Up>poca</>)",
+    "SwimSpeedUp_Rank_3": "(Velocidad de movimiento en el agua: aumento del <Status_Up>42 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(Velocidad de movimiento en el agua: aumento del <Status_Up>42 %</>/Reducción del tiempo de espera: <Status_Up>media</>)",
+    "SwimSpeedUp_Rank_4": "(Velocidad de movimiento en el agua: aumento del <Status_Up>54 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(Velocidad de movimiento en el agua: aumento del <Status_Up>54 %</>/ Reducción del tiempo de espera: <Status_Up>grande</>)",
+    "SwimSpeedUp_Rank_5": "(Velocidad de movimiento en el agua: aumento del <Status_Up>75 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(Velocidad de movimiento en el agua: aumento del <Status_Up>75 %</>/Reducción del tiempo de espera: <Status_Up>enorme</>)"
+  }
+}

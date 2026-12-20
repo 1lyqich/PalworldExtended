@@ -1,0 +1,102 @@
+{
+  "DT_ItemRecipeDataTable": {
+    "PalUpgradeStone2_1": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone1_2": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone3_2": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone2_3": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone3_4": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone4_3": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    }
+  },
+  "DT_ItemRecipeDataTable_Common": {
+    "PalUpgradeStone2_1": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone1_2": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone3_2": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone2_3": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone3_4": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    },
+    "PalUpgradeStone4_3": {
+      "Product_Id": "None",
+      "Product_Count": 0,
+      "Material1_Id": "None",
+      "Material1_Count": 0,
+      "Material2_Id": "None",
+      "Material2_Count": 0
+    }
+  }
+}

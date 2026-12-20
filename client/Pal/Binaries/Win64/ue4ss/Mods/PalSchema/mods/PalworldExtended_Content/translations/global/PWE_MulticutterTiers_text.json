@@ -1,0 +1,30 @@
+{
+ "DT_ItemNameText": {
+  "ITEM_NAME_LaserMiningTool_God": "God Plasma Multicutter",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God": "God Plasma Multicutter Schematic",
+  "ITEM_NAME_LaserMiningTool_God2": "Plasma Multicutter II",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God2": "Plasma Multicutter II Schematic",
+  "ITEM_NAME_LaserMiningTool_God3": "Plasma Multicutter III",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God3": "Plasma Multicutter III Schematic",
+  "ITEM_NAME_LaserMiningTool_God4": "Plasma Multicutter IV",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God4": "Plasma Multicutter IV Schematic",
+  "ITEM_NAME_LaserMiningTool_God5": "Plasma Multicutter V",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God5": "Plasma Multicutter V Schematic",
+  "ITEM_NAME_LaserMiningTool_God6": "Plasma Multicutter VI",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God6": "Plasma Multicutter VI Schematic",
+  "ITEM_NAME_LaserMiningTool_God7": "Plasma Multicutter VII",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God7": "Plasma Multicutter VII Schematic",
+  "ITEM_NAME_LaserMiningTool_God8": "Plasma Multicutter VIII",
+  "ITEM_NAME_Blueprint_LaserMiningTool_God8": "Plasma Multicutter VIII Schematic"
+ },
+ "DT_ItemDescriptionText": {
+  "ITEM_DESC_LaserMiningTool_God": "A divine version of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God2": "Tier II of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God3": "Tier III of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God4": "Tier IV of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God5": "Tier V of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God6": "Tier VI of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God7": "Tier VII of the Plasma Multicutter.",
+  "ITEM_DESC_LaserMiningTool_God8": "Tier VIII of the Plasma Multicutter."
+ }
+}

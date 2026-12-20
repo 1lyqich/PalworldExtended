@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "Метеоритная кирка",
+    "ITEM_NAME_Axe_Meteor": "Метеоритный топор",
+    "ITEM_NAME_Spear_Meteor": "Метеоритное копьё",
+    "ITEM_NAME_Armor_Meteor": "Метеоритная броня",
+    "ITEM_NAME_Helmet_Meteor": "Метеоритный шлем",
+    "ITEM_NAME_Accessory_Meteor": "Метеоритное кольцо"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "Кирка, выкованная из осколков метеорита. Легко раскалывает камень и руду.",
+    "ITEM_DESC_Axe_Meteor": "Топор, выкованный из осколков метеорита. Легко валит деревья.",
+    "ITEM_DESC_Spear_Meteor": "Копьё, выкованное из 750 осколков метеорита. Намного сильнее всего остального на этом этапе.",
+    "ITEM_DESC_Armor_Meteor": "Лёгкая броня, выкованная из 750 осколков метеорита.",
+    "ITEM_DESC_Helmet_Meteor": "Шлем, выкованный из 750 осколков метеорита. Наведитесь на дикого Пала, чтобы увидеть его реальные характеристики, таланты и пассивные навыки.",
+    "ITEM_DESC_Accessory_Meteor": "Кольцо, выкованное из 750 осколков метеорита. Атака, трофеи и скорость работы."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "Метеоритный шахтёр",
+    "PASSIVE_NAME_PWELogging": "Метеоритный лесоруб",
+    "PASSIVE_NAME_PWEGather2": "Собиратель II",
+    "PASSIVE_NAME_PWEGather3": "Собиратель III",
+    "PASSIVE_NAME_PWEGather4": "Собиратель IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "Метеоритный собиратель",
+    "PASSIVE_NAME_PWEGatherLaser": "Лазерный собиратель",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "Метеоритный рюкзак",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "Метеоритная мощь",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "Метеоритная удача",
+    "PASSIVE_NAME_PWEMeteorRingWork": "Метеоритный ремесленник"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "Урон при добыче +1000%",
+    "PASSIVE_DESC_PWELogging": "Урон при рубке +1000%",
+    "PASSIVE_DESC_PWEGather2": "Добыча дерева и камня +50%",
+    "PASSIVE_DESC_PWEGather3": "Добыча дерева и камня +150%",
+    "PASSIVE_DESC_PWEGather4": "Добыча дерева и камня +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "Добыча дерева и камня +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "Добыча дерева и камня +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "Атака напарника +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "Атака +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "Выпадение предметов +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "Скорость работы +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "Метеоритная кирка",
+    "NAME_RECIPE_Axe_Meteor": "Метеоритный топор",
+    "NAME_RECIPE_Spear_Meteor": "Метеоритное копьё",
+    "NAME_RECIPE_Armor_Meteor": "Метеоритная броня",
+    "NAME_RECIPE_Helmet_Meteor": "Метеоритный шлем",
+    "NAME_RECIPE_Accessory_Meteor": "Метеоритное кольцо"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "Кирка, выкованная из 100 осколков метеорита. Урон при добыче +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "Топор, выкованный из 100 осколков метеорита. Урон при рубке +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "Копьё, выкованное из 750 осколков метеорита. Намного сильнее всего остального на этом этапе.",
+    "DESC_RECIPE_Armor_Meteor": "Лёгкая броня, выкованная из 750 осколков метеорита.",
+    "DESC_RECIPE_Helmet_Meteor": "Шлем, выкованный из 750 осколков метеорита. Наведитесь на дикого Пала, чтобы увидеть его реальные характеристики, таланты и пассивные навыки.",
+    "DESC_RECIPE_Accessory_Meteor": "Кольцо, выкованное из 750 осколков метеорита. Атака, трофеи и скорость работы."
+  }
+}

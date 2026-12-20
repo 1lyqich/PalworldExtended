@@ -1,0 +1,249 @@
+{
+  "BP_PalGameSetting_C": {
+    "MaxUseablePoint_SumStatusPointAndExStatusPoint_PerParameter": 100000.0,
+    "AddPowerPerStatusPoint": 1.0,
+    "AddMaxSPPerStatusPoint": 10.0,
+    "AddMaxHPPerStatusPoint": 20.0,
+    "AddMaxInventoryWeightPerStatusPoint": 30.0,
+    "AddWorkSpeedPerStatusPoint": 20.0,
+    "DefaultMaxInventoryWeight": 200.0,
+    "PalBoxReviveTime": 2.0,
+    "GuildChestSlotNum": 324,
+    "Arena_RankPoint_WinToPlayer": 150,
+    "Arena_RankPoint_WinToNPC": 100,
+    "Arena_RankPoint_Lose": -25,
+    "AwakeningStatusMultiply": 1.25,
+    "StatusCalculate_GenkaiToppa_PerAdd": 0.1,
+    "CharacterRankUpRequiredNumMap": [
+      {
+        "Key": 1,
+        "Value": 2
+      },
+      {
+        "Key": 2,
+        "Value": 4
+      },
+      {
+        "Key": 3,
+        "Value": 6
+      },
+      {
+        "Key": 4,
+        "Value": 12
+      }
+    ],
+    "BossOrRarePal_TalentMin": 75,
+    "EnemyCampRespawnCoolTime": 10.0,
+    "LongPressInterval_GetHatchedPal": 1.0,
+    "LongPressInterval_EnemyCampCage": 2.0,
+    "LongPressInterval_TreasureMapPoint": 2.0,
+    "worldmapUIMaskClearSize": 20000.0
+  },
+  "BP_BuildObject_ItemChest_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_ItemChest_02_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 144
+    }
+  },
+  "BP_BuildObject_ItemChest_03_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 240
+    }
+  },
+  "BP_BuildObject_ItemChest_04_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 324
+    }
+  },
+  "BP_BuildObject_CoolerBox_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Refrigerator_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 150
+    }
+  },
+  "BP_BuildObject_Barrel_Wood_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 48
+    }
+  },
+  "BP_BuildObject_Box_Wood_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Shelf_Wood_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Shelf_Cask_Wood_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 90
+    }
+  },
+  "BP_BuildObject_Shelf_Hang01_Wood_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 12
+    }
+  },
+  "BP_BuildObject_Tansu_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Shelf01_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Shelf02_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 120
+    }
+  },
+  "BP_BuildObject_Shelf03_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Shelf04_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 42
+    }
+  },
+  "BP_BuildObject_Shelf05_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 72
+    }
+  },
+  "BP_BuildObject_Shelf06_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 90
+    }
+  },
+  "BP_BuildObject_Shelf07_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 90
+    }
+  },
+  "BP_BuildObject_Shelf01_Wall_Stone_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 18
+    }
+  },
+  "BP_BuildObject_Shelf01_Wall_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 18
+    }
+  },
+  "BP_BuildObject_Shelf01_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 90
+    }
+  },
+  "BP_BuildObject_Shelf02_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 90
+    }
+  },
+  "BP_BuildObject_Shelf03_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 120
+    }
+  },
+  "BP_BuildObject_Shelf04_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 120
+    }
+  },
+  "BP_BuildObject_Container01_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 240
+    }
+  },
+  "BP_BuildObject_Box01_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_Box02_Iron_C": {
+    "PalMapObjectItemChestParameter": {
+      "SlotNum": 60
+    }
+  },
+  "BP_BuildObject_DismantlingConveyor_C": {
+    "ConvertCharacterToItemParameter": {
+      "ContainerSlotNum": 24
+    }
+  },
+  "BP_WingGlider_C": {
+    "JetpackFuelConsumptionPerSecond": 2.5,
+    "JetpackBoostFuelConsumptionPerSecond": 5.0
+  },
+  "BP_BuildObject_Factory_Money_C": {
+    "ItemConverterParameter": {
+      "TargetTypesA": {
+        "Items": [
+          "Essential"
+        ]
+      }
+    }
+  },
+  "BP_BuildObject_Crusher_C": {
+    "ItemConverterParameter": {
+      "TargetTypesA": {
+        "Items": [
+          "Essential"
+        ]
+      }
+    }
+  },
+  "BP_BuildObject_IceCrusher_C": {
+    "ItemConverterParameter": {
+      "TargetTypesA": {
+        "Items": [
+          "Essential"
+        ]
+      }
+    }
+  },
+  "BP_MapObject_TreasureBox_RequiredLongHold_Junk_C": {
+    "LongHoldInteractDuration": 1.0
+  },
+  "BP_MapObject_TreasureBox_OilrigGoal_C": {
+    "LongHoldInteractDuration": 2.0
+  },
+  "BP_Player_Female_C": {
+    "CharacterMovement": {
+      "SprintMaxSpeed": 600.0,
+      "SprintMaxAcceleration": 1228.8,
+      "SprintYawRate": 0.84,
+      "GliderMaxSpeed": 420.0,
+      "GliderGravityScale": 0.015,
+      "SlidingStartSpeed": 600.0,
+      "SlidingMaxSpeed": 1800.0,
+      "ClimbMaxSpeed": 150.0,
+      "RollingMaxSpeed": 6000.0,
+      "GravityScale": 1.6,
+      "MaxStepHeight": 72.0,
+      "JumpZVelocity": 840.0,
+      "MaxWalkSpeed": 420.0,
+      "MaxWalkSpeedCrouched": 300.0,
+      "MaxSwimSpeed": 300.0
+    }
+  },
+  "BP_MapObject_TreasureBox_FishingJunkSpot_Junk_Rank1_C": {
+    "LongHoldInteractDuration": 1.0
+  },
+  "BP_MapObject_TreasureBox_FishingJunkSpot_Junk_Rank2_C": {
+    "LongHoldInteractDuration": 1.0
+  }
+}

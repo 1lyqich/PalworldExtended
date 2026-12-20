@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(Reittempo: +<Status_Up>30 %</>)",
+    "RideSpeedUp_Rank_3": "(Reittempo: +<Status_Up>36 %</>)",
+    "RideSpeedUp_Rank_4": "(Reittempo: +<Status_Up>45 %</>)",
+    "RideSpeedUp_Rank_5": "(Reittempo: +<Status_Up>60 %</>)",
+    "SwimSpeedUp_Rank_2": "(Bewegungstempo auf dem Wasser: +<Status_Up>30 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(Bewegungstempo auf dem Wasser: +<Status_Up>30 %</> & Abklingzeitreduktion: <Status_Up>S</>)",
+    "SwimSpeedUp_Rank_3": "(Bewegungstempo auf dem Wasser: +<Status_Up>42 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(Bewegungstempo auf dem Wasser: +<Status_Up>42 %</> & Abklingzeitreduktion: <Status_Up>M</>)",
+    "SwimSpeedUp_Rank_4": "(Bewegungstempo auf dem Wasser: +<Status_Up>54 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(Bewegungstempo auf dem Wasser: +<Status_Up>54 %</> & Abklingzeitreduktion: <Status_Up>L</>)",
+    "SwimSpeedUp_Rank_5": "(Bewegungstempo auf dem Wasser: +<Status_Up>75 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(Bewegungstempo auf dem Wasser: +<Status_Up>75 %</> & Abklingzeitreduktion: <Status_Up>XL</>)"
+  }
+}

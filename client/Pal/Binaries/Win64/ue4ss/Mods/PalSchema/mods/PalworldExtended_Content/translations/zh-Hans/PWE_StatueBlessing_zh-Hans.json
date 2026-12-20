@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "雕像祝福：探索者",
+    "PASSIVE_NAME_PXRelicB": "雕像祝福：猎人",
+    "PASSIVE_NAME_PXRelicM": "精通祝福",
+    "PASSIVE_NAME_PXRelicP": "雕像祝福：猎人（帕鲁）",
+    "PASSIVE_NAME_PXRelicC": "雕像祝福：家园",
+    "PASSIVE_NAME_PXConquerCD": "征服者：快速恢复",
+    "PASSIVE_NAME_PXAwakenWork": "觉醒劳工"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "坠落伤害 -{EffectValue1}%\r\n斧头对树木的伤害 +{EffectValue2}%\r\n镐对岩石的伤害 +{EffectValue3}%\r\n最大负重 +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "攻击+{EffectValue1}%\r\n伙伴帕鲁攻击 +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "斧头对树木的伤害 +{EffectValue1}%\r\n镐对岩石的伤害 +{EffectValue2}%\r\n木材和石头产量 +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "攻击+{EffectValue1}%",
+    "PASSIVE_DESC_PXRelicC": "据点帕鲁：攻击 +{EffectValue1}%，防御 +{EffectValue2}%，\r\n最大HP +{EffectValue3}%，工作速度 +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "角色主动技能冷却时间 -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "工作速度 +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "使用球时提升捕获力。\r\nExtended：据点帕鲁：每级攻击 +1%",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "让玩家更不容易饥饿。\r\nExtended：每级最大负重 +1,000",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "提升玩家游泳速度，并减少游泳时的精力消耗。\r\nExtended：每级敌人物品掉落 +2.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "让背包中的食物更不容易腐坏。\r\nExtended：据点帕鲁：每级防御 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "提升玩家的跳跃力。\r\nExtended：据点帕鲁：每级最大HP +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "提升玩家滑翔速度，并减少滑翔时的精力消耗。\r\nExtended：据点帕鲁：每级工作速度 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "提升玩家攀爬速度，并减少攀爬时的精力消耗。\r\nExtended：每级坠落伤害 -5%",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "让玩家更不容易陷入异常状态。\r\nExtended：每级斧头对树木的伤害 +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "减少骑乘奔跑时的精力消耗。\r\nExtended：每级镐对岩石的伤害 +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "投出的球会追踪目标。\r\nExtended：每级幸运帕鲁几率 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "提升获得的经验。（部分额外经验例外）\r\nExtended：每级捕食者帕鲁几率 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "提升野生帕鲁拥有更好被动技能的几率。\r\nExtended：每级捕食者帕鲁掉落 +5%",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "提升玩家的移动速度。\r\nExtended：每级你和伙伴帕鲁攻击 +2%"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "学者之锋 I",
+    "PASSIVE_NAME_PWEMultiMastery2": "学者之锋 II",
+    "PASSIVE_NAME_PWEMultiMastery3": "学者之锋 III",
+    "PASSIVE_NAME_PWEMultiMastery4": "学者之锋 IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "学者之锋 V",
+    "PASSIVE_NAME_PWEMultiMastery6": "学者之锋 VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "学者之锋 VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "学者之锋 VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "学者之锋 IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "采矿大师和伐木大师经验 +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "采矿大师和伐木大师经验 +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "采矿大师和伐木大师经验 +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "采矿大师和伐木大师经验 +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "采矿大师和伐木大师经验 +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "采矿大师和伐木大师经验 +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "采矿大师和伐木大师经验 +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "采矿大师和伐木大师经验 +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "采矿大师和伐木大师经验 +1300%"
+  }
+}

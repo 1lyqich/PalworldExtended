@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "조각상의 축복: 탐험가",
+    "PASSIVE_NAME_PXRelicB": "조각상의 축복: 사냥꾼",
+    "PASSIVE_NAME_PXRelicM": "숙련의 축복",
+    "PASSIVE_NAME_PXRelicP": "조각상의 축복: 사냥꾼 (팰)",
+    "PASSIVE_NAME_PXRelicC": "조각상의 축복: 보금자리",
+    "PASSIVE_NAME_PXConquerCD": "정복자: 빠른 회복",
+    "PASSIVE_NAME_PXAwakenWork": "각성한 일꾼"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "낙하 피해 -{EffectValue1}%\r\n나무에 대한 도끼 피해 +{EffectValue2}%\r\n바위에 대한 곡괭이 피해 +{EffectValue3}%\r\n최대 소지 중량 +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "공격+{EffectValue1}%\r\n파트너 팰 공격력 +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "나무에 대한 도끼 피해 +{EffectValue1}%\r\n바위에 대한 곡괭이 피해 +{EffectValue2}%\r\n목재·돌 수확량 +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "공격+{EffectValue1}%",
+    "PASSIVE_DESC_PXRelicC": "거점 팰: 공격력 +{EffectValue1}%, 방어력 +{EffectValue2}%,\r\n최대 HP +{EffectValue3}%, 작업 속도 +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "캐릭터 액티브 스킬 재사용 대기시간 -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "작업 속도 +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "스피어 사용 시 포획력이 향상됩니다.\r\nExtended: 거점 팰: 레벨당 공격력 +1%",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "플레이어가 배고픔을 덜 느끼게 합니다.\r\nExtended: 레벨당 최대 소지 중량 +1,000",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "플레이어의 수영 속도를 높이고 수영 중 기력 소모를 줄입니다.\r\nExtended: 레벨당 적의 아이템 드롭 +2.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "인벤토리의 음식이 덜 상합니다.\r\nExtended: 거점 팰: 레벨당 방어력 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "플레이어의 점프력을 높입니다.\r\nExtended: 거점 팰: 레벨당 최대 HP +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "플레이어의 활공 속도를 높이고 활공 중 기력 소모를 줄입니다.\r\nExtended: 거점 팰: 레벨당 작업 속도 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "플레이어의 등반 속도를 높이고 등반 중 기력 소모를 줄입니다.\r\nExtended: 레벨당 낙하 피해 -5%",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "플레이어가 상태 이상에 덜 걸리게 합니다.\r\nExtended: 레벨당 나무에 대한 도끼 피해 +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "탑승 상태로 달릴 때 기력 소모를 줄입니다.\r\nExtended: 레벨당 바위에 대한 곡괭이 피해 +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "던진 스피어가 목표를 추적합니다.\r\nExtended: 레벨당 희귀 팰 확률 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "획득 경험치가 증가합니다. (일부 보너스 경험치는 예외)\r\nExtended: 레벨당 포식자 팰 확률 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "야생 팰이 더 좋은 패시브 스킬을 가질 확률이 높아집니다.\r\nExtended: 레벨당 포식자 팰 드롭 +5%",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "플레이어의 이동 속도를 높입니다.\r\nExtended: 레벨당 나와 파트너 팰의 공격력 +2%"
+  }
+}

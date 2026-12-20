@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "隕石のツルハシ",
+    "ITEM_NAME_Axe_Meteor": "隕石の斧",
+    "ITEM_NAME_Spear_Meteor": "隕石の槍",
+    "ITEM_NAME_Armor_Meteor": "隕石の鎧",
+    "ITEM_NAME_Helmet_Meteor": "隕石のヘルム",
+    "ITEM_NAME_Accessory_Meteor": "隕石の指輪"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "隕石の欠片から鍛えたツルハシ。岩や鉱石を楽々砕く。",
+    "ITEM_DESC_Axe_Meteor": "隕石の欠片から鍛えた斧。木を楽々切り倒す。",
+    "ITEM_DESC_Spear_Meteor": "隕石の欠片750個から鍛えた槍。この段階の他のどんな装備よりもはるかに強い。",
+    "ITEM_DESC_Armor_Meteor": "隕石の欠片750個から鍛えた軽装の防具。",
+    "ITEM_DESC_Helmet_Meteor": "隕石の欠片750個から鍛えたヘルム。野生のパルに照準を合わせると、実際のステータス・才能・パッシブスキルが見られる。",
+    "ITEM_DESC_Accessory_Meteor": "隕石の欠片750個から鍛えた指輪。攻撃、ドロップ、作業速度。"
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "隕石の採掘者",
+    "PASSIVE_NAME_PWELogging": "隕石の伐採者",
+    "PASSIVE_NAME_PWEGather2": "収集家 II",
+    "PASSIVE_NAME_PWEGather3": "収集家 III",
+    "PASSIVE_NAME_PWEGather4": "収集家 IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "隕石の採集者",
+    "PASSIVE_NAME_PWEGatherLaser": "レーザー採集者",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "隕石のパック",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "隕石の力",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "隕石の幸運",
+    "PASSIVE_NAME_PWEMeteorRingWork": "隕石の職人"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "採掘ダメージ +1000%",
+    "PASSIVE_DESC_PWELogging": "伐採ダメージ +1000%",
+    "PASSIVE_DESC_PWEGather2": "木材と石の産出量 +50%",
+    "PASSIVE_DESC_PWEGather3": "木材と石の産出量 +150%",
+    "PASSIVE_DESC_PWEGather4": "木材と石の産出量 +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "木材と石の産出量 +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "木材と石の産出量 +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "パートナーパルの攻撃 +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "攻撃+{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "アイテムドロップ +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "作業速度 +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "隕石のツルハシ",
+    "NAME_RECIPE_Axe_Meteor": "隕石の斧",
+    "NAME_RECIPE_Spear_Meteor": "隕石の槍",
+    "NAME_RECIPE_Armor_Meteor": "隕石の鎧",
+    "NAME_RECIPE_Helmet_Meteor": "隕石のヘルム",
+    "NAME_RECIPE_Accessory_Meteor": "隕石の指輪"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "隕石の欠片100個から鍛えたツルハシ。採掘ダメージ +1000%。",
+    "DESC_RECIPE_Axe_Meteor": "隕石の欠片100個から鍛えた斧。伐採ダメージ +1000%。",
+    "DESC_RECIPE_Spear_Meteor": "隕石の欠片750個から鍛えた槍。この段階の他のどんな装備よりもはるかに強い。",
+    "DESC_RECIPE_Armor_Meteor": "隕石の欠片750個から鍛えた軽装の防具。",
+    "DESC_RECIPE_Helmet_Meteor": "隕石の欠片750個から鍛えたヘルム。野生のパルに照準を合わせると、実際のステータス・才能・パッシブスキルが見られる。",
+    "DESC_RECIPE_Accessory_Meteor": "隕石の欠片750個から鍛えた指輪。攻撃、ドロップ、作業速度。"
+  }
+}

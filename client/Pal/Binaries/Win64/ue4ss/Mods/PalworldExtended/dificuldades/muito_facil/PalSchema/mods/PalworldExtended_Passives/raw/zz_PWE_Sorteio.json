@@ -1,0 +1,6058 @@
+{
+  "DT_PassiveSkill_Main": {
+    "CraftSpeed_up3": {
+      "LotteryWeight": 229
+    },
+    "Deffence_up3": {
+      "LotteryWeight": 229
+    },
+    "Legend": {
+      "LotteryWeight": 229
+    },
+    "Witch": {
+      "LotteryWeight": 229
+    },
+    "EternalFlame": {
+      "LotteryWeight": 229
+    },
+    "Invader": {
+      "LotteryWeight": 229
+    },
+    "PAL_ALLAttack_up3": {
+      "LotteryWeight": 229
+    },
+    "PAL_FullStomach_Down_3": {
+      "LotteryWeight": 229
+    },
+    "PAL_Sanity_Down_3": {
+      "LotteryWeight": 229
+    },
+    "MoveSpeed_up_3": {
+      "LotteryWeight": 229
+    },
+    "Stamina_Up_3": {
+      "LotteryWeight": 229
+    },
+    "Vampire": {
+      "LotteryWeight": 229
+    },
+    "Nushi": {
+      "LotteryWeight": 229
+    },
+    "SwimSpeed_up_3": {
+      "LotteryWeight": 229
+    },
+    "Salvation": {
+      "LotteryWeight": 229
+    },
+    "MutationPal_Babysitter": {
+      "LotteryWeight": 229
+    },
+    "MutationPal_Mutant": {
+      "LotteryWeight": 229
+    },
+    "SelfDeathAddItemDrop_up_3": {
+      "LotteryWeight": 229
+    },
+    "WorkSuitabilityAddRank_MonsterFarm_2": {
+      "LotteryWeight": 229
+    },
+    "MutationPal_Immortal": {
+      "LotteryWeight": 229
+    },
+    "MutationPal_ExplosionResist": {
+      "LotteryWeight": 229
+    },
+    "RideJumpCount_Increase1": {
+      "LotteryWeight": 229
+    },
+    "RideJumpCount_Increase2": {
+      "LotteryWeight": 229
+    },
+    "PX_Fire_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Water_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Ice_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Leaf_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Electricity_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Earth_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Dark_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Dragon_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Normal_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Fire_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Water_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Ice_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Leaf_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Electricity_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Earth_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Dark_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Conduit_Dragon_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Champion_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Berserk_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Bulwark_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Duelist_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Vampire_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Arcanist_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Partner_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Glass_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Regen_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Ward_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Warband_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Guardian_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Marksman_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Brawler_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Explorer_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Survivor_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Porter_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Shadow_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Catcher_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Breeder_4": {
+      "LotteryWeight": 229
+    },
+    "PX_EggSeeker_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Mentor_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Runner_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Flyer_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Swimmer_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Leaper_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Mountaineer_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Artisan_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Tireless_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Harvest_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Gatherer_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Garrison_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Research_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Oil_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Power_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_EmitFlame": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Watering": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Seeding": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_GenerateElectricity": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Handcraft": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Collection": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Deforest": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Mining": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_OilExtraction": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_ProductMedicine": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Cool": {
+      "LotteryWeight": 229
+    },
+    "PX_Foreman_Transport": {
+      "LotteryWeight": 229
+    },
+    "PX_Merchant_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Treasure_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Butcher_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Angler_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Ascend_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Trainer_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Expedition_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Fire_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Water_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Ice_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Leaf_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Electricity_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Earth_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Dark_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Dragon_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Hunter_Normal_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Valor_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Aegis_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Fleet_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Vigor_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Focus_4": {
+      "LotteryWeight": 229
+    },
+    "PX_Legend_4": {
+      "LotteryWeight": 229
+    },
+    "CraftSpeed_up2": {
+      "LotteryWeight": 239
+    },
+    "Deffence_up2": {
+      "LotteryWeight": 239
+    },
+    "PAL_ALLAttack_up2": {
+      "LotteryWeight": 239
+    },
+    "TrainerATK_UP_1": {
+      "LotteryWeight": 239
+    },
+    "TrainerDEF_UP_1": {
+      "LotteryWeight": 239
+    },
+    "TrainerWorkSpeed_UP_1": {
+      "LotteryWeight": 239
+    },
+    "TrainerMining_up1": {
+      "LotteryWeight": 239
+    },
+    "TrainerLogging_up1": {
+      "LotteryWeight": 239
+    },
+    "PAL_FullStomach_Down_2": {
+      "LotteryWeight": 239
+    },
+    "PAL_Sanity_Down_2": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Normal_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Fire_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Aqua_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Thunder_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Leaf_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Ice_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Earth_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Dark_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "ElementBoost_Dragon_2_PAL": {
+      "LotteryWeight": 239
+    },
+    "MoveSpeed_up_2": {
+      "LotteryWeight": 239
+    },
+    "Test_PalEgg_HatchingSpeed_Up": {
+      "LotteryWeight": 239
+    },
+    "CoolTimeReduction_Up_1": {
+      "LotteryWeight": 239
+    },
+    "Stamina_Up_1": {
+      "LotteryWeight": 239
+    },
+    "SalePrice_Up_1": {
+      "LotteryWeight": 239
+    },
+    "SwimSpeed_up_2": {
+      "LotteryWeight": 239
+    },
+    "MiniNushi": {
+      "LotteryWeight": 239
+    },
+    "SelfDeathAddItemDrop_up_2": {
+      "LotteryWeight": 239
+    },
+    "WorkSuitabilityAddRank_MonsterFarm_1": {
+      "LotteryWeight": 239
+    },
+    "PlayerSP_DecreaseRate_Passive": {
+      "LotteryWeight": 239
+    },
+    "AutoHPRegeneRate_Passive": {
+      "LotteryWeight": 239
+    },
+    "ReloadSpeedUp_Passive": {
+      "LotteryWeight": 239
+    },
+    "PX_Fire_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Water_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Ice_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Leaf_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Electricity_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Earth_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Dark_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Dragon_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Normal_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Fire_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Water_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Ice_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Leaf_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Electricity_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Earth_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Dark_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Conduit_Dragon_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Champion_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Berserk_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Bulwark_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Duelist_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Vampire_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Arcanist_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Partner_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Glass_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Regen_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Ward_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Warband_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Guardian_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Marksman_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Brawler_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Explorer_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Survivor_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Porter_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Shadow_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Catcher_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Breeder_3": {
+      "LotteryWeight": 239
+    },
+    "PX_EggSeeker_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Mentor_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Runner_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Flyer_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Swimmer_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Leaper_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Mountaineer_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Artisan_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Tireless_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Harvest_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Gatherer_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Garrison_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Research_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Oil_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Power_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Expedition_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Merchant_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Treasure_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Butcher_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Angler_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Fire": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Water": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Ice": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Leaf": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Electricity": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Earth": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Dark": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Dragon": {
+      "LotteryWeight": 239
+    },
+    "PX_Hunter_Normal": {
+      "LotteryWeight": 239
+    },
+    "PX_Ascend_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Trainer_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_EmitFlame_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Watering_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Seeding_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_GenerateElectricity_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Handcraft_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Collection_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Deforest_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Mining_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_OilExtraction_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_ProductMedicine_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Cool_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Foreman_Transport_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Valor_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Aegis_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Fleet_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Vigor_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Focus_3": {
+      "LotteryWeight": 239
+    },
+    "PX_Legend_3": {
+      "LotteryWeight": 239
+    },
+    "CraftSpeed_up1": {
+      "LotteryWeight": 123
+    },
+    "Deffence_up1": {
+      "LotteryWeight": 123
+    },
+    "PAL_ALLAttack_up1": {
+      "LotteryWeight": 123
+    },
+    "PAL_rude": {
+      "LotteryWeight": 123
+    },
+    "PAL_conceited": {
+      "LotteryWeight": 123
+    },
+    "PAL_sadist": {
+      "LotteryWeight": 123
+    },
+    "PAL_masochist": {
+      "LotteryWeight": 123
+    },
+    "PAL_CorporateSlave": {
+      "LotteryWeight": 123
+    },
+    "PAL_oraora": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Normal_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Fire_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Aqua_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Thunder_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Leaf_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Ice_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Earth_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Dark_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementResist_Dragon_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Normal_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Fire_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Aqua_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Thunder_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Leaf_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Ice_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Earth_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Dark_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "ElementBoost_Dragon_1_PAL": {
+      "LotteryWeight": 123
+    },
+    "PAL_FullStomach_Down_1": {
+      "LotteryWeight": 123
+    },
+    "PAL_Sanity_Down_1": {
+      "LotteryWeight": 123
+    },
+    "MoveSpeed_up_1": {
+      "LotteryWeight": 123
+    },
+    "Nocturnal": {
+      "LotteryWeight": 123
+    },
+    "CoolTimeReduction_Up_2": {
+      "LotteryWeight": 123
+    },
+    "Stamina_Up_2": {
+      "LotteryWeight": 123
+    },
+    "SalePrice_Up_2": {
+      "LotteryWeight": 123
+    },
+    "Alien": {
+      "LotteryWeight": 123
+    },
+    "SwimSpeed_up_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Fire_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Water_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Ice_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Leaf_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Electricity_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Earth_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Dark_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Dragon_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Normal_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Champion_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Berserk_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Bulwark_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Duelist_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Vampire_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Arcanist_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Partner_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Regen_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Warband_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Guardian_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Marksman_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Brawler_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Explorer_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Survivor_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Porter_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Shadow_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Catcher_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Breeder_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Mentor_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Runner_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Flyer_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Swimmer_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Artisan_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Tireless_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Harvest_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Gatherer_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Garrison_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Research_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Merchant_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Treasure_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Butcher_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Angler_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Ascend_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Trainer_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Fire_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Water_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Ice_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Leaf_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Electricity_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Earth_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Dark_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Conduit_Dragon_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Glass_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Ward_1": {
+      "LotteryWeight": 123
+    },
+    "PX_EggSeeker_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Leaper_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Mountaineer_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Oil_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Power_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Expedition_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_EmitFlame_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Watering_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Seeding_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_GenerateElectricity_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Handcraft_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Collection_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Deforest_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Mining_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_OilExtraction_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_ProductMedicine_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Cool_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Foreman_Transport_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Fire_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Water_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Ice_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Leaf_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Electricity_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Earth_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Dark_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Dragon_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Hunter_Normal_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Valor_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Aegis_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Fleet_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Vigor_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Focus_1": {
+      "LotteryWeight": 123
+    },
+    "PX_Legend_1": {
+      "LotteryWeight": 123
+    },
+    "CraftSpeed_down1": {
+      "LotteryWeight": 133
+    },
+    "CraftSpeed_down2": {
+      "LotteryWeight": 133
+    },
+    "Deffence_down1": {
+      "LotteryWeight": 133
+    },
+    "Deffence_down2": {
+      "LotteryWeight": 133
+    },
+    "PAL_ALLAttack_down1": {
+      "LotteryWeight": 133
+    },
+    "PAL_ALLAttack_down2": {
+      "LotteryWeight": 133
+    },
+    "PAL_FullStomach_Up_1": {
+      "LotteryWeight": 133
+    },
+    "PAL_FullStomach_Up_2": {
+      "LotteryWeight": 133
+    },
+    "PAL_Sanity_Up_1": {
+      "LotteryWeight": 133
+    },
+    "PAL_Sanity_Up_2": {
+      "LotteryWeight": 133
+    },
+    "NonKilling": {
+      "LotteryWeight": 133
+    },
+    "CoolTimeReduction_Down_1": {
+      "LotteryWeight": 133
+    },
+    "Stamina_Down_1": {
+      "LotteryWeight": 133
+    },
+    "SalePrice_Down_1": {
+      "LotteryWeight": 133
+    },
+    "NightOwl": {
+      "LotteryWeight": 133
+    },
+    "Noukin": {
+      "LotteryWeight": 250
+    },
+    "Deffence_up2_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Fire_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Water_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Ice_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Leaf_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Electricity_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Earth_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Dark_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Dragon_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Normal_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Champion_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Berserk_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Bulwark_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Duelist_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Vampire_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Arcanist_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Partner_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Glass_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Regen_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Ward_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Warband_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Guardian_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Marksman_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Brawler_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Explorer_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Survivor_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Porter_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Shadow_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Catcher_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Breeder_2": {
+      "LotteryWeight": 250
+    },
+    "PX_EggSeeker_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Mentor_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Runner_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Flyer_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Swimmer_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Mountaineer_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Artisan_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Tireless_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Harvest_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Gatherer_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Garrison_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Research_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Oil_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Power_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Expedition_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Merchant_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Treasure_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Butcher_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Angler_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Ascend_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Trainer_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Fire_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Water_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Ice_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Leaf_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Electricity_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Earth_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Dark_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Conduit_Dragon_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Leaper_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_EmitFlame_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Watering_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Seeding_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_GenerateElectricity_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Handcraft_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Collection_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Deforest_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Mining_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_OilExtraction_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_ProductMedicine_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Cool_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Foreman_Transport_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Fire_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Water_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Ice_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Leaf_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Electricity_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Earth_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Dark_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Dragon_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Hunter_Normal_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Valor_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Aegis_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Fleet_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Vigor_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Focus_2": {
+      "LotteryWeight": 250
+    },
+    "PX_Legend_2": {
+      "LotteryWeight": 250
+    },
+    "Rare": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_ATK": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_DEF": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_CraftSpeed": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_FullStomach": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_Sanity": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_MoveSpeed": {
+      "LotteryWeight": 43
+    },
+    "WorldTree_ATK_DEF": {
+      "LotteryWeight": 43
+    },
+    "PX_Fire_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Water_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Ice_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Leaf_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Electricity_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Earth_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Dark_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Dragon_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Normal_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Fire_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Water_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Ice_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Leaf_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Electricity_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Earth_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Dark_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Conduit_Dragon_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Champion_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Berserk_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Bulwark_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Duelist_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Vampire_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Arcanist_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Partner_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Glass_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Regen_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Ward_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Warband_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Guardian_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Marksman_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Brawler_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Explorer_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Survivor_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Porter_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Shadow_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Catcher_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Breeder_5": {
+      "LotteryWeight": 43
+    },
+    "PX_EggSeeker_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Mentor_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Runner_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Flyer_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Swimmer_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Leaper_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Artisan_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Tireless_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Harvest_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Gatherer_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Garrison_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Research_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Oil_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Guild": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Elements": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Land": {
+      "LotteryWeight": 43
+    },
+    "PX_Merchant_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Treasure_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Butcher_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Angler_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Trainer_5": {
+      "LotteryWeight": 43
+    },
+    "PX_Trainer_Evo": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Fire": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Water": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Ice": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Nature": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Thunder": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Earth": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Darkness": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Dragons": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Balance": {
+      "LotteryWeight": 43
+    },
+    "PX_God_War": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Fury": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Fortitude": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Blades": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Blood": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Magic": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Kinship": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Ruin": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Renewal": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Purity": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conquest": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Protection": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Precision": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Strength": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Journeys": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Endurance": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Burdens": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Shadows": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Capture": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Life": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Origins": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Bonds": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Speed": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Skies": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Oceans": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Toil": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Harvest": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Bastions": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Knowledge": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Oil": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Labor": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Fortune": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Feasts": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Deep": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Fire": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Water": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Ice": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Leaf": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Electricity": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Earth": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Dark": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Conduit_Dragon": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Leaper": {
+      "LotteryWeight": 43
+    },
+    "PX_Mountaineer_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Mountaineer": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Artisan": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Gatherer": {
+      "LotteryWeight": 43
+    },
+    "PX_Power_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Power": {
+      "LotteryWeight": 43
+    },
+    "PX_Expedition_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Expedition": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_EmitFlame_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_EmitFlame": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Watering_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Watering": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Seeding_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Seeding": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_GenerateElectricity_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_GenerateElectricity": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Handcraft_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Handcraft": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Collection_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Collection": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Deforest_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Deforest": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Mining_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Mining": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_OilExtraction_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_OilExtraction": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_ProductMedicine_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_ProductMedicine": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Cool_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Cool": {
+      "LotteryWeight": 43
+    },
+    "PX_Foreman_Transport_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Foreman_Transport": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Merchant": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Fire_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Fire": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Water_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Water": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Ice_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Ice": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Leaf_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Leaf": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Electricity_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Electricity": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Earth_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Earth": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Dark_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Dark": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Dragon_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Dragon": {
+      "LotteryWeight": 43
+    },
+    "PX_Hunter_Normal_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Hunter_Normal": {
+      "LotteryWeight": 43
+    },
+    "PX_Valor_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Valor": {
+      "LotteryWeight": 43
+    },
+    "PX_Aegis_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Aegis": {
+      "LotteryWeight": 43
+    },
+    "PX_Fleet_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Fleetfoot": {
+      "LotteryWeight": 43
+    },
+    "PX_Vigor_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Vigor": {
+      "LotteryWeight": 43
+    },
+    "PX_Focus_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Focus": {
+      "LotteryWeight": 43
+    },
+    "PX_Legend_5": {
+      "LotteryWeight": 43
+    },
+    "PX_God_Legend": {
+      "LotteryWeight": 43
+    },
+    "God Blessing": {
+      "LotteryWeight": 43
+    },
+    "MasterOfMasters": {
+      "LotteryWeight": 43
+    },
+    "Evolution": {
+      "LotteryWeight": 100
+    },
+    "CoolTimeReduction_Up_3": {
+      "LotteryWeight": 1
+    },
+    "SelfDeathAddItemDrop_up_1": {
+      "LotteryWeight": 1
+    },
+    "PWE_MeteorMining": {
+      "LotteryWeight": 1
+    },
+    "PWE_MeteorLogging": {
+      "LotteryWeight": 1
+    },
+    "PWE_Gather_2": {
+      "LotteryWeight": 1
+    },
+    "PWE_Gather_3": {
+      "LotteryWeight": 1
+    },
+    "PWE_Gather_4": {
+      "LotteryWeight": 1
+    },
+    "PWE_Gather_Meteor": {
+      "LotteryWeight": 1
+    },
+    "PWE_Gather_Laser": {
+      "LotteryWeight": 1
+    },
+    "PWE_MeteorRing_PalAtk": {
+      "LotteryWeight": 1
+    },
+    "PWE_MeteorRing_Atk": {
+      "LotteryWeight": 1
+    },
+    "PWE_MeteorRing_Drop": {
+      "LotteryWeight": 1
+    },
+    "PWE_MeteorRing_Work": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T1": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T2": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T3": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T4": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T5": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T6": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T7": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T8": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T9": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T10": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T11": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T12": {
+      "LotteryWeight": 1
+    },
+    "PX_Buff_T13": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Climate": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Mod_Capture_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Mod_Capture_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Mod_Capture_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Mod_Capture_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Mod_Capture_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Mod_Capture_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Regen_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Regen_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Regen_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Leech_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Leech_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Leech_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Blast_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Blast_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Blast_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Gather_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Gather_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Gather_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FireSkin_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FireSkin_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FireSkin_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FrostSkin_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FrostSkin_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FrostSkin_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Wayfarer_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Wayfarer_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Wayfarer_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardNormal_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardNormal_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardNormal_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardFire_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardFire_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardFire_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardWater_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardWater_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardWater_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardElectricity_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardElectricity_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardElectricity_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardLeaf_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardLeaf_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardLeaf_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardIce_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardIce_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardIce_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardEarth_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardEarth_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardEarth_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardDark_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardDark_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardDark_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardDragon_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardDragon_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_WardDragon_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Mule_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Mule_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Mule_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Drill_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Drill_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Drill_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FuryLink_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FuryLink_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_FuryLink_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_GuardLink_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_GuardLink_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_GuardLink_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Kinship_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Kinship_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Kinship_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Gentle_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Keen_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Study_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Filter_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Shock_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Afterimage_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Devotion_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Light_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Grace_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Grace_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Grace_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Tailwind_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Tailwind_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Tailwind_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Tailwind_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Acc_Pace_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Def_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Might_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Fortune_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A2": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A3": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A4": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A5": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A6": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A7": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_A8": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_PalAtk_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Eye_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Capture_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Eq_Carry_God": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HP_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HP_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_AT_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_AT_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_defense_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_defense_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_WorkSpeed_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_WorkSpeed_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HeatResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HeatResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_CoolResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_CoolResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_NormalResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_NormalResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_FireResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_FireResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_AquaResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_AquaResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_ThunderResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_ThunderResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_LeafResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_LeafResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_IceResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_IceResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_EarthResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_EarthResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_DarkResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_DarkResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_DragonResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_DragonResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Nonkilling_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HeatColdResist_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HeatColdResist_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_MaxWeightUp_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_JumpPower_Increase_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_JumpPower_Increase_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_JumpCount_Increase_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_JumpCount_Increase_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_AirDash_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_AirDash_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Normal_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Normal_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Fire_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Fire_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Water_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Water_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Electricity_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Electricity_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Leaf_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Leaf_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Ice_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Ice_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Earth_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Earth_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Dark_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Dark_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Dragon_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ElementBoost_Dragon_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_Attack_up_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_Attack_up_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_Defense_up_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_Defense_up_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_PalExp_Increase_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_PalExp_Increase_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_MoveSpeed_up_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_MoveSpeed_up_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_PPAT_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_PPAT_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_PPDF_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_PPDF_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HCMW_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HCHP_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HCHP_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_DFHP_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_DFHP_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_WKMC_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATNormal_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATNormal_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATFire_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATFire_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATWater_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATWater_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATElectricity_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATElectricity_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATLeaf_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATLeaf_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATIce_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATIce_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATEarth_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATEarth_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATDark_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATDark_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATDragon_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_ATDragon_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_NonkChecker_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_JumpAir_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_JumpAir_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_SuperJumpAir_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_SuperJumpAir_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFNormal_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFNormal_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFFire_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFFire_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFWater_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFWater_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFElectricity_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFElectricity_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFLeaf_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFLeaf_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFIce_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFIce_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFEarth_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFEarth_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFDark_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFDark_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HeatFire_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_HeatFire_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_ColdIce_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_ColdIce_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Fire_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Fire_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Water_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Water_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Electricity_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Electricity_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Earth_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Earth_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Leaf_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Leaf_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Dark_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Dark_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Dargon_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Dargon_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Ice_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Ice_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Fire2_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Otomo_Fire2_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_PalConfidence_Increase_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Avoid_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Accessory_Avoid_F": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFDragon_ElementBoost_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Leg_Otomo_DFDragon_ElementBoost_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Relic_A": {
+      "LotteryWeight": 1
+    },
+    "PX_Relic_B": {
+      "LotteryWeight": 1
+    },
+    "PX_Relic_M": {
+      "LotteryWeight": 1
+    },
+    "PX_Relic_P": {
+      "LotteryWeight": 1
+    },
+    "PX_Relic_C": {
+      "LotteryWeight": 1
+    },
+    "PX_Conquer_CD": {
+      "LotteryWeight": 1
+    },
+    "PX_Awaken_Work": {
+      "LotteryWeight": 1
+    },
+    "PX_Tower_Elite": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Spd_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Atk_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Move_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wm_Def_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_1": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_2": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_3": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_4": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_5": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_6": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_7": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_8": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_9": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_10": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_11": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_12": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_13": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_14": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_15": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Rel_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Atk_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Move_16": {
+      "LotteryWeight": 1
+    },
+    "PX_Wr_Def_16": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_up_PartnerSkill_Ride_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_up_PartnerSkill_Ride_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_up_PartnerSkill_Ride_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_up_PartnerSkill_Ride_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_Dark_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_Dark_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_Dark_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_Dark_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AmaterasuWolf_Dark_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_Coop_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_Coop_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_Coop_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_Coop_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_Coop_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Regene_Stomatch_Hungriest_BerryGoat_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Regene_Stomatch_Hungriest_BerryGoat_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Regene_Stomatch_Hungriest_BerryGoat_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Regene_Stomatch_Hungriest_BerryGoat_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Regene_Stomatch_Hungriest_BerryGoat_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_Ice_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_Ice_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_Ice_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_Ice_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WeakDamage_ActiveOtomo_BirdDragon_Ice_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_BlackPuppy_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_BlackPuppy_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_BlackPuppy_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_BlackPuppy_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_BlackPuppy_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveAWater_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "SwimSpeed_up_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "SwimSpeed_up_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "SwimSpeed_up_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "SwimSpeed_up_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveAIce_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_SpecificElement_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_SpecificElement_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_SpecificElement_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_SpecificElement_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_SpecificElement_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropHarvestNumRate_01_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropHarvestNumRate_02_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropHarvestNumRate_03_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropHarvestNumRate_04_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropHarvestNumRate_05_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up2_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up3_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up4_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up5_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up6_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "DashDefence_PartnerSkill_BrownRabbit_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DashDefence_PartnerSkill_BrownRabbit_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DashDefence_PartnerSkill_BrownRabbit_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DashDefence_PartnerSkill_BrownRabbit_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DashDefence_PartnerSkill_BrownRabbit_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToIvyCling_PartnerSkill_CactusDoll_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToIvyCling_PartnerSkill_CactusDoll_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToIvyCling_PartnerSkill_CactusDoll_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToIvyCling_PartnerSkill_CactusDoll_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToIvyCling_PartnerSkill_CactusDoll_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AdditionalEffect_IvyCling_PartnerSkill_CactusDoll_Dark_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AdditionalEffect_IvyCling_PartnerSkill_CactusDoll_Dark_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AdditionalEffect_IvyCling_PartnerSkill_CactusDoll_Dark_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AdditionalEffect_IvyCling_PartnerSkill_CactusDoll_Dark_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AdditionalEffect_IvyCling_PartnerSkill_CactusDoll_Dark_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CandleGhost_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CandleGhost_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CandleGhost_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CandleGhost_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CandleGhost_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Fire_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Fire_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Fire_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Fire_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Fire_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Water_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Water_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Water_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Water_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Water_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Normal_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Normal_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Normal_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Normal_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Normal_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "LifeSteal_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "LifeSteal_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "LifeSteal_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "LifeSteal_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "LifeSteal_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClownRabbit_PlayerLowHealthBlast_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackRateHPThreshold_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClownRabbit_PlayerLowHealthBlast_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackRateHPThreshold_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClownRabbit_PlayerLowHealthBlast_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackRateHPThreshold_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClownRabbit_PlayerLowHealthBlast_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackRateHPThreshold_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClownRabbit_PlayerLowHealthBlast_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackRateHPThreshold_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_ClownRabbit_CoolTime_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_1_Armor_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_2_Armor_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_3_Armor_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_4_Armor_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CubeTurtle_Neutral_PartnerSkill_5_Armor_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerMining_up_PartnerSkill_CuteMole_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_CuteMole_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerMining_up_PartnerSkill_CuteMole_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_CuteMole_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerMining_up_PartnerSkill_CuteMole_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_CuteMole_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerMining_up_PartnerSkill_CuteMole_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_CuteMole_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerMining_up_PartnerSkill_CuteMole_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_CuteMole_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_IvyCling_PartnerSkill_DandelionGirl_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_IvyCling_PartnerSkill_DandelionGirl_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_IvyCling_PartnerSkill_DandelionGirl_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_IvyCling_PartnerSkill_DandelionGirl_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_IvyCling_PartnerSkill_DandelionGirl_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUp_LastBullet_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUp_LastBullet_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUp_LastBullet_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUp_LastBullet_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUp_LastBullet_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DarkFlameFox_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DarkFlameFox_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DarkFlameFox_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DarkFlameFox_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DarkFlameFox_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Thunder_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerDEF_UP_PartnerSkill_Otomo_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Thunder_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerDEF_UP_PartnerSkill_Otomo_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Thunder_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerDEF_UP_PartnerSkill_Otomo_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Thunder_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerDEF_UP_PartnerSkill_Otomo_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Thunder_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerDEF_UP_PartnerSkill_Otomo_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Logging_up2_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Logging_up3_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Logging_up4_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Logging_up5_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "Logging_up6_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "DomeArmorDragon_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DomeArmorDragon_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DomeArmorDragon_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DomeArmorDragon_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DomeArmorDragon_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up_PartnerSkill_DrillGame_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_Mining_up_PartnerSkill_DrillGame_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_Mining_up_PartnerSkill_DrillGame_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_Mining_up_PartnerSkill_DrillGame_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_Mining_up_PartnerSkill_DrillGame_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_Mining_up_PartnerSkill_DrillGame_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Electricity_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Electricity_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Electricity_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Electricity_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Electricity_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecLizard_PlayerInflictEffect_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecLizard_PlayerInflictEffect_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecLizard_PlayerInflictEffect_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecLizard_PlayerInflictEffect_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecLizard_PlayerInflictEffect_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecSnail_Ground_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecSnail_Ground_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecSnail_Ground_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecSnail_Ground_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElecSnail_Ground_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dark_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dark_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dark_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dark_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dark_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "FairyDragon_Water_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "FairyDragon_Water_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "FairyDragon_Water_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "FairyDragon_Water_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "FairyDragon_Water_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GroundType_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GroundType_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GroundType_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GroundType_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GroundType_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Aqua_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Aqua_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Aqua_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Aqua_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Aqua_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveAFire_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveADark_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Fire_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Fire_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Fire_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Fire_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Fire_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "TemperatureResist_Cold2_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dragon_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dragon_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dragon_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dragon_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dragon_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Electricity_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Electricity_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Electricity_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Electricity_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Electricity_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "FlowerDoll_Fire_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "FlowerDoll_Fire_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "FlowerDoll_Fire_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "FlowerDoll_Fire_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "FlowerDoll_Fire_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ResistAdditionalEffect_Poison_PartnerSkill_FlowerPrince_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ResistAdditionalEffect_Poison_PartnerSkill_FlowerPrince_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ResistAdditionalEffect_Poison_PartnerSkill_FlowerPrince_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ResistAdditionalEffect_Poison_PartnerSkill_FlowerPrince_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ResistAdditionalEffect_Poison_PartnerSkill_FlowerPrince_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_Freeze_PartnerSkill_FluffyBird_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_Freeze_PartnerSkill_FluffyBird_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_Freeze_PartnerSkill_FluffyBird_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_Freeze_PartnerSkill_FluffyBird_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevelUpIfTarget_Freeze_PartnerSkill_FluffyBird_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "FallDamageInvalid_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "FoxExorcist_PlayerInflictEffect_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "FoxExorcist_PlayerInflictEffect_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "FoxExorcist_PlayerInflictEffect_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "FoxExorcist_PlayerInflictEffect_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "FoxExorcist_PlayerInflictEffect_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "RecoverHPOnHPThreshold_Ganesha_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "RecoverHPOnHPThreshold_Ganesha_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "RecoverHPOnHPThreshold_Ganesha_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "RecoverHPOnHPThreshold_Ganesha_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "RecoverHPOnHPThreshold_Ganesha_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Dummy_Ganesha_CoolTime_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_PartnerSkill_GhostBeast_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_PartnerSkill_GhostBeast_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_PartnerSkill_GhostBeast_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_PartnerSkill_GhostBeast_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_PartnerSkill_GhostBeast_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevel_SneakBonus_PartnerSkill_GhostBlackCat_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevel_SneakBonus_PartnerSkill_GhostBlackCat_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevel_SneakBonus_PartnerSkill_GhostBlackCat_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevel_SneakBonus_PartnerSkill_GhostBlackCat_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CaptureLevel_SneakBonus_PartnerSkill_GhostBlackCat_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_MoveSpeed_PartnerSkill_SpecificElement_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_MoveSpeed_PartnerSkill_SpecificElement_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_MoveSpeed_PartnerSkill_SpecificElement_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_MoveSpeed_PartnerSkill_SpecificElement_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_MoveSpeed_PartnerSkill_SpecificElement_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AddItemDrop_PartnerSkill_GhostRabbit_Soul_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AddItemDrop_PartnerSkill_GhostRabbit_Soul_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AddItemDrop_PartnerSkill_GhostRabbit_Soul_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AddItemDrop_PartnerSkill_GhostRabbit_Soul_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AddItemDrop_PartnerSkill_GhostRabbit_Soul_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Leaf_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Leaf_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Leaf_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Leaf_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Leaf_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveAEarth_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up1_Gorilla_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up2_Gorilla_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up3_Gorilla_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up4_Gorilla_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up5_Gorilla_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClimbSpeedUp_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClimbSpeedUp_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClimbSpeedUp_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClimbSpeedUp_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ClimbSpeedUp_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "PlayerInflictEffect_AttackWet_ApplyFreeze_PGod": {
+      "LotteryWeight": 1
+    },
+    "MeatCut_01_PGod": {
+      "LotteryWeight": 1
+    },
+    "MeatCut_02_PGod": {
+      "LotteryWeight": 1
+    },
+    "MeatCut_03_PGod": {
+      "LotteryWeight": 1
+    },
+    "MeatCut_04_PGod": {
+      "LotteryWeight": 1
+    },
+    "MeatCut_05_PGod": {
+      "LotteryWeight": 1
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "SyncroPassiveWhenCapture_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveAElectricity_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "Baphomet_Dark_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Baphomet_Dark_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Baphomet_Dark_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Baphomet_Dark_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Baphomet_Dark_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "HoodGhost_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "HoodGhost_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "HoodGhost_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "HoodGhost_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "HoodGhost_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Ice_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Ice_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Ice_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Ice_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Ice_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_IceCrocodile_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemCorruptionSpeedRate_IceCrocodile_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_IceCrocodile_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemCorruptionSpeedRate_IceCrocodile_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_IceCrocodile_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemCorruptionSpeedRate_IceCrocodile_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_IceCrocodile_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemCorruptionSpeedRate_IceCrocodile_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_IceCrocodile_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemCorruptionSpeedRate_IceCrocodile_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "TemperatureResist_Heat2_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Ice_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Ice_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Ice_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Ice_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Ice_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_Fire_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_Fire_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_Fire_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_Fire_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_Fire_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_Fire_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_Fire_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_Fire_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_StartProgressAdd_IceNarWhal_Fire_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_SuccessAmountUp_IceNarWhal_Fire_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_Ground_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_Ground_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_Ground_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_Ground_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_SnowType_PartnerSkill_IceSeal_Ground_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_ItemAddDrop_JellyfishFairy_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_EnemyAddDrop_JellyfishFairy_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishFairy_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishFairy_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_ItemAddDrop_JellyfishFairy_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_EnemyAddDrop_JellyfishFairy_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishFairy_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishFairy_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_ItemAddDrop_JellyfishFairy_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_EnemyAddDrop_JellyfishFairy_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishFairy_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishFairy_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_ItemAddDrop_JellyfishFairy_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_EnemyAddDrop_JellyfishFairy_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishFairy_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishFairy_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_ItemAddDrop_JellyfishFairy_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_EnemyAddDrop_JellyfishFairy_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishFairy_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishFairy_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "FishingSalvage_ItemDrop_JellyfishGhost_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishGhost_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishGhost_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "FishingSalvage_ItemDrop_JellyfishGhost_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishGhost_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishGhost_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "FishingSalvage_ItemDrop_JellyfishGhost_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishGhost_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishGhost_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "FishingSalvage_ItemDrop_JellyfishGhost_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishGhost_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishGhost_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "FishingSalvage_ItemDrop_JellyfishGhost_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_JellyfishGhost_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Farm_JellyfishGhost_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Water_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Water_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Water_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Water_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Water_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Fire_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Fire_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Fire_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Fire_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Fire_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_KendoFrog_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_KendoFrog_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_KendoFrog_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_KendoFrog_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_KendoFrog_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dark_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dark_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dark_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dark_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dark_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_KingAlpaca_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_KingAlpaca_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_KingAlpaca_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_KingAlpaca_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_KingAlpaca_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_KingAlpaca_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_KingAlpaca_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_KingAlpaca_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_KingAlpaca_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_KingAlpaca_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingBahamut_PartnerSkill_v2_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingBahamut_PartnerSkill_v2_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingBahamut_PartnerSkill_v2_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingBahamut_PartnerSkill_v2_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingBahamut_PartnerSkill_v2_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_Thunder_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_Thunder_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_Thunder_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_Thunder_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "KingSunfish_Thunder_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Electricity_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Electricity_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Electricity_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Electricity_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Electricity_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "LanternButler_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "LanternButler_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "LanternButler_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "LanternButler_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "LanternButler_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_LavaGirl_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_LavaGirl_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_LavaGirl_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_LavaGirl_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_LavaGirl_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropGrowupSpeed_Up_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropGrowupSpeed_Up_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropGrowupSpeed_Up_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropGrowupSpeed_Up_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "FarmCropGrowupSpeed_Up_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Leaf_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Leaf_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Leaf_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Leaf_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Leaf_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "LowGravity_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Leaf_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Leaf_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Leaf_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Leaf_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Leaf_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dark_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dark_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dark_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dark_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Dark_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_ShotAttack_MopKing_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_ShotAttack_MopKing_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_ShotAttack_MopKing_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_ShotAttack_MopKing_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defense_ShotAttack_MopKing_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Defuser_ExplosiveSpore_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mothman_PlayerInflictEffect_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mothman_PlayerInflictEffect_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mothman_PlayerInflictEffect_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mothman_PlayerInflictEffect_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mothman_PlayerInflictEffect_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "BaseCampPal_SAN_Down_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "BaseCampPal_SAN_Down_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "BaseCampPal_SAN_Down_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "BaseCampPal_SAN_Down_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "BaseCampPal_SAN_Down_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_PartnerSkill_Mutant_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Homing_PartnerSkill_Mutant_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_PartnerSkill_Mutant_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_PartnerSkill_Mutant_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_PartnerSkill_Mutant_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_PartnerSkill_Mutant_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggObtainExtraEgg_PartnerSkill_NaughtyCat_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggObtainExtraEgg_PartnerSkill_NaughtyCat_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggObtainExtraEgg_PartnerSkill_NaughtyCat_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggObtainExtraEgg_PartnerSkill_NaughtyCat_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggObtainExtraEgg_PartnerSkill_NaughtyCat_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Negativekoala_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Negativekoala_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Negativekoala_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Negativekoala_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Negativekoala_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Night_01_PGod": {
+      "LotteryWeight": 1
+    },
+    "JumpPower_Increase_Ride_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Night_02_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Night_03_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Night_04_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Night_05_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_PartnerSkill_SpecificElement_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_PartnerSkill_SpecificElement_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_PartnerSkill_SpecificElement_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_PartnerSkill_SpecificElement_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_PartnerSkill_SpecificElement_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_NightFox_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_NightFox_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_NightFox_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_NightFox_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_PartnerSkill_NightFox_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_FailedAmountDown_OctopusGirl_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_FailedAmountDown_OctopusGirl_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_FailedAmountDown_OctopusGirl_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_FailedAmountDown_OctopusGirl_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Fishing_FailedAmountDown_OctopusGirl_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Water_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Water_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Water_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Water_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Water_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "OniGhostGirl_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "OniGhostGirl_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "OniGhostGirl_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "OniGhostGirl_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "OniGhostGirl_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_Defence_PartnerSkill_SpecificElement_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_Defence_PartnerSkill_SpecificElement_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_Defence_PartnerSkill_SpecificElement_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_Defence_PartnerSkill_SpecificElement_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShotAttack_Defence_PartnerSkill_SpecificElement_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_up_Partnerskill_PinkCat_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_up_Partnerskill_PinkCat_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_up_Partnerskill_PinkCat_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_up_Partnerskill_PinkCat_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MaxInventoryWeight_up_Partnerskill_PinkCat_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Normal_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Normal_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Normal_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Normal_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Normal_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Leaf_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Leaf_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Leaf_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Leaf_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Leaf_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerLogging_up_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_PlantSlime_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerLogging_up_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_PlantSlime_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerLogging_up_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_PlantSlime_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerLogging_up_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_PlantSlime_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerLogging_up_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_PlantSlime_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Plesiosaur_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Plesiosaur_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Plesiosaur_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Plesiosaur_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Plesiosaur_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "PAL_TribePassive_Test_PGod": {
+      "LotteryWeight": 1
+    },
+    "PAL_TribePassive_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "PAL_TribePassive_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "PAL_TribePassive_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "PAL_TribePassive_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AvoidDurationUp_PartnerSkill_RedFlowerBird_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AvoidDurationUp_PartnerSkill_RedFlowerBird_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AvoidDurationUp_PartnerSkill_RedFlowerBird_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AvoidDurationUp_PartnerSkill_RedFlowerBird_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AvoidDurationUp_PartnerSkill_RedFlowerBird_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_RobinHood_Ground_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_RobinHood_Ground_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_RobinHood_Ground_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_RobinHood_Ground_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_RobinHood_Ground_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToMuddy_PartnerSkill_RockBeast_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToMuddy_PartnerSkill_RockBeast_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToMuddy_PartnerSkill_RockBeast_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToMuddy_PartnerSkill_RockBeast_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToMuddy_PartnerSkill_RockBeast_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "RockBeast_Ice_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "RockBeast_Ice_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "RockBeast_Ice_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "RockBeast_Ice_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "RockBeast_Ice_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_IfNoBattle_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_IfNoBattle_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_IfNoBattle_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_IfNoBattle_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpWeapon_Otomo_IfNoBattle_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_Water_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_Water_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_Water_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_Water_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "EggAlphaConversion_SakuraSaurus_Water_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToPoison_PartnerSkill_ScorpionMan_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToPoison_PartnerSkill_ScorpionMan_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToPoison_PartnerSkill_ScorpionMan_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToPoison_PartnerSkill_ScorpionMan_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToPoison_PartnerSkill_ScorpionMan_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Sekhmet_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_Sekhmet_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Sekhmet_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_Sekhmet_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Sekhmet_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_Sekhmet_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Sekhmet_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_Sekhmet_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WorkSpeedUp_Sekhmet_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CraftSpeed_PartnerSkill_Sekhmet_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "TrainerATK_UP_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dragon_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dragon_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dragon_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dragon_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dragon_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveALeaf_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_Decrease_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_Decrease_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_Decrease_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_Decrease_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "PartnerSkillCoolTime_Decrease_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Earth_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Earth_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Earth_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Earth_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Earth_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "EnemySightDetectionRate_PartnerSkill_SmallYeti_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "EnemySightDetectionRate_PartnerSkill_SmallYeti_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "EnemySightDetectionRate_PartnerSkill_SmallYeti_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "EnemySightDetectionRate_PartnerSkill_SmallYeti_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "EnemySightDetectionRate_PartnerSkill_SmallYeti_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnowPeafowl_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnowPeafowl_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnowPeafowl_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnowPeafowl_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnowPeafowl_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_Gun_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Fire_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_Gun_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Fire_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_Gun_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Fire_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_Gun_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Fire_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_Gun_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Fire_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "SumoDog_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "SumoDog_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "SumoDog_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "SumoDog_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "SumoDog_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_Ground_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Earth_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_Ground_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Earth_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_Ground_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Earth_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_Ground_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Earth_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_TentacleTurtle_Ground_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Earth_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToDarkness_PartnerSkill_ThiefBird_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToDarkness_PartnerSkill_ThiefBird_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToDarkness_PartnerSkill_ThiefBird_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToDarkness_PartnerSkill_ThiefBird_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToDarkness_PartnerSkill_ThiefBird_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Ice_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Ice_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Ice_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Ice_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Ice_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderDragonMan_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderDragonMan_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderDragonMan_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderDragonMan_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderDragonMan_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderFluffyBird_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderFluffyBird_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderFluffyBird_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderFluffyBird_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ThunderFluffyBird_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GrassType_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GrassType_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GrassType_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GrassType_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "MoveSpeed_Up_GrassType_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_Fire_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "LavaDamageInvalid_PartnerSkill_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_Fire_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_Fire_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_Fire_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpTrainerAndOtomo_ToWetness_PartnerSkill_Umihebi_Fire_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "VenusFlytrap_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "VenusFlytrap_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "VenusFlytrap_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "VenusFlytrap_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "VenusFlytrap_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Earth_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Earth_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Earth_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Earth_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Earth_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_Ice_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_Ice_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_Ice_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_Ice_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ItemWeightReduction_PartnerSkill_VolcanicMonster_Ice_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Ice_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Ice_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Ice_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Ice_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Ice_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveADragon_Ride_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_Werewolf_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_Werewolf_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_Werewolf_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_Werewolf_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackSpeedUp_PartnerSkill_Werewolf_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "RegeneHPRate_IfNonBattle_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnakeGirl_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnakeGirl_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnakeGirl_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnakeGirl_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "SnakeGirl_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ActiveOtomoATK_UP_LifeDrain_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ActiveOtomoATK_UP_LifeDrain_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ActiveOtomoATK_UP_LifeDrain_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ActiveOtomoATK_UP_LifeDrain_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ActiveOtomoATK_UP_LifeDrain_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Normal_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Normal_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Normal_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Normal_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DefenseUp_Normal_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ReduceCoolTime_RecoveryPlayerShield_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShieldDamageCutRate_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ReduceCoolTime_RecoveryPlayerShield_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShieldDamageCutRate_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ReduceCoolTime_RecoveryPlayerShield_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShieldDamageCutRate_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ReduceCoolTime_RecoveryPlayerShield_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShieldDamageCutRate_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ReduceCoolTime_RecoveryPlayerShield_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ShieldDamageCutRate_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dragon_1_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dragon_2_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dragon_3_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dragon_4_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementAddDrop_Dragon_5_PAL_PGod": {
+      "LotteryWeight": 1
+    },
+    "WhiteTiger_Ground_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "WhiteTiger_Ground_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "WhiteTiger_Ground_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "WhiteTiger_Ground_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "WhiteTiger_Ground_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up1_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up1_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up2_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up2_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up3_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up3_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up4_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up4_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up5_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up5_WingGolem_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up_WingGolem_Fire_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up_WingGolem_Fire_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up_WingGolem_Fire_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up_WingGolem_Fire_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up_WingGolem_Fire_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up_WingGolem_Fire_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up_WingGolem_Fire_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up_WingGolem_Fire_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Attack_ACC_up_WingGolem_Fire_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "defense_ACC_up_WingGolem_Fire_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dark_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dark_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dark_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dark_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_Dark_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "Yeti_Grass_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "Yeti_Grass_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "Yeti_Grass_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Yeti_Grass_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Yeti_Grass_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpPartnerSkillAttack_DarkMechaDragon_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpPartnerSkillAttack_DarkMechaDragon_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpPartnerSkillAttack_DarkMechaDragon_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpPartnerSkillAttack_DarkMechaDragon_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "DamageUpPartnerSkillAttack_DarkMechaDragon_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dragon_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dragon_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dragon_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dragon_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoostWeakness_Dragon_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_Legend_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_Legend_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_Legend_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_Legend_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "GiveElement_TrainerATK_UP_PartnerSkill_Ride_Legend_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Dark_PAL_PartnerSKill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Dark_PAL_PartnerSKill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Dark_PAL_PartnerSKill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Dark_PAL_PartnerSKill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Dark_PAL_PartnerSKill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_Ride_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_Ride_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_Ride_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up7_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_Ride_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "Mining_up8_Otomo_only_PGod": {
+      "LotteryWeight": 1
+    },
+    "CollectItemDrop_PartnerSkill_Ride_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Normal_PAL_PartnerSKill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Normal_PAL_PartnerSKill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Normal_PAL_PartnerSKill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Normal_PAL_PartnerSKill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "ElementBoost_Normal_PAL_PartnerSKill_5_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_IfAllOtomoTribeDifferent_PartnerSkill_1_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_IfAllOtomoTribeDifferent_PartnerSkill_2_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_IfAllOtomoTribeDifferent_PartnerSkill_3_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_IfAllOtomoTribeDifferent_PartnerSkill_4_PGod": {
+      "LotteryWeight": 1
+    },
+    "AttackUp_IfAllOtomoTribeDifferent_PartnerSkill_5_PGod": {
+      "LotteryWeight": 1
+    }
+  }
+}

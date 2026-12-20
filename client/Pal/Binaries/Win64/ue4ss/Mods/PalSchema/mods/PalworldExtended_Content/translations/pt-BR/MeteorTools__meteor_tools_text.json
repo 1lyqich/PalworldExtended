@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "Picareta de Meteorito",
+    "ITEM_NAME_Axe_Meteor": "Machado de Meteorito",
+    "ITEM_NAME_Spear_Meteor": "Lança de Meteorito",
+    "ITEM_NAME_Armor_Meteor": "Armadura de Meteorito",
+    "ITEM_NAME_Helmet_Meteor": "Elmo de Meteorito",
+    "ITEM_NAME_Accessory_Meteor": "Anel de Meteorito"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "Uma picareta forjada com fragmentos de meteorito. Quebra rochas e minérios com facilidade.",
+    "ITEM_DESC_Axe_Meteor": "Um machado forjado com fragmentos de meteorito. Derruba árvores com facilidade.",
+    "ITEM_DESC_Spear_Meteor": "Uma lança forjada com 750 Fragmentos de Meteorito. Muito mais forte que qualquer outra coisa nesta etapa.",
+    "ITEM_DESC_Armor_Meteor": "Armadura leve forjada com 750 Fragmentos de Meteorito.",
+    "ITEM_DESC_Helmet_Meteor": "Um elmo forjado com 750 Fragmentos de Meteorito. Mire em um Pal selvagem para ver seus atributos reais, talentos e passivas.",
+    "ITEM_DESC_Accessory_Meteor": "Um anel forjado com 750 Fragmentos de Meteorito. Ataque, drops e velocidade de trabalho."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "Minerador Meteórico",
+    "PASSIVE_NAME_PWELogging": "Lenhador Meteórico",
+    "PASSIVE_NAME_PWEGather2": "Coletor II",
+    "PASSIVE_NAME_PWEGather3": "Coletor III",
+    "PASSIVE_NAME_PWEGather4": "Coletor IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "Coletor Meteórico",
+    "PASSIVE_NAME_PWEGatherLaser": "Coletor a Laser",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "Bagagem Meteórica",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "Poder Meteórico",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "Fortuna Meteórica",
+    "PASSIVE_NAME_PWEMeteorRingWork": "Artesão Meteórico"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "Dano de mineração +1000%",
+    "PASSIVE_DESC_PWELogging": "Dano ao cortar árvores +1000%",
+    "PASSIVE_DESC_PWEGather2": "Rendimento de madeira e pedra +50%",
+    "PASSIVE_DESC_PWEGather3": "Rendimento de madeira e pedra +150%",
+    "PASSIVE_DESC_PWEGather4": "Rendimento de madeira e pedra +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "Rendimento de madeira e pedra +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "Rendimento de madeira e pedra +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "Ataque do Pal companheiro +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "Ataque +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "Drops de itens +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "Velocidade de trabalho +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "Picareta de Meteorito",
+    "NAME_RECIPE_Axe_Meteor": "Machado de Meteorito",
+    "NAME_RECIPE_Spear_Meteor": "Lança de Meteorito",
+    "NAME_RECIPE_Armor_Meteor": "Armadura de Meteorito",
+    "NAME_RECIPE_Helmet_Meteor": "Elmo de Meteorito",
+    "NAME_RECIPE_Accessory_Meteor": "Anel de Meteorito"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "Uma picareta forjada com 100 Fragmentos de Meteorito. Dano de mineração +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "Um machado forjado com 100 Fragmentos de Meteorito. Dano ao cortar árvores +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "Uma lança forjada com 750 Fragmentos de Meteorito. Muito mais forte que qualquer outra coisa nesta etapa.",
+    "DESC_RECIPE_Armor_Meteor": "Armadura leve forjada com 750 Fragmentos de Meteorito.",
+    "DESC_RECIPE_Helmet_Meteor": "Um elmo forjado com 750 Fragmentos de Meteorito. Mire em um Pal selvagem para ver seus atributos reais, talentos e passivas.",
+    "DESC_RECIPE_Accessory_Meteor": "Um anel forjado com 750 Fragmentos de Meteorito. Ataque, drops e velocidade de trabalho."
+  }
+}

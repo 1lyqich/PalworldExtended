@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "神聖多功能等離子切割器",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "神聖多功能等離子切割器設計圖",
+    "ITEM_NAME_LaserMiningTool_God2": "多功能等離子切割器 II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "多功能等離子切割器 II設計圖",
+    "ITEM_NAME_LaserMiningTool_God3": "多功能等離子切割器 III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "多功能等離子切割器 III設計圖",
+    "ITEM_NAME_LaserMiningTool_God4": "多功能等離子切割器 IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "多功能等離子切割器 IV設計圖",
+    "ITEM_NAME_LaserMiningTool_God5": "多功能等離子切割器 V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "多功能等離子切割器 V設計圖",
+    "ITEM_NAME_LaserMiningTool_God6": "多功能等離子切割器 VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "多功能等離子切割器 VI設計圖",
+    "ITEM_NAME_LaserMiningTool_God7": "多功能等離子切割器 VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "多功能等離子切割器 VII設計圖",
+    "ITEM_NAME_LaserMiningTool_God8": "多功能等離子切割器 VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "多功能等離子切割器 VIII設計圖"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "多功能等離子切割器的神聖版本。",
+    "ITEM_DESC_LaserMiningTool_God2": "多功能等離子切割器 II 階。",
+    "ITEM_DESC_LaserMiningTool_God3": "多功能等離子切割器 III 階。",
+    "ITEM_DESC_LaserMiningTool_God4": "多功能等離子切割器 IV 階。",
+    "ITEM_DESC_LaserMiningTool_God5": "多功能等離子切割器 V 階。",
+    "ITEM_DESC_LaserMiningTool_God6": "多功能等離子切割器 VI 階。",
+    "ITEM_DESC_LaserMiningTool_God7": "多功能等離子切割器 VII 階。",
+    "ITEM_DESC_LaserMiningTool_God8": "多功能等離子切割器 VIII 階。"
+  }
+}

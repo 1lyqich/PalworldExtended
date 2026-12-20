@@ -1,0 +1,81 @@
+{
+  "ExpBoost_01": {
+    "FloatValue1": 2000.0
+  },
+  "AdditionalInventory_001": {
+    "FloatValue1": 36.0
+  },
+  "ExpBoost_02": {
+    "FloatValue1": 10000.0
+  },
+  "AdditionalInventory_002": {
+    "FloatValue1": 36.0
+  },
+  "ExpBoost_03": {
+    "FloatValue1": 100000.0
+  },
+  "AdditionalInventory_003": {
+    "FloatValue1": 36.0
+  },
+  "ExpBoost_04": {
+    "FloatValue1": 1000000.0
+  },
+  "AdditionalInventory_004": {
+    "FloatValue1": 36.0
+  },
+  "Money": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "DogCoin": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "BountyProof_1": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "BattleTicket": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "TreasureBoxKey01": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "TreasureBoxKey02": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "TreasureBoxKey03": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "PalUpgradeStone": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "PalUpgradeStone2": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "PalUpgradeStone3": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  },
+  "PalUpgradeStone4": {
+    "TypeA": "EPalItemTypeA::Essential",
+    "Weight": 0.0,
+    "MaxStackCount": 999999999
+  }
+}

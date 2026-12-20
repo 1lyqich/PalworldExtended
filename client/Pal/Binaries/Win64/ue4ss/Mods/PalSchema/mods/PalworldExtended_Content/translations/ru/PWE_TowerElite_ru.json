@@ -1,0 +1,8 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXTowerElite": "Элита Испытания"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXTowerElite": "Атака +{EffectValue1}%\r\nЗащита +{EffectValue2}%\r\nМакс. ЗДР +{EffectValue3}%"
+  }
+}

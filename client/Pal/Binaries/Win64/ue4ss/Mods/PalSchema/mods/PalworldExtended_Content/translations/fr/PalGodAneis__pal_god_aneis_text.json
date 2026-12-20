@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "Anneau doré divin",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "Plans de l'anneau doré divin",
+    "ITEM_NAME_Accessory_God_Gaia": "Anneau de Gaïa",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "Plans de l'anneau de Gaïa",
+    "ITEM_NAME_Accessory_God_Cursed": "Anneau maudit",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "Plans de l'anneau maudit",
+    "ITEM_NAME_Accessory_God_Warrior": "Anneau de guerrier",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "Plans de l'anneau de guerrier"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "Un anneau de pouvoir divin.",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "Débloque la recette de l'anneau doré divin.",
+    "ITEM_DESC_Accessory_God_Gaia": "Un anneau de pouvoir divin.",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "Débloque la recette de l'anneau de Gaïa.",
+    "ITEM_DESC_Accessory_God_Cursed": "Un anneau de pouvoir divin.",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "Débloque la recette de l'anneau maudit.",
+    "ITEM_DESC_Accessory_God_Warrior": "Un anneau de pouvoir divin.",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "Débloque la recette de l'anneau de guerrier."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "Maîtrise des Pals de dragon",
+    "PASSIVE_Pas_God_Golden_Leaf": "Maîtrise des Pals d'herbe",
+    "PASSIVE_Pas_God_Golden_Electricity": "Maîtrise des Pals d'électricité",
+    "PASSIVE_Pas_God_Golden_AllAtk": "Puissance de tous les Pals",
+    "PASSIVE_Pas_God_Gaia_Earth": "Maîtrise des Pals de terre",
+    "PASSIVE_Pas_God_Gaia_Normal": "Maîtrise des Pals non élémentaires",
+    "PASSIVE_Pas_God_Gaia_Fire": "Maîtrise des Pals de feu",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "Puissance de tous les Pals",
+    "PASSIVE_Pas_God_Cursed_Dark": "Maîtrise des Pals de ténèbres",
+    "PASSIVE_Pas_God_Cursed_Ice": "Maîtrise des Pals de glace",
+    "PASSIVE_Pas_God_Cursed_Water": "Maîtrise des Pals d'eau",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "Puissance de tous les Pals",
+    "PASSIVE_Pas_God_Warrior_Atk": "Puissance du guerrier",
+    "PASSIVE_Pas_God_Warrior_Carry": "Fardeau du guerrier",
+    "PASSIVE_Pas_God_Warrior_Speed": "Fureur du guerrier",
+    "PASSIVE_Pas_God_Warrior_Drain": "Soif du guerrier"
+  }
+}

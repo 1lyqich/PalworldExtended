@@ -1,0 +1,464 @@
+{
+  "WeakerBow_5": {
+    "PassiveSkill": "PX_Wr_Rel_1",
+    "PassiveSkill2": "PX_Wr_Atk_1",
+    "PassiveSkill3": "PX_Wr_Move_1",
+    "PassiveSkill4": "PX_Wr_Def_1",
+    "AttackValue": 225,
+    "OverrideDescMsgID": "ITEM_DESC_WeakerBow_5"
+  },
+  "BowGun_5": {
+    "PassiveSkill": "PX_Wr_Rel_2",
+    "PassiveSkill2": "PX_Wr_Atk_2",
+    "PassiveSkill3": "PX_Wr_Move_2",
+    "PassiveSkill4": "PX_Wr_Def_2",
+    "AttackValue": 437,
+    "OverrideDescMsgID": "ITEM_DESC_BowGun_5"
+  },
+  "AssaultRifle_Default5": {
+    "PassiveSkill": "PX_Wr_Rel_5",
+    "PassiveSkill2": "PX_Wr_Atk_5",
+    "PassiveSkill3": "PX_Wr_Move_5",
+    "PassiveSkill4": "PX_Wr_Def_5",
+    "AttackValue": 452,
+    "OverrideDescMsgID": "ITEM_DESC_AssaultRifle_Default5"
+  },
+  "PumpActionShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_5",
+    "PassiveSkill2": "PX_Wr_Atk_5",
+    "PassiveSkill3": "PX_Wr_Move_5",
+    "PassiveSkill4": "PX_Wr_Def_5",
+    "AttackValue": 310,
+    "OverrideDescMsgID": "ITEM_DESC_PumpActionShotgun_5"
+  },
+  "HandGun_Default_5": {
+    "PassiveSkill": "PX_Wr_Rel_3",
+    "PassiveSkill2": "PX_Wr_Atk_3",
+    "PassiveSkill3": "PX_Wr_Move_3",
+    "PassiveSkill4": "PX_Wr_Def_3",
+    "AttackValue": 543,
+    "OverrideDescMsgID": "ITEM_DESC_HandGun_Default_5"
+  },
+  "Launcher_Default_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 10687,
+    "OverrideDescMsgID": "ITEM_DESC_Launcher_Default_5"
+  },
+  "Musket_5": {
+    "PassiveSkill": "PX_Wr_Rel_3",
+    "PassiveSkill2": "PX_Wr_Atk_3",
+    "PassiveSkill3": "PX_Wr_Move_3",
+    "PassiveSkill4": "PX_Wr_Def_3",
+    "AttackValue": 1739,
+    "OverrideDescMsgID": "ITEM_DESC_Musket_5"
+  },
+  "DoubleBarrelShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 335,
+    "OverrideDescMsgID": "ITEM_DESC_DoubleBarrelShotgun_5"
+  },
+  "SingleShotRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 1941,
+    "OverrideDescMsgID": "ITEM_DESC_SingleShotRifle_5"
+  },
+  "MakeshiftHandgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_3",
+    "PassiveSkill2": "PX_Wr_Atk_3",
+    "PassiveSkill3": "PX_Wr_Move_3",
+    "PassiveSkill4": "PX_Wr_Def_3",
+    "AttackValue": 696,
+    "OverrideDescMsgID": "ITEM_DESC_MakeshiftHandgun_5"
+  },
+  "LaserRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 1453,
+    "OverrideDescMsgID": "ITEM_DESC_LaserRifle_5"
+  },
+  "FlameThrower_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 740,
+    "OverrideDescMsgID": "ITEM_DESC_FlameThrower_5"
+  },
+  "GrenadeLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 3488,
+    "OverrideDescMsgID": "ITEM_DESC_GrenadeLauncher_5"
+  },
+  "GuidedMissileLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 6860,
+    "OverrideDescMsgID": "ITEM_DESC_GuidedMissileLauncher_5"
+  },
+  "MultiGuidedMissileLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 6860,
+    "OverrideDescMsgID": "ITEM_DESC_MultiGuidedMissileLauncher_5"
+  },
+  "GatlingGun_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 436,
+    "OverrideDescMsgID": "ITEM_DESC_GatlingGun_5"
+  },
+  "BowGun_Poison_5": {
+    "PassiveSkill": "PX_Wr_Rel_2",
+    "PassiveSkill2": "PX_Wr_Atk_2",
+    "PassiveSkill3": "PX_Wr_Move_2",
+    "PassiveSkill4": "PX_Wr_Def_2",
+    "AttackValue": 437,
+    "OverrideDescMsgID": "ITEM_DESC_BowGun_Poison_5"
+  },
+  "BowGun_Fire_5": {
+    "PassiveSkill": "PX_Wr_Rel_2",
+    "PassiveSkill2": "PX_Wr_Atk_2",
+    "PassiveSkill3": "PX_Wr_Move_2",
+    "PassiveSkill4": "PX_Wr_Def_2",
+    "AttackValue": 437,
+    "OverrideDescMsgID": "ITEM_DESC_BowGun_Fire_5"
+  },
+  "LaserGatlingGun_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 526,
+    "OverrideDescMsgID": "ITEM_DESC_LaserGatlingGun_5"
+  },
+  "EnergyRocketLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 9924,
+    "OverrideDescMsgID": "ITEM_DESC_EnergyRocketLauncher_5"
+  },
+  "SemiAutoShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_5",
+    "PassiveSkill2": "PX_Wr_Atk_5",
+    "PassiveSkill3": "PX_Wr_Move_5",
+    "PassiveSkill4": "PX_Wr_Def_5",
+    "AttackValue": 227,
+    "OverrideDescMsgID": "ITEM_DESC_SemiAutoShotgun_5"
+  },
+  "OldRevolver_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 1261,
+    "OverrideDescMsgID": "ITEM_DESC_OldRevolver_5"
+  },
+  "MakeshiftAssaultRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 250,
+    "OverrideDescMsgID": "ITEM_DESC_MakeshiftAssaultRifle_5"
+  },
+  "SemiAutoRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 1353,
+    "OverrideDescMsgID": "ITEM_DESC_SemiAutoRifle_5"
+  },
+  "MakeshiftSubmachineGun_5": {
+    "PassiveSkill": "PX_Wr_Rel_3",
+    "PassiveSkill2": "PX_Wr_Atk_3",
+    "PassiveSkill3": "PX_Wr_Move_3",
+    "PassiveSkill4": "PX_Wr_Def_3",
+    "AttackValue": 152,
+    "OverrideDescMsgID": "ITEM_DESC_MakeshiftSubmachineGun_5"
+  },
+  "SubmachineGun_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 191,
+    "OverrideDescMsgID": "ITEM_DESC_SubmachineGun_5"
+  },
+  "MakeshiftShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_3",
+    "PassiveSkill2": "PX_Wr_Atk_3",
+    "PassiveSkill3": "PX_Wr_Move_3",
+    "PassiveSkill4": "PX_Wr_Def_3",
+    "AttackValue": 327,
+    "OverrideDescMsgID": "ITEM_DESC_MakeshiftShotgun_5"
+  },
+  "YakushimaBlade": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 144
+  },
+  "SFBow_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 6641,
+    "OverrideDescMsgID": "ITEM_DESC_SFBow_5"
+  },
+  "CompoundBow_5": {
+    "PassiveSkill": "PX_Wr_Rel_5",
+    "PassiveSkill2": "PX_Wr_Atk_5",
+    "PassiveSkill3": "PX_Wr_Move_5",
+    "PassiveSkill4": "PX_Wr_Def_5",
+    "AttackValue": 1331,
+    "OverrideDescMsgID": "ITEM_DESC_CompoundBow_5"
+  },
+  "EnergyShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 368,
+    "OverrideDescMsgID": "ITEM_DESC_EnergyShotgun_5"
+  },
+  "ChargeLaserRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 11450,
+    "OverrideDescMsgID": "ITEM_DESC_ChargeLaserRifle_5"
+  },
+  "OverheatRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 1122,
+    "OverrideDescMsgID": "ITEM_DESC_OverheatRifle_5"
+  },
+  "YakushimaBlade005": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 160
+  },
+  "YakushimaBlade002_5": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 458,
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaBlade002_5"
+  },
+  "YakushimaBlade003_5": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 108,
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaBlade003_5"
+  },
+  "YakushimaGun001_5": {
+    "PassiveSkill": "PX_Wr_Rel_7",
+    "PassiveSkill2": "PX_Wr_Atk_7",
+    "PassiveSkill3": "PX_Wr_Move_7",
+    "PassiveSkill4": "PX_Wr_Def_7",
+    "AttackValue": 344,
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaGun001_5"
+  },
+  "YakushimaLantern001_5": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 72,
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaLantern001_5"
+  },
+  "YakushimaBlade004_5": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 388,
+    "OverrideDescMsgID": "ITEM_DESC_YakushimaBlade004_5"
+  },
+  "Launcher_Meteor_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 8824,
+    "OverrideDescMsgID": "ITEM_DESC_Launcher_Meteor_5"
+  },
+  "OctaviaRevolver_5": {
+    "PassiveSkill": "PX_Wr_Rel_4",
+    "PassiveSkill2": "PX_Wr_Atk_4",
+    "PassiveSkill3": "PX_Wr_Move_4",
+    "PassiveSkill4": "PX_Wr_Def_4",
+    "AttackValue": 525,
+    "OverrideDescMsgID": "ITEM_DESC_OctaviaRevolver_5"
+  },
+  "OctaviaShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_6",
+    "PassiveSkill2": "PX_Wr_Atk_6",
+    "PassiveSkill3": "PX_Wr_Move_6",
+    "PassiveSkill4": "PX_Wr_Def_6",
+    "AttackValue": 446,
+    "OverrideDescMsgID": "ITEM_DESC_OctaviaShotgun_5"
+  },
+  "SkyBow_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 18182,
+    "OverrideDescMsgID": "ITEM_DESC_SkyBow_5"
+  },
+  "SkySubmachineGun_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 1202,
+    "OverrideDescMsgID": "ITEM_DESC_SkySubmachineGun_5"
+  },
+  "SkyShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 1061,
+    "OverrideDescMsgID": "ITEM_DESC_SkyShotgun_5"
+  },
+  "SkyAssaultRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 1468,
+    "OverrideDescMsgID": "ITEM_DESC_SkyAssaultRifle_5"
+  },
+  "SkyGrenadeLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 6111,
+    "OverrideDescMsgID": "ITEM_DESC_SkyGrenadeLauncher_5"
+  },
+  "SkyBeamSword_5": {
+    "PassiveSkill": "PX_Wm_Spd_8",
+    "PassiveSkill2": "PX_Wm_Atk_8",
+    "PassiveSkill3": "PX_Wm_Move_8",
+    "PassiveSkill4": "PX_Wm_Def_8",
+    "AttackValue": 1678,
+    "OverrideDescMsgID": "ITEM_DESC_SkyBeamSword_5"
+  },
+  "WidePenetrateShotgun_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 461,
+    "OverrideDescMsgID": "ITEM_DESC_WidePenetrateShotgun_5"
+  },
+  "DroneLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 182,
+    "OverrideDescMsgID": "ITEM_DESC_DroneLauncher_5"
+  },
+  "ElectricArcAssaultRifle_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 1691,
+    "OverrideDescMsgID": "ITEM_DESC_ElectricArcAssaultRifle_5"
+  },
+  "BeamLauncher_5": {
+    "PassiveSkill": "PX_Wr_Rel_8",
+    "PassiveSkill2": "PX_Wr_Atk_8",
+    "PassiveSkill3": "PX_Wr_Move_8",
+    "PassiveSkill4": "PX_Wr_Def_8",
+    "AttackValue": 12727,
+    "OverrideDescMsgID": "ITEM_DESC_BeamLauncher_5"
+  },
+  "Sword_5": {
+    "PassiveSkill": "PX_Wm_Spd_3",
+    "PassiveSkill2": "PX_Wm_Atk_3",
+    "PassiveSkill3": "PX_Wm_Move_3",
+    "PassiveSkill4": "PX_Wm_Def_3",
+    "AttackValue": 412,
+    "OverrideDescMsgID": "ITEM_DESC_Sword_5"
+  },
+  "Katana_5": {
+    "PassiveSkill": "PX_Wm_Spd_5",
+    "PassiveSkill2": "PX_Wm_Atk_5",
+    "PassiveSkill3": "PX_Wm_Move_5",
+    "PassiveSkill4": "PX_Wm_Def_5",
+    "AttackValue": 873,
+    "OverrideDescMsgID": "ITEM_DESC_Katana_5"
+  },
+  "BeamSword_5": {
+    "PassiveSkill": "PX_Wm_Spd_7",
+    "PassiveSkill2": "PX_Wm_Atk_7",
+    "PassiveSkill3": "PX_Wm_Move_7",
+    "PassiveSkill4": "PX_Wm_Def_7",
+    "AttackValue": 1004,
+    "OverrideDescMsgID": "ITEM_DESC_BeamSword_5"
+  },
+  "Spear_ForestBoss_5": {
+    "PassiveSkill": "PX_Wm_Spd_6",
+    "PassiveSkill2": "PX_Wm_Atk_6",
+    "PassiveSkill3": "PX_Wm_Move_6",
+    "PassiveSkill4": "PX_Wm_Def_6",
+    "AttackValue": 785,
+    "OverrideDescMsgID": "ITEM_DESC_Spear_ForestBoss_5"
+  },
+  "Bat3_5": {
+    "PassiveSkill": "PX_Wm_Spd_4",
+    "PassiveSkill2": "PX_Wm_Atk_4",
+    "PassiveSkill3": "PX_Wm_Move_4",
+    "PassiveSkill4": "PX_Wm_Def_4",
+    "AttackValue": 564,
+    "OverrideDescMsgID": "ITEM_DESC_Bat3_5"
+  },
+  "Spear_ForestBoss2_5": {
+    "PassiveSkill": "PX_Wm_Spd_8",
+    "PassiveSkill2": "PX_Wm_Atk_8",
+    "PassiveSkill3": "PX_Wm_Move_8",
+    "PassiveSkill4": "PX_Wm_Def_8",
+    "AttackValue": 1049,
+    "OverrideDescMsgID": "ITEM_DESC_Spear_ForestBoss2_5"
+  }
+}

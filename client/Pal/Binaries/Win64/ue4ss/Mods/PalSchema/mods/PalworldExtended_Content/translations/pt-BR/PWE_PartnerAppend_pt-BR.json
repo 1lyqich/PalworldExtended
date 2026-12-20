@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(Velocidade de movimento ao montar: +<Status_Up>30%</>)",
+    "RideSpeedUp_Rank_3": "(Velocidade de movimento ao montar: +<Status_Up>36%</>)",
+    "RideSpeedUp_Rank_4": "(Velocidade de movimento ao montar: +<Status_Up>45%</>)",
+    "RideSpeedUp_Rank_5": "(Velocidade de movimento ao montar: +<Status_Up>60%</>)",
+    "SwimSpeedUp_Rank_2": "(Velocidade de movimento sobre a água: +<Status_Up>30%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(Velocidade de movimento sobre a água: +<Status_Up>30%</>; redução de tempo de recarga: <Status_Up>pequena</>)",
+    "SwimSpeedUp_Rank_3": "(Velocidade de movimento sobre a água: +<Status_Up>42%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(Velocidade de movimento sobre a água: +<Status_Up>42%</>; redução de tempo de recarga: <Status_Up>média</>)",
+    "SwimSpeedUp_Rank_4": "(Velocidade de movimento sobre a água: +<Status_Up>54%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(Velocidade de movimento sobre a água: +<Status_Up>54%</>; redução de tempo de recarga: <Status_Up>grande</>)",
+    "SwimSpeedUp_Rank_5": "(Velocidade de movimento sobre a água: +<Status_Up>75%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(Velocidade de movimento sobre a água: +<Status_Up>75%</>; redução de tempo de recarga: <Status_Up>muito grande</>)"
+  }
+}

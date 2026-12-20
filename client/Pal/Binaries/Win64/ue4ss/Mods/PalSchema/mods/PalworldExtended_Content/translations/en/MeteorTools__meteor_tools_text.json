@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "Meteorite Pickaxe",
+    "ITEM_NAME_Axe_Meteor": "Meteorite Axe",
+    "ITEM_NAME_Spear_Meteor": "Meteorite Spear",
+    "ITEM_NAME_Armor_Meteor": "Meteorite Armor",
+    "ITEM_NAME_Helmet_Meteor": "Meteorite Helm",
+    "ITEM_NAME_Accessory_Meteor": "Meteorite Ring"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "A pickaxe forged from meteorite fragments. Breaks rock and ore with ease.",
+    "ITEM_DESC_Axe_Meteor": "An axe forged from meteorite fragments. Fells trees with ease.",
+    "ITEM_DESC_Spear_Meteor": "A spear forged from 750 Meteorite Fragments. Far stronger than anything else at this stage.",
+    "ITEM_DESC_Armor_Meteor": "Light armor forged from 750 Meteorite Fragments.",
+    "ITEM_DESC_Helmet_Meteor": "A helm forged from 750 Meteorite Fragments. Aim at a wild Pal to see its real stats, IVs and passives.",
+    "ITEM_DESC_Accessory_Meteor": "A ring forged from 750 Meteorite Fragments. Attack, drops and work speed."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "Meteor Miner",
+    "PASSIVE_NAME_PWELogging": "Meteor Lumberjack",
+    "PASSIVE_NAME_PWEGather2": "Gatherer II",
+    "PASSIVE_NAME_PWEGather3": "Gatherer III",
+    "PASSIVE_NAME_PWEGather4": "Gatherer IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "Meteor Gatherer",
+    "PASSIVE_NAME_PWEGatherLaser": "Laser Gatherer",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "Meteor Pack",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "Meteor Might",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "Meteor Fortune",
+    "PASSIVE_NAME_PWEMeteorRingWork": "Meteor Artisan"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "Mining damage +1000%",
+    "PASSIVE_DESC_PWELogging": "Logging damage +1000%",
+    "PASSIVE_DESC_PWEGather2": "Wood and stone yield +50%",
+    "PASSIVE_DESC_PWEGather3": "Wood and stone yield +150%",
+    "PASSIVE_DESC_PWEGather4": "Wood and stone yield +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "Wood and stone yield +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "Wood and stone yield +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "Partner Pal attack +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "Attack +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "Item drops +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "Work speed +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "Meteorite Pickaxe",
+    "NAME_RECIPE_Axe_Meteor": "Meteorite Axe",
+    "NAME_RECIPE_Spear_Meteor": "Meteorite Spear",
+    "NAME_RECIPE_Armor_Meteor": "Meteorite Armor",
+    "NAME_RECIPE_Helmet_Meteor": "Meteorite Helm",
+    "NAME_RECIPE_Accessory_Meteor": "Meteorite Ring"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "A pickaxe forged from 100 Meteorite Fragments. Mining damage +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "An axe forged from 100 Meteorite Fragments. Logging damage +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "A spear forged from 750 Meteorite Fragments. Far stronger than anything else at this stage.",
+    "DESC_RECIPE_Armor_Meteor": "Light armor forged from 750 Meteorite Fragments.",
+    "DESC_RECIPE_Helmet_Meteor": "A helm forged from 750 Meteorite Fragments. Aim at a wild Pal to see its real stats, IVs and passives.",
+    "DESC_RECIPE_Accessory_Meteor": "A ring forged from 750 Meteorite Fragments. Attack, drops and work speed."
+  }
+}

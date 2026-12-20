@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(Ride Speed Up: <Status_Up>20%</>)",
+    "RideSpeedUp_Rank_3": "(Ride Speed Up: <Status_Up>24%</>)",
+    "RideSpeedUp_Rank_4": "(Ride Speed Up: <Status_Up>30%</>)",
+    "RideSpeedUp_Rank_5": "(Ride Speed Up: <Status_Up>40%</>)",
+    "SwimSpeedUp_Rank_2": "(Swim Speed Up: <Status_Up>20%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(Swim Speed Up <Status_Up>20%</> + Cooldown Reduction: <Status_Up>S</>)",
+    "SwimSpeedUp_Rank_3": "(Swim Speed Up: <Status_Up>28%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(Swim Speed Up <Status_Up>28%</> + Cooldown Reduction: <Status_Up>M</>)",
+    "SwimSpeedUp_Rank_4": "(Swim Speed Up: <Status_Up>36%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(Swim Speed Up <Status_Up>36%</> + Cooldown Reduction: <Status_Up>L</>)",
+    "SwimSpeedUp_Rank_5": "(Swim Speed Up: <Status_Up>50%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(Swim Speed Up <Status_Up>50%</> + Cooldown Reduction: <Status_Up>XL</>)"
+  }
+}

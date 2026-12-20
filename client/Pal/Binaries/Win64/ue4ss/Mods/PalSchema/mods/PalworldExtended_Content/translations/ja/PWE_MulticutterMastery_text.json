@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "学者の鋭さ I",
+    "PASSIVE_NAME_PWEMultiMastery2": "学者の鋭さ II",
+    "PASSIVE_NAME_PWEMultiMastery3": "学者の鋭さ III",
+    "PASSIVE_NAME_PWEMultiMastery4": "学者の鋭さ IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "学者の鋭さ V",
+    "PASSIVE_NAME_PWEMultiMastery6": "学者の鋭さ VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "学者の鋭さ VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "学者の鋭さ VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "学者の鋭さ IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "採掘の達人と伐採の達人のXP +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "採掘の達人と伐採の達人のXP +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "採掘の達人と伐採の達人のXP +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "採掘の達人と伐採の達人のXP +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "採掘の達人と伐採の達人のXP +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "採掘の達人と伐採の達人のXP +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "採掘の達人と伐採の達人のXP +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "採掘の達人と伐採の達人のXP +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "採掘の達人と伐採の達人のXP +1300%"
+  }
+}

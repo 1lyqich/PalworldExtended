@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(Vitesse à dos de Pal : +<Status_Up>30 %</>)",
+    "RideSpeedUp_Rank_3": "(Vitesse à dos de Pal : +<Status_Up>36 %</>)",
+    "RideSpeedUp_Rank_4": "(Vitesse à dos de Pal : +<Status_Up>45 %</>)",
+    "RideSpeedUp_Rank_5": "(Vitesse à dos de Pal : +<Status_Up>60 %</>)",
+    "SwimSpeedUp_Rank_2": "(Vitesse sur l'eau : +<Status_Up>30 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(Vitesse sur l'eau : +<Status_Up>30 %</>/Réduction du temps de recharge : <Status_Up>Faible</>)",
+    "SwimSpeedUp_Rank_3": "(Vitesse sur l'eau : +<Status_Up>42 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(Vitesse sur l'eau : +<Status_Up>42 %</>/Réduction du temps de recharge : <Status_Up>Moyen</>)",
+    "SwimSpeedUp_Rank_4": "(Vitesse sur l'eau : +<Status_Up>54 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(Vitesse sur l'eau : +<Status_Up>54 %</>/Réduction du temps de recharge : <Status_Up>Fort</>)",
+    "SwimSpeedUp_Rank_5": "(Vitesse sur l'eau : +<Status_Up>75 %</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(Vitesse sur l'eau : +<Status_Up>75 %</>/Réduction du temps de recharge : <Status_Up>Maximal</>)"
+  }
+}

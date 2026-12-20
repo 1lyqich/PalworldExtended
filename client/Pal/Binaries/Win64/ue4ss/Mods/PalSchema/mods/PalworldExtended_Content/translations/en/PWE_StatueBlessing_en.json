@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "Statue Blessing: Explorer",
+    "PASSIVE_NAME_PXRelicB": "Statue Blessing: Hunter",
+    "PASSIVE_NAME_PXRelicM": "Mastery Blessing",
+    "PASSIVE_NAME_PXRelicP": "Statue Blessing: Hunter (Pal)",
+    "PASSIVE_NAME_PXRelicC": "Statue Blessing: Homestead",
+    "PASSIVE_NAME_PXConquerCD": "Conquerer: Quick Recovery",
+    "PASSIVE_NAME_PXAwakenWork": "Awakened Worker"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "Fall damage -{EffectValue1}%\r\nAxe damage to trees +{EffectValue2}%\r\nPickaxe damage to rocks +{EffectValue3}%\r\nMax carry weight +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "Attack +{EffectValue1}%\r\nPartner Pal attack +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "Axe damage to trees +{EffectValue1}%\r\nPickaxe damage to rocks +{EffectValue2}%\r\nWood and stone yield +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "Attack +{EffectValue1}%",
+    "PASSIVE_DESC_PXRelicC": "Base Pals: attack +{EffectValue1}%, defense +{EffectValue2}%,\r\nmax HP +{EffectValue3}%, work speed +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "Character active skill cooldown -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "Work speed +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "Enhances Capture Power when using spheres.\r\nExtended: Base Pals: +1% attack per level",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "Makes the player less prone to hunger.\r\nExtended: +1,000 max carry weight per level",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "Increases the player's Swim Speed and reduces stamina depletion while swimming.\r\nExtended: +2.5% item drops from enemies per level",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "Makes food in inventory less likely to spoil.\r\nExtended: Base Pals: +4% defense per level",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "Increases the player's Jump Power.\r\nExtended: Base Pals: +4% max HP per level",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "Increases the player's Glide Speed and reduces stamina depletion while gliding.\r\nExtended: Base Pals: +4% work speed per level",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "Increases the player's Climb Speed and reduces stamina depletion while climbing.\r\nExtended: -5% fall damage per level",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "Makes the player less prone to status conditions.\r\nExtended: +10% axe damage to trees per level",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "Reduces stamina depletion when running while mounted.\r\nExtended: +10% pickaxe damage to rocks per level",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "Thrown spheres pursue their targets.\r\nExtended: +1.5% chance of Lucky Pals per level",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "Increases EXP gained. (Some Bonus EXP exceptions apply)\r\nExtended: +1.5% chance of Predator Pals per level",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "Increases the chance of wild Pals having better passive skills.\r\nExtended: +5% Predator Pal drops per level",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "Increases the player's Movement Speed.\r\nExtended: +2% attack for you and your partner Pal per level"
+  }
+}

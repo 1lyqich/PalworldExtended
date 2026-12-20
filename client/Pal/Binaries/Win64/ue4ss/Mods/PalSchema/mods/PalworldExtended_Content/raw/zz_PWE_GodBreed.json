@@ -1,0 +1,3075 @@
+{
+  "DT_PalCombiUnique": {
+    "PWE_GOD_Alpaca_God": {
+      "ParentTribeA": "EPalTribeID::Alpaca_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Alpaca_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Alpaca_God"
+    },
+    "PWE_GOD_AmaterasuWolf_God": {
+      "ParentTribeA": "EPalTribeID::AmaterasuWolf_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::AmaterasuWolf_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "AmaterasuWolf_God"
+    },
+    "PWE_GOD_AmaterasuWolf_Dark_God": {
+      "ParentTribeA": "EPalTribeID::AmaterasuWolf_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::AmaterasuWolf_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "AmaterasuWolf_Dark_God"
+    },
+    "PWE_GOD_Anubis_God": {
+      "ParentTribeA": "EPalTribeID::Anubis_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Anubis_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Anubis_God"
+    },
+    "PWE_GOD_BadCatgirl_God": {
+      "ParentTribeA": "EPalTribeID::BadCatgirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BadCatgirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BadCatgirl_God"
+    },
+    "PWE_GOD_Baphomet_God": {
+      "ParentTribeA": "EPalTribeID::Baphomet_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Baphomet_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Baphomet_God"
+    },
+    "PWE_GOD_Baphomet_Dark_God": {
+      "ParentTribeA": "EPalTribeID::Baphomet_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Baphomet_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Baphomet_Dark_God"
+    },
+    "PWE_GOD_Bastet_God": {
+      "ParentTribeA": "EPalTribeID::Bastet_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Bastet_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Bastet_God"
+    },
+    "PWE_GOD_Bastet_Ice_God": {
+      "ParentTribeA": "EPalTribeID::Bastet_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Bastet_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Bastet_Ice_God"
+    },
+    "PWE_GOD_BerryGoat_God": {
+      "ParentTribeA": "EPalTribeID::BerryGoat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BerryGoat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BerryGoat_God"
+    },
+    "PWE_GOD_BerryGoat_Dark_God": {
+      "ParentTribeA": "EPalTribeID::BerryGoat_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BerryGoat_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BerryGoat_Dark_God"
+    },
+    "PWE_GOD_BirdDragon_God": {
+      "ParentTribeA": "EPalTribeID::BirdDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BirdDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BirdDragon_God"
+    },
+    "PWE_GOD_BirdDragon_Ice_God": {
+      "ParentTribeA": "EPalTribeID::BirdDragon_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BirdDragon_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BirdDragon_Ice_God"
+    },
+    "PWE_GOD_BlackPuppy_God": {
+      "ParentTribeA": "EPalTribeID::BlackPuppy_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlackPuppy_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlackPuppy_God"
+    },
+    "PWE_GOD_BlackPuppy_Ice_God": {
+      "ParentTribeA": "EPalTribeID::BlackPuppy_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlackPuppy_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlackPuppy_Ice_God"
+    },
+    "PWE_GOD_BlueDragon_God": {
+      "ParentTribeA": "EPalTribeID::BlueDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlueDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlueDragon_God"
+    },
+    "PWE_GOD_BlueDragon_Ice_God": {
+      "ParentTribeA": "EPalTribeID::BlueDragon_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlueDragon_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlueDragon_Ice_God"
+    },
+    "PWE_GOD_BluePlatypus_God": {
+      "ParentTribeA": "EPalTribeID::BluePlatypus_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BluePlatypus_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BluePlatypus_God"
+    },
+    "PWE_GOD_BluePlatypus_Fire_God": {
+      "ParentTribeA": "EPalTribeID::BluePlatypus_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BluePlatypus_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BluePlatypus_Fire_God"
+    },
+    "PWE_GOD_BlueSkyDragon_God": {
+      "ParentTribeA": "EPalTribeID::BlueSkyDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlueSkyDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlueSkyDragon_God"
+    },
+    "PWE_GOD_BlueThunderHorse_God": {
+      "ParentTribeA": "EPalTribeID::BlueThunderHorse_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlueThunderHorse_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlueThunderHorse_God"
+    },
+    "PWE_GOD_BlueberryFairy_God": {
+      "ParentTribeA": "EPalTribeID::BlueberryFairy_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlueberryFairy_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlueberryFairy_God"
+    },
+    "PWE_GOD_Boar_God": {
+      "ParentTribeA": "EPalTribeID::Boar_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Boar_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Boar_God"
+    },
+    "PWE_GOD_BrownRabbit_God": {
+      "ParentTribeA": "EPalTribeID::BrownRabbit_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BrownRabbit_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BrownRabbit_God"
+    },
+    "PWE_GOD_CactusDoll_God": {
+      "ParentTribeA": "EPalTribeID::CactusDoll_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CactusDoll_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CactusDoll_God"
+    },
+    "PWE_GOD_CactusDoll_Dark_God": {
+      "ParentTribeA": "EPalTribeID::CactusDoll_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CactusDoll_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CactusDoll_Dark_God"
+    },
+    "PWE_GOD_CandleGhost_God": {
+      "ParentTribeA": "EPalTribeID::CandleGhost_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CandleGhost_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CandleGhost_God"
+    },
+    "PWE_GOD_CaptainPenguin_God": {
+      "ParentTribeA": "EPalTribeID::CaptainPenguin_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CaptainPenguin_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CaptainPenguin_God"
+    },
+    "PWE_GOD_CaptainPenguin_Black_God": {
+      "ParentTribeA": "EPalTribeID::CaptainPenguin_Black_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CaptainPenguin_Black_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CaptainPenguin_Black_God"
+    },
+    "PWE_GOD_Carbunclo_God": {
+      "ParentTribeA": "EPalTribeID::Carbunclo_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Carbunclo_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Carbunclo_God"
+    },
+    "PWE_GOD_CatBat_God": {
+      "ParentTribeA": "EPalTribeID::CatBat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CatBat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CatBat_God"
+    },
+    "PWE_GOD_CatMage_God": {
+      "ParentTribeA": "EPalTribeID::CatMage_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CatMage_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CatMage_God"
+    },
+    "PWE_GOD_CatMage_Fire_God": {
+      "ParentTribeA": "EPalTribeID::CatMage_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CatMage_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CatMage_Fire_God"
+    },
+    "PWE_GOD_CatVampire_God": {
+      "ParentTribeA": "EPalTribeID::CatVampire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CatVampire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CatVampire_God"
+    },
+    "PWE_GOD_ChickenPal_God": {
+      "ParentTribeA": "EPalTribeID::ChickenPal_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ChickenPal_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ChickenPal_God"
+    },
+    "PWE_GOD_ClioneTwins_God": {
+      "ParentTribeA": "EPalTribeID::ClioneTwins_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ClioneTwins_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ClioneTwins_God"
+    },
+    "PWE_GOD_CloverFairy_God": {
+      "ParentTribeA": "EPalTribeID::CloverFairy_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CloverFairy_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CloverFairy_God"
+    },
+    "PWE_GOD_ClownRabbit_God": {
+      "ParentTribeA": "EPalTribeID::ClownRabbit_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ClownRabbit_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ClownRabbit_God"
+    },
+    "PWE_GOD_ColorfulBird_God": {
+      "ParentTribeA": "EPalTribeID::ColorfulBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ColorfulBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ColorfulBird_God"
+    },
+    "PWE_GOD_CowPal_God": {
+      "ParentTribeA": "EPalTribeID::CowPal_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CowPal_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CowPal_God"
+    },
+    "PWE_GOD_CubeTurtle_God": {
+      "ParentTribeA": "EPalTribeID::CubeTurtle_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CubeTurtle_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CubeTurtle_God"
+    },
+    "PWE_GOD_CubeTurtle_Neutral_God": {
+      "ParentTribeA": "EPalTribeID::CubeTurtle_Neutral_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CubeTurtle_Neutral_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CubeTurtle_Neutral_God"
+    },
+    "PWE_GOD_CuteButterfly_God": {
+      "ParentTribeA": "EPalTribeID::CuteButterfly_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CuteButterfly_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CuteButterfly_God"
+    },
+    "PWE_GOD_CuteFox_God": {
+      "ParentTribeA": "EPalTribeID::CuteFox_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CuteFox_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CuteFox_God"
+    },
+    "PWE_GOD_CuteMole_God": {
+      "ParentTribeA": "EPalTribeID::CuteMole_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::CuteMole_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "CuteMole_God"
+    },
+    "PWE_GOD_DandelionGirl_God": {
+      "ParentTribeA": "EPalTribeID::DandelionGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DandelionGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DandelionGirl_God"
+    },
+    "PWE_GOD_DarkAlien_God": {
+      "ParentTribeA": "EPalTribeID::DarkAlien_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DarkAlien_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DarkAlien_God"
+    },
+    "PWE_GOD_DarkCrow_God": {
+      "ParentTribeA": "EPalTribeID::DarkCrow_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DarkCrow_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DarkCrow_God"
+    },
+    "PWE_GOD_DarkFlameFox_God": {
+      "ParentTribeA": "EPalTribeID::DarkFlameFox_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DarkFlameFox_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DarkFlameFox_God"
+    },
+    "PWE_GOD_DarkScorpion_God": {
+      "ParentTribeA": "EPalTribeID::DarkScorpion_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DarkScorpion_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DarkScorpion_God"
+    },
+    "PWE_GOD_DarkScorpion_Ground_God": {
+      "ParentTribeA": "EPalTribeID::DarkScorpion_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DarkScorpion_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DarkScorpion_Ground_God"
+    },
+    "PWE_GOD_Deer_God": {
+      "ParentTribeA": "EPalTribeID::Deer_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Deer_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Deer_God"
+    },
+    "PWE_GOD_Deer_Ground_God": {
+      "ParentTribeA": "EPalTribeID::Deer_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Deer_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Deer_Ground_God"
+    },
+    "PWE_GOD_DomeArmorDragon_God": {
+      "ParentTribeA": "EPalTribeID::DomeArmorDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DomeArmorDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DomeArmorDragon_God"
+    },
+    "PWE_GOD_DreamDemon_God": {
+      "ParentTribeA": "EPalTribeID::DreamDemon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DreamDemon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DreamDemon_God"
+    },
+    "PWE_GOD_DrillGame_God": {
+      "ParentTribeA": "EPalTribeID::DrillGame_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DrillGame_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DrillGame_God"
+    },
+    "PWE_GOD_Eagle_God": {
+      "ParentTribeA": "EPalTribeID::Eagle_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Eagle_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Eagle_God"
+    },
+    "PWE_GOD_ElecCat_God": {
+      "ParentTribeA": "EPalTribeID::ElecCat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ElecCat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ElecCat_God"
+    },
+    "PWE_GOD_ElecLizard_God": {
+      "ParentTribeA": "EPalTribeID::ElecLizard_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ElecLizard_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ElecLizard_God"
+    },
+    "PWE_GOD_ElecPanda_God": {
+      "ParentTribeA": "EPalTribeID::ElecPanda_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ElecPanda_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ElecPanda_God"
+    },
+    "PWE_GOD_ElecPomeranian_God": {
+      "ParentTribeA": "EPalTribeID::ElecPomeranian_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ElecPomeranian_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ElecPomeranian_God"
+    },
+    "PWE_GOD_ElecSnail_God": {
+      "ParentTribeA": "EPalTribeID::ElecSnail_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ElecSnail_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ElecSnail_God"
+    },
+    "PWE_GOD_ElecSnail_Ground_God": {
+      "ParentTribeA": "EPalTribeID::ElecSnail_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ElecSnail_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ElecSnail_Ground_God"
+    },
+    "PWE_GOD_FairyDragon_God": {
+      "ParentTribeA": "EPalTribeID::FairyDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FairyDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FairyDragon_God"
+    },
+    "PWE_GOD_FairyDragon_Water_God": {
+      "ParentTribeA": "EPalTribeID::FairyDragon_Water_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FairyDragon_Water_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FairyDragon_Water_God"
+    },
+    "PWE_GOD_FeatherOstrich_God": {
+      "ParentTribeA": "EPalTribeID::FeatherOstrich_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FeatherOstrich_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FeatherOstrich_God"
+    },
+    "PWE_GOD_FengyunDeeper_God": {
+      "ParentTribeA": "EPalTribeID::FengyunDeeper_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FengyunDeeper_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FengyunDeeper_God"
+    },
+    "PWE_GOD_FengyunDeeper_Electric_God": {
+      "ParentTribeA": "EPalTribeID::FengyunDeeper_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FengyunDeeper_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FengyunDeeper_Electric_God"
+    },
+    "PWE_GOD_FireKirin_God": {
+      "ParentTribeA": "EPalTribeID::FireKirin_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FireKirin_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FireKirin_God"
+    },
+    "PWE_GOD_FireKirin_Dark_God": {
+      "ParentTribeA": "EPalTribeID::FireKirin_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FireKirin_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FireKirin_Dark_God"
+    },
+    "PWE_GOD_FlameBambi_God": {
+      "ParentTribeA": "EPalTribeID::FlameBambi_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlameBambi_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlameBambi_God"
+    },
+    "PWE_GOD_FlameBuffalo_God": {
+      "ParentTribeA": "EPalTribeID::FlameBuffalo_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlameBuffalo_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlameBuffalo_God"
+    },
+    "PWE_GOD_FlowerDinosaur_God": {
+      "ParentTribeA": "EPalTribeID::FlowerDinosaur_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlowerDinosaur_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlowerDinosaur_God"
+    },
+    "PWE_GOD_FlowerDinosaur_Electric_God": {
+      "ParentTribeA": "EPalTribeID::FlowerDinosaur_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlowerDinosaur_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlowerDinosaur_Electric_God"
+    },
+    "PWE_GOD_FlowerDoll_God": {
+      "ParentTribeA": "EPalTribeID::FlowerDoll_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlowerDoll_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlowerDoll_God"
+    },
+    "PWE_GOD_FlowerDoll_Fire_God": {
+      "ParentTribeA": "EPalTribeID::FlowerDoll_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlowerDoll_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlowerDoll_Fire_God"
+    },
+    "PWE_GOD_FlowerPrince_God": {
+      "ParentTribeA": "EPalTribeID::FlowerPrince_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlowerPrince_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlowerPrince_God"
+    },
+    "PWE_GOD_FlowerRabbit_God": {
+      "ParentTribeA": "EPalTribeID::FlowerRabbit_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlowerRabbit_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlowerRabbit_God"
+    },
+    "PWE_GOD_FluffyBird_God": {
+      "ParentTribeA": "EPalTribeID::FluffyBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FluffyBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FluffyBird_God"
+    },
+    "PWE_GOD_FlyingManta_God": {
+      "ParentTribeA": "EPalTribeID::FlyingManta_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlyingManta_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlyingManta_God"
+    },
+    "PWE_GOD_FlyingManta_Thunder_God": {
+      "ParentTribeA": "EPalTribeID::FlyingManta_Thunder_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FlyingManta_Thunder_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FlyingManta_Thunder_God"
+    },
+    "PWE_GOD_FoxExorcist_God": {
+      "ParentTribeA": "EPalTribeID::FoxExorcist_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FoxExorcist_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FoxExorcist_God"
+    },
+    "PWE_GOD_FoxMage_God": {
+      "ParentTribeA": "EPalTribeID::FoxMage_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FoxMage_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FoxMage_God"
+    },
+    "PWE_GOD_FoxMage_Dark_God": {
+      "ParentTribeA": "EPalTribeID::FoxMage_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::FoxMage_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "FoxMage_Dark_God"
+    },
+    "PWE_GOD_Ganesha_God": {
+      "ParentTribeA": "EPalTribeID::Ganesha_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Ganesha_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Ganesha_God"
+    },
+    "PWE_GOD_Garm_God": {
+      "ParentTribeA": "EPalTribeID::Garm_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Garm_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Garm_God"
+    },
+    "PWE_GOD_GhostBeast_God": {
+      "ParentTribeA": "EPalTribeID::GhostBeast_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GhostBeast_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GhostBeast_God"
+    },
+    "PWE_GOD_GhostBlackCat_God": {
+      "ParentTribeA": "EPalTribeID::GhostBlackCat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GhostBlackCat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GhostBlackCat_God"
+    },
+    "PWE_GOD_GhostDragon_God": {
+      "ParentTribeA": "EPalTribeID::GhostDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GhostDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GhostDragon_God"
+    },
+    "PWE_GOD_GhostDragon_Fire_God": {
+      "ParentTribeA": "EPalTribeID::GhostDragon_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GhostDragon_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GhostDragon_Fire_God"
+    },
+    "PWE_GOD_GhostRabbit_God": {
+      "ParentTribeA": "EPalTribeID::GhostRabbit_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GhostRabbit_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GhostRabbit_God"
+    },
+    "PWE_GOD_GhostRabbit_Grass_God": {
+      "ParentTribeA": "EPalTribeID::GhostRabbit_Grass_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GhostRabbit_Grass_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GhostRabbit_Grass_God"
+    },
+    "PWE_GOD_GoldenHorse_God": {
+      "ParentTribeA": "EPalTribeID::GoldenHorse_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GoldenHorse_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GoldenHorse_God"
+    },
+    "PWE_GOD_Gorilla_God": {
+      "ParentTribeA": "EPalTribeID::Gorilla_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Gorilla_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Gorilla_God"
+    },
+    "PWE_GOD_Gorilla_Ground_God": {
+      "ParentTribeA": "EPalTribeID::Gorilla_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Gorilla_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Gorilla_Ground_God"
+    },
+    "PWE_GOD_GrassGolem_God": {
+      "ParentTribeA": "EPalTribeID::GrassGolem_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassGolem_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassGolem_God"
+    },
+    "PWE_GOD_GrassGolem_Dark_God": {
+      "ParentTribeA": "EPalTribeID::GrassGolem_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassGolem_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassGolem_Dark_God"
+    },
+    "PWE_GOD_GrassMammoth_God": {
+      "ParentTribeA": "EPalTribeID::GrassMammoth_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassMammoth_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassMammoth_God"
+    },
+    "PWE_GOD_GrassMammoth_Ice_God": {
+      "ParentTribeA": "EPalTribeID::GrassMammoth_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassMammoth_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassMammoth_Ice_God"
+    },
+    "PWE_GOD_GrassMinotaur_God": {
+      "ParentTribeA": "EPalTribeID::GrassMinotaur_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassMinotaur_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassMinotaur_God"
+    },
+    "PWE_GOD_GrassMinotaur_Ice_God": {
+      "ParentTribeA": "EPalTribeID::GrassMinotaur_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassMinotaur_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassMinotaur_Ice_God"
+    },
+    "PWE_GOD_GrassPanda_God": {
+      "ParentTribeA": "EPalTribeID::GrassPanda_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassPanda_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassPanda_God"
+    },
+    "PWE_GOD_GrassPanda_Electric_God": {
+      "ParentTribeA": "EPalTribeID::GrassPanda_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassPanda_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassPanda_Electric_God"
+    },
+    "PWE_GOD_GrassRabbitMan_God": {
+      "ParentTribeA": "EPalTribeID::GrassRabbitMan_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrassRabbitMan_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrassRabbitMan_God"
+    },
+    "PWE_GOD_GrimGirl_God": {
+      "ParentTribeA": "EPalTribeID::GrimGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GrimGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GrimGirl_God"
+    },
+    "PWE_GOD_GuardianDog_God": {
+      "ParentTribeA": "EPalTribeID::GuardianDog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::GuardianDog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "GuardianDog_God"
+    },
+    "PWE_GOD_HadesBird_God": {
+      "ParentTribeA": "EPalTribeID::HadesBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::HadesBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "HadesBird_God"
+    },
+    "PWE_GOD_HadesBird_Electric_God": {
+      "ParentTribeA": "EPalTribeID::HadesBird_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::HadesBird_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "HadesBird_Electric_God"
+    },
+    "PWE_GOD_HawkBird_God": {
+      "ParentTribeA": "EPalTribeID::HawkBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::HawkBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "HawkBird_God"
+    },
+    "PWE_GOD_Hedgehog_God": {
+      "ParentTribeA": "EPalTribeID::Hedgehog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Hedgehog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Hedgehog_God"
+    },
+    "PWE_GOD_Hedgehog_Ice_God": {
+      "ParentTribeA": "EPalTribeID::Hedgehog_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Hedgehog_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Hedgehog_Ice_God"
+    },
+    "PWE_GOD_HerculesBeetle_God": {
+      "ParentTribeA": "EPalTribeID::HerculesBeetle_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::HerculesBeetle_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "HerculesBeetle_God"
+    },
+    "PWE_GOD_HerculesBeetle_Ground_God": {
+      "ParentTribeA": "EPalTribeID::HerculesBeetle_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::HerculesBeetle_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "HerculesBeetle_Ground_God"
+    },
+    "PWE_GOD_HoodGhost_God": {
+      "ParentTribeA": "EPalTribeID::HoodGhost_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::HoodGhost_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "HoodGhost_God"
+    },
+    "PWE_GOD_Horus_God": {
+      "ParentTribeA": "EPalTribeID::Horus_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Horus_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Horus_God"
+    },
+    "PWE_GOD_Horus_Water_God": {
+      "ParentTribeA": "EPalTribeID::Horus_Water_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Horus_Water_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Horus_Water_God"
+    },
+    "PWE_GOD_IceCrocodile_God": {
+      "ParentTribeA": "EPalTribeID::IceCrocodile_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceCrocodile_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceCrocodile_God"
+    },
+    "PWE_GOD_IceDeer_God": {
+      "ParentTribeA": "EPalTribeID::IceDeer_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceDeer_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceDeer_God"
+    },
+    "PWE_GOD_IceFox_God": {
+      "ParentTribeA": "EPalTribeID::IceFox_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceFox_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceFox_God"
+    },
+    "PWE_GOD_IceNarwhal_God": {
+      "ParentTribeA": "EPalTribeID::IceNarwhal_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceNarwhal_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceNarwhal_God"
+    },
+    "PWE_GOD_IceNarwhal_Fire_God": {
+      "ParentTribeA": "EPalTribeID::IceNarwhal_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceNarwhal_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceNarwhal_Fire_God"
+    },
+    "PWE_GOD_IceSeal_God": {
+      "ParentTribeA": "EPalTribeID::IceSeal_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceSeal_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceSeal_God"
+    },
+    "PWE_GOD_IceSeal_Ground_God": {
+      "ParentTribeA": "EPalTribeID::IceSeal_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceSeal_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceSeal_Ground_God"
+    },
+    "PWE_GOD_IceWitch_God": {
+      "ParentTribeA": "EPalTribeID::IceWitch_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceWitch_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceWitch_God"
+    },
+    "PWE_GOD_JellyfishFairy_God": {
+      "ParentTribeA": "EPalTribeID::JellyfishFairy_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::JellyfishFairy_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "JellyfishFairy_God"
+    },
+    "PWE_GOD_JellyfishGhost_God": {
+      "ParentTribeA": "EPalTribeID::JellyfishGhost_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::JellyfishGhost_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "JellyfishGhost_God"
+    },
+    "PWE_GOD_KabukiMan_God": {
+      "ParentTribeA": "EPalTribeID::KabukiMan_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KabukiMan_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KabukiMan_God"
+    },
+    "PWE_GOD_Kelpie_God": {
+      "ParentTribeA": "EPalTribeID::Kelpie_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Kelpie_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Kelpie_God"
+    },
+    "PWE_GOD_Kelpie_Fire_God": {
+      "ParentTribeA": "EPalTribeID::Kelpie_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Kelpie_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Kelpie_Fire_God"
+    },
+    "PWE_GOD_KendoFrog_God": {
+      "ParentTribeA": "EPalTribeID::KendoFrog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KendoFrog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KendoFrog_God"
+    },
+    "PWE_GOD_KendoFrog_Dark_God": {
+      "ParentTribeA": "EPalTribeID::KendoFrog_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KendoFrog_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KendoFrog_Dark_God"
+    },
+    "PWE_GOD_KingAlpaca_God": {
+      "ParentTribeA": "EPalTribeID::KingAlpaca_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KingAlpaca_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KingAlpaca_God"
+    },
+    "PWE_GOD_KingAlpaca_Ice_God": {
+      "ParentTribeA": "EPalTribeID::KingAlpaca_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KingAlpaca_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KingAlpaca_Ice_God"
+    },
+    "PWE_GOD_KingBahamut_God": {
+      "ParentTribeA": "EPalTribeID::KingBahamut_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KingBahamut_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KingBahamut_God"
+    },
+    "PWE_GOD_KingSunfish_God": {
+      "ParentTribeA": "EPalTribeID::KingSunfish_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KingSunfish_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KingSunfish_God"
+    },
+    "PWE_GOD_KingSunfish_Thunder_God": {
+      "ParentTribeA": "EPalTribeID::KingSunfish_Thunder_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KingSunfish_Thunder_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KingSunfish_Thunder_God"
+    },
+    "PWE_GOD_Kirin_God": {
+      "ParentTribeA": "EPalTribeID::Kirin_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Kirin_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Kirin_God"
+    },
+    "PWE_GOD_Kirin_Ice_God": {
+      "ParentTribeA": "EPalTribeID::Kirin_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Kirin_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Kirin_Ice_God"
+    },
+    "PWE_GOD_Kitsunebi_God": {
+      "ParentTribeA": "EPalTribeID::Kitsunebi_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Kitsunebi_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Kitsunebi_God"
+    },
+    "PWE_GOD_Kitsunebi_Ice_God": {
+      "ParentTribeA": "EPalTribeID::Kitsunebi_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Kitsunebi_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Kitsunebi_Ice_God"
+    },
+    "PWE_GOD_LanternButler_God": {
+      "ParentTribeA": "EPalTribeID::LanternButler_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LanternButler_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LanternButler_God"
+    },
+    "PWE_GOD_LavaGirl_God": {
+      "ParentTribeA": "EPalTribeID::LavaGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LavaGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LavaGirl_God"
+    },
+    "PWE_GOD_LazyDragon_God": {
+      "ParentTribeA": "EPalTribeID::LazyDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LazyDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LazyDragon_God"
+    },
+    "PWE_GOD_LazyDragon_Electric_God": {
+      "ParentTribeA": "EPalTribeID::LazyDragon_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LazyDragon_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LazyDragon_Electric_God"
+    },
+    "PWE_GOD_LeafMomonga_God": {
+      "ParentTribeA": "EPalTribeID::LeafMomonga_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LeafMomonga_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LeafMomonga_God"
+    },
+    "PWE_GOD_LeafPrincess_God": {
+      "ParentTribeA": "EPalTribeID::LeafPrincess_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LeafPrincess_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LeafPrincess_God"
+    },
+    "PWE_GOD_LilyQueen_God": {
+      "ParentTribeA": "EPalTribeID::LilyQueen_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LilyQueen_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LilyQueen_God"
+    },
+    "PWE_GOD_LilyQueen_Dark_God": {
+      "ParentTribeA": "EPalTribeID::LilyQueen_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LilyQueen_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LilyQueen_Dark_God"
+    },
+    "PWE_GOD_LittleBriarRose_God": {
+      "ParentTribeA": "EPalTribeID::LittleBriarRose_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LittleBriarRose_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LittleBriarRose_God"
+    },
+    "PWE_GOD_LizardMan_God": {
+      "ParentTribeA": "EPalTribeID::LizardMan_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LizardMan_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LizardMan_God"
+    },
+    "PWE_GOD_LizardMan_Fire_God": {
+      "ParentTribeA": "EPalTribeID::LizardMan_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LizardMan_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LizardMan_Fire_God"
+    },
+    "PWE_GOD_LongCat_God": {
+      "ParentTribeA": "EPalTribeID::LongCat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LongCat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LongCat_God"
+    },
+    "PWE_GOD_LotusDragon_God": {
+      "ParentTribeA": "EPalTribeID::LotusDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LotusDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LotusDragon_God"
+    },
+    "PWE_GOD_Manticore_God": {
+      "ParentTribeA": "EPalTribeID::Manticore_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Manticore_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Manticore_God"
+    },
+    "PWE_GOD_Manticore_Dark_God": {
+      "ParentTribeA": "EPalTribeID::Manticore_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Manticore_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Manticore_Dark_God"
+    },
+    "PWE_GOD_Monkey_God": {
+      "ParentTribeA": "EPalTribeID::Monkey_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Monkey_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Monkey_God"
+    },
+    "PWE_GOD_Monkey_Fire_God": {
+      "ParentTribeA": "EPalTribeID::Monkey_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Monkey_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Monkey_Fire_God"
+    },
+    "PWE_GOD_MoonChild_God": {
+      "ParentTribeA": "EPalTribeID::MoonChild_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MoonChild_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MoonChild_God"
+    },
+    "PWE_GOD_MopBaby_God": {
+      "ParentTribeA": "EPalTribeID::MopBaby_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MopBaby_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MopBaby_God"
+    },
+    "PWE_GOD_MopKing_God": {
+      "ParentTribeA": "EPalTribeID::MopKing_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MopKing_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MopKing_God"
+    },
+    "PWE_GOD_Mothman_God": {
+      "ParentTribeA": "EPalTribeID::Mothman_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Mothman_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Mothman_God"
+    },
+    "PWE_GOD_MummyPal_God": {
+      "ParentTribeA": "EPalTribeID::MummyPal_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MummyPal_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MummyPal_God"
+    },
+    "PWE_GOD_MushroomDragon_God": {
+      "ParentTribeA": "EPalTribeID::MushroomDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MushroomDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MushroomDragon_God"
+    },
+    "PWE_GOD_MushroomDragon_Dark_God": {
+      "ParentTribeA": "EPalTribeID::MushroomDragon_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MushroomDragon_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MushroomDragon_Dark_God"
+    },
+    "PWE_GOD_MushroomLady_God": {
+      "ParentTribeA": "EPalTribeID::MushroomLady_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MushroomLady_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MushroomLady_God"
+    },
+    "PWE_GOD_Mutant_God": {
+      "ParentTribeA": "EPalTribeID::Mutant_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Mutant_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Mutant_God"
+    },
+    "PWE_GOD_MysteryMask_God": {
+      "ParentTribeA": "EPalTribeID::MysteryMask_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MysteryMask_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MysteryMask_God"
+    },
+    "PWE_GOD_NaughtyCat_God": {
+      "ParentTribeA": "EPalTribeID::NaughtyCat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NaughtyCat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NaughtyCat_God"
+    },
+    "PWE_GOD_NegativeKoala_God": {
+      "ParentTribeA": "EPalTribeID::NegativeKoala_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NegativeKoala_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NegativeKoala_God"
+    },
+    "PWE_GOD_NegativeOctopus_God": {
+      "ParentTribeA": "EPalTribeID::NegativeOctopus_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NegativeOctopus_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NegativeOctopus_God"
+    },
+    "PWE_GOD_NegativeOctopus_Neutral_God": {
+      "ParentTribeA": "EPalTribeID::NegativeOctopus_Neutral_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NegativeOctopus_Neutral_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NegativeOctopus_Neutral_God"
+    },
+    "PWE_GOD_NightBlueHorse_God": {
+      "ParentTribeA": "EPalTribeID::NightBlueHorse_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NightBlueHorse_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NightBlueHorse_God"
+    },
+    "PWE_GOD_NightBlueHorse_Neutral_God": {
+      "ParentTribeA": "EPalTribeID::NightBlueHorse_Neutral_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NightBlueHorse_Neutral_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NightBlueHorse_Neutral_God"
+    },
+    "PWE_GOD_NightFox_God": {
+      "ParentTribeA": "EPalTribeID::NightFox_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NightFox_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NightFox_God"
+    },
+    "PWE_GOD_OctopusGirl_God": {
+      "ParentTribeA": "EPalTribeID::OctopusGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::OctopusGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "OctopusGirl_God"
+    },
+    "PWE_GOD_OctopusGirl_Neutral_God": {
+      "ParentTribeA": "EPalTribeID::OctopusGirl_Neutral_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::OctopusGirl_Neutral_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "OctopusGirl_Neutral_God"
+    },
+    "PWE_GOD_OniGhostGirl_God": {
+      "ParentTribeA": "EPalTribeID::OniGhostGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::OniGhostGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "OniGhostGirl_God"
+    },
+    "PWE_GOD_PandaGirl_God": {
+      "ParentTribeA": "EPalTribeID::PandaGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PandaGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PandaGirl_God"
+    },
+    "PWE_GOD_Penguin_God": {
+      "ParentTribeA": "EPalTribeID::Penguin_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Penguin_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Penguin_God"
+    },
+    "PWE_GOD_Penguin_Electric_God": {
+      "ParentTribeA": "EPalTribeID::Penguin_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Penguin_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Penguin_Electric_God"
+    },
+    "PWE_GOD_PinkCat_God": {
+      "ParentTribeA": "EPalTribeID::PinkCat_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PinkCat_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PinkCat_God"
+    },
+    "PWE_GOD_PinkLizard_God": {
+      "ParentTribeA": "EPalTribeID::PinkLizard_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PinkLizard_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PinkLizard_God"
+    },
+    "PWE_GOD_PinkRabbit_God": {
+      "ParentTribeA": "EPalTribeID::PinkRabbit_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PinkRabbit_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PinkRabbit_God"
+    },
+    "PWE_GOD_PinkRabbit_Grass_God": {
+      "ParentTribeA": "EPalTribeID::PinkRabbit_Grass_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PinkRabbit_Grass_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PinkRabbit_Grass_God"
+    },
+    "PWE_GOD_PlantSlime_God": {
+      "ParentTribeA": "EPalTribeID::PlantSlime_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PlantSlime_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PlantSlime_God"
+    },
+    "PWE_GOD_Plesiosaur_God": {
+      "ParentTribeA": "EPalTribeID::Plesiosaur_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Plesiosaur_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Plesiosaur_God"
+    },
+    "PWE_GOD_PoseidonOrca_God": {
+      "ParentTribeA": "EPalTribeID::PoseidonOrca_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PoseidonOrca_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PoseidonOrca_God"
+    },
+    "PWE_GOD_PurpleSpider_God": {
+      "ParentTribeA": "EPalTribeID::PurpleSpider_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::PurpleSpider_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "PurpleSpider_God"
+    },
+    "PWE_GOD_QueenBee_God": {
+      "ParentTribeA": "EPalTribeID::QueenBee_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::QueenBee_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "QueenBee_God"
+    },
+    "PWE_GOD_RaijinDaughter_God": {
+      "ParentTribeA": "EPalTribeID::RaijinDaughter_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RaijinDaughter_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RaijinDaughter_God"
+    },
+    "PWE_GOD_RaijinDaughter_Water_God": {
+      "ParentTribeA": "EPalTribeID::RaijinDaughter_Water_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RaijinDaughter_Water_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RaijinDaughter_Water_God"
+    },
+    "PWE_GOD_RedArmorBird_God": {
+      "ParentTribeA": "EPalTribeID::RedArmorBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RedArmorBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RedArmorBird_God"
+    },
+    "PWE_GOD_RedFlowerBird_God": {
+      "ParentTribeA": "EPalTribeID::RedFlowerBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RedFlowerBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RedFlowerBird_God"
+    },
+    "PWE_GOD_RobinHood_God": {
+      "ParentTribeA": "EPalTribeID::RobinHood_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RobinHood_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RobinHood_God"
+    },
+    "PWE_GOD_RobinHood_Ground_God": {
+      "ParentTribeA": "EPalTribeID::RobinHood_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RobinHood_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RobinHood_Ground_God"
+    },
+    "PWE_GOD_RockBeast_God": {
+      "ParentTribeA": "EPalTribeID::RockBeast_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RockBeast_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RockBeast_God"
+    },
+    "PWE_GOD_RockBeast_Ice_God": {
+      "ParentTribeA": "EPalTribeID::RockBeast_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::RockBeast_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "RockBeast_Ice_God"
+    },
+    "PWE_GOD_Ronin_God": {
+      "ParentTribeA": "EPalTribeID::Ronin_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Ronin_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Ronin_God"
+    },
+    "PWE_GOD_Ronin_Dark_God": {
+      "ParentTribeA": "EPalTribeID::Ronin_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Ronin_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Ronin_Dark_God"
+    },
+    "PWE_GOD_SakuraSaurus_God": {
+      "ParentTribeA": "EPalTribeID::SakuraSaurus_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SakuraSaurus_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SakuraSaurus_God"
+    },
+    "PWE_GOD_SakuraSaurus_Water_God": {
+      "ParentTribeA": "EPalTribeID::SakuraSaurus_Water_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SakuraSaurus_Water_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SakuraSaurus_Water_God"
+    },
+    "PWE_GOD_SamuraiDog_God": {
+      "ParentTribeA": "EPalTribeID::SamuraiDog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SamuraiDog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SamuraiDog_God"
+    },
+    "PWE_GOD_ScorpionMan_God": {
+      "ParentTribeA": "EPalTribeID::ScorpionMan_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ScorpionMan_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ScorpionMan_God"
+    },
+    "PWE_GOD_ScorpionMan_Electric_God": {
+      "ParentTribeA": "EPalTribeID::ScorpionMan_Electric_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ScorpionMan_Electric_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ScorpionMan_Electric_God"
+    },
+    "PWE_GOD_Sekhmet_God": {
+      "ParentTribeA": "EPalTribeID::Sekhmet_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Sekhmet_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Sekhmet_God"
+    },
+    "PWE_GOD_Serpent_God": {
+      "ParentTribeA": "EPalTribeID::Serpent_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Serpent_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Serpent_God"
+    },
+    "PWE_GOD_Serpent_Ground_God": {
+      "ParentTribeA": "EPalTribeID::Serpent_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Serpent_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Serpent_Ground_God"
+    },
+    "PWE_GOD_SharkKid_God": {
+      "ParentTribeA": "EPalTribeID::SharkKid_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SharkKid_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SharkKid_God"
+    },
+    "PWE_GOD_SharkKid_Fire_God": {
+      "ParentTribeA": "EPalTribeID::SharkKid_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SharkKid_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SharkKid_Fire_God"
+    },
+    "PWE_GOD_SheepBall_God": {
+      "ParentTribeA": "EPalTribeID::SheepBall_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SheepBall_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SheepBall_God"
+    },
+    "PWE_GOD_SifuDog_God": {
+      "ParentTribeA": "EPalTribeID::SifuDog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SifuDog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SifuDog_God"
+    },
+    "PWE_GOD_SkyDragon_God": {
+      "ParentTribeA": "EPalTribeID::SkyDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SkyDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SkyDragon_God"
+    },
+    "PWE_GOD_SkyDragon_Grass_God": {
+      "ParentTribeA": "EPalTribeID::SkyDragon_Grass_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SkyDragon_Grass_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SkyDragon_Grass_God"
+    },
+    "PWE_GOD_SleeveRabbit_God": {
+      "ParentTribeA": "EPalTribeID::SleeveRabbit_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SleeveRabbit_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SleeveRabbit_God"
+    },
+    "PWE_GOD_SmallArmadillo_God": {
+      "ParentTribeA": "EPalTribeID::SmallArmadillo_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SmallArmadillo_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SmallArmadillo_God"
+    },
+    "PWE_GOD_SmallYeti_God": {
+      "ParentTribeA": "EPalTribeID::SmallYeti_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SmallYeti_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SmallYeti_God"
+    },
+    "PWE_GOD_SnakeGirl_God": {
+      "ParentTribeA": "EPalTribeID::SnakeGirl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SnakeGirl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SnakeGirl_God"
+    },
+    "PWE_GOD_SnowPeafowl_God": {
+      "ParentTribeA": "EPalTribeID::SnowPeafowl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SnowPeafowl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SnowPeafowl_God"
+    },
+    "PWE_GOD_SnowTigerBeastman_God": {
+      "ParentTribeA": "EPalTribeID::SnowTigerBeastman_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SnowTigerBeastman_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SnowTigerBeastman_God"
+    },
+    "PWE_GOD_SoldierBee_God": {
+      "ParentTribeA": "EPalTribeID::SoldierBee_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SoldierBee_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SoldierBee_God"
+    },
+    "PWE_GOD_StuffedShark_God": {
+      "ParentTribeA": "EPalTribeID::StuffedShark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::StuffedShark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "StuffedShark_God"
+    },
+    "PWE_GOD_StuffedShark_Fire_God": {
+      "ParentTribeA": "EPalTribeID::StuffedShark_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::StuffedShark_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "StuffedShark_Fire_God"
+    },
+    "PWE_GOD_SumoDog_God": {
+      "ParentTribeA": "EPalTribeID::SumoDog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SumoDog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SumoDog_God"
+    },
+    "PWE_GOD_Suzaku_God": {
+      "ParentTribeA": "EPalTribeID::Suzaku_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Suzaku_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Suzaku_God"
+    },
+    "PWE_GOD_Suzaku_Water_God": {
+      "ParentTribeA": "EPalTribeID::Suzaku_Water_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Suzaku_Water_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Suzaku_Water_God"
+    },
+    "PWE_GOD_SweetsSheep_God": {
+      "ParentTribeA": "EPalTribeID::SweetsSheep_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SweetsSheep_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SweetsSheep_God"
+    },
+    "PWE_GOD_SweetsSheep_Ground_God": {
+      "ParentTribeA": "EPalTribeID::SweetsSheep_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SweetsSheep_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SweetsSheep_Ground_God"
+    },
+    "PWE_GOD_SwordCutlassfish_God": {
+      "ParentTribeA": "EPalTribeID::SwordCutlassfish_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SwordCutlassfish_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SwordCutlassfish_God"
+    },
+    "PWE_GOD_SwordCutlassfish_Fire_God": {
+      "ParentTribeA": "EPalTribeID::SwordCutlassfish_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SwordCutlassfish_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SwordCutlassfish_Fire_God"
+    },
+    "PWE_GOD_TentacleTurtle_God": {
+      "ParentTribeA": "EPalTribeID::TentacleTurtle_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::TentacleTurtle_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "TentacleTurtle_God"
+    },
+    "PWE_GOD_TentacleTurtle_Ground_God": {
+      "ParentTribeA": "EPalTribeID::TentacleTurtle_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::TentacleTurtle_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "TentacleTurtle_Ground_God"
+    },
+    "PWE_GOD_ThiefBird_God": {
+      "ParentTribeA": "EPalTribeID::ThiefBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThiefBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThiefBird_God"
+    },
+    "PWE_GOD_ThunderBird_God": {
+      "ParentTribeA": "EPalTribeID::ThunderBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThunderBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThunderBird_God"
+    },
+    "PWE_GOD_ThunderBird_Ice_God": {
+      "ParentTribeA": "EPalTribeID::ThunderBird_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThunderBird_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThunderBird_Ice_God"
+    },
+    "PWE_GOD_ThunderDog_God": {
+      "ParentTribeA": "EPalTribeID::ThunderDog_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThunderDog_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThunderDog_God"
+    },
+    "PWE_GOD_ThunderDog_Ice_God": {
+      "ParentTribeA": "EPalTribeID::ThunderDog_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThunderDog_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThunderDog_Ice_God"
+    },
+    "PWE_GOD_ThunderDragonMan_God": {
+      "ParentTribeA": "EPalTribeID::ThunderDragonMan_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThunderDragonMan_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThunderDragonMan_God"
+    },
+    "PWE_GOD_ThunderFluffyBird_God": {
+      "ParentTribeA": "EPalTribeID::ThunderFluffyBird_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::ThunderFluffyBird_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "ThunderFluffyBird_God"
+    },
+    "PWE_GOD_TropicalOstrich_God": {
+      "ParentTribeA": "EPalTribeID::TropicalOstrich_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::TropicalOstrich_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "TropicalOstrich_God"
+    },
+    "PWE_GOD_Umihebi_God": {
+      "ParentTribeA": "EPalTribeID::Umihebi_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Umihebi_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Umihebi_God"
+    },
+    "PWE_GOD_Umihebi_Fire_God": {
+      "ParentTribeA": "EPalTribeID::Umihebi_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Umihebi_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Umihebi_Fire_God"
+    },
+    "PWE_GOD_VenusFlytrap_God": {
+      "ParentTribeA": "EPalTribeID::VenusFlytrap_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::VenusFlytrap_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "VenusFlytrap_God"
+    },
+    "PWE_GOD_VioletFairy_God": {
+      "ParentTribeA": "EPalTribeID::VioletFairy_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::VioletFairy_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "VioletFairy_God"
+    },
+    "PWE_GOD_VolcanicMonster_God": {
+      "ParentTribeA": "EPalTribeID::VolcanicMonster_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::VolcanicMonster_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "VolcanicMonster_God"
+    },
+    "PWE_GOD_VolcanicMonster_Ice_God": {
+      "ParentTribeA": "EPalTribeID::VolcanicMonster_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::VolcanicMonster_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "VolcanicMonster_Ice_God"
+    },
+    "PWE_GOD_VolcanoDragon_God": {
+      "ParentTribeA": "EPalTribeID::VolcanoDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::VolcanoDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "VolcanoDragon_God"
+    },
+    "PWE_GOD_VolcanoDragon_Ice_God": {
+      "ParentTribeA": "EPalTribeID::VolcanoDragon_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::VolcanoDragon_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "VolcanoDragon_Ice_God"
+    },
+    "PWE_GOD_WeaselDragon_God": {
+      "ParentTribeA": "EPalTribeID::WeaselDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WeaselDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WeaselDragon_God"
+    },
+    "PWE_GOD_WeaselDragon_Fire_God": {
+      "ParentTribeA": "EPalTribeID::WeaselDragon_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WeaselDragon_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WeaselDragon_Fire_God"
+    },
+    "PWE_GOD_Werewolf_God": {
+      "ParentTribeA": "EPalTribeID::Werewolf_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Werewolf_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Werewolf_God"
+    },
+    "PWE_GOD_Werewolf_Ice_God": {
+      "ParentTribeA": "EPalTribeID::Werewolf_Ice_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Werewolf_Ice_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Werewolf_Ice_God"
+    },
+    "PWE_GOD_WhiteAlienDragon_God": {
+      "ParentTribeA": "EPalTribeID::WhiteAlienDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteAlienDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteAlienDragon_God"
+    },
+    "PWE_GOD_WhiteDeer_God": {
+      "ParentTribeA": "EPalTribeID::WhiteDeer_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteDeer_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteDeer_God"
+    },
+    "PWE_GOD_WhiteDeer_Dark_God": {
+      "ParentTribeA": "EPalTribeID::WhiteDeer_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteDeer_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteDeer_Dark_God"
+    },
+    "PWE_GOD_WhiteMoth_God": {
+      "ParentTribeA": "EPalTribeID::WhiteMoth_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteMoth_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteMoth_God"
+    },
+    "PWE_GOD_WhiteMoth_Neutral_God": {
+      "ParentTribeA": "EPalTribeID::WhiteMoth_Neutral_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteMoth_Neutral_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteMoth_Neutral_God"
+    },
+    "PWE_GOD_WhiteShieldDragon_God": {
+      "ParentTribeA": "EPalTribeID::WhiteShieldDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteShieldDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteShieldDragon_God"
+    },
+    "PWE_GOD_WhiteTiger_God": {
+      "ParentTribeA": "EPalTribeID::WhiteTiger_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteTiger_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteTiger_God"
+    },
+    "PWE_GOD_WhiteTiger_Ground_God": {
+      "ParentTribeA": "EPalTribeID::WhiteTiger_Ground_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WhiteTiger_Ground_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WhiteTiger_Ground_God"
+    },
+    "PWE_GOD_WingGolem_God": {
+      "ParentTribeA": "EPalTribeID::WingGolem_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WingGolem_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WingGolem_God"
+    },
+    "PWE_GOD_WingGolem_Fire_God": {
+      "ParentTribeA": "EPalTribeID::WingGolem_Fire_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WingGolem_Fire_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WingGolem_Fire_God"
+    },
+    "PWE_GOD_WizardOwl_God": {
+      "ParentTribeA": "EPalTribeID::WizardOwl_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WizardOwl_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WizardOwl_God"
+    },
+    "PWE_GOD_WoolFox_God": {
+      "ParentTribeA": "EPalTribeID::WoolFox_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::WoolFox_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "WoolFox_God"
+    },
+    "PWE_GOD_Yeti_God": {
+      "ParentTribeA": "EPalTribeID::Yeti_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Yeti_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Yeti_God"
+    },
+    "PWE_GOD_Yeti_Grass_God": {
+      "ParentTribeA": "EPalTribeID::Yeti_Grass_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::Yeti_Grass_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "Yeti_Grass_God"
+    },
+    "PWE_GOD_NightLady_God": {
+      "ParentTribeA": "EPalTribeID::NightLady_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NightLady_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NightLady_God"
+    },
+    "PWE_GOD_NightLady_Dark_God": {
+      "ParentTribeA": "EPalTribeID::NightLady_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::NightLady_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "NightLady_Dark_God"
+    },
+    "PWE_GOD_DarkMechaDragon_God": {
+      "ParentTribeA": "EPalTribeID::DarkMechaDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::DarkMechaDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "DarkMechaDragon_God"
+    },
+    "PWE_GOD_KingBahamut_Dragon_God": {
+      "ParentTribeA": "EPalTribeID::KingBahamut_Dragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::KingBahamut_Dragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "KingBahamut_Dragon_God"
+    },
+    "PWE_GOD_LegendDeer_God": {
+      "ParentTribeA": "EPalTribeID::LegendDeer_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::LegendDeer_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "LegendDeer_God"
+    },
+    "PWE_GOD_IceHorse_God": {
+      "ParentTribeA": "EPalTribeID::IceHorse_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceHorse_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceHorse_God"
+    },
+    "PWE_GOD_IceHorse_Dark_God": {
+      "ParentTribeA": "EPalTribeID::IceHorse_Dark_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::IceHorse_Dark_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "IceHorse_Dark_God"
+    },
+    "PWE_GOD_BlackGriffon_God": {
+      "ParentTribeA": "EPalTribeID::BlackGriffon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlackGriffon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlackGriffon_God"
+    },
+    "PWE_GOD_SaintCentaur_God": {
+      "ParentTribeA": "EPalTribeID::SaintCentaur_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::SaintCentaur_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "SaintCentaur_God"
+    },
+    "PWE_GOD_BlackCentaur_God": {
+      "ParentTribeA": "EPalTribeID::BlackCentaur_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlackCentaur_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlackCentaur_God"
+    },
+    "PWE_GOD_JetDragon_God": {
+      "ParentTribeA": "EPalTribeID::JetDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::JetDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "JetDragon_God"
+    },
+    "PWE_GOD_BlackMetalDragon_God": {
+      "ParentTribeA": "EPalTribeID::BlackMetalDragon_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::BlackMetalDragon_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "BlackMetalDragon_God"
+    },
+    "PWE_GOD_MoonQueen_God": {
+      "ParentTribeA": "EPalTribeID::MoonQueen_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MoonQueen_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MoonQueen_God"
+    },
+    "PWE_GOD_MonochromeQueen_God": {
+      "ParentTribeA": "EPalTribeID::MonochromeQueen_God",
+      "ParentGenderA": "EPalGenderType::None",
+      "ParentTribeB": "EPalTribeID::MonochromeQueen_God",
+      "ParentGenderB": "EPalGenderType::None",
+      "ChildCharacterID": "MonochromeQueen_God"
+    }
+  },
+  "DT_PalMonsterParameter": {
+    "Alpaca_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "AmaterasuWolf_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "AmaterasuWolf_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Anubis_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BadCatgirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Baphomet_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Baphomet_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Bastet_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Bastet_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BerryGoat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BerryGoat_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BirdDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BirdDragon_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlackPuppy_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlackPuppy_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlueDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlueDragon_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BluePlatypus_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BluePlatypus_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlueSkyDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlueThunderHorse_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlueberryFairy_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Boar_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BrownRabbit_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CactusDoll_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CactusDoll_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CandleGhost_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CaptainPenguin_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CaptainPenguin_Black_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Carbunclo_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CatBat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CatMage_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CatMage_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CatVampire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ChickenPal_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ClioneTwins_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CloverFairy_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ClownRabbit_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ColorfulBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CowPal_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CubeTurtle_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CubeTurtle_Neutral_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CuteButterfly_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CuteFox_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "CuteMole_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DandelionGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DarkAlien_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DarkCrow_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DarkFlameFox_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DarkScorpion_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DarkScorpion_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Deer_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Deer_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DomeArmorDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DreamDemon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DrillGame_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Eagle_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ElecCat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ElecLizard_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ElecPanda_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ElecPomeranian_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ElecSnail_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ElecSnail_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FairyDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FairyDragon_Water_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FeatherOstrich_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FengyunDeeper_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FengyunDeeper_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FireKirin_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FireKirin_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlameBambi_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlameBuffalo_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlowerDinosaur_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlowerDinosaur_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlowerDoll_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlowerDoll_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlowerPrince_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlowerRabbit_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FluffyBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlyingManta_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FlyingManta_Thunder_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FoxExorcist_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FoxMage_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "FoxMage_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Ganesha_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Garm_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GhostBeast_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GhostBlackCat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GhostDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GhostDragon_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GhostRabbit_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GhostRabbit_Grass_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GoldenHorse_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Gorilla_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Gorilla_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassGolem_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassGolem_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassMammoth_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassMammoth_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassMinotaur_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassMinotaur_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassPanda_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassPanda_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrassRabbitMan_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GrimGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "GuardianDog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "HadesBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "HadesBird_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "HawkBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Hedgehog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Hedgehog_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "HerculesBeetle_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "HerculesBeetle_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "HoodGhost_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Horus_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Horus_Water_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceCrocodile_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceDeer_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceFox_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceNarwhal_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceNarwhal_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceSeal_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceSeal_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceWitch_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "JellyfishFairy_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "JellyfishGhost_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KabukiMan_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Kelpie_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Kelpie_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KendoFrog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KendoFrog_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KingAlpaca_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KingAlpaca_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KingBahamut_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KingSunfish_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KingSunfish_Thunder_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Kirin_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Kirin_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Kitsunebi_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Kitsunebi_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LanternButler_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LavaGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LazyDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LazyDragon_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LeafMomonga_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LeafPrincess_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LilyQueen_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LilyQueen_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LittleBriarRose_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LizardMan_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LizardMan_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LongCat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LotusDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Manticore_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Manticore_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Monkey_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Monkey_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MoonChild_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MopBaby_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MopKing_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Mothman_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MummyPal_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MushroomDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MushroomDragon_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MushroomLady_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Mutant_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MysteryMask_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NaughtyCat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NegativeKoala_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NegativeOctopus_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NegativeOctopus_Neutral_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NightBlueHorse_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NightBlueHorse_Neutral_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NightFox_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "OctopusGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "OctopusGirl_Neutral_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "OniGhostGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PandaGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Penguin_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Penguin_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PinkCat_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PinkLizard_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PinkRabbit_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PinkRabbit_Grass_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PlantSlime_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Plesiosaur_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PoseidonOrca_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "PurpleSpider_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "QueenBee_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RaijinDaughter_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RaijinDaughter_Water_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RedArmorBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RedFlowerBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RobinHood_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RobinHood_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RockBeast_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "RockBeast_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Ronin_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Ronin_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SakuraSaurus_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SakuraSaurus_Water_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SamuraiDog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ScorpionMan_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ScorpionMan_Electric_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Sekhmet_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Serpent_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Serpent_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SharkKid_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SharkKid_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SheepBall_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SifuDog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SkyDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SkyDragon_Grass_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SleeveRabbit_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SmallArmadillo_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SmallYeti_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SnakeGirl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SnowPeafowl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SnowTigerBeastman_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SoldierBee_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "StuffedShark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "StuffedShark_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SumoDog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Suzaku_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Suzaku_Water_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SweetsSheep_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SweetsSheep_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SwordCutlassfish_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SwordCutlassfish_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "TentacleTurtle_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "TentacleTurtle_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThiefBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThunderBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThunderBird_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThunderDog_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThunderDog_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThunderDragonMan_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "ThunderFluffyBird_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "TropicalOstrich_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Umihebi_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Umihebi_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "VenusFlytrap_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "VioletFairy_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "VolcanicMonster_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "VolcanicMonster_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "VolcanoDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "VolcanoDragon_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WeaselDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WeaselDragon_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Werewolf_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Werewolf_Ice_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteAlienDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteDeer_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteDeer_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteMoth_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteMoth_Neutral_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteShieldDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteTiger_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WhiteTiger_Ground_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WingGolem_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WingGolem_Fire_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WizardOwl_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "WoolFox_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Yeti_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "Yeti_Grass_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NightLady_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "NightLady_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "DarkMechaDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "KingBahamut_Dragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "LegendDeer_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceHorse_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "IceHorse_Dark_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlackGriffon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "SaintCentaur_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlackCentaur_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "JetDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "BlackMetalDragon_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MoonQueen_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    },
+    "MonochromeQueen_God": {
+      "CombiRank": 9999,
+      "IgnoreCombi": true
+    }
+  }
+}

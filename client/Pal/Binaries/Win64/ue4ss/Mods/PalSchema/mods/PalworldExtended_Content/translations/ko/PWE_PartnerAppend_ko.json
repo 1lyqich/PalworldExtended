@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(탑승 시 이동 속도: <Status_Up>30%</> 상승)",
+    "RideSpeedUp_Rank_3": "(탑승 시 이동 속도: <Status_Up>36%</> 상승)",
+    "RideSpeedUp_Rank_4": "(탑승 시 이동 속도: <Status_Up>45%</> 상승)",
+    "RideSpeedUp_Rank_5": "(탑승 시 이동 속도: <Status_Up>60%</> 상승)",
+    "SwimSpeedUp_Rank_2": "(수상 이동 속도: <Status_Up>30%</> 상승)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(수상 이동 속도: <Status_Up>30%</> 상승 및 쿨타임 단축:<Status_Up>소</>",
+    "SwimSpeedUp_Rank_3": "(수상 이동 속도: <Status_Up>42%</> 상승)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(수상 이동 속도: <Status_Up>42%</> 상승 및 쿨타임 단축:<Status_Up>중</>",
+    "SwimSpeedUp_Rank_4": "(수상 이동 속도: <Status_Up>54%</> 상승)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(수상 이동 속도: <Status_Up>54%</> 상승 및 쿨타임 단축:<Status_Up>대</>",
+    "SwimSpeedUp_Rank_5": "(수상 이동 속도: <Status_Up>75%</> 상승)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(수상 이동 속도: <Status_Up>75%</> 상승 및 쿨타임 단축:<Status_Up>특대</>"
+  }
+}

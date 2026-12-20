@@ -1,0 +1,2620 @@
+{
+  "DT_PalMonsterParameter": {
+    "BadCatgirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BadCatgirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BadCatgirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BadCatgirl_God"
+    },
+    "BlueberryFairy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlueberryFairy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlueberryFairy_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlueberryFairy_God"
+    },
+    "BrownRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BrownRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BrownRabbit_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BrownRabbit_God"
+    },
+    "GoldenHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GoldenHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GoldenHorse_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GoldenHorse_God"
+    },
+    "TentacleTurtle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_TentacleTurtle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "TentacleTurtle_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_TentacleTurtle_God"
+    },
+    "TentacleTurtle_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_TentacleTurtle_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "TentacleTurtle_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_TentacleTurtle_Ground_God"
+    },
+    "Anubis": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Boss_Anubis": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Anubis_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Anubis_God"
+    },
+    "Baphomet": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Baphomet": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Baphomet_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Baphomet_God"
+    },
+    "Baphomet_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Baphomet_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Baphomet_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Baphomet_Dark_God"
+    },
+    "Bastet_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Bastet_God"
+    },
+    "Bastet_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Bastet_Ice_God"
+    },
+    "Boar": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Boar": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Boar_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Boar_God"
+    },
+    "Carbunclo": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Carbunclo": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Carbunclo_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Carbunclo_God"
+    },
+    "Deer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Deer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Deer_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Deer_God"
+    },
+    "Deer_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Deer_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Deer_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Deer_Ground_God"
+    },
+    "Eagle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Eagle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Eagle_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Eagle_God"
+    },
+    "ElecPanda": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ElecPanda": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ElecPanda_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ElecPanda_God"
+    },
+    "Ganesha": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Ganesha": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Ganesha_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Ganesha_God"
+    },
+    "Garm": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Garm": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Garm_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Garm_God"
+    },
+    "Gorilla": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Gorilla": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Gorilla_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Gorilla_God"
+    },
+    "Gorilla_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Gorilla_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Gorilla_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Gorilla_Ground_God"
+    },
+    "Hedgehog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Hedgehog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Hedgehog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Hedgehog_God"
+    },
+    "Hedgehog_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Hedgehog_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Hedgehog_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Hedgehog_Ice_God"
+    },
+    "Kirin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Kirin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Kirin_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Kirin_God"
+    },
+    "Kirin_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Kirin_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Kirin_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Kirin_Ice_God"
+    },
+    "Kitsunebi": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Kitsunebi": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Kitsunebi_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Kitsunebi_God"
+    },
+    "LittleBriarRose": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LittleBriarRose": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LittleBriarRose_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LittleBriarRose_God"
+    },
+    "Mutant": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Mutant": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Mutant_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Mutant_God"
+    },
+    "Penguin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Penguin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Penguin_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Penguin_God"
+    },
+    "Penguin_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Penguin_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Penguin_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Penguin_Electric_God"
+    },
+    "RaijinDaughter": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RaijinDaughter": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RaijinDaughter_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RaijinDaughter_God"
+    },
+    "SharkKid": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SharkKid": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SharkKid_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SharkKid_God"
+    },
+    "SharkKid_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SharkKid_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SharkKid_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SharkKid_Fire_God"
+    },
+    "SheepBall_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SheepBall_God"
+    },
+    "Umihebi": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Umihebi": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Umihebi_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Umihebi_God"
+    },
+    "Umihebi_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Umihebi_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Umihebi_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Umihebi_Fire_God"
+    },
+    "Werewolf": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Werewolf": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Werewolf_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Werewolf_God"
+    },
+    "WindChimes": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WindChimes": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WindChimes_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WindChimes_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Suzaku": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Suzaku": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Suzaku_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Suzaku_God"
+    },
+    "Suzaku_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Suzaku_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Suzaku_Water_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Suzaku_Water_God"
+    },
+    "FireKirin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FireKirin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FireKirin_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FireKirin_God"
+    },
+    "FireKirin_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FireKirin_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FireKirin_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FireKirin_Dark_God"
+    },
+    "FairyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FairyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FairyDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FairyDragon_God"
+    },
+    "FairyDragon_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FairyDragon_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FairyDragon_Water_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FairyDragon_Water_God"
+    },
+    "SweetsSheep_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SweetsSheep_God"
+    },
+    "SweetsSheep_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SweetsSheep_Ground_God"
+    },
+    "WhiteTiger": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WhiteTiger": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WhiteTiger_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteTiger_God"
+    },
+    "Alpaca_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Alpaca_God"
+    },
+    "Serpent_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Serpent_God"
+    },
+    "Serpent_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Serpent_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Serpent_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Serpent_Ground_God"
+    },
+    "DarkCrow_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DarkCrow_God"
+    },
+    "BlueDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlueDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlueDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlueDragon_God"
+    },
+    "BlueDragon_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlueDragon_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlueDragon_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlueDragon_Ice_God"
+    },
+    "PinkCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PinkCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PinkCat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PinkCat_God"
+    },
+    "NegativeKoala_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NegativeKoala_God"
+    },
+    "FengyunDeeper": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FengyunDeeper": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FengyunDeeper_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FengyunDeeper_God"
+    },
+    "VolcanicMonster": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_VolcanicMonster": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "VolcanicMonster_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_VolcanicMonster_God"
+    },
+    "VolcanicMonster_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_VolcanicMonster_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "VolcanicMonster_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_VolcanicMonster_Ice_God"
+    },
+    "GhostBeast": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GhostBeast": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GhostBeast_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GhostBeast_God"
+    },
+    "RobinHood": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RobinHood": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RobinHood_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RobinHood_God"
+    },
+    "RobinHood_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RobinHood_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RobinHood_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RobinHood_Ground_God"
+    },
+    "LazyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LazyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LazyDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LazyDragon_God"
+    },
+    "LazyDragon_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LazyDragon_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LazyDragon_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LazyDragon_Electric_God"
+    },
+    "AmaterasuWolf": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_AmaterasuWolf": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "AmaterasuWolf_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_AmaterasuWolf_God"
+    },
+    "LizardMan_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LizardMan_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LizardMan_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LizardMan_Fire_God"
+    },
+    "BluePlatypus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BluePlatypus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BluePlatypus_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BluePlatypus_God"
+    },
+    "BluePlatypus_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BluePlatypus_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BluePlatypus_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BluePlatypus_Fire_God"
+    },
+    "BirdDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BirdDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BirdDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BirdDragon_God"
+    },
+    "BirdDragon_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BirdDragon_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BirdDragon_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BirdDragon_Ice_God"
+    },
+    "ChickenPal_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ChickenPal_God"
+    },
+    "FlowerDinosaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlowerDinosaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlowerDinosaur_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlowerDinosaur_God"
+    },
+    "FlowerDinosaur_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlowerDinosaur_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlowerDinosaur_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlowerDinosaur_Electric_God"
+    },
+    "ElecCat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ElecCat_God"
+    },
+    "IceHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceHorse_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceHorse_God"
+    },
+    "IceHorse_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceHorse_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceHorse_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceHorse_Dark_God"
+    },
+    "GrassMammoth": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassMammoth": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassMammoth_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassMammoth_God"
+    },
+    "GrassMammoth_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassMammoth_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassMammoth_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassMammoth_Ice_God"
+    },
+    "CatVampire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CatVampire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CatVampire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CatVampire_God"
+    },
+    "SakuraSaurus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SakuraSaurus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SakuraSaurus_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SakuraSaurus_God"
+    },
+    "SakuraSaurus_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SakuraSaurus_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SakuraSaurus_Water_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SakuraSaurus_Water_God"
+    },
+    "Horus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Horus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Horus_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Horus_God"
+    },
+    "KingBahamut": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingBahamut": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KingBahamut_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KingBahamut_God"
+    },
+    "KingBahamut_Dragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingBahamut_Dragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KingBahamut_Dragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KingBahamut_Dragon_God"
+    },
+    "BerryGoat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BerryGoat_God"
+    },
+    "IceDeer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceDeer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceDeer_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceDeer_God"
+    },
+    "BlackGriffon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlackGriffon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlackGriffon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlackGriffon_God"
+    },
+    "WhiteMoth_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteMoth_God"
+    },
+    "WhiteMoth_Neutral_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteMoth_Neutral_God"
+    },
+    "CuteFox_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CuteFox_God"
+    },
+    "FoxMage": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FoxMage": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FoxMage_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FoxMage_God"
+    },
+    "PinkLizard": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PinkLizard": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PinkLizard_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PinkLizard_God"
+    },
+    "WizardOwl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WizardOwl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WizardOwl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WizardOwl_God"
+    },
+    "Kelpie_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Kelpie_God"
+    },
+    "Kelpie_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Kelpie_Fire_God"
+    },
+    "NegativeOctopus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NegativeOctopus": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NegativeOctopus_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NegativeOctopus_God"
+    },
+    "NegativeOctopus_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NegativeOctopus_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NegativeOctopus_Neutral_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NegativeOctopus_Neutral_God"
+    },
+    "CowPal_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CowPal_God"
+    },
+    "Yeti": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Yeti": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Yeti_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Yeti_God"
+    },
+    "Yeti_Grass": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Yeti_Grass": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Yeti_Grass_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Yeti_Grass_God"
+    },
+    "VioletFairy_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_VioletFairy_God"
+    },
+    "HawkBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_HawkBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "HawkBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_HawkBird_God"
+    },
+    "FlowerRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlowerRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlowerRabbit_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlowerRabbit_God"
+    },
+    "LilyQueen": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LilyQueen": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LilyQueen_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LilyQueen_God"
+    },
+    "LilyQueen_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LilyQueen_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LilyQueen_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LilyQueen_Dark_God"
+    },
+    "QueenBee": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_QueenBee": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "QueenBee_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_QueenBee_God"
+    },
+    "SoldierBee_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SoldierBee_God"
+    },
+    "CatBat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CatBat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CatBat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CatBat_God"
+    },
+    "GrassPanda": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassPanda": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassPanda_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassPanda_God"
+    },
+    "GrassPanda_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassPanda_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassPanda_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassPanda_Electric_God"
+    },
+    "FlameBuffalo": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlameBuffalo": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlameBuffalo_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlameBuffalo_God"
+    },
+    "ThunderDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThunderDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThunderDog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThunderDog_God"
+    },
+    "ThunderDog_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThunderDog_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThunderDog_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThunderDog_Ice_God"
+    },
+    "CuteMole": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CuteMole": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CuteMole_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CuteMole_God"
+    },
+    "BlackMetalDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlackMetalDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlackMetalDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlackMetalDragon_God"
+    },
+    "GrassRabbitMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassRabbitMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassRabbitMan_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassRabbitMan_God"
+    },
+    "IceFox_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceFox_God"
+    },
+    "JetDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_JetDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "JetDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_JetDragon_God"
+    },
+    "DreamDemon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DreamDemon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DreamDemon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DreamDemon_God"
+    },
+    "Monkey": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Monkey": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Monkey_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Monkey_God"
+    },
+    "Monkey_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Monkey_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Monkey_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Monkey_Fire_God"
+    },
+    "Manticore": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Manticore": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Manticore_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Manticore_God"
+    },
+    "Manticore_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Manticore_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Manticore_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Manticore_Dark_God"
+    },
+    "KingAlpaca": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingAlpaca": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KingAlpaca_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KingAlpaca_God"
+    },
+    "KingAlpaca_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingAlpaca_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KingAlpaca_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KingAlpaca_Ice_God"
+    },
+    "PlantSlime": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PlantSlime": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PlantSlime_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PlantSlime_God"
+    },
+    "PlantSlime_Flower": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PlantSlime_Flower": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MopBaby": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MopBaby": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MopBaby_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MopBaby_God"
+    },
+    "MopKing": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MopKing": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MopKing_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MopKing_God"
+    },
+    "CatMage": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CatMage": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CatMage_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CatMage_God"
+    },
+    "CatMage_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CatMage_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CatMage_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CatMage_Fire_God"
+    },
+    "PinkRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PinkRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PinkRabbit_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PinkRabbit_God"
+    },
+    "ThunderBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThunderBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThunderBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThunderBird_God"
+    },
+    "ThunderBird_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThunderBird_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThunderBird_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThunderBird_Ice_God"
+    },
+    "HerculesBeetle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_HerculesBeetle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "HerculesBeetle_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_HerculesBeetle_God"
+    },
+    "HerculesBeetle_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_HerculesBeetle_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "HerculesBeetle_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_HerculesBeetle_Ground_God"
+    },
+    "SaintCentaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SaintCentaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SaintCentaur_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SaintCentaur_God"
+    },
+    "NightFox": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NightFox": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NightFox_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NightFox_God"
+    },
+    "CaptainPenguin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CaptainPenguin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CaptainPenguin_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CaptainPenguin_God"
+    },
+    "CaptainPenguin_Black": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CaptainPenguin_Black": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CaptainPenguin_Black_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CaptainPenguin_Black_God"
+    },
+    "WeaselDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WeaselDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WeaselDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WeaselDragon_God"
+    },
+    "WeaselDragon_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WeaselDragon_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WeaselDragon_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WeaselDragon_Fire_God"
+    },
+    "SkyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SkyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SkyDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SkyDragon_God"
+    },
+    "SkyDragon_Grass": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SkyDragon_Grass": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SkyDragon_Grass_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SkyDragon_Grass_God"
+    },
+    "HadesBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_HadesBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "HadesBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_HadesBird_God"
+    },
+    "HadesBird_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_HadesBird_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "HadesBird_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_HadesBird_Electric_God"
+    },
+    "RedArmorBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RedArmorBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RedArmorBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RedArmorBird_God"
+    },
+    "Ronin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Ronin": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Ronin_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Ronin_God"
+    },
+    "Ronin_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Ronin_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Ronin_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Ronin_Dark_God"
+    },
+    "FlyingManta": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlyingManta": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlyingManta_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlyingManta_God"
+    },
+    "FlyingManta_Thunder": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlyingManta_Thunder": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlyingManta_Thunder_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlyingManta_Thunder_God"
+    },
+    "BlackCentaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlackCentaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlackCentaur_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlackCentaur_God"
+    },
+    "FlowerDoll": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlowerDoll": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlowerDoll_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlowerDoll_God"
+    },
+    "FlowerDoll_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlowerDoll_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlowerDoll_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlowerDoll_Fire_God"
+    },
+    "NaughtyCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NaughtyCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NaughtyCat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NaughtyCat_God"
+    },
+    "CuteButterfly": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CuteButterfly": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CuteButterfly_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CuteButterfly_God"
+    },
+    "DarkScorpion": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DarkScorpion": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DarkScorpion_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DarkScorpion_God"
+    },
+    "DarkScorpion_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DarkScorpion_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DarkScorpion_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DarkScorpion_Ground_God"
+    },
+    "ThunderDragonMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThunderDragonMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThunderDragonMan_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThunderDragonMan_God"
+    },
+    "WoolFox_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WoolFox_God"
+    },
+    "LavaGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LavaGirl_God"
+    },
+    "FlameBambi_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlameBambi_God"
+    },
+    "NightLady": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NightLady": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NightLady_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NightLady_God"
+    },
+    "NightLady_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NightLady_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NightLady_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NightLady_Dark_God"
+    },
+    "MoonQueen": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MoonQueen": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MoonQueen_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MoonQueen_God"
+    },
+    "KendoFrog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KendoFrog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KendoFrog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KendoFrog_God"
+    },
+    "KendoFrog_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KendoFrog_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KendoFrog_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KendoFrog_Dark_God"
+    },
+    "LeafPrincess": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LeafPrincess": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LeafPrincess_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LeafPrincess_God"
+    },
+    "MushroomDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MushroomDragon_God"
+    },
+    "MushroomDragon_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MushroomDragon_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MushroomDragon_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MushroomDragon_Dark_God"
+    },
+    "SmallArmadillo": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SmallArmadillo": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SmallArmadillo_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SmallArmadillo_God"
+    },
+    "CandleGhost_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CandleGhost_God"
+    },
+    "ScorpionMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ScorpionMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ScorpionMan_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ScorpionMan_God"
+    },
+    "ScorpionMan_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ScorpionMan_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ScorpionMan_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ScorpionMan_Electric_God"
+    },
+    "WingGolem": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WingGolem": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WingGolem_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WingGolem_God"
+    },
+    "WingGolem_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WingGolem_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WingGolem_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WingGolem_Fire_God"
+    },
+    "GuardianDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GuardianDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GuardianDog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GuardianDog_God"
+    },
+    "SifuDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SifuDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SifuDog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SifuDog_God"
+    },
+    "FeatherOstrich": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FeatherOstrich": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FeatherOstrich_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FeatherOstrich_God"
+    },
+    "MimicDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MimicDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DarkAlien": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DarkAlien": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DarkAlien_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DarkAlien_God"
+    },
+    "WhiteAlienDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WhiteAlienDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WhiteAlienDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteAlienDragon_God"
+    },
+    "VolcanoDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_VolcanoDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "VolcanoDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_VolcanoDragon_God"
+    },
+    "VolcanoDragon_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_VolcanoDragon_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "VolcanoDragon_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_VolcanoDragon_Ice_God"
+    },
+    "DarkMechaDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DarkMechaDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DarkMechaDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DarkMechaDragon_God"
+    },
+    "NightBlueHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NightBlueHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NightBlueHorse_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NightBlueHorse_God"
+    },
+    "NightBlueHorse_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_NightBlueHorse_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "NightBlueHorse_Neutral_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_NightBlueHorse_Neutral_God"
+    },
+    "WhiteShieldDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WhiteShieldDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WhiteShieldDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteShieldDragon_God"
+    },
+    "BlackPuppy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlackPuppy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlackPuppy_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlackPuppy_God"
+    },
+    "BlackPuppy_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlackPuppy_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlackPuppy_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlackPuppy_Ice_God"
+    },
+    "WhiteDeer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WhiteDeer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WhiteDeer_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteDeer_God"
+    },
+    "WhiteDeer_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WhiteDeer_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WhiteDeer_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteDeer_Dark_God"
+    },
+    "KingWhale": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingWhale": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MysteryMask": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MysteryMask": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MysteryMask_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MysteryMask_God"
+    },
+    "HoodGhost": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_HoodGhost": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "HoodGhost_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_HoodGhost_God"
+    },
+    "Sekhmet": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Sekhmet": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Sekhmet_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Sekhmet_God"
+    },
+    "ElecLizard": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ElecLizard": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ElecLizard_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ElecLizard_God"
+    },
+    "GrimGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrimGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrimGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrimGirl_God"
+    },
+    "PurpleSpider": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PurpleSpider": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PurpleSpider_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PurpleSpider_God"
+    },
+    "BlueThunderHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlueThunderHorse": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlueThunderHorse_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlueThunderHorse_God"
+    },
+    "RockBeast": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RockBeast": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RockBeast_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RockBeast_God"
+    },
+    "RockBeast_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RockBeast_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RockBeast_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RockBeast_Ice_God"
+    },
+    "OctopusGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_OctopusGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "OctopusGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_OctopusGirl_God"
+    },
+    "OctopusGirl_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_OctopusGirl_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "OctopusGirl_Neutral_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_OctopusGirl_Neutral_God"
+    },
+    "IceNarwhal": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceNarwhal": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceNarwhal_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceNarwhal_God"
+    },
+    "IceNarwhal_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceNarwhal_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceNarwhal_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceNarwhal_Fire_God"
+    },
+    "JellyfishFairy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_JellyfishFairy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "JellyfishFairy_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_JellyfishFairy_God"
+    },
+    "Kitsunebi_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Kitsunebi_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Kitsunebi_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Kitsunebi_Ice_God"
+    },
+    "BerryGoat_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BerryGoat_Dark_God"
+    },
+    "PinkRabbit_Grass": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PinkRabbit_Grass": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PinkRabbit_Grass_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PinkRabbit_Grass_God"
+    },
+    "Werewolf_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Werewolf_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Werewolf_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Werewolf_Ice_God"
+    },
+    "AmaterasuWolf_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_AmaterasuWolf_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "AmaterasuWolf_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_AmaterasuWolf_Dark_God"
+    },
+    "RaijinDaughter_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RaijinDaughter_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RaijinDaughter_Water_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RaijinDaughter_Water_God"
+    },
+    "WhiteTiger_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WhiteTiger_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "WhiteTiger_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_WhiteTiger_Ground_God"
+    },
+    "FengyunDeeper_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FengyunDeeper_Electric": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FengyunDeeper_Electric_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FengyunDeeper_Electric_God"
+    },
+    "Horus_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Horus_Water": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Horus_Water_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Horus_Water_God"
+    },
+    "SnowTigerBeastman": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SnowTigerBeastman": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SnowTigerBeastman_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SnowTigerBeastman_God"
+    },
+    "SnakeGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SnakeGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SnakeGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SnakeGirl_God"
+    },
+    "GhostAnglerfish": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GhostAnglerfish": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GhostAnglerfish_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GhostAnglerfish_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceWitch": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceWitch": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceWitch_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceWitch_God"
+    },
+    "ClownRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ClownRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ClownRabbit_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ClownRabbit_God"
+    },
+    "LegendDeer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LegendDeer": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LegendDeer_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LegendDeer_God"
+    },
+    "LeafMomonga": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LeafMomonga": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LeafMomonga_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LeafMomonga_God"
+    },
+    "SmallYeti": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SmallYeti": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SmallYeti_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SmallYeti_God"
+    },
+    "IceCrocodile": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceCrocodile": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceCrocodile_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceCrocodile_God"
+    },
+    "CactusDoll": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CactusDoll": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CactusDoll_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CactusDoll_God"
+    },
+    "CactusDoll_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CactusDoll_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CactusDoll_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CactusDoll_Dark_God"
+    },
+    "MushroomLady": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MushroomLady": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MushroomLady_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MushroomLady_God"
+    },
+    "StuffedShark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_StuffedShark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "StuffedShark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_StuffedShark_God"
+    },
+    "StuffedShark_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_StuffedShark_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "StuffedShark_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_StuffedShark_Fire_God"
+    },
+    "FoxExorcist": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FoxExorcist": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FoxExorcist_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FoxExorcist_God"
+    },
+    "IceSeal": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceSeal": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceSeal_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceSeal_God"
+    },
+    "IceSeal_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_IceSeal_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "IceSeal_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_IceSeal_Ground_God"
+    },
+    "CloverFairy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CloverFairy": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CloverFairy_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CloverFairy_God"
+    },
+    "ElecPomeranian": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ElecPomeranian": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ElecPomeranian_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ElecPomeranian_God"
+    },
+    "GhostBlackCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GhostBlackCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GhostBlackCat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GhostBlackCat_God"
+    },
+    "ThiefBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThiefBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThiefBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThiefBird_God"
+    },
+    "OniGhostGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_OniGhostGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "OniGhostGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_OniGhostGirl_God"
+    },
+    "Plesiosaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Plesiosaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Plesiosaur_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Plesiosaur_God"
+    },
+    "TropicalOstrich": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_TropicalOstrich": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "TropicalOstrich_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_TropicalOstrich_God"
+    },
+    "GrassGolem": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassGolem": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassGolem_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassGolem_God"
+    },
+    "GrassGolem_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassGolem_Dark": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassGolem_Dark_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassGolem_Dark_God"
+    },
+    "SnowPeafowl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SnowPeafowl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SnowPeafowl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SnowPeafowl_God"
+    },
+    "CubeTurtle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CubeTurtle": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CubeTurtle_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CubeTurtle_God"
+    },
+    "CubeTurtle_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_CubeTurtle_Neutral": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "CubeTurtle_Neutral_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_CubeTurtle_Neutral_God"
+    },
+    "LongCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LongCat": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LongCat_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LongCat_God"
+    },
+    "JellyfishGhost": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_JellyfishGhost": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "JellyfishGhost_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_JellyfishGhost_God"
+    },
+    "ThunderFluffyBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ThunderFluffyBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ThunderFluffyBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ThunderFluffyBird_God"
+    },
+    "MoonChild": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MoonChild": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MoonChild_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MoonChild_God"
+    },
+    "SamuraiDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SamuraiDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SamuraiDog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SamuraiDog_God"
+    },
+    "PoseidonOrca": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PoseidonOrca": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PoseidonOrca_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PoseidonOrca_God"
+    },
+    "SwordCutlassfish": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SwordCutlassfish": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SwordCutlassfish_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SwordCutlassfish_God"
+    },
+    "SwordCutlassfish_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SwordCutlassfish_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SwordCutlassfish_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SwordCutlassfish_Fire_God"
+    },
+    "MummyPal": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MummyPal": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MummyPal_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MummyPal_God"
+    },
+    "KingSunfish": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingSunfish": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KingSunfish_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KingSunfish_God"
+    },
+    "KingSunfish_Thunder": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KingSunfish_Thunder": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KingSunfish_Thunder_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KingSunfish_Thunder_God"
+    },
+    "MonochromeQueen": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_MonochromeQueen": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "MonochromeQueen_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_MonochromeQueen_God"
+    },
+    "ElecSnail": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ElecSnail": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ElecSnail_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ElecSnail_God"
+    },
+    "ElecSnail_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ElecSnail_Ground": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ElecSnail_Ground_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ElecSnail_Ground_God"
+    },
+    "LanternButler": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LanternButler": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LanternButler_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LanternButler_God"
+    },
+    "SumoDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SumoDog": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SumoDog_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SumoDog_God"
+    },
+    "VenusFlytrap": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_VenusFlytrap": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "VenusFlytrap_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_VenusFlytrap_God"
+    },
+    "FluffyBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FluffyBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FluffyBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FluffyBird_God"
+    },
+    "DandelionGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DandelionGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DandelionGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DandelionGirl_God"
+    },
+    "ClioneTwins": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_ClioneTwins": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "ClioneTwins_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_ClioneTwins_God"
+    },
+    "DarkFlameFox": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DarkFlameFox": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DarkFlameFox_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DarkFlameFox_God"
+    },
+    "RedFlowerBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_RedFlowerBird": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "RedFlowerBird_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_RedFlowerBird_God"
+    },
+    "SleeveRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_SleeveRabbit": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "SleeveRabbit_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_SleeveRabbit_God"
+    },
+    "LotusDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_LotusDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "LotusDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_LotusDragon_God"
+    },
+    "BlueSkyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_BlueSkyDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BlueSkyDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_BlueSkyDragon_God"
+    },
+    "PandaGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_PandaGirl": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "PandaGirl_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_PandaGirl_God"
+    },
+    "GrassMinotaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassMinotaur": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassMinotaur_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassMinotaur_God"
+    },
+    "GrassMinotaur_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GrassMinotaur_Ice": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GrassMinotaur_Ice_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GrassMinotaur_Ice_God"
+    },
+    "Mothman": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_Mothman": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "Mothman_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_Mothman_God"
+    },
+    "GhostDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GhostDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GhostDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GhostDragon_God"
+    },
+    "GhostDragon_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_GhostDragon_Fire": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "GhostDragon_Fire_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_GhostDragon_Fire_God"
+    },
+    "FlowerPrince": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_FlowerPrince": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "FlowerPrince_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_FlowerPrince_God"
+    },
+    "WorldTreeDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_WorldTreeDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KabukiMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_KabukiMan": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "KabukiMan_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_KabukiMan_God"
+    },
+    "DomeArmorDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "BOSS_DomeArmorDragon": {
+      "WorkSuitability_MonsterFarm": 1
+    },
+    "DomeArmorDragon_God": {
+      "WorkSuitability_MonsterFarm": 20,
+      "OverridePartnerSkillDescTextID": "PAL_FIRST_SPAWN_DESC_DomeArmorDragon_God"
+    }
+  }
+}

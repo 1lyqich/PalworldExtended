@@ -1,0 +1,1 @@
+-- PalSchema Submodule Placeholder (Palworld Extended Content)

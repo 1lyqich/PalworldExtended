@@ -1,0 +1,24 @@
+{
+  "ModName": "HUD Locator All in 1",
+  "PackageName": "HUDLocator",
+  "Thumbnail": "thumbnail.png",
+  "Version": "2.14.1",
+  "DebugMode": false,
+  "MinRevision": 82182,
+  "Author": "Will",
+  "Dependencies": [
+    "UE4SSExperimentalPW"
+  ],
+  "Tags": [
+    "UE4SS",
+    "User Interface"
+  ],
+  "InstallRule": [
+    {
+      "Type": "Lua",
+      "Targets": [
+        "./Scripts"
+      ]
+    }
+  ]
+}

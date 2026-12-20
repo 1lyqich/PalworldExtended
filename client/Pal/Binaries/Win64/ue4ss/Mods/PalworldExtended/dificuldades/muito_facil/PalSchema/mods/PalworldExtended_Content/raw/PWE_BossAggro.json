@@ -1,0 +1,5665 @@
+{
+  "DT_PalMonsterParameter": {
+    "BOSS_Alpaca": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 101,
+      "MeleeAttack": 122,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_AmaterasuWolf": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 155,
+      "MeleeAttack": 94,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_BadCatgirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_Baphomet": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 135,
+      "MeleeAttack": 202,
+      "Defense": 115,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_Baphomet_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 202,
+      "Defense": 115,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_Bastet": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 81,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Bastet_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 88,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.52,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_BeardedDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_BerryGoat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 122,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_BirdDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_BirdDragon_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_BlackCentaur": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 196,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 7.84,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_BlackFurDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_BlackGriffon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 162,
+      "MeleeAttack": 176,
+      "Defense": 189,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 7.56
+    },
+    "BOSS_BlackMetalDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 169,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 6.76
+    },
+    "BOSS_BlueberryFairy": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_BlueDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 135,
+      "MeleeAttack": 94,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_BluePlatypus": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 108,
+      "MeleeAttack": 108,
+      "Defense": 81,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_Boar": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_BrownRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_CaptainPenguin": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 128,
+      "MeleeAttack": 94,
+      "Defense": 128,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_Carbunclo": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_CatBat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_CatMage": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_CatMage_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_CatVampire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_ChickenPal": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 81,
+      "MeleeAttack": 94,
+      "Defense": 81,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_ColorfulBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 101,
+      "MeleeAttack": 108,
+      "Defense": 94,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_CowPal": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 68,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 2.72,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_CuteButterfly": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_CuteFox": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_CuteMole": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 88,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 68,
+      "Friendship_HP": 3.52,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 2.72
+    },
+    "BOSS_DarkCrow": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 128,
+      "MeleeAttack": 108,
+      "Defense": 108,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_DarkMutant": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_DarkScorpion": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 176,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 7.04
+    },
+    "BOSS_DarkScorpion_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 176,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 7.04
+    },
+    "BOSS_Deer": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 108,
+      "MeleeAttack": 94,
+      "Defense": 108,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Deer_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 108,
+      "MeleeAttack": 94,
+      "Defense": 108,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_DreamDemon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 81,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_DrillGame": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 128,
+      "MeleeAttack": 108,
+      "Defense": 162,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_Eagle": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 115,
+      "MeleeAttack": 162,
+      "Defense": 81,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_ElecCat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 101,
+      "MeleeAttack": 81,
+      "Defense": 94,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_ElecLion": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_ElecPanda": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 142,
+      "MeleeAttack": 162,
+      "Defense": 142,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_FairyDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 108,
+      "MeleeAttack": 108,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FairyDragon_Water": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 108,
+      "MeleeAttack": 108,
+      "Defense": 128,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_FengyunDeeper": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 148,
+      "MeleeAttack": 148,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FireKirin": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 128,
+      "MeleeAttack": 148,
+      "Defense": 122,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FireKirin_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 128,
+      "MeleeAttack": 148,
+      "Defense": 122,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FlameBambi": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 101,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_FlameBuffalo": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_FlowerDinosaur": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 115,
+      "MeleeAttack": 122,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FlowerDinosaur_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 122,
+      "MeleeAttack": 122,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FlowerDoll": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_FlowerDoll_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_FlowerRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 88,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 3.52,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_FlyingManta": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_FoxMage": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 148,
+      "MeleeAttack": 68,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_FoxMage_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 148,
+      "MeleeAttack": 68,
+      "Defense": 115,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_Ganesha": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 81,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Garm": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 122,
+      "MeleeAttack": 148,
+      "Defense": 101,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_GhostBeast": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 142,
+      "MeleeAttack": 68,
+      "Defense": 108,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_GoldenHorse": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_Gorilla": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 128,
+      "MeleeAttack": 148,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_Gorilla_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 135,
+      "MeleeAttack": 148,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GrassDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 162,
+      "MeleeAttack": 108,
+      "Defense": 122,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GrassMammoth": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 202,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 8.08,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GrassMammoth_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 202,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 8.08,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GrassPanda": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GrassPanda_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_GrassRabbitMan": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_HadesBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_HadesBird_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_HawkBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Hedgehog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 101,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Hedgehog_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 101,
+      "MeleeAttack": 94,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_HerculesBeetle": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_HerculesBeetle_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_Horus": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_IceDeer": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 115,
+      "MeleeAttack": 108,
+      "Defense": 148,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_IceFox": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_IceHorse": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 189,
+      "ShotAttack": 189,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 7.56,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_IceHorse_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 189,
+      "ShotAttack": 189,
+      "MeleeAttack": 135,
+      "Defense": 182,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 7.56,
+      "Friendship_Defense": 7.28
+    },
+    "BOSS_JetDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 189,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 7.56,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_Kelpie": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Kelpie_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_KingAlpaca": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_KingAlpaca_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_KingBahamut": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 169,
+      "MeleeAttack": 202,
+      "Defense": 162,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_KingBahamut_Dragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 176,
+      "MeleeAttack": 202,
+      "Defense": 169,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 6.76
+    },
+    "BOSS_Kirin": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 142,
+      "MeleeAttack": 148,
+      "Defense": 142,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_Kirin_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 142,
+      "MeleeAttack": 148,
+      "Defense": 148,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_Kitsunebi": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 88,
+      "ShotAttack": 101,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.52,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_LavaGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_LazyCatfish": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_LazyDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 155,
+      "MeleeAttack": 148,
+      "Defense": 148,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_LazyDragon_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 162,
+      "MeleeAttack": 148,
+      "Defense": 148,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_LilyQueen": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_LilyQueen_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_LittleBriarRose": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 108,
+      "MeleeAttack": 108,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_LizardMan": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 108,
+      "MeleeAttack": 122,
+      "Defense": 68,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 2.72
+    },
+    "BOSS_LizardMan_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 108,
+      "MeleeAttack": 122,
+      "Defense": 68,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 2.72
+    },
+    "BOSS_Manticore": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Manticore_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Monkey": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Monkey_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 101,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_Monkey_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_MopBaby": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 81,
+      "MeleeAttack": 135,
+      "Defense": 81,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_MopKing": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_Mutant": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 135,
+      "MeleeAttack": 108,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_NaughtyCat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_NegativeKoala": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_NegativeOctopus": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 81,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_NightFox": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 115,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Penguin": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 101,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_PinkCat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_PinkKangaroo": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_PinkLizard": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_PinkRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 88,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 3.52,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_PlantSlime": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_PlantSlime_Flower": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_QueenBee": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_RaijinDaughter": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 108,
+      "MeleeAttack": 148,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_RedArmorBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_RobinHood": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_RobinHood_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Ronin": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Ronin_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_SaintCentaur": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 162,
+      "MeleeAttack": 148,
+      "Defense": 196,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 7.84
+    },
+    "BOSS_SakuraSaurus": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 122,
+      "MeleeAttack": 108,
+      "Defense": 135,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_SakuraSaurus_Water": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 128,
+      "MeleeAttack": 108,
+      "Defense": 135,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_Serpent": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 94,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Serpent_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 94,
+      "Defense": 135,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_SharkKid": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 122,
+      "Defense": 101,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_SharkKid_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 122,
+      "Defense": 101,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_SheepBall": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_SkyDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_SkyDragon_Grass": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_SoldierBee": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_Suzaku": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_Suzaku_Water": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 169,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 6.76,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_SweetsSheep": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 122,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_SweetsSheep_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_TentacleTurtle": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_ThunderBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_ThunderBird_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_ThunderDog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_ThunderDog_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_ThunderDragonMan": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_Umihebi": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 162,
+      "MeleeAttack": 202,
+      "Defense": 135,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_Umihebi_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 176,
+      "MeleeAttack": 202,
+      "Defense": 135,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_VioletFairy": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_VolcanicMonster": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_VolcanicMonster_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 176,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 7.04
+    },
+    "BOSS_WaterLizard": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 162,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_WeaselDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_WeaselDragon_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Werewolf": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 135,
+      "MeleeAttack": 176,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_WhiteMoth": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 122,
+      "MeleeAttack": 122,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_WhiteMoth_Neutral": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_WhiteTiger": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 189,
+      "Defense": 148,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_WindChimes": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_WindChimes_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 108,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_WizardOwl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 94,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_WoolFox": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 101,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_Yeti": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 189,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_Yeti_Grass": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 189,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_NightLady": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 202,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 8.08,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_NightLady_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 202,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 8.08,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_MoonQueen": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_KendoFrog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_LeafPrincess": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_MushroomDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_MushroomDragon_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_SmallArmadillo": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_FeatherOstrich": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_ScorpionMan": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_ScorpionMan_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_WingGolem": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 182,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 7.28
+    },
+    "BOSS_WingGolem_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 182,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 7.28
+    },
+    "BOSS_CandleGhost": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GuardianDog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 115,
+      "MeleeAttack": 108,
+      "Defense": 115,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_SifuDog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_MimicDog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 81,
+      "MeleeAttack": 135,
+      "Defense": 176,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 7.04
+    },
+    "BOSS_DarkAlien": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_WhiteAlienDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 176,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 7.04
+    },
+    "BOSS_VolcanoDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_VolcanoDragon_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_DarkMechaDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_GhostRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_GhostRabbit_Grass": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_NightBlueHorse": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_NightBlueHorse_Neutral": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_WhiteShieldDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_BlackPuppy": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_BlackPuppy_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_WhiteDeer": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_WhiteDeer_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_KingWhale": {
+      "EnemyInflictDamageRate": 0.83,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 243,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 270,
+      "Friendship_HP": 9.72,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 10.8
+    },
+    "BOSS_MysteryMask": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_HoodGhost": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_Sekhmet": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_ElecLizard": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_GrimGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_PurpleSpider": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_BlueThunderHorse": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_RockBeast": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_RockBeast_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_OctopusGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_OctopusGirl_Neutral": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_IceNarwhal": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_JellyfishFairy": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_BerryGoat_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 101,
+      "MeleeAttack": 94,
+      "Defense": 122,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_Kitsunebi_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 88,
+      "ShotAttack": 108,
+      "MeleeAttack": 94,
+      "Defense": 94,
+      "Friendship_HP": 3.52,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_RaijinDaughter_Water": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 108,
+      "MeleeAttack": 148,
+      "Defense": 101,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_SnowTigerBeastman": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 189,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_Werewolf_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 142,
+      "MeleeAttack": 176,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_WhiteTiger_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 142,
+      "MeleeAttack": 189,
+      "Defense": 148,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_Horus_Water": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_FengyunDeeper_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 155,
+      "MeleeAttack": 148,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_AmaterasuWolf_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 155,
+      "MeleeAttack": 94,
+      "Defense": 142,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_PinkRabbit_Grass": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 88,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.52,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_SnakeGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_GhostAnglerfish": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_IceWitch": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_ClownRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_LegendDeer": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 182,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 7.28,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_LeafMomonga": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 101,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_SmallYeti": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_IceCrocodile": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_CactusDoll": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_CactusDoll_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_MushroomLady": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_StuffedShark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_FoxExorcist": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_IceSeal": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_IceSeal_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_CloverFairy": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 88,
+      "MeleeAttack": 135,
+      "Defense": 88,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.52,
+      "Friendship_Defense": 3.52
+    },
+    "BOSS_ElecPomeranian": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_GhostBlackCat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_ThiefBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_OniGhostGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_KingCrab": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_Plesiosaur": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_TropicalOstrich": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_GrassGolem": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 169,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 6.76
+    },
+    "BOSS_GrassGolem_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 169,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 6.76
+    },
+    "BOSS_SnowPeafowl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_CubeTurtle": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 182,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 7.28
+    },
+    "BOSS_CubeTurtle_Neutral": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 128,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 189,
+      "Friendship_HP": 5.12,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 7.56
+    },
+    "BOSS_LongCat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_JellyfishGhost": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 101,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_ThunderFluffyBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_MoonChild": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 81,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_SamuraiDog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_PoseidonOrca": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 196,
+      "MeleeAttack": 135,
+      "Defense": 169,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 7.84,
+      "Friendship_Defense": 6.76
+    },
+    "BOSS_SwordCutlassfish": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_SwordCutlassfish_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_NegativeOctopus_Neutral": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 81,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 3.24,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_Penguin_Electric": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 94,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 3.76
+    },
+    "BOSS_CaptainPenguin_Black": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_FlyingManta_Thunder": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 108,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_BluePlatypus_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 81,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_LazyCatfish_Gold": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_TentacleTurtle_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 169,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 6.76
+    },
+    "BOSS_KendoFrog_Dark": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 148,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 5.92,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_BlueDragon_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_IceNarwhal_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_GhostAnglerfish_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_StuffedShark_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 101,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 4.04,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_MummyPal": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_KingSunfish": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_KingSunfish_Thunder": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_MonochromeQueen": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 155,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 6.2
+    },
+    "BOSS_ElecSnail": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 88,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 101,
+      "Friendship_HP": 3.52,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.04
+    },
+    "BOSS_ElecSnail_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_ElecSnail_Ground": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 88,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 108,
+      "Friendship_HP": 3.52,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 4.32
+    },
+    "BOSS_LanternButler": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 122,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 4.88,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_SumoDog": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 128,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 5.12,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_VenusFlytrap": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 122,
+      "MeleeAttack": 135,
+      "Defense": 115,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.88,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_StrawHatCat": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_CandleWitch": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_FluffyBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 81,
+      "ShotAttack": 108,
+      "MeleeAttack": 135,
+      "Defense": 74,
+      "Friendship_HP": 3.24,
+      "Friendship_ShotAttack": 4.32,
+      "Friendship_Defense": 2.96
+    },
+    "BOSS_FrozenBear": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_DandelionGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 94,
+      "ShotAttack": 101,
+      "MeleeAttack": 135,
+      "Defense": 81,
+      "Friendship_HP": 3.76,
+      "Friendship_ShotAttack": 4.04,
+      "Friendship_Defense": 3.24
+    },
+    "BOSS_VolcanicTurtle": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_ClioneTwins": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 88,
+      "ShotAttack": 94,
+      "MeleeAttack": 135,
+      "Defense": 88,
+      "Friendship_HP": 3.52,
+      "Friendship_ShotAttack": 3.76,
+      "Friendship_Defense": 3.52
+    },
+    "BOSS_DarkFlameFox": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_IceVeilDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_RedFlowerBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 115,
+      "ShotAttack": 115,
+      "MeleeAttack": 135,
+      "Defense": 122,
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.88
+    },
+    "BOSS_LotusDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 176,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.04,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_BlueSkyDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 189,
+      "ShotAttack": 182,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 7.28,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_BlueWoolRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_PandaGirl": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 155,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 6.2,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_GrassMinotaur": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_GrassMinotaur_Ice": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 162,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 142,
+      "Friendship_HP": 6.48,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.68
+    },
+    "BOSS_MonochromeMushroom": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_SleeveRabbit": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_MedjedBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_Mothman": {
+      "EnemyInflictDamageRate": 1.3,
+      "EnemyWazaCoolTimeRate": 1.5,
+      "Hp": 189,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 7.56,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_GhostDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_GhostDragon_Fire": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 155,
+      "ShotAttack": 176,
+      "MeleeAttack": 135,
+      "Defense": 162,
+      "Friendship_HP": 6.2,
+      "Friendship_ShotAttack": 7.04,
+      "Friendship_Defense": 6.48
+    },
+    "BOSS_FlowerPrince": {
+      "EnemyInflictDamageRate": 1.3,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 169,
+      "ShotAttack": 182,
+      "MeleeAttack": 135,
+      "Defense": 148,
+      "Friendship_HP": 6.76,
+      "Friendship_ShotAttack": 7.28,
+      "Friendship_Defense": 5.92
+    },
+    "BOSS_WorldTreeDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 270,
+      "ShotAttack": 270,
+      "MeleeAttack": 135,
+      "Defense": 270,
+      "Friendship_HP": 10.8,
+      "Friendship_ShotAttack": 10.8,
+      "Friendship_Defense": 10.8
+    },
+    "BOSS_KabukiMan": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 162,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.48,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_DomeArmorDragon": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 142,
+      "ShotAttack": 169,
+      "MeleeAttack": 135,
+      "Defense": 189,
+      "Friendship_HP": 5.68,
+      "Friendship_ShotAttack": 6.76,
+      "Friendship_Defense": 7.56
+    },
+    "BOSS_RockCheetah": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_ArmorWoodlouse": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_MexicanSalamander": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_LeafBird": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_CuteOrca": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_SnakeQueen": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 135,
+      "ShotAttack": 135,
+      "MeleeAttack": 135,
+      "Defense": 135,
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 5.4
+    },
+    "BOSS_YakushimaBoss001": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Hp": 148,
+      "ShotAttack": 142,
+      "MeleeAttack": 135,
+      "Defense": 128,
+      "Friendship_HP": 5.92,
+      "Friendship_ShotAttack": 5.68,
+      "Friendship_Defense": 5.12
+    },
+    "BOSS_KingWhale_otomo": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 8.0,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 7.2
+    },
+    "BOSS_ElecPanda_BossRush": {
+      "EnemyInflictDamageRate": 4.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "BOSS_LilyQueen_BossRush": {
+      "EnemyInflictDamageRate": 4.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "BOSS_ThunderDragonMan_BossRush": {
+      "EnemyInflictDamageRate": 1.5,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_Horus_BossRush": {
+      "EnemyInflictDamageRate": 1.5,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 5.04,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.6
+    },
+    "BOSS_BlackGriffon_BossRush": {
+      "EnemyInflictDamageRate": 1.5,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.6
+    },
+    "BOSS_MoonQueen_BossRush": {
+      "EnemyInflictDamageRate": 1.5,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 6.24,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "BOSS_SnowTigerBeastman_BossRush": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 6.72,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.8
+    },
+    "BOSS_BlueSkyDragon_BossRush": {
+      "EnemyInflictDamageRate": 1.0,
+      "EnemyWazaCoolTimeRate": 1.0,
+      "Friendship_HP": 6.72,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.8
+    },
+    "RAID_NightLady": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 5.6,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_NightLady_Dark": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 6.0,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_NightLady_Dark_2": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 6.0,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_KingBahamut_Dragon": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 5.0
+    },
+    "RAID_KingBahamut_Dragon_2": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 5.0
+    },
+    "GYM_WorldTreeDragon": {
+      "Friendship_HP": 9.6,
+      "Friendship_ShotAttack": 8.0,
+      "Friendship_Defense": 8.0
+    },
+    "GYM_WorldTreeDragon_2": {
+      "Friendship_HP": 11.52,
+      "Friendship_ShotAttack": 8.0,
+      "Friendship_Defense": 8.0
+    },
+    "GYM_BlackGriffon": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.6
+    },
+    "GYM_ElecPanda": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "GYM_Horus": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_LilyQueen": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.2
+    },
+    "GYM_ThunderDragonMan": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_MoonQueen": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_SnowTigerBeastman": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.8
+    },
+    "GYM_BlueSkyDragon": {
+      "Friendship_HP": 6.72,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.8
+    },
+    "GYM_ElecPanda_2": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "GYM_LilyQueen_2": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.2
+    },
+    "GYM_ThunderDragonMan_2": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_Horus_2": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_BlackGriffon_2": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.6
+    },
+    "GYM_BlackGriffon_2_Avatar": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.6
+    },
+    "GYM_MoonQueen_2": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_MoonQueen_2_Servant": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "GYM_SnowTigerBeastman_2": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.8
+    },
+    "GYM_BlueSkyDragon_2": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "BadCatgirl": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "BlueberryFairy": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.0
+    },
+    "Boss_Anubis": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "BrownRabbit": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.2
+    },
+    "ElecLion": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 2.8
+    },
+    "GoldenHorse": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.4
+    },
+    "PinkKangaroo": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "TentacleTurtle": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 4.6
+    },
+    "TentacleTurtle_Ground": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 5.0
+    },
+    "BeardedDragon": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "WaterLizard": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "GrassDragon": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 3.6
+    },
+    "Anubis": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "Baphomet": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.4
+    },
+    "Baphomet_Dark": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.4
+    },
+    "Bastet": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 2.8
+    },
+    "Bastet_Ice": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.6,
+      "Friendship_Defense": 2.8
+    },
+    "Boar": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "Carbunclo": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "ColorfulBird": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "Deer": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.2
+    },
+    "Deer_Ground": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.2
+    },
+    "DrillGame": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.8
+    },
+    "Eagle": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 2.4
+    },
+    "ElecPanda": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "Ganesha": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 2.8
+    },
+    "Garm": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.0
+    },
+    "Gorilla": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.6
+    },
+    "Gorilla_Ground": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.6
+    },
+    "Hedgehog": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "Hedgehog_Ice": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.2
+    },
+    "Kirin": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "Kirin_Ice": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "Kitsunebi": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "LittleBriarRose": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.2
+    },
+    "Mutant": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.6
+    },
+    "Penguin": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "Penguin_Electric": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "RaijinDaughter": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "SharkKid": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.0
+    },
+    "SharkKid_Fire": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.0
+    },
+    "SheepBall": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "Umihebi": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.0
+    },
+    "Umihebi_Fire": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "Werewolf": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.2
+    },
+    "WindChimes": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "WindChimes_Ice": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "Suzaku": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "Suzaku_Water": {
+      "Friendship_HP": 5.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "FireKirin": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.6
+    },
+    "FireKirin_Dark": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.6
+    },
+    "FairyDragon": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.6
+    },
+    "FairyDragon_Water": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.8
+    },
+    "SweetsSheep": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.6
+    },
+    "SweetsSheep_Ground": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.8
+    },
+    "WhiteTiger": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.4
+    },
+    "Alpaca": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.6
+    },
+    "Serpent": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.2
+    },
+    "Serpent_Ground": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 4.0
+    },
+    "DarkCrow": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.2
+    },
+    "BlueDragon": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "BlueDragon_Ice": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "PinkCat": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "NegativeKoala": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "FengyunDeeper": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.6
+    },
+    "VolcanicMonster": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.8
+    },
+    "VolcanicMonster_Ice": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 5.2
+    },
+    "GhostBeast": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "RobinHood": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "RobinHood_Ground": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "LazyDragon": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "LazyDragon_Electric": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "AmaterasuWolf": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.0
+    },
+    "LizardMan": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.0
+    },
+    "LizardMan_Fire": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.0
+    },
+    "BluePlatypus": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.4
+    },
+    "BluePlatypus_Fire": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 2.4
+    },
+    "BlackFurDragon": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.4
+    },
+    "BirdDragon": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.6
+    },
+    "BirdDragon_Ice": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 3.8
+    },
+    "ChickenPal": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 2.4
+    },
+    "FlowerDinosaur": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "FlowerDinosaur_Electric": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "ElecCat": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "IceHorse": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 5.6,
+      "Friendship_Defense": 4.8
+    },
+    "IceHorse_Dark": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 5.6,
+      "Friendship_Defense": 5.4
+    },
+    "GrassMammoth": {
+      "Friendship_HP": 6.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "GrassMammoth_Ice": {
+      "Friendship_HP": 6.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "CatVampire": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "SakuraSaurus": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 4.0
+    },
+    "SakuraSaurus_Water": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.0
+    },
+    "Horus": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.6
+    },
+    "KingBahamut": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.8
+    },
+    "KingBahamut_Dragon": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 5.0
+    },
+    "BerryGoat": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.6
+    },
+    "IceDeer": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 4.4
+    },
+    "BlackGriffon": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.6
+    },
+    "WhiteMoth": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 4.0
+    },
+    "WhiteMoth_Neutral": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 4.0
+    },
+    "CuteFox": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "FoxMage": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.2
+    },
+    "FoxMage_Dark": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.4
+    },
+    "PinkLizard": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "WizardOwl": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "Kelpie": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "Kelpie_Fire": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "NegativeOctopus": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 2.8
+    },
+    "NegativeOctopus_Neutral": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 2.8
+    },
+    "CowPal": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 2.0,
+      "Friendship_Defense": 3.2
+    },
+    "Yeti": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 4.0
+    },
+    "Yeti_Grass": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 4.4
+    },
+    "VioletFairy": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.8
+    },
+    "HawkBird": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.2
+    },
+    "FlowerRabbit": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.6,
+      "Friendship_Defense": 2.8
+    },
+    "LilyQueen": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "LilyQueen_Dark": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.6
+    },
+    "QueenBee": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.0
+    },
+    "SoldierBee": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "CatBat": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.2
+    },
+    "GrassPanda": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "GrassPanda_Electric": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "FlameBuffalo": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.8
+    },
+    "ThunderDog": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.2
+    },
+    "ThunderDog_Ice": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "CuteMole": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.0
+    },
+    "BlackMetalDragon": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 5.0
+    },
+    "GrassRabbitMan": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.6
+    },
+    "IceFox": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.2
+    },
+    "JetDragon": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 5.6,
+      "Friendship_Defense": 4.8
+    },
+    "DreamDemon": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.4
+    },
+    "Monkey": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "Monkey_Ice": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.0
+    },
+    "Monkey_Fire": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "Manticore": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.2
+    },
+    "Manticore_Dark": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.2
+    },
+    "KingAlpaca": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "KingAlpaca_Ice": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "PlantSlime": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "PlantSlime_Flower": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "DarkMutant": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "MopBaby": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 2.4
+    },
+    "MopKing": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "CatMage": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.6
+    },
+    "CatMage_Fire": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.6
+    },
+    "PinkRabbit": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.6,
+      "Friendship_Defense": 2.8
+    },
+    "ThunderBird": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.2
+    },
+    "ThunderBird_Ice": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.4
+    },
+    "HerculesBeetle": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.8
+    },
+    "HerculesBeetle_Ground": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.8
+    },
+    "SaintCentaur": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.8
+    },
+    "NightFox": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 2.8
+    },
+    "CaptainPenguin": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.8
+    },
+    "CaptainPenguin_Black": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "WeaselDragon": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.2
+    },
+    "WeaselDragon_Fire": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.2
+    },
+    "SkyDragon": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "SkyDragon_Grass": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.0
+    },
+    "HadesBird": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.0
+    },
+    "HadesBird_Electric": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.0
+    },
+    "RedArmorBird": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.8
+    },
+    "Ronin": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.2
+    },
+    "Ronin_Dark": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 3.2
+    },
+    "FlyingManta": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "FlyingManta_Thunder": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.2
+    },
+    "BlackCentaur": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 5.8,
+      "Friendship_Defense": 4.8
+    },
+    "FlowerDoll": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.0
+    },
+    "FlowerDoll_Fire": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.0
+    },
+    "NaughtyCat": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.2
+    },
+    "CuteButterfly": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.2
+    },
+    "DarkScorpion": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 5.2
+    },
+    "DarkScorpion_Ground": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 5.2
+    },
+    "ThunderDragonMan": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.6
+    },
+    "WoolFox": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.0
+    },
+    "LazyCatfish": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.8
+    },
+    "LazyCatfish_Gold": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 4.0
+    },
+    "LavaGirl": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "FlameBambi": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.0
+    },
+    "NightLady": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 6.0,
+      "Friendship_Defense": 4.0
+    },
+    "NightLady_Dark": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 6.0,
+      "Friendship_Defense": 4.0
+    },
+    "MoonQueen": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "KendoFrog": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.4
+    },
+    "KendoFrog_Dark": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.6
+    },
+    "LeafPrincess": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.2
+    },
+    "MushroomDragon": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.6
+    },
+    "MushroomDragon_Dark": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "SmallArmadillo": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.6
+    },
+    "CandleGhost": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.6
+    },
+    "ScorpionMan": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.6
+    },
+    "ScorpionMan_Electric": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.6
+    },
+    "WingGolem": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 5.4
+    },
+    "WingGolem_Fire": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 5.4
+    },
+    "GuardianDog": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.4
+    },
+    "SifuDog": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "FeatherOstrich": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.2
+    },
+    "MimicDog": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 2.4,
+      "Friendship_Defense": 5.2
+    },
+    "DarkAlien": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.4
+    },
+    "WhiteAlienDragon": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.2
+    },
+    "VolcanoDragon": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.6
+    },
+    "VolcanoDragon_Ice": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.8
+    },
+    "DarkMechaDragon": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.8
+    },
+    "GhostRabbit": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.2
+    },
+    "GhostRabbit_Grass": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.2
+    },
+    "NightBlueHorse": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "NightBlueHorse_Neutral": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.0
+    },
+    "WhiteShieldDragon": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.6
+    },
+    "BlackPuppy": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.4
+    },
+    "BlackPuppy_Ice": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "WhiteDeer": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.0
+    },
+    "WhiteDeer_Dark": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.0
+    },
+    "KingWhale": {
+      "Friendship_HP": 7.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 8.0
+    },
+    "MysteryMask": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.0
+    },
+    "HoodGhost": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.2
+    },
+    "Sekhmet": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.0
+    },
+    "ElecLizard": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.8
+    },
+    "GrimGirl": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.2
+    },
+    "PurpleSpider": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "BlueThunderHorse": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "RockBeast": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.8
+    },
+    "RockBeast_Ice": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.8
+    },
+    "OctopusGirl": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 2.8
+    },
+    "OctopusGirl_Neutral": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 2.8
+    },
+    "IceNarwhal": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.4
+    },
+    "IceNarwhal_Fire": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "JellyfishFairy": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 2.8
+    },
+    "SUMMON_DarkAlien": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.4
+    },
+    "SUMMON_DarkAlien_MAX": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.4
+    },
+    "SUMMON_WhiteAlienDragon": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.2
+    },
+    "SUMMON_WhiteAlienDragon_MAX": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 5.2
+    },
+    "PREDATOR_AmaterasuWolf": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_BirdDragon": {
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_DrillGame": {
+      "Friendship_HP": 3.84,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.8
+    },
+    "PREDATOR_FairyDragon": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_FeatherOstrich": {
+      "Friendship_HP": 4.56,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.2
+    },
+    "PREDATOR_FlowerDinosaur": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_Garm": {
+      "Friendship_HP": 3.84,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.0
+    },
+    "PREDATOR_GhostBeast": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "PREDATOR_GoldenHorse": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.4
+    },
+    "PREDATOR_Gorilla": {
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_GrassPanda": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_GrimGirl": {
+      "Friendship_HP": 4.56,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.2
+    },
+    "PREDATOR_Horus_Water": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "PREDATOR_LazyDragon": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 2.8
+    },
+    "PREDATOR_Manticore_Dark": {
+      "Friendship_HP": 5.04,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.2
+    },
+    "PREDATOR_MushroomDragon": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_MysteryMask": {
+      "Friendship_HP": 4.56,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_NightBlueHorse": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_PinkLizard": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "PREDATOR_PurpleSpider": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_RedArmorBird": {
+      "Friendship_HP": 4.56,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.8
+    },
+    "PREDATOR_ScorpionMan": {
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_SifuDog": {
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_ThunderDog": {
+      "Friendship_HP": 4.32,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.2
+    },
+    "PREDATOR_Umihebi_Fire": {
+      "Friendship_HP": 6.24,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_VolcanicMonster_Ice": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 5.2
+    },
+    "PREDATOR_Werewolf_Ice": {
+      "Friendship_HP": 3.84,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.2
+    },
+    "PREDATOR_WhiteTiger_Ground": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.4
+    },
+    "PREDATOR_Yeti": {
+      "Friendship_HP": 6.72,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_HadesBird_Electric": {
+      "Friendship_HP": 5.04,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_Ronin_Dark": {
+      "Friendship_HP": 3.84,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.2
+    },
+    "PREDATOR_CandleGhost": {
+      "Friendship_HP": 5.04,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_Baphomet_Dark": {
+      "Friendship_HP": 4.56,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.4
+    },
+    "PREDATOR_VolcanoDragon": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.6
+    },
+    "PREDATOR_MummyPal": {
+      "Friendship_HP": 5.04,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.2
+    },
+    "PREDATOR_Suzaku": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "PREDATOR_GrassMammoth_Ice": {
+      "Friendship_HP": 7.2,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_RedFlowerBird": {
+      "Friendship_HP": 4.08,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_GrassMinotaur_Ice": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.2
+    },
+    "PREDATOR_PandaGirl": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.8
+    },
+    "PREDATOR_DarkScorpion": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 5.2
+    },
+    "PREDATOR_SnakeGirl": {
+      "Friendship_HP": 3.84,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "PREDATOR_MonochromeQueen": {
+      "Friendship_HP": 5.28,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.6
+    },
+    "RAID_DarkMechaDragon": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.8
+    },
+    "RAID_DarkMechaDragon_2": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.8
+    },
+    "Kitsunebi_Ice": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "BerryGoat_Dark": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.6
+    },
+    "PinkRabbit_Grass": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.6,
+      "Friendship_Defense": 2.8
+    },
+    "Werewolf_Ice": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "AmaterasuWolf_Dark": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.2
+    },
+    "RaijinDaughter_Water": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.0
+    },
+    "WhiteTiger_Ground": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "FengyunDeeper_Electric": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.6
+    },
+    "Horus_Water": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.6
+    },
+    "SnowTigerBeastman": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.8
+    },
+    "WingGolem_Oilrig": {
+      "Friendship_HP": 5.04,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 5.4
+    },
+    "DarkAlien_Oilrig": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 3.4
+    },
+    "Horus_Oilrig": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.6
+    },
+    "Baphomet_Dark_Oilrig": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.4
+    },
+    "HadesBird_Oilrig": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.0
+    },
+    "LizardMan_Oilrig": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.0
+    },
+    "SnakeGirl": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "GhostAnglerfish": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.2
+    },
+    "GhostAnglerfish_Fire": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.2
+    },
+    "IceWitch": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.2
+    },
+    "ClownRabbit": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.0
+    },
+    "LegendDeer": {
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.4
+    },
+    "LeafMomonga": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.0
+    },
+    "SmallYeti": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.4
+    },
+    "IceCrocodile": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.4
+    },
+    "CactusDoll": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 2.8
+    },
+    "CactusDoll_Dark": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 2.8
+    },
+    "MushroomLady": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.6
+    },
+    "StuffedShark": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.2
+    },
+    "StuffedShark_Fire": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.2
+    },
+    "FoxExorcist": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.2
+    },
+    "IceSeal": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "IceSeal_Ground": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.4
+    },
+    "CloverFairy": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 2.6,
+      "Friendship_Defense": 2.6
+    },
+    "ElecPomeranian": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "GhostBlackCat": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 2.8
+    },
+    "ThiefBird": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.8
+    },
+    "OniGhostGirl": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.2
+    },
+    "KingCrab": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "Plesiosaur": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.8
+    },
+    "TropicalOstrich": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.6
+    },
+    "GrassGolem": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 5.0
+    },
+    "GrassGolem_Dark": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 5.0
+    },
+    "SnowPeafowl": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "CubeTurtle": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 5.4
+    },
+    "CubeTurtle_Neutral": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 5.6
+    },
+    "LongCat": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "JellyfishGhost": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.0
+    },
+    "ThunderFluffyBird": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.2
+    },
+    "MoonChild": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 2.4
+    },
+    "SamuraiDog": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.8
+    },
+    "PoseidonOrca": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.8,
+      "Friendship_Defense": 5.0
+    },
+    "SwordCutlassfish": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.2
+    },
+    "SwordCutlassfish_Fire": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.2
+    },
+    "YakushimaMonster001": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "YakushimaMonster001_Blue": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "YakushimaMonster001_Red": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.4
+    },
+    "YakushimaMonster001_Purple": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "YakushimaMonster001_Pink": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.4
+    },
+    "YakushimaMonster001_Rainbow": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.2
+    },
+    "YakushimaMonster002": {
+      "Friendship_HP": 3.8,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.6
+    },
+    "YakushimaMonster003": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 3.2
+    },
+    "YakushimaMonster003_Purple": {
+      "Friendship_HP": 3.2,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 3.8
+    },
+    "YakushimaBoss001": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.8
+    },
+    "YakushimaBoss001_Small": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 3.8
+    },
+    "RAID_YakushimaBoss001_Green": {
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.6
+    },
+    "RAID_YakushimaBoss002": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss002_Hand_Left": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss002_Hand_Right": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "Quest_Farmer03_SheepBall": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "Quest_Farmer03_PinkCat": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "GYM_ElecPanda_Otomo": {
+      "Friendship_HP": 5.0,
+      "Friendship_ShotAttack": 4.4,
+      "Friendship_Defense": 4.2
+    },
+    "RAID_YakushimaBoss002_Head": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss002_2": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss002_Hand_Left_2": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss002_Hand_Right_2": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss002_Head_2": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_YakushimaBoss001_Green_2": {
+      "Friendship_HP": 5.4,
+      "Friendship_ShotAttack": 5.8,
+      "Friendship_Defense": 4.6
+    },
+    "MummyPal": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.2
+    },
+    "KingSunfish": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.4
+    },
+    "KingSunfish_Thunder": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.4
+    },
+    "MonochromeQueen": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.6
+    },
+    "ElecSnail": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.0
+    },
+    "ElecSnail_Fire": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "ElecSnail_Ground": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 3.2
+    },
+    "LanternButler": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.8
+    },
+    "SumoDog": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 4.0
+    },
+    "VenusFlytrap": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.4
+    },
+    "StrawHatCat": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "CandleWitch": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "FluffyBird": {
+      "Friendship_HP": 2.4,
+      "Friendship_ShotAttack": 3.2,
+      "Friendship_Defense": 2.2
+    },
+    "FrozenBear": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "DandelionGirl": {
+      "Friendship_HP": 2.8,
+      "Friendship_ShotAttack": 3.0,
+      "Friendship_Defense": 2.4
+    },
+    "VolcanicTurtle": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "RAID_LegendDeer": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.8
+    },
+    "RAID_LegendDeer_2": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.8
+    },
+    "ClioneTwins": {
+      "Friendship_HP": 2.6,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.6
+    },
+    "DarkFlameFox": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.6
+    },
+    "IceVeilDragon": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "RedFlowerBird": {
+      "Friendship_HP": 3.4,
+      "Friendship_ShotAttack": 3.4,
+      "Friendship_Defense": 3.6
+    },
+    "SleeveRabbit": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "LotusDragon": {
+      "Friendship_HP": 5.2,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.8
+    },
+    "BlueSkyDragon": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.8
+    },
+    "BlueWoolRabbit": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "PandaGirl": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 3.8
+    },
+    "GrassMinotaur": {
+      "Friendship_HP": 4.4,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 4.2
+    },
+    "GrassMinotaur_Ice": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.2
+    },
+    "MonochromeMushroom": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "MedjedBird": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "Mothman": {
+      "Friendship_HP": 5.6,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "GhostDragon": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 4.8
+    },
+    "GhostDragon_Fire": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.8
+    },
+    "FlowerPrince": {
+      "Friendship_HP": 5.0,
+      "Friendship_ShotAttack": 5.4,
+      "Friendship_Defense": 4.4
+    },
+    "WorldTreeDragon": {
+      "Friendship_HP": 8.0,
+      "Friendship_ShotAttack": 8.0,
+      "Friendship_Defense": 8.0
+    },
+    "KabukiMan": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.0
+    },
+    "DomeArmorDragon": {
+      "Friendship_HP": 4.2,
+      "Friendship_ShotAttack": 5.0,
+      "Friendship_Defense": 5.6
+    },
+    "RockCheetah": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "ArmorWoodlouse": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "MexicanSalamander": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "LeafBird": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "CuteOrca": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "SnakeQueen": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "PREDATOR_WhiteShieldDragon_Quest": {
+      "Friendship_HP": 5.76,
+      "Friendship_ShotAttack": 4.2,
+      "Friendship_Defense": 3.4
+    },
+    "PREDATOR_FlowerRabbit_Quest": {
+      "Friendship_HP": 3.0,
+      "Friendship_ShotAttack": 2.6,
+      "Friendship_Defense": 2.8
+    },
+    "POLICE_ThunderDog": {
+      "Friendship_HP": 3.6,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 3.2
+    },
+    "POLICE_HawkBird": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 3.8,
+      "Friendship_Defense": 3.2
+    },
+    "GrassPanda_Electric_Tower": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.0,
+      "Friendship_Defense": 4.0
+    },
+    "LazyDragon_Electric_Tower": {
+      "Friendship_HP": 4.8,
+      "Friendship_ShotAttack": 4.8,
+      "Friendship_Defense": 4.4
+    },
+    "PREDATOR_Garm_Quest": {
+      "Friendship_HP": 4.6,
+      "Friendship_ShotAttack": 3.6,
+      "Friendship_Defense": 3.0
+    },
+    "PREDATOR_PinkLizard_Quest": {
+      "Friendship_HP": 6.88,
+      "Friendship_ShotAttack": 2.8,
+      "Friendship_Defense": 2.8
+    },
+    "PREDATOR_Umihebi_Fire_Quest": {
+      "Friendship_HP": 7.48,
+      "Friendship_ShotAttack": 5.2,
+      "Friendship_Defense": 4.0
+    },
+    "AmaterasuWolf_Dark_Quest_Friend": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.2
+    },
+    "AmaterasuWolf_Dark_Quest_Enemy": {
+      "Friendship_HP": 4.0,
+      "Friendship_ShotAttack": 4.6,
+      "Friendship_Defense": 4.2
+    }
+  }
+}

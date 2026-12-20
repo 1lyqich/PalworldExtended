@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "Vantagem do Erudito I",
+    "PASSIVE_NAME_PWEMultiMastery2": "Vantagem do Erudito II",
+    "PASSIVE_NAME_PWEMultiMastery3": "Vantagem do Erudito III",
+    "PASSIVE_NAME_PWEMultiMastery4": "Vantagem do Erudito IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "Vantagem do Erudito V",
+    "PASSIVE_NAME_PWEMultiMastery6": "Vantagem do Erudito VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "Vantagem do Erudito VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "Vantagem do Erudito VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "Vantagem do Erudito IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "XP de Mestre Minerador e Mestre Lenhador +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "XP de Mestre Minerador e Mestre Lenhador +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "XP de Mestre Minerador e Mestre Lenhador +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "XP de Mestre Minerador e Mestre Lenhador +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "XP de Mestre Minerador e Mestre Lenhador +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "XP de Mestre Minerador e Mestre Lenhador +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "XP de Mestre Minerador e Mestre Lenhador +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "XP de Mestre Minerador e Mestre Lenhador +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "XP de Mestre Minerador e Mestre Lenhador +1300%"
+  }
+}

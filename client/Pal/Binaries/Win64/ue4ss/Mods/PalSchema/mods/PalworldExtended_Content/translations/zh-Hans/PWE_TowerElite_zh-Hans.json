@@ -1,0 +1,8 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXTowerElite": "挑战精英"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXTowerElite": "攻击+{EffectValue1}%\r\n防御+{EffectValue2}%\r\n最大HP +{EffectValue3}%"
+  }
+}

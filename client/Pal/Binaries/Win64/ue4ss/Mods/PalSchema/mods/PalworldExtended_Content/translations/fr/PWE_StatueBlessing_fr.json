@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "Bénédiction de la statue : explorateur",
+    "PASSIVE_NAME_PXRelicB": "Bénédiction de la statue : chasseur",
+    "PASSIVE_NAME_PXRelicM": "Bénédiction de maîtrise",
+    "PASSIVE_NAME_PXRelicP": "Bénédiction de la statue : chasseur (Pal)",
+    "PASSIVE_NAME_PXRelicC": "Bénédiction de la statue : foyer",
+    "PASSIVE_NAME_PXConquerCD": "Conquérant : récupération rapide",
+    "PASSIVE_NAME_PXAwakenWork": "Travailleur éveillé"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "Dégâts de chute -{EffectValue1}%\r\nDégâts de la hache sur les arbres +{EffectValue2}%\r\nDégâts de la pioche sur les rochers +{EffectValue3}%\r\nPoids de charge max +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "Attaque +{EffectValue1} %\r\nAttaque du Pal partenaire +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "Dégâts de la hache sur les arbres +{EffectValue1}%\r\nDégâts de la pioche sur les rochers +{EffectValue2}%\r\nRendement en bois et en pierre +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "Attaque +{EffectValue1} %",
+    "PASSIVE_DESC_PXRelicC": "Pals de la base : attaque +{EffectValue1}%, défense +{EffectValue2}%,\r\nPV max +{EffectValue3}%, vitesse de travail +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "Recharge des compétences actives du personnage -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "Vitesse de travail +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "Améliore la puissance de capture lors de l'utilisation de sphères.\r\nExtended : Pals de la base : +1% d'attaque par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "Rend le joueur moins sujet à la faim.\r\nExtended : +1 000 de poids de charge max par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "Augmente la vitesse de nage du joueur et réduit la consommation d'endurance en nageant.\r\nExtended : +2,5 % de butin des ennemis par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "Rend la nourriture de l'inventaire moins susceptible de se périmer.\r\nExtended : Pals de la base : +4% de défense par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "Augmente la puissance de saut du joueur.\r\nExtended : Pals de la base : +4% de PV max par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "Augmente la vitesse de plané du joueur et réduit la consommation d'endurance en planant.\r\nExtended : Pals de la base : +4% de vitesse de travail par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "Augmente la vitesse d'escalade du joueur et réduit la consommation d'endurance en grimpant.\r\nExtended : -5% de dégâts de chute par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "Rend le joueur moins sujet aux altérations d'état.\r\nExtended : +10% de dégâts de hache sur les arbres par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "Réduit la consommation d'endurance en courant monté.\r\nExtended : +10% de dégâts de pioche sur les rochers par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "Les sphères lancées poursuivent leurs cibles.\r\nExtended : +1,5% de chances de Pals Chanceux par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "Augmente les PX gagnés. (Certaines exceptions de PX bonus s'appliquent)\r\nExtended : +1,5% de chances de Pals Prédateurs par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "Augmente les chances que les Pals sauvages aient de meilleurs passifs.\r\nExtended : +5% de butin des Pals Prédateurs par niveau",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "Augmente la vitesse de déplacement du joueur.\r\nExtended : +2% d'attaque pour vous et votre Pal partenaire par niveau"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "Vorteil des Gelehrten I",
+    "PASSIVE_NAME_PWEMultiMastery2": "Vorteil des Gelehrten II",
+    "PASSIVE_NAME_PWEMultiMastery3": "Vorteil des Gelehrten III",
+    "PASSIVE_NAME_PWEMultiMastery4": "Vorteil des Gelehrten IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "Vorteil des Gelehrten V",
+    "PASSIVE_NAME_PWEMultiMastery6": "Vorteil des Gelehrten VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "Vorteil des Gelehrten VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "Vorteil des Gelehrten VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "Vorteil des Gelehrten IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "EP für Meisterbergmann und Meisterholzfäller +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "EP für Meisterbergmann und Meisterholzfäller +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "EP für Meisterbergmann und Meisterholzfäller +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "EP für Meisterbergmann und Meisterholzfäller +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "EP für Meisterbergmann und Meisterholzfäller +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "EP für Meisterbergmann und Meisterholzfäller +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "EP für Meisterbergmann und Meisterholzfäller +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "EP für Meisterbergmann und Meisterholzfäller +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "EP für Meisterbergmann und Meisterholzfäller +1300%"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "Острота учёного I",
+    "PASSIVE_NAME_PWEMultiMastery2": "Острота учёного II",
+    "PASSIVE_NAME_PWEMultiMastery3": "Острота учёного III",
+    "PASSIVE_NAME_PWEMultiMastery4": "Острота учёного IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "Острота учёного V",
+    "PASSIVE_NAME_PWEMultiMastery6": "Острота учёного VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "Острота учёного VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "Острота учёного VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "Острота учёного IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "Опыт Мастера-шахтёра и Мастера-лесоруба +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "Опыт Мастера-шахтёра и Мастера-лесоруба +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "Опыт Мастера-шахтёра и Мастера-лесоруба +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "Опыт Мастера-шахтёра и Мастера-лесоруба +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "Опыт Мастера-шахтёра и Мастера-лесоруба +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "Опыт Мастера-шахтёра и Мастера-лесоруба +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "Опыт Мастера-шахтёра и Мастера-лесоруба +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "Опыт Мастера-шахтёра и Мастера-лесоруба +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "Опыт Мастера-шахтёра и Мастера-лесоруба +1300%"
+  }
+}

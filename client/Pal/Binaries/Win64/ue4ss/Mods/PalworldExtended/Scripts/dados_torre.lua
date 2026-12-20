@@ -1,0 +1,28 @@
+-- gerado pelo launcher (extended_conteudo/torre.json)
+return {
+  arenas = {
+    { x = -780191, y = -459116, z = 6226, yaw = -148 },
+  },
+  npc = { x = -117222, y = 448731, z = -1798, yaw = -131 },
+  andares = 100,
+  ondas = 3,
+  porOnda = 30,
+  especiesPorOnda = 5,
+  alfasChefe = 3,
+  tempo = 600,
+  pausa = 4,
+  nivelMin = 80,
+  nivelMax = 200,
+  raioArena = 2500,
+  xpEvento = 1,
+  npcRaio = 400,
+  primeira = 3,
+  fichas = { { 1, 100 }, { 10, 1000 }, { 20, 3000 }, { 30, 11000 }, { 40, 25000 }, { 50, 55000 }, { 60, 90000 }, { 70, 155000 }, { 80, 245000 }, { 90, 400000 }, { 100, 1000000 } },
+  npcAparencia = "Male_Soldier03",
+  raids = { "TWR_DarkMechaDragon", "TWR_KingBahamut_Dragon", "TWR_LegendDeer", "TWR_NightLady", "TWR_NightLady_Dark" },
+  ouroMin = 100000,
+  ouroMax = 10000000,
+  tierMin = { 1, 21, 41, 61, 81, 101, 121, 141, 161, 181, 201, 221, 241 },   -- o pal do andar usa a linha _T<tier do nivel>
+  pool = { "TWP_Anubis", "TWP_BadCatgirl", "TWP_Baphomet", "TWP_Baphomet_Dark", "TWP_BirdDragon", "TWP_BirdDragon_Ice", "TWP_BlackCentaur", "TWP_BlackGriffon", "TWP_BlackMetalDragon", "TWP_BlueThunderHorse", "TWP_Boar", "TWP_CandleGhost", "TWP_CaptainPenguin", "TWP_CaptainPenguin_Black", "TWP_CatBat", "TWP_CatVampire", "TWP_ColorfulBird", "TWP_DarkAlien", "TWP_DarkFlameFox", "TWP_DarkMechaDragon", "TWP_DarkScorpion", "TWP_DarkScorpion_Ground", "TWP_DomeArmorDragon", "TWP_DrillGame", "TWP_ElecPanda", "TWP_ElecPomeranian", "TWP_FlameBuffalo", "TWP_FlowerPrince", "TWP_Garm", "TWP_GhostBeast", "TWP_GhostDragon_Fire", "TWP_GoldenHorse", "TWP_Gorilla", "TWP_Gorilla_Ground", "TWP_GrassPanda", "TWP_GrassPanda_Electric", "TWP_GrassRabbitMan", "TWP_GrimGirl", "TWP_GuardianDog", "TWP_HadesBird", "TWP_HadesBird_Electric", "TWP_HerculesBeetle", "TWP_HerculesBeetle_Ground", "TWP_Horus", "TWP_Horus_Water", "TWP_IceWitch", "TWP_JellyfishGhost", "TWP_JetDragon", "TWP_KabukiMan", "TWP_KingBahamut", "TWP_KingBahamut_Dragon", "TWP_KingWhale", "TWP_LanternButler", "TWP_LazyDragon", "TWP_LazyDragon_Electric", "TWP_LegendDeer", "TWP_LizardMan", "TWP_LizardMan_Fire", "TWP_Manticore", "TWP_Manticore_Dark", "TWP_MoonQueen", "TWP_Mothman", "TWP_MummyPal", "TWP_MushroomDragon_Dark", "TWP_NegativeKoala", "TWP_NightBlueHorse", "TWP_NightBlueHorse_Neutral", "TWP_NightLady", "TWP_NightLady_Dark", "TWP_PinkLizard", "TWP_PoseidonOrca", "TWP_QueenBee", "TWP_RedArmorBird", "TWP_RedFlowerBird", "TWP_RobinHood", "TWP_RobinHood_Ground", "TWP_RockBeast", "TWP_RockBeast_Ice", "TWP_Ronin", "TWP_Ronin_Dark", "TWP_SaintCentaur", "TWP_ScorpionMan", "TWP_ScorpionMan_Electric", "TWP_Serpent", "TWP_Serpent_Ground", "TWP_SharkKid", "TWP_SharkKid_Fire", "TWP_SnowPeafowl", "TWP_SnowTigerBeastman", "TWP_SoldierBee", "TWP_StuffedShark", "TWP_StuffedShark_Fire", "TWP_Suzaku", "TWP_Suzaku_Water", "TWP_SwordCutlassfish", "TWP_SwordCutlassfish_Fire", "TWP_TentacleTurtle", "TWP_TentacleTurtle_Ground", "TWP_ThunderBird", "TWP_ThunderBird_Ice", "TWP_ThunderDog", "TWP_ThunderDog_Ice", "TWP_ThunderDragonMan", "TWP_TropicalOstrich", "TWP_Umihebi", "TWP_Umihebi_Fire", "TWP_VenusFlytrap", "TWP_VioletFairy", "TWP_VolcanoDragon", "TWP_VolcanoDragon_Ice", "TWP_Werewolf", "TWP_Werewolf_Ice", "TWP_WhiteAlienDragon", "TWP_WhiteShieldDragon", "TWP_WhiteTiger", "TWP_WhiteTiger_Ground", "TWP_WingGolem", "TWP_WingGolem_Fire" },
+  alfas = { "TWA_BadCatgirl", "TWA_Baphomet", "TWA_Baphomet_Dark", "TWA_BirdDragon", "TWA_BirdDragon_Ice", "TWA_BlackCentaur", "TWA_BlackGriffon", "TWA_BlackMetalDragon", "TWA_BlueThunderHorse", "TWA_Boar", "TWA_CandleGhost", "TWA_CaptainPenguin", "TWA_CaptainPenguin_Black", "TWA_CatBat", "TWA_CatVampire", "TWA_ColorfulBird", "TWA_DarkAlien", "TWA_DarkFlameFox", "TWA_DarkMechaDragon", "TWA_DarkScorpion", "TWA_DarkScorpion_Ground", "TWA_DomeArmorDragon", "TWA_DrillGame", "TWA_ElecPanda", "TWA_ElecPomeranian", "TWA_FlameBuffalo", "TWA_FlowerPrince", "TWA_Garm", "TWA_GhostBeast", "TWA_GhostDragon_Fire", "TWA_GoldenHorse", "TWA_Gorilla", "TWA_Gorilla_Ground", "TWA_GrassPanda", "TWA_GrassPanda_Electric", "TWA_GrassRabbitMan", "TWA_GrimGirl", "TWA_GuardianDog", "TWA_HadesBird", "TWA_HadesBird_Electric", "TWA_HerculesBeetle", "TWA_HerculesBeetle_Ground", "TWA_Horus", "TWA_Horus_Water", "TWA_IceWitch", "TWA_JellyfishGhost", "TWA_JetDragon", "TWA_KabukiMan", "TWA_KingBahamut", "TWA_KingBahamut_Dragon", "TWA_KingWhale", "TWA_LanternButler", "TWA_LazyDragon", "TWA_LazyDragon_Electric", "TWA_LegendDeer", "TWA_LizardMan", "TWA_LizardMan_Fire", "TWA_Manticore", "TWA_Manticore_Dark", "TWA_MoonQueen", "TWA_Mothman", "TWA_MummyPal", "TWA_MushroomDragon_Dark", "TWA_NegativeKoala", "TWA_NightBlueHorse", "TWA_NightBlueHorse_Neutral", "TWA_NightLady", "TWA_NightLady_Dark", "TWA_PinkLizard", "TWA_PoseidonOrca", "TWA_QueenBee", "TWA_RedArmorBird", "TWA_RedFlowerBird", "TWA_RobinHood", "TWA_RobinHood_Ground", "TWA_RockBeast", "TWA_RockBeast_Ice", "TWA_Ronin", "TWA_Ronin_Dark", "TWA_SaintCentaur", "TWA_ScorpionMan", "TWA_ScorpionMan_Electric", "TWA_Serpent", "TWA_Serpent_Ground", "TWA_SharkKid", "TWA_SharkKid_Fire", "TWA_SnowPeafowl", "TWA_SnowTigerBeastman", "TWA_SoldierBee", "TWA_StuffedShark", "TWA_StuffedShark_Fire", "TWA_Suzaku", "TWA_Suzaku_Water", "TWA_SwordCutlassfish", "TWA_SwordCutlassfish_Fire", "TWA_TentacleTurtle", "TWA_TentacleTurtle_Ground", "TWA_ThunderBird", "TWA_ThunderBird_Ice", "TWA_ThunderDog", "TWA_ThunderDog_Ice", "TWA_ThunderDragonMan", "TWA_TropicalOstrich", "TWA_Umihebi", "TWA_Umihebi_Fire", "TWA_VenusFlytrap", "TWA_VioletFairy", "TWA_VolcanoDragon", "TWA_VolcanoDragon_Ice", "TWA_Werewolf", "TWA_Werewolf_Ice", "TWA_WhiteAlienDragon", "TWA_WhiteShieldDragon", "TWA_WhiteTiger", "TWA_WhiteTiger_Ground", "TWA_WingGolem", "TWA_WingGolem_Fire" },
+}

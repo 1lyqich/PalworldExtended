@@ -1,0 +1,930 @@
+{
+  "DT_MapObjectFarmSkillFruitsLottery": {
+    "SkillFruits_Same": {
+      "Weight": 0
+    },
+    "SkillFruits_Same_ElementType_Rarity1": {
+      "Weight": 0
+    },
+    "SkillFruits_Same_ElementType_Rarity2": {
+      "Weight": 1
+    },
+    "SkillFruits_Same_ElementType_Rarity3": {
+      "Weight": 99
+    },
+    "Empty": {
+      "Weight": 0
+    }
+  },
+  "DT_StatusEffectFood": {
+    "Berries": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Tomato": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 5,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Lettuce": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Wheat": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Potato": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Carrot": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Onion": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 5,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Mushroom": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 13,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "CaveMushroom": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 4,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Honey": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 8,
+      "Interaval2": 0
+    },
+    "Sweet": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Sweet_Caramel": {
+      "EffectTime": 900,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 40,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 16,
+      "Interaval2": 0
+    },
+    "Egg": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Milk": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 5,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 8,
+      "Interaval2": 0
+    },
+    "Meat_ChickenPal": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 5,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_SheepBall": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 5,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_Eagle": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 6,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_Boar": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_Deer": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_IceDeer": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_BerryGoat": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_CowPal": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 16,
+      "Interaval2": 0
+    },
+    "Meat_SakuraSaurus": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 13,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "Meat_GrassMammoth": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 13,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "Meat_OctopusGirl": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 25,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_JellyfishFairy": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 25,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_JellyfishGhost": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 25,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_IceCrocodile": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 10,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_SwordCutlassFish": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 30,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_Kelpie": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 15,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Meat_LazyCatfish": {
+      "EffectTime": 600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 20,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::None",
+      "EffectValue2": 0,
+      "Interaval2": 0
+    },
+    "Baked_Berries": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 16,
+      "Interaval2": 0
+    },
+    "Pan": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue1": 40,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 16,
+      "Interaval2": 0
+    },
+    "BakedMushroom": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 4,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 32,
+      "Interaval2": 0
+    },
+    "GrilledMeat": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 10,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "HotMilk": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 4,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 40,
+      "Interaval2": 0
+    },
+    "FriedEggs": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 8,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "BakedMeat_ChickenPal": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 10,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "BakedMeat_SheepBall": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 13,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "BakedMeat_Eagle": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 13,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "BakedMeat_Boar": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 32,
+      "Interaval2": 0
+    },
+    "BakedMeat_Deer": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 32,
+      "Interaval2": 0
+    },
+    "BakedMeat_IceDeer": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 48,
+      "Interaval2": 0
+    },
+    "BakedMeat_BerryGoat": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 32,
+      "Interaval2": 0
+    },
+    "BakedMeat_CowPal": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 40,
+      "Interaval2": 0
+    },
+    "BakedMeat_SakuraSaurus": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue2": 6,
+      "Interaval2": 1
+    },
+    "BakedMeat_GrassMammoth": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue2": 6,
+      "Interaval2": 1
+    },
+    "BakedMeat_Kelpie": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 40,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "BakedMeat_LazyCatfish": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 50,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "BakedMeat_IceCrocodile": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 19,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 40,
+      "Interaval2": 0
+    },
+    "GrilledSwordCutlassFish": {
+      "EffectTime": 1200,
+      "EffectType1": "EPalFoodStatusEffectType::LeanBackAndKnockbackInvalid",
+      "EffectValue1": 1,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue2": 50,
+      "Interaval2": 0
+    },
+    "Omelet": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 19,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 40,
+      "Interaval2": 0
+    },
+    "FriedVegetables": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 19,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 40,
+      "Interaval2": 0
+    },
+    "HotDog": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 19,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "ChickenSaute": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 19,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "GrilledSheepHerbs": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 22,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 48,
+      "Interaval2": 0
+    },
+    "GenghisKhan": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "Eaglestew": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 8,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "BaconEggs": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 48,
+      "Interaval2": 0
+    },
+    "StewedIceDeer": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 8,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 64,
+      "Interaval2": 0
+    },
+    "Gyoza": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 22,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 48,
+      "Interaval2": 0
+    },
+    "OctopusGirl_Takoyaki": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 100,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 40,
+      "Interaval2": 0
+    },
+    "JellyfishFairy_jelly": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 75,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 64,
+      "Interaval2": 0
+    },
+    "JellyfishGhost_jelly": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 75,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 64,
+      "Interaval2": 0
+    },
+    "JamBun": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 48,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 32,
+      "Interaval2": 0
+    },
+    "Salad": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 16,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 64,
+      "Interaval2": 0
+    },
+    "Pancake": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue1": 72,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 32,
+      "Interaval2": 0
+    },
+    "MarinatedMushrooms": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 22,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 48,
+      "Interaval2": 0
+    },
+    "MushroomSoup": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 8,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "StirFriedVegetables": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 19,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "PotatoChips": {
+      "EffectTime": 1800,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 13,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 56,
+      "Interaval2": 0
+    },
+    "FriedKelpie": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 75,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Defense",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "Chowder": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 12,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "Seafood_Salada": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 125,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 64,
+      "Interaval2": 0
+    },
+    "OctopusGirl_Takoyaki2": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::ExplosionResist",
+      "EffectValue1": 100,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    },
+    "Carbonara": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 64,
+      "Interaval2": 0
+    },
+    "BLT": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "CheeseBurger": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 35,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Defense",
+      "EffectValue2": 24,
+      "Interaval2": 0
+    },
+    "Hamburger": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 35,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "Pizza": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 24,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 96,
+      "Interaval2": 0
+    },
+    "MeatSauce": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 72,
+      "Interaval2": 0
+    },
+    "MushroomStew": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 12,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::Defense",
+      "EffectValue2": 29,
+      "Interaval2": 0
+    },
+    "FriedChicken": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 29,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "HotDog_2": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 29,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "DeerLocoMoco": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 72,
+      "Interaval2": 0
+    },
+    "DeerStew": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 12,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "Hamburger_2": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 88,
+      "Interaval2": 0
+    },
+    "Cheeseburger_2": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 32,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 96,
+      "Interaval2": 0
+    },
+    "Yakisoba": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 40,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 80,
+      "Interaval2": 0
+    },
+    "SpringRolls": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 29,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 88,
+      "Interaval2": 0
+    },
+    "Gratin": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 35,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::HungerResist",
+      "EffectValue2": 96,
+      "Interaval2": 0
+    },
+    "Minestrone": {
+      "EffectTime": 2700,
+      "EffectType1": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue1": 12,
+      "Interaval1": 1,
+      "EffectType2": "EPalFoodStatusEffectType::WorkSpeed",
+      "EffectValue2": 88,
+      "Interaval2": 0
+    },
+    "Curry": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Attack",
+      "EffectValue1": 48,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::LeanBackAndKnockbackInvalid",
+      "EffectValue2": 1,
+      "Interaval2": 0
+    },
+    "MeatAndPotatoes": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 48,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::Regene_Hp",
+      "EffectValue2": 16,
+      "Interaval2": 1
+    },
+    "Quiche": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Defense",
+      "EffectValue1": 40,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    },
+    "Supplement": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue1": 100,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::SANResist",
+      "EffectValue2": 48,
+      "Interaval2": 0
+    },
+    "Cake": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 75,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    },
+    "Cake02": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 100,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    },
+    "Cake03": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 125,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    },
+    "Cake04": {
+      "EffectTime": 3600,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 150,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    },
+    "Cake05": {
+      "EffectTime": 5400,
+      "EffectType1": "EPalFoodStatusEffectType::Exp_Increase",
+      "EffectValue1": 200,
+      "Interaval1": 0,
+      "EffectType2": "EPalFoodStatusEffectType::FullStomachKeep",
+      "EffectValue2": 100,
+      "Interaval2": 0
+    }
+  }
+}

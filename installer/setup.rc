@@ -1,0 +1,35 @@
+#pragma code_page(65001)
+#include <winver.h>
+
+1 ICON "app.ico"
+1 24 "PWE_Setup.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,1,0,0
+ PRODUCTVERSION 2,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Palworld Extended Team"
+            VALUE "FileDescription", "Palworld Extended - установщик модпака (Palworld build 6044)"
+            VALUE "FileVersion", "2.1.0.0"
+            VALUE "InternalName", "PWE_Setup"
+            VALUE "LegalCopyright", "Palworld Extended fan modpack. Palworld (c) Pocketpair, Inc."
+            VALUE "OriginalFilename", "PWE_Setup.exe"
+            VALUE "ProductName", "Palworld Extended Setup"
+            VALUE "ProductVersion", "2.1.0.0"
+            VALUE "Comments", "Установка, удаление, очистка игры и автообновление с GitHub"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

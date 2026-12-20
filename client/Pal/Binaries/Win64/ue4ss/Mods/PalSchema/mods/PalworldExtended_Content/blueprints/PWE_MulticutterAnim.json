@@ -1,0 +1,674 @@
+{
+  "BP_Player_Female_C": {
+    "ShooterComponent": {
+      "OtherWeaponAnimeAssetBPSoftClassMap": [
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT1.BP_LaserMiningToT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT2.BP_LaserMiningToT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT3.BP_LaserMiningToT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT4.BP_LaserMiningToT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT5.BP_LaserMiningToT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT6.BP_LaserMiningToT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT7.BP_LaserMiningToT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT8.BP_LaserMiningToT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_LaserGatlingGun.BP_Player_Female_ShooterAnime_LaserGatlingGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT1.BP_BeamLaunchT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT2.BP_BeamLaunchT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT3.BP_BeamLaunchT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT4.BP_BeamLaunchT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT5.BP_BeamLaunchT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT6.BP_BeamLaunchT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT7.BP_BeamLaunchT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT8.BP_BeamLaunchT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT1.BP_DroneLaunchT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT2.BP_DroneLaunchT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT3.BP_DroneLaunchT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT4.BP_DroneLaunchT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT5.BP_DroneLaunchT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT6.BP_DroneLaunchT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT7.BP_DroneLaunchT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT8.BP_DroneLaunchT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT1.BP_ElectricArcAssaultRifT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT2.BP_ElectricArcAssaultRifT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT3.BP_ElectricArcAssaultRifT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT4.BP_ElectricArcAssaultRifT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT5.BP_ElectricArcAssaultRifT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT6.BP_ElectricArcAssaultRifT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT7.BP_ElectricArcAssaultRifT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT8.BP_ElectricArcAssaultRifT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Female_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT1.BP_SkyBeamSwoT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT2.BP_SkyBeamSwoT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT3.BP_SkyBeamSwoT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT4.BP_SkyBeamSwoT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT5.BP_SkyBeamSwoT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT6.BP_SkyBeamSwoT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT7.BP_SkyBeamSwoT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT8.BP_SkyBeamSwoT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT1.BP_WidePenetrateShotgT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT2.BP_WidePenetrateShotgT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT3.BP_WidePenetrateShotgT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT4.BP_WidePenetrateShotgT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT5.BP_WidePenetrateShotgT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT6.BP_WidePenetrateShotgT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT7.BP_WidePenetrateShotgT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT8.BP_WidePenetrateShotgT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_WidePenetrateShotgun.BP_Player_Female_ShooterAnime_WidePenetrateShotgun_C"
+        }
+      ]
+    }
+  },
+  "BP_PlayerGenderChanger_C": {
+    "MaleCharacterParams": {
+      "OtherWeaponAnimeAssetBPSoftClassMap": [
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_EggLauncher.BP_EggLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_EggLauncher.BP_Player_Male_ShooterAnime_EggLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_CaptureRope.BP_CaptureRope_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_None.BP_Player_Male_ShooterAnime_None_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_PumpActionShotgun.BP_PumpActionShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_PumpActionShotgun.BP_Player_Male_ShooterAnime_PumpActionShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DoubleBarrelShotgun.BP_DoubleBarrelShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_DoubleBarrelShotgun.BP_Player_Male_ShooterAnime_DoubleBarrelShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SingleShotRifle.BP_SingleShotRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SingleShotRifle.BP_Player_Male_ShooterAnime_SingleShotRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Bowgun.BP_Bowgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Bowgun.BP_Player_Male_ShooterAnime_Bowgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_AxeTier1.BP_AxeTier1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Melee.BP_Player_Male_ShooterAnime_Melee_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_AxeTier0.BP_AxeTier0_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Melee.BP_Player_Male_ShooterAnime_Melee_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_AxeTier2.BP_AxeTier2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Melee.BP_Player_Male_ShooterAnime_Melee_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_AxeTier3.BP_AxeTier3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Melee.BP_Player_Male_ShooterAnime_Melee_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Kitsunebi_Flamethrower.BP_Kitsunebi_Flamethrower_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Kitsunebi_Flamethrower.BP_Player_Male_ShooterAnime_Kitsunebi_Flamethrower_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Bowgun_FIre2.BP_Bowgun_FIre2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Bowgun.BP_Player_Male_ShooterAnime_Bowgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Bowgun_Poison2.BP_Bowgun_Poison2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Bowgun.BP_Player_Male_ShooterAnime_Bowgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear.BP_Spear_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Musket.BP_Musket_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Musket.BP_Player_Male_ShooterAnime_Musket_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear_Tier2.BP_Spear_Tier2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear_Tier3.BP_Spear_Tier3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear_ForestBoss.BP_Spear_ForestBoss_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear_Queenbee.BP_Spear_Queenbee_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear_SoldierBee.BP_Spear_SoldierBee_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_GatlingGun.BP_GatlingGun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserRifle.BP_LaserRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_LaserRifle.BP_Player_Male_ShooterAnime_LaserRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DecalGun_1.BP_DecalGun_1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_DecalGun.BP_Player_Male_ShooterAnime_DecalGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DecalGun_2.BP_DecalGun_2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_DecalGun.BP_Player_Male_ShooterAnime_DecalGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DecalGun_3.BP_DecalGun_3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_DecalGun.BP_Player_Male_ShooterAnime_DecalGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DecalGun_4.BP_DecalGun_4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_DecalGun.BP_Player_Male_ShooterAnime_DecalGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DecalGun_5.BP_DecalGun_5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_DecalGun.BP_Player_Male_ShooterAnime_DecalGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Flamethrower.BP_Flamethrower_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Flamethrower.BP_Player_Male_ShooterAnime_Flamethrower_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_GrenadeLauncher.BP_GrenadeLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_GrenadeLauncher.BP_Player_Male_ShooterAnime_GrenadeLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserGatlingGun.BP_LaserGatlingGun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_GuidedMissileLauncher.BP_GuidedMissileLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_GuidedMissileLauncher.BP_Player_Male_ShooterAnime_GuidedMissileLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_MultiGuidedMissileLauncher.BP_MultiGuidedMissileLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_MultiGuidedMissileLauncher.BP_Player_Male_ShooterAnime_MultiGuidedMissileLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_MakeshiftHandgun.BP_MakeshiftHandgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_MakeShiftHandgun.BP_Player_Male_ShooterAnime_MakeShiftHandgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Flamethrower_002.BP_Flamethrower_002_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Flamethrower.BP_Player_Male_ShooterAnime_Flamethrower_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SemiAutoShotgun.BP_SemiAutoShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SemiAutoShotgun.BP_Player_Male_ShooterAnime_SemiAutoShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_EnergyRocketLauncher.BP_EnergyRocketLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_EnergyRocketLauncher.BP_Player_Male_ShooterAnime_EnergyRocketLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_OldRevolver.BP_OldRevolver_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Revolver.BP_Player_Male_ShooterAnime_Revolver_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_MakeshiftAssaultRifle.BP_MakeshiftAssaultRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_MakeshiftAssaultRifle.BP_Player_Male_ShooterAnime_MakeshiftAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SemiAutoRifle.BP_SemiAutoRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SemiAutoRifle.BP_Player_Male_ShooterAnime_SemiAutoRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_MakeshiftSubmachineGun.BP_MakeshiftSubmachineGun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_MakeshiftSubmachineGun.BP_Player_Male_ShooterAnime_MakeshiftSubmachineGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SubmachineGun.BP_SubmachineGun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SubmachineGun.BP_Player_Male_ShooterAnime_SubmachineGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_MakeshiftShotgun.BP_MakeshiftShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_MakeshiftShotgun.BP_Player_Male_ShooterAnime_MakeshiftShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamSword.BP_BeamSword_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamSword.BP_Player_Female_ShooterAnime_BeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Kitsunebi_Flamethrower_ICE.BP_Kitsunebi_Flamethrower_ICE_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Kitsunebi_Flamethrower.BP_Player_Male_ShooterAnime_Kitsunebi_Flamethrower_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_OverheatRifle.BP_OverheatRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_OverheatRifle.BP_Player_Male_ShooterAnime_OverheatRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ChargeLaserRifle.BP_ChargeLaserRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ChargeLaserRifle.BP_Player_Male_ShooterAnime_ChargeLaserRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_PalDopingShot.BP_PalDopingShot_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_PalDopingShot.BP_Player_Male_ShooterAnime_PalDopingShot_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_EnergyShotgun.BP_EnergyShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_EnergyShotgun.BP_Player_Male_ShooterAnime_EnergyShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_YakushimaLantern001.BP_YakushimaLantern001_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_YakushimaLantern001.BP_Player_Female_ShooterAnime_YakushimaLantern001_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_PalDopingShot_2.BP_PalDopingShot_2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_PalDopingShot.BP_Player_Male_ShooterAnime_PalDopingShot_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_PalDopingShot_3.BP_PalDopingShot_3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_PalDopingShot.BP_Player_Male_ShooterAnime_PalDopingShot_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_HandgunShield.BP_HandgunShield_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_HandgunShield.BP_Player_Male_ShooterAnime_HandgunShield_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_OctaviaRevolver001.BP_OctaviaRevolver001_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_OctaviaRevolver001.BP_Player_Male_ShooterAnime_OctaviaRevolver001_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_OctaviaShotgun001.BP_OctaviaShotgun001_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_OctaviaShotgun001.BP_Player_Male_ShooterAnime_OctaviaShotgun001_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Sword.BP_Sword_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_Sword.BP_Player_Female_ShooterAnime_Sword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLauncher.BP_BeamLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SwordCutlassfish_Katana.BP_SwordCutlassfish_Katana_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SwordCutlassfish_Katana.BP_Player_Female_ShooterAnime_SwordCutlassfish_Katana_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BronzeSword.BP_BronzeSword_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_Sword.BP_Player_Female_ShooterAnime_Sword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_Spear_ForestBoss2.BP_Spear_ForestBoss2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_Spear.BP_Player_Male_ShooterAnime_Spear_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyAssaultRifle.BP_SkyAssaultRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SkyAssaultRifle.BP_Player_Male_ShooterAnime_SkyAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyGrenadeLauncher.BP_SkyGrenadeLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SkyGrenadeLauncher.BP_Player_Male_ShooterAnime_SkyGrenadeLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyShotgun.BP_SkyShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SkyShotgun.BP_Player_Male_ShooterAnime_SkyShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkySubmachineGun.BP_SkySubmachineGun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_SkySubmachineGun.BP_Player_Male_ShooterAnime_SkySubmachineGun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgun.BP_WidePenetrateShotgun_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSword.BP_SkyBeamSword_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifle.BP_ElectricArcAssaultRifle_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLauncher.BP_DroneLauncher_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningTool.BP_LaserMiningTool_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SwordCutlassfish_Katana_Fire.BP_SwordCutlassfish_Katana_Fire_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SwordCutlassfish_Katana.BP_Player_Female_ShooterAnime_SwordCutlassfish_Katana_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT1.BP_BeamLaunchT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT2.BP_BeamLaunchT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT3.BP_BeamLaunchT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT4.BP_BeamLaunchT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT5.BP_BeamLaunchT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT6.BP_BeamLaunchT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT7.BP_BeamLaunchT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_BeamLaunchT8.BP_BeamLaunchT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_BeamLauncher.BP_Player_Female_ShooterAnime_BeamLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT1.BP_DroneLaunchT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT2.BP_DroneLaunchT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT3.BP_DroneLaunchT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT4.BP_DroneLaunchT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT5.BP_DroneLaunchT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT6.BP_DroneLaunchT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT7.BP_DroneLaunchT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_DroneLaunchT8.BP_DroneLaunchT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_DroneLauncher.BP_Player_Female_ShooterAnime_DroneLauncher_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT1.BP_ElectricArcAssaultRifT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT2.BP_ElectricArcAssaultRifT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT3.BP_ElectricArcAssaultRifT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT4.BP_ElectricArcAssaultRifT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT5.BP_ElectricArcAssaultRifT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT6.BP_ElectricArcAssaultRifT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT7.BP_ElectricArcAssaultRifT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_ElectricArcAssaultRifT8.BP_ElectricArcAssaultRifT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle.BP_Player_Male_ShooterAnime_ElectricArcAssaultRifle_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT1.BP_LaserMiningToT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT2.BP_LaserMiningToT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT3.BP_LaserMiningToT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT4.BP_LaserMiningToT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT5.BP_LaserMiningToT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT6.BP_LaserMiningToT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT7.BP_LaserMiningToT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_LaserMiningToT8.BP_LaserMiningToT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_HeavyWeapon.BP_Player_Female_ShooterAnime_HeavyWeapon_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT1.BP_SkyBeamSwoT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT2.BP_SkyBeamSwoT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT3.BP_SkyBeamSwoT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT4.BP_SkyBeamSwoT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT5.BP_SkyBeamSwoT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT6.BP_SkyBeamSwoT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT7.BP_SkyBeamSwoT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_SkyBeamSwoT8.BP_SkyBeamSwoT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Female/ShooterAnimeBP/BP_Player_Female_ShooterAnime_SkyBeamSword.BP_Player_Female_ShooterAnime_SkyBeamSword_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT1.BP_WidePenetrateShotgT1_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT2.BP_WidePenetrateShotgT2_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT3.BP_WidePenetrateShotgT3_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT4.BP_WidePenetrateShotgT4_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT5.BP_WidePenetrateShotgT5_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT6.BP_WidePenetrateShotgT6_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT7.BP_WidePenetrateShotgT7_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        },
+        {
+          "Key": "/Game/Pal/Blueprint/Weapon/BP_WidePenetrateShotgT8.BP_WidePenetrateShotgT8_C",
+          "Value": "/Game/Pal/Blueprint/Character/Player/Male/ShooterAnimeBP/BP_Player_Male_ShooterAnime_WidePenetrateShotgun.BP_Player_Male_ShooterAnime_WidePenetrateShotgun_C"
+        }
+      ]
+    }
+  }
+}

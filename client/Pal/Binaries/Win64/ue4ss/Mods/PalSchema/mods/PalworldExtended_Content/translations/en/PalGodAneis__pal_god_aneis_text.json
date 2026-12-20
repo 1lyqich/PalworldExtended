@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "God Golden Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "God Golden Ring Schematic",
+    "ITEM_NAME_Accessory_God_Gaia": "Gaia Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "Gaia Ring Schematic",
+    "ITEM_NAME_Accessory_God_Cursed": "Cursed Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "Cursed Ring Schematic",
+    "ITEM_NAME_Accessory_God_Warrior": "Warrior Ring",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "Warrior Ring Schematic"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "A divine ring of power.",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "Unlocks the recipe for the God Golden Ring.",
+    "ITEM_DESC_Accessory_God_Gaia": "A divine ring of power.",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "Unlocks the recipe for the Gaia Ring.",
+    "ITEM_DESC_Accessory_God_Cursed": "A divine ring of power.",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "Unlocks the recipe for the Cursed Ring.",
+    "ITEM_DESC_Accessory_God_Warrior": "A divine ring of power.",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "Unlocks the recipe for the Warrior Ring."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "Dragon Pal Mastery",
+    "PASSIVE_Pas_God_Golden_Leaf": "Grass Pal Mastery",
+    "PASSIVE_Pas_God_Golden_Electricity": "Thunder Pal Mastery",
+    "PASSIVE_Pas_God_Golden_AllAtk": "All Pals Might",
+    "PASSIVE_Pas_God_Gaia_Earth": "Grounded Pal Mastery",
+    "PASSIVE_Pas_God_Gaia_Normal": "Neutral Pal Mastery",
+    "PASSIVE_Pas_God_Gaia_Fire": "Fire Pal Mastery",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "All Pals Might",
+    "PASSIVE_Pas_God_Cursed_Dark": "Dark Pal Mastery",
+    "PASSIVE_Pas_God_Cursed_Ice": "Ice Pal Mastery",
+    "PASSIVE_Pas_God_Cursed_Water": "Water Pal Mastery",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "All Pals Might",
+    "PASSIVE_Pas_God_Warrior_Atk": "Warrior's Might",
+    "PASSIVE_Pas_God_Warrior_Carry": "Warrior's Burden",
+    "PASSIVE_Pas_God_Warrior_Speed": "Warrior's Fury",
+    "PASSIVE_Pas_God_Warrior_Drain": "Warrior's Thirst"
+  }
+}

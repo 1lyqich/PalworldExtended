@@ -1,0 +1,24 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMultiMastery1": "Avantage de l'érudit I",
+    "PASSIVE_NAME_PWEMultiMastery2": "Avantage de l'érudit II",
+    "PASSIVE_NAME_PWEMultiMastery3": "Avantage de l'érudit III",
+    "PASSIVE_NAME_PWEMultiMastery4": "Avantage de l'érudit IV",
+    "PASSIVE_NAME_PWEMultiMastery5": "Avantage de l'érudit V",
+    "PASSIVE_NAME_PWEMultiMastery6": "Avantage de l'érudit VI",
+    "PASSIVE_NAME_PWEMultiMastery7": "Avantage de l'érudit VII",
+    "PASSIVE_NAME_PWEMultiMastery8": "Avantage de l'érudit VIII",
+    "PASSIVE_NAME_PWEMultiMastery9": "Avantage de l'érudit IX"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMultiMastery1": "PX de Maître mineur et Maître bûcheron +100%",
+    "PASSIVE_DESC_PWEMultiMastery2": "PX de Maître mineur et Maître bûcheron +250%",
+    "PASSIVE_DESC_PWEMultiMastery3": "PX de Maître mineur et Maître bûcheron +400%",
+    "PASSIVE_DESC_PWEMultiMastery4": "PX de Maître mineur et Maître bûcheron +550%",
+    "PASSIVE_DESC_PWEMultiMastery5": "PX de Maître mineur et Maître bûcheron +700%",
+    "PASSIVE_DESC_PWEMultiMastery6": "PX de Maître mineur et Maître bûcheron +850%",
+    "PASSIVE_DESC_PWEMultiMastery7": "PX de Maître mineur et Maître bûcheron +1000%",
+    "PASSIVE_DESC_PWEMultiMastery8": "PX de Maître mineur et Maître bûcheron +1150%",
+    "PASSIVE_DESC_PWEMultiMastery9": "PX de Maître mineur et Maître bûcheron +1300%"
+  }
+}

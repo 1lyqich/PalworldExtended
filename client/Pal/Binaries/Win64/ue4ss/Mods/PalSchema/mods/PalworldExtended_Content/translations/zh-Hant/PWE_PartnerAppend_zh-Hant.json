@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "（騎乘時移動速度提升：<Status_Up>30%</>）",
+    "RideSpeedUp_Rank_3": "（騎乘時移動速度提升：<Status_Up>36%</>）",
+    "RideSpeedUp_Rank_4": "（騎乘時移動速度提升：<Status_Up>45%</>）",
+    "RideSpeedUp_Rank_5": "（騎乘時移動速度提升：<Status_Up>60%</>）",
+    "SwimSpeedUp_Rank_2": "（水上移動速度提升：<Status_Up>30%</>）",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "（水上移動速度提升：<Status_Up>30%</>冷卻時間縮短：<Status_Up>小</>）",
+    "SwimSpeedUp_Rank_3": "（水上移動速度提升：<Status_Up>42%</>）",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "（水上移動速度提升：<Status_Up>42%</>冷卻時間縮短：<Status_Up>中</>）",
+    "SwimSpeedUp_Rank_4": "（水上移動速度提升：<Status_Up>54%</>）",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "（水上移動速度提升：<Status_Up>54%</>冷卻時間縮短：<Status_Up>大</>）",
+    "SwimSpeedUp_Rank_5": "（水上移動速度提升：<Status_Up>75%</>）",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "（水上移動速度提升：<Status_Up>75%</>冷卻時間縮短：<Status_Up>特大</>）"
+  }
+}

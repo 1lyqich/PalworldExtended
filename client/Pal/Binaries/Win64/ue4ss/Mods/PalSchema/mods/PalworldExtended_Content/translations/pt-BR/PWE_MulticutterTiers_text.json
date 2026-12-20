@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "Cortador a Plasma Múltiplo Divino",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "Esquema de Cortador a Plasma Múltiplo Divino",
+    "ITEM_NAME_LaserMiningTool_God2": "Cortador a Plasma Múltiplo II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "Esquema de Cortador a Plasma Múltiplo II",
+    "ITEM_NAME_LaserMiningTool_God3": "Cortador a Plasma Múltiplo III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "Esquema de Cortador a Plasma Múltiplo III",
+    "ITEM_NAME_LaserMiningTool_God4": "Cortador a Plasma Múltiplo IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "Esquema de Cortador a Plasma Múltiplo IV",
+    "ITEM_NAME_LaserMiningTool_God5": "Cortador a Plasma Múltiplo V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "Esquema de Cortador a Plasma Múltiplo V",
+    "ITEM_NAME_LaserMiningTool_God6": "Cortador a Plasma Múltiplo VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "Esquema de Cortador a Plasma Múltiplo VI",
+    "ITEM_NAME_LaserMiningTool_God7": "Cortador a Plasma Múltiplo VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "Esquema de Cortador a Plasma Múltiplo VII",
+    "ITEM_NAME_LaserMiningTool_God8": "Cortador a Plasma Múltiplo VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "Esquema de Cortador a Plasma Múltiplo VIII"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "Uma versão divina do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God2": "Nível II do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God3": "Nível III do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God4": "Nível IV do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God5": "Nível V do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God6": "Nível VI do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God7": "Nível VII do Cortador a Plasma Múltiplo.",
+    "ITEM_DESC_LaserMiningTool_God8": "Nível VIII do Cortador a Plasma Múltiplo."
+  }
+}

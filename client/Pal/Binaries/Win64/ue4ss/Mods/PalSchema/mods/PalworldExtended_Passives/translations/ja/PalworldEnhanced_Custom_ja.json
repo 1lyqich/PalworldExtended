@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "神の祝福 II",
+    "PASSIVE_NAME_GodBlessingG3": "神の祝福 III",
+    "PASSIVE_NAME_GodBlessingG4": "神の祝福 IV",
+    "PASSIVE_NAME_GodBlessing": "神の祝福",
+    "PASSIVE_NAME_EvolutionG2": "進化 II",
+    "PASSIVE_NAME_EvolutionG3": "進化 III",
+    "PASSIVE_NAME_EvolutionG4": "進化 IV",
+    "PASSIVE_NAME_Evolution": "進化",
+    "PASSIVE_NAME_MasterOfMastersG2": "達人の中の達人 II",
+    "PASSIVE_NAME_MasterOfMastersG3": "達人の中の達人 III",
+    "PASSIVE_NAME_MasterOfMastersG4": "達人の中の達人 IV",
+    "PASSIVE_NAME_MasterOfMasters": "達人の中の達人"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "攻撃+{EffectValue1}%\r\n防御+{EffectValue2}%\r\n最大HP +{EffectValue3}%\r\n作業速度 +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "攻撃+{EffectValue1}%\r\n防御+{EffectValue2}%\r\n移動速度 +{EffectValue3}%\r\n最大スタミナ +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "プレイヤーの攻撃 +{EffectValue1}%\r\nプレイヤーの防御 +{EffectValue2}%\r\nプレイヤーの最大HP +{EffectValue3}%\r\nプレイヤーの攻撃速度 +{EffectValue4}%（弓のチャージ速度／近接攻撃速度）"
+  }
+}

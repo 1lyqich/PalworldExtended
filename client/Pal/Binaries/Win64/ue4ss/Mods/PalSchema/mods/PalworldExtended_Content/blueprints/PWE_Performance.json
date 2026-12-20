@@ -1,0 +1,1096 @@
+{
+  "BP_OptimizeParameter_High_C": {
+    "Parameter": {
+      "CharacterImportance_TickInterval_Actor": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.45
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.1
+        }
+      ],
+      "CharacterImportance_TickInterval_Movement": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Mesh": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.01
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Mesh_Update": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Mesh_Evaluation": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.01
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Action": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Status": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.3
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_LookAt": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.3
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 30.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 45.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_VisualEffect": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Shooter": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.15
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 30.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_FlyMesh": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Controller": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.45
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_AIAction": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.15
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 0.6
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_AISensor": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.3
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.75
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.1
+        }
+      ],
+      "CharacterImportance_TickInterval_PathFollowing": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ]
+    }
+  },
+  "BP_OptimizeParameter_CoopHost_C": {
+    "Parameter": {
+      "CharacterImportance_TickInterval_Actor": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.45
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.1
+        }
+      ],
+      "CharacterImportance_TickInterval_Movement": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.01
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Mesh": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.01
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Mesh_Update": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Mesh_Evaluation": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.01
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Action": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Status": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.3
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_LookAt": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.3
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 30.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 45.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_VisualEffect": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Shooter": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.05
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.15
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 30.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_FlyMesh": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 15.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_Controller": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.45
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 6.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_AIAction": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.15
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 0.6
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ],
+      "CharacterImportance_TickInterval_AISensor": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.1
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.3
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.75
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 9.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.1
+        }
+      ],
+      "CharacterImportance_TickInterval_PathFollowing": [
+        {
+          "Key": "EPalCharacterImportanceType::Near",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidInSight",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarInSight",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::MidOutSight",
+          "Value": 1.2
+        },
+        {
+          "Key": "EPalCharacterImportanceType::FarOutSight",
+          "Value": 1.5
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Farthest",
+          "Value": 3.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::AllUpdate",
+          "Value": 0.0
+        },
+        {
+          "Key": "EPalCharacterImportanceType::Nearest",
+          "Value": 0.0
+        }
+      ]
+    }
+  },
+  "BP_PalGameSetting_C": {
+    "NavigationUpdateFrequencySettingsFromPlayer": [
+      {
+        "UpdateDivideRate": 1,
+        "UpdatableRangeMinMaxFromPlayer": {
+          "X": 0.0,
+          "Y": 4000.0
+        }
+      },
+      {
+        "UpdateDivideRate": 10,
+        "UpdatableRangeMinMaxFromPlayer": {
+          "X": 4000.0,
+          "Y": 6000.0
+        }
+      },
+      {
+        "UpdateDivideRate": 20,
+        "UpdatableRangeMinMaxFromPlayer": {
+          "X": 6000.0,
+          "Y": 10000.0
+        }
+      },
+      {
+        "UpdateDivideRate": 40,
+        "UpdatableRangeMinMaxFromPlayer": {
+          "X": 10000.0,
+          "Y": 100000.0
+        }
+      }
+    ]
+  },
+  "BP_PalBaseCampManager_C": {
+    "BaseCampSignificanceInfoList": [
+      {
+        "DistanceInRangeFromPlayer": -1.0,
+        "TickInterval": 5.0,
+        "bMergeDropItems": true,
+        "bUpdateSimple": true
+      },
+      {
+        "DistanceInRangeFromPlayer": 500.0,
+        "TickInterval": 6.5,
+        "bMergeDropItems": true,
+        "bUpdateSimple": true
+      },
+      {
+        "DistanceInRangeFromPlayer": 2500.0,
+        "TickInterval": 7.5,
+        "bMergeDropItems": true,
+        "bUpdateSimple": true
+      },
+      {
+        "DistanceInRangeFromPlayer": 4500.0,
+        "TickInterval": 8.5,
+        "bMergeDropItems": true,
+        "bUpdateSimple": true
+      },
+      {
+        "DistanceInRangeFromPlayer": 6500.0,
+        "TickInterval": 10.0,
+        "bMergeDropItems": true,
+        "bUpdateSimple": true
+      }
+    ]
+  }
+}

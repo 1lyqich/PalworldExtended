@@ -1,0 +1,24 @@
+{
+  "PWE_VanDesertMirage": {
+    "Name": "Desert Mirage Wing",
+    "Description": "Eight independent blades form a distinctive Vanila fan. Dune-curved plates with opposing mirage bends.",
+    "Type": "Armor",
+    "IconTexture": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Glider_WingGliA11.T_itemicon_Glider_WingGliA11",
+    "TypeA": "Glider",
+    "TypeB": "Glider",
+    "Rank": 1,
+    "Rarity": 4,
+    "Price": 26000000,
+    "MaxStackCount": 1,
+    "SortID": 53800,
+    "bNotConsumed": true,
+    "Weight": 5.0,
+    "Durability": 10000.0,
+    "AttackValue": 0,
+    "DefenseValue": 0,
+    "HPValue": 0,
+    "ShieldValue": 0,
+    "bLegalInGame": true,
+    "actorClass": "/Game/Pal/Blueprint/Equipment/Glider/BP_WingGliA11.BP_WingGliA11_C"
+  }
+}

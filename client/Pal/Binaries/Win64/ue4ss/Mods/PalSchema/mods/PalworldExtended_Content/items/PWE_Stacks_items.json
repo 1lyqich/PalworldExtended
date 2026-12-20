@@ -1,0 +1,4209 @@
+{
+  "AnimalSkin": {
+    "MaxStackCount": 999999
+  },
+  "AnimalSkin2": {
+    "MaxStackCount": 999999
+  },
+  "Arrow": {
+    "MaxStackCount": 999999
+  },
+  "Arrow_Poison": {
+    "MaxStackCount": 999999
+  },
+  "Arrow_Fire": {
+    "MaxStackCount": 999999
+  },
+  "Scales": {
+    "MaxStackCount": 999999
+  },
+  "Scales2": {
+    "MaxStackCount": 999999
+  },
+  "Berries": {
+    "MaxStackCount": 999999
+  },
+  "Berries2": {
+    "MaxStackCount": 999999
+  },
+  "Baked_Berries": {
+    "MaxStackCount": 999999
+  },
+  "CaptureRope": {
+    "MaxStackCount": 999999
+  },
+  "Charcoal": {
+    "MaxStackCount": 999999
+  },
+  "Claws": {
+    "MaxStackCount": 999999
+  },
+  "Claws2": {
+    "MaxStackCount": 999999
+  },
+  "Cloth": {
+    "MaxStackCount": 999999
+  },
+  "Cloth2": {
+    "MaxStackCount": 999999
+  },
+  "Coal": {
+    "MaxStackCount": 999999
+  },
+  "CopperIngot": {
+    "MaxStackCount": 999999
+  },
+  "CopperOre": {
+    "MaxStackCount": 999999
+  },
+  "ElectronicCircuit": {
+    "MaxStackCount": 999999
+  },
+  "EnergyDrink": {
+    "MaxStackCount": 999999
+  },
+  "ExplosiveBullet": {
+    "MaxStackCount": 999999
+  },
+  "Fang": {
+    "MaxStackCount": 999999
+  },
+  "Fang2": {
+    "MaxStackCount": 999999
+  },
+  "FarmCrop_Tmp": {
+    "MaxStackCount": 999999
+  },
+  "Fiber": {
+    "MaxStackCount": 999999
+  },
+  "FishMeat": {
+    "MaxStackCount": 999999
+  },
+  "FishMeat2": {
+    "MaxStackCount": 999999
+  },
+  "Flint": {
+    "MaxStackCount": 999999
+  },
+  "GrilledMeat": {
+    "MaxStackCount": 999999
+  },
+  "Gunpowder": {
+    "MaxStackCount": 999999
+  },
+  "Gunpowder2": {
+    "MaxStackCount": 999999
+  },
+  "Herbs": {
+    "MaxStackCount": 999999
+  },
+  "Medicines": {
+    "MaxStackCount": 999999
+  },
+  "LuxuryMedicines": {
+    "MaxStackCount": 999999
+  },
+  "MindControlDrug": {
+    "MaxStackCount": 999999
+  },
+  "Poppy": {
+    "MaxStackCount": 999999
+  },
+  "Opium": {
+    "MaxStackCount": 999999
+  },
+  "Narcotic": {
+    "MaxStackCount": 999999
+  },
+  "StatusPointResetSan": {
+    "MaxStackCount": 999999
+  },
+  "IronIngot": {
+    "MaxStackCount": 999999
+  },
+  "IronOre": {
+    "MaxStackCount": 999999
+  },
+  "Kitsunebi_Fire": {
+    "MaxStackCount": 999999
+  },
+  "LargeBullet": {
+    "MaxStackCount": 999999
+  },
+  "LaserBullet": {
+    "MaxStackCount": 999999
+  },
+  "Leather": {
+    "MaxStackCount": 999999
+  },
+  "Leather2": {
+    "MaxStackCount": 999999
+  },
+  "Processed_Wood": {
+    "MaxStackCount": 999999
+  },
+  "HighGrade_Processed_Wood": {
+    "MaxStackCount": 999999
+  },
+  "Premium_Processed_Wood": {
+    "MaxStackCount": 999999
+  },
+  "MachineParts": {
+    "MaxStackCount": 999999
+  },
+  "MachineParts2": {
+    "MaxStackCount": 999999
+  },
+  "Meat": {
+    "MaxStackCount": 999999
+  },
+  "Meat2": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Mega": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Giga": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Tera": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Master": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Legend": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Robbery": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Debug": {
+    "MaxStackCount": 999999
+  },
+  "Pan": {
+    "MaxStackCount": 999999
+  },
+  "Seed_Tmp": {
+    "MaxStackCount": 999999
+  },
+  "Sharkkid_Scale": {
+    "MaxStackCount": 999999
+  },
+  "SmallBullet": {
+    "MaxStackCount": 999999
+  },
+  "InkBullet": {
+    "MaxStackCount": 999999
+  },
+  "HandgunBullet": {
+    "MaxStackCount": 999999
+  },
+  "RifleBullet": {
+    "MaxStackCount": 999999
+  },
+  "ShotgunBullet": {
+    "MaxStackCount": 999999
+  },
+  "RoughBullet": {
+    "MaxStackCount": 999999
+  },
+  "MachingunBullet": {
+    "MaxStackCount": 999999
+  },
+  "AssaultRifleBullet": {
+    "MaxStackCount": 999999
+  },
+  "MagnumBullet": {
+    "MaxStackCount": 999999
+  },
+  "StealIngot": {
+    "MaxStackCount": 999999
+  },
+  "Stone": {
+    "MaxStackCount": 999999
+  },
+  "Pal_crystal_L": {
+    "MaxStackCount": 999999
+  },
+  "PAL_Growth_Stone_S": {
+    "MaxStackCount": 999999
+  },
+  "PAL_Growth_Stone_XL": {
+    "MaxStackCount": 999999
+  },
+  "Unko_S": {
+    "MaxStackCount": 999999
+  },
+  "Unko_L": {
+    "MaxStackCount": 999999
+  },
+  "ThrowStone": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Fire": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Elec": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Ice": {
+    "MaxStackCount": 999999
+  },
+  "Tomato": {
+    "MaxStackCount": 999999
+  },
+  "VenisonBoiledInTomato": {
+    "MaxStackCount": 999999
+  },
+  "WaterBucket": {
+    "MaxStackCount": 999999
+  },
+  "BerrySeeds": {
+    "MaxStackCount": 999999
+  },
+  "PotatoSeedPotatoes": {
+    "MaxStackCount": 999999
+  },
+  "TomatoSeeds": {
+    "MaxStackCount": 999999
+  },
+  "WheatSeeds": {
+    "MaxStackCount": 999999
+  },
+  "Wheat": {
+    "MaxStackCount": 999999
+  },
+  "Flour": {
+    "MaxStackCount": 999999
+  },
+  "Potato_old": {
+    "MaxStackCount": 999999
+  },
+  "Corn": {
+    "MaxStackCount": 999999
+  },
+  "Pumpkin": {
+    "MaxStackCount": 999999
+  },
+  "Baked_Potato": {
+    "MaxStackCount": 999999
+  },
+  "Wood": {
+    "MaxStackCount": 999999
+  },
+  "Wood_Fine": {
+    "MaxStackCount": 999999
+  },
+  "Wood_WorldTree": {
+    "MaxStackCount": 999999
+  },
+  "Wool": {
+    "MaxStackCount": 999999
+  },
+  "CrudeOil": {
+    "MaxStackCount": 999999
+  },
+  "Plastic": {
+    "MaxStackCount": 999999
+  },
+  "Computer": {
+    "MaxStackCount": 999999
+  },
+  "AIcore": {
+    "MaxStackCount": 999999
+  },
+  "Bio_Coolant": {
+    "MaxStackCount": 999999
+  },
+  "Bio_Battery": {
+    "MaxStackCount": 999999
+  },
+  "Thermal_Core": {
+    "MaxStackCount": 999999
+  },
+  "Corrosive_Solvent": {
+    "MaxStackCount": 999999
+  },
+  "Lettuce": {
+    "MaxStackCount": 999999
+  },
+  "Grape": {
+    "MaxStackCount": 999999
+  },
+  "Hop": {
+    "MaxStackCount": 999999
+  },
+  "Egg": {
+    "MaxStackCount": 999999
+  },
+  "Milk": {
+    "MaxStackCount": 999999
+  },
+  "HotMilk": {
+    "MaxStackCount": 999999
+  },
+  "JamBun": {
+    "MaxStackCount": 999999
+  },
+  "Potage": {
+    "MaxStackCount": 999999
+  },
+  "Salad": {
+    "MaxStackCount": 999999
+  },
+  "Omelet": {
+    "MaxStackCount": 999999
+  },
+  "FriedVegetables": {
+    "MaxStackCount": 999999
+  },
+  "HotDog": {
+    "MaxStackCount": 999999
+  },
+  "Pancake": {
+    "MaxStackCount": 999999
+  },
+  "MarinatedMushrooms": {
+    "MaxStackCount": 999999
+  },
+  "MushroomSoup": {
+    "MaxStackCount": 999999
+  },
+  "Curry_old": {
+    "MaxStackCount": 999999
+  },
+  "Carbonara": {
+    "MaxStackCount": 999999
+  },
+  "BLT": {
+    "MaxStackCount": 999999
+  },
+  "CheeseBurger": {
+    "MaxStackCount": 999999
+  },
+  "Pizza": {
+    "MaxStackCount": 999999
+  },
+  "MeatSauce": {
+    "MaxStackCount": 999999
+  },
+  "Cake": {
+    "MaxStackCount": 999999
+  },
+  "MushroomStew": {
+    "MaxStackCount": 999999
+  },
+  "Sandwich": {
+    "MaxStackCount": 999999
+  },
+  "CornSoup": {
+    "MaxStackCount": 999999
+  },
+  "Stew": {
+    "MaxStackCount": 999999
+  },
+  "Hamburger": {
+    "MaxStackCount": 999999
+  },
+  "GrilledFish": {
+    "MaxStackCount": 999999
+  },
+  "SeafoodSoup": {
+    "MaxStackCount": 999999
+  },
+  "FriedEggs": {
+    "MaxStackCount": 999999
+  },
+  "LuxuryOmelette": {
+    "MaxStackCount": 999999
+  },
+  "Beer": {
+    "MaxStackCount": 999999
+  },
+  "Wine": {
+    "MaxStackCount": 999999
+  },
+  "Antibiotic_Normal": {
+    "MaxStackCount": 999999
+  },
+  "Antibiotic_Good": {
+    "MaxStackCount": 999999
+  },
+  "Antibiotic_Super": {
+    "MaxStackCount": 999999
+  },
+  "Relic": {
+    "MaxStackCount": 999999
+  },
+  "Ruby": {
+    "MaxStackCount": 999999
+  },
+  "Sapphire": {
+    "MaxStackCount": 999999
+  },
+  "Eemerald": {
+    "MaxStackCount": 999999
+  },
+  "Diamond": {
+    "MaxStackCount": 999999
+  },
+  "CashFang": {
+    "MaxStackCount": 999999
+  },
+  "CashScales": {
+    "MaxStackCount": 999999
+  },
+  "TechnologyBook_G1": {
+    "MaxStackCount": 999999
+  },
+  "TechnologyBook_G2": {
+    "MaxStackCount": 999999
+  },
+  "TechnologyBook_G3": {
+    "MaxStackCount": 999999
+  },
+  "AncientTechnologyBook_G1": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Carbunclo": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Garm": {
+    "MaxStackCount": 999999
+  },
+  "RepairKit": {
+    "MaxStackCount": 999999
+  },
+  "PalCrystal_Ex": {
+    "MaxStackCount": 999999
+  },
+  "Mushroom": {
+    "MaxStackCount": 999999
+  },
+  "BakedMushroom": {
+    "MaxStackCount": 999999
+  },
+  "Sulfur": {
+    "MaxStackCount": 999999
+  },
+  "Honey": {
+    "MaxStackCount": 999999
+  },
+  "Sweet": {
+    "MaxStackCount": 999999
+  },
+  "Quartz": {
+    "MaxStackCount": 999999
+  },
+  "PalOil": {
+    "MaxStackCount": 999999
+  },
+  "Polymer": {
+    "MaxStackCount": 999999
+  },
+  "ElectricOrgan": {
+    "MaxStackCount": 999999
+  },
+  "Venom": {
+    "MaxStackCount": 999999
+  },
+  "FireOrgan": {
+    "MaxStackCount": 999999
+  },
+  "IceOrgan": {
+    "MaxStackCount": 999999
+  },
+  "Bone": {
+    "MaxStackCount": 999999
+  },
+  "Sand": {
+    "MaxStackCount": 999999
+  },
+  "Silicon": {
+    "MaxStackCount": 999999
+  },
+  "Cement": {
+    "MaxStackCount": 999999
+  },
+  "CarbonFiber": {
+    "MaxStackCount": 999999
+  },
+  "Horn": {
+    "MaxStackCount": 999999
+  },
+  "PalFluid": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_ColorfulBird": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_PlantSlime": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_CaptainPenguin": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_CatMage": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_PowerShot": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_PowerBall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_HyperBeam": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_AirCanon": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SelfDestruct": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_WindCutter": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_GrassTornado": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SolarBeam": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SeedMachinegun": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_RootAttack": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SeedMine": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_WaterGun": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_WaterBall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_HydroPump": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_AquaJet": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_BubbleShot": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_AcidRain": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FireBlast": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Flamethrower": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FireBall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FlareArrow": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FireSeed": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Inferno": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FlareTornado": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ElecWave": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Thunderbolt": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_LineThunder": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThunderFunnel": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SpreadPulse": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_LockonLaser": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThunderBall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThreeThunder": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_LightningStrike": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThrowRock": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SandTornado": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_RockLance": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_MudShot": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_StoneShotgun": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IceMissile": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_BlizzardLance": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IcicleThrow": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IceBlade": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FrostBreath": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DarkWave": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ShadowBall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Psychokinesis": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_PoisonShot": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_GhostFlame": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DarkLaser": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DragonBreath": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DragonCanon": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DragonWave": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DragonMeteor": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_ToSell_01": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_ToSell_02": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_ToSell_03": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_ToSell_04": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_ToSell_05": {
+    "MaxStackCount": 999999
+  },
+  "Lantern": {
+    "MaxStackCount": 999999
+  },
+  "AutoMealPouch_Tier1": {
+    "MaxStackCount": 999999
+  },
+  "AutoMealPouch_Tier2": {
+    "MaxStackCount": 999999
+  },
+  "AutoMealPouch_Tier3": {
+    "MaxStackCount": 999999
+  },
+  "AutoMealPouch_Tier4": {
+    "MaxStackCount": 999999
+  },
+  "AutoMealPouch_Tier5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head001_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head001_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head001_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head001_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head001_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head002_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head002_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head002_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head002_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head002_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head003_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head003_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head003_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head003_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head003_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head004_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head004_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head004_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head004_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head004_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head005_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head005_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head005_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head005_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head005_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head006_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head006_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head006_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head006_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head006_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head007_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head007_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head007_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head007_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head007_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head008_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head008_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head008_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head008_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head008_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head009_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head009_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head009_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head009_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head009_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head010_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head010_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head010_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head010_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head010_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head011_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head011_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head011_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head011_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head011_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head012_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head012_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head012_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head012_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head012_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head013_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head013_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head013_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head013_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head013_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head014_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head014_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head014_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head014_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head014_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head015_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head015_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head015_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head015_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head015_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head016_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head016_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head016_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head016_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head016_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head017_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head017_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head017_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head017_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Head017_5": {
+    "MaxStackCount": 999999
+  },
+  "MateItem01": {
+    "MaxStackCount": 999999
+  },
+  "BlueprintTest": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WeakerBow_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WeakerBow_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WeakerBow_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WeakerBow_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AssaultRifle_Default2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AssaultRifle_Default3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AssaultRifle_Default4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AssaultRifle_Default5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PumpActionShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PumpActionShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PumpActionShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PumpActionShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HandGun_Default_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HandGun_Default_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HandGun_Default_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HandGun_Default_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Launcher_Default_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Launcher_Default_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Launcher_Default_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Launcher_Default_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Musket_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Musket_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Musket_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Musket_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DoubleBarrelShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DoubleBarrelShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DoubleBarrelShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DoubleBarrelShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SingleShotRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SingleShotRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SingleShotRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SingleShotRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ClothArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FurArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CopperArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_IronArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_StealArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Meat_ChickenPal": {
+    "MaxStackCount": 999999
+  },
+  "Meat_SheepBall": {
+    "MaxStackCount": 999999
+  },
+  "Meat_Kelpie": {
+    "MaxStackCount": 999999
+  },
+  "Meat_Eagle": {
+    "MaxStackCount": 999999
+  },
+  "Meat_Boar": {
+    "MaxStackCount": 999999
+  },
+  "Meat_LazyCatfish": {
+    "MaxStackCount": 999999
+  },
+  "Meat_Deer": {
+    "MaxStackCount": 999999
+  },
+  "Meat_IceDeer": {
+    "MaxStackCount": 999999
+  },
+  "Meat_BerryGoat": {
+    "MaxStackCount": 999999
+  },
+  "Meat_CowPal": {
+    "MaxStackCount": 999999
+  },
+  "Meat_SakuraSaurus": {
+    "MaxStackCount": 999999
+  },
+  "Meat_GrassMammoth": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_ChickenPal": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_SheepBall": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_Kelpie": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_Eagle": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_Boar": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_LazyCatfish": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_Deer": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_IceDeer": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_BerryGoat": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_CowPal": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_SakuraSaurus": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_GrassMammoth": {
+    "MaxStackCount": 999999
+  },
+  "ChickenSaute": {
+    "MaxStackCount": 999999
+  },
+  "GrilledSheepHerbs": {
+    "MaxStackCount": 999999
+  },
+  "GenghisKhan": {
+    "MaxStackCount": 999999
+  },
+  "Eaglestew": {
+    "MaxStackCount": 999999
+  },
+  "BaconEggs": {
+    "MaxStackCount": 999999
+  },
+  "StewedIceDeer": {
+    "MaxStackCount": 999999
+  },
+  "FriedChicken": {
+    "MaxStackCount": 999999
+  },
+  "HotDog_2": {
+    "MaxStackCount": 999999
+  },
+  "DeerLocoMoco": {
+    "MaxStackCount": 999999
+  },
+  "DeerStew": {
+    "MaxStackCount": 999999
+  },
+  "Hamburger_2": {
+    "MaxStackCount": 999999
+  },
+  "Cheeseburger_2": {
+    "MaxStackCount": 999999
+  },
+  "FriedKelpie": {
+    "MaxStackCount": 999999
+  },
+  "Chowder": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_NightLady": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_NightLady_Dark": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_NightLady_Parts": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_NightLady_Dark_Parts": {
+    "MaxStackCount": 999999
+  },
+  "AncientParts2": {
+    "MaxStackCount": 999999
+  },
+  "Potion_Low": {
+    "MaxStackCount": 999999
+  },
+  "Potion": {
+    "MaxStackCount": 999999
+  },
+  "Potion_High": {
+    "MaxStackCount": 999999
+  },
+  "CaveMushroom": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_hp_01": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_stamina_01": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_attack_01": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_workspeed_01": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_weight_01": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_hp_02": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_stamina_02": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_attack_02": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_workspeed_02": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_weight_02": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_hp_01": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_stamina_01": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_attack_01": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_workspeed_01": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_weight_01": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_PinkRabbit": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_MopBaby": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_NegativeOctopus": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_RaijinDaughter": {
+    "MaxStackCount": 999999
+  },
+  "PalItem_LizardMan": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_hp_02": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_stamina_02": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_attack_02": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_workspeed_02": {
+    "MaxStackCount": 999999
+  },
+  "Lotus_weight_02": {
+    "MaxStackCount": 999999
+  },
+  "ExpBoost_01": {
+    "MaxStackCount": 999999
+  },
+  "ExpBoost_02": {
+    "MaxStackCount": 999999
+  },
+  "ExpBoost_03": {
+    "MaxStackCount": 999999
+  },
+  "ExpBoost_04": {
+    "MaxStackCount": 999999
+  },
+  "LvUP_01": {
+    "MaxStackCount": 999999
+  },
+  "Fruit_hp_01": {
+    "MaxStackCount": 999999
+  },
+  "Fruit_attack_01": {
+    "MaxStackCount": 999999
+  },
+  "Fruit__defense_01": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Ultimate": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Super": {
+    "MaxStackCount": 999999
+  },
+  "Homeward": {
+    "MaxStackCount": 999999
+  },
+  "Rankup_1": {
+    "MaxStackCount": 999999
+  },
+  "Rankup_2": {
+    "MaxStackCount": 999999
+  },
+  "Rankup_3": {
+    "MaxStackCount": 999999
+  },
+  "Rankup_4": {
+    "MaxStackCount": 999999
+  },
+  "Rankup_Arbitrary": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_NightLady_Dark_2": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_NightLady_Dark_Parts_2": {
+    "MaxStackCount": 999999
+  },
+  "FlamethrowerBullet": {
+    "MaxStackCount": 999999
+  },
+  "MissileBullet": {
+    "MaxStackCount": 999999
+  },
+  "GrenadeBullet": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_KingBahamut_Dragon": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_KingBahamut_Dragon_Parts": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_KingBahamut_Dragon_2": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_KingBahamut_Dragon_Parts_2": {
+    "MaxStackCount": 999999
+  },
+  "Gasoline": {
+    "MaxStackCount": 999999
+  },
+  "Propellant": {
+    "MaxStackCount": 999999
+  },
+  "GatlingBullet": {
+    "MaxStackCount": 999999
+  },
+  "MeteorDrop": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftHandgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftHandgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftHandgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftHandgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FlameThrower_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FlameThrower_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FlameThrower_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FlameThrower_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GrenadeLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GrenadeLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GrenadeLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GrenadeLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GuidedMissileLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GuidedMissileLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GuidedMissileLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GuidedMissileLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MultiGuidedMissileLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MultiGuidedMissileLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MultiGuidedMissileLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MultiGuidedMissileLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GatlingGun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GatlingGun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GatlingGun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GatlingGun_5": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_AirBlade": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_RootLance": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SpecialCutter": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_LineGeyser": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_WallSplash": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FlameWall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Eruption": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_TriSpark": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThunderRain": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThunderStorm": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Tremor": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SandTwister": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IcicleLine": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DiamondFall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DarkCanon": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DarkArrow": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DarkPulse": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Apocalypse": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_BeamSlicer": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_Commet": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_BlastCanon": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorWeight_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorWeight_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorWeight_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticArmorWeight_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PlasticHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_MushroomDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_MushroomDragon_Dark": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_MoonQueen": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip025_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip025_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip025_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip025_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip025_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip026_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip026_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip026_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip026_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip026_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip028_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip028_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip028_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip028_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip028_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip031_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip031_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip031_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip031_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip031_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip032_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip032_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip032_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip032_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_HeadEquip032_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MultiGuidedMissileLauncher": {
+    "MaxStackCount": 999999
+  },
+  "Unlock_Picking_Tier1": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_WhiteAlienDragon": {
+    "MaxStackCount": 999999
+  },
+  "MeteorBullet": {
+    "MaxStackCount": 999999
+  },
+  "Unlock_Picking_Tier2": {
+    "MaxStackCount": 999999
+  },
+  "Unlock_Picking_Tier3": {
+    "MaxStackCount": 999999
+  },
+  "PoisonMushroom": {
+    "MaxStackCount": 999999
+  },
+  "MushroomJuice": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_HolyBlast": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_FlameFunnel": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Dark": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Dragon": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Ground": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Leaf": {
+    "MaxStackCount": 999999
+  },
+  "FragGrenade_Water": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_DarkMechaDragon": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_DarkMechaDragon_Parts": {
+    "MaxStackCount": 999999
+  },
+  "PotatoSeeds": {
+    "MaxStackCount": 999999
+  },
+  "CarrotSeeds": {
+    "MaxStackCount": 999999
+  },
+  "OnionSeeds": {
+    "MaxStackCount": 999999
+  },
+  "Potato": {
+    "MaxStackCount": 999999
+  },
+  "Carrot": {
+    "MaxStackCount": 999999
+  },
+  "Onion": {
+    "MaxStackCount": 999999
+  },
+  "Gyoza": {
+    "MaxStackCount": 999999
+  },
+  "StirFriedVegetables": {
+    "MaxStackCount": 999999
+  },
+  "PotatoChips": {
+    "MaxStackCount": 999999
+  },
+  "Yakisoba": {
+    "MaxStackCount": 999999
+  },
+  "SpringRolls": {
+    "MaxStackCount": 999999
+  },
+  "Gratin": {
+    "MaxStackCount": 999999
+  },
+  "Minestrone": {
+    "MaxStackCount": 999999
+  },
+  "Curry": {
+    "MaxStackCount": 999999
+  },
+  "MeatAndPotatoes": {
+    "MaxStackCount": 999999
+  },
+  "Quiche": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Poison_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Poison_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Poison_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Poison_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Fire_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Fire_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Fire_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BowGun_Fire_5": {
+    "MaxStackCount": 999999
+  },
+  "PalRevive": {
+    "MaxStackCount": 999999
+  },
+  "AdditionalInventory_001": {
+    "MaxStackCount": 999999
+  },
+  "AdditionalInventory_002": {
+    "MaxStackCount": 999999
+  },
+  "AdditionalInventory_003": {
+    "MaxStackCount": 999999
+  },
+  "AdditionalInventory_004": {
+    "MaxStackCount": 999999
+  },
+  "EnergyLauncherBullet": {
+    "MaxStackCount": 999999
+  },
+  "PredatorCrystal": {
+    "MaxStackCount": 999999
+  },
+  "PalGenderReverseTest": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChangeTest": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChangeTest2": {
+    "MaxStackCount": 999999
+  },
+  "AncientParts3": {
+    "MaxStackCount": 999999
+  },
+  "LaserGatlingBullet": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Exotic": {
+    "MaxStackCount": 999999
+  },
+  "ReinforcedArrow": {
+    "MaxStackCount": 999999
+  },
+  "SFArrow": {
+    "MaxStackCount": 999999
+  },
+  "Chromium": {
+    "MaxStackCount": 999999
+  },
+  "StainlessSteel": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_DarkMechaDragon_2": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_DarkMechaDragon_Parts_2": {
+    "MaxStackCount": 999999
+  },
+  "Potion_Extreme": {
+    "MaxStackCount": 999999
+  },
+  "NightStone": {
+    "MaxStackCount": 999999
+  },
+  "PalDarkParts": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorWeight_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorWeight_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorWeight_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFArmorWeight_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserGatlingGun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserGatlingGun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserGatlingGun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LaserGatlingGun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyRocketLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyRocketLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyRocketLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyRocketLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OldRevolver_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OldRevolver_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OldRevolver_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OldRevolver_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftAssaultRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftAssaultRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftAssaultRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftAssaultRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SemiAutoRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftSubmachineGun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftSubmachineGun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftSubmachineGun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftSubmachineGun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SubmachineGun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SubmachineGun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SubmachineGun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SubmachineGun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_MakeshiftShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "TEST_BossDefeatReward": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WeaselDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_MopKing": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_PlantSlime": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_LazyCatfish": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_CaptainPenguin": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BlueDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_NaughtyCat": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_HawkBird": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_SkyDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_CatVampire": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_KingAlpaca": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_SakuraSaurus": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_CatMage": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Ronin": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FengyunDeeper": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FlowerDoll": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_ThunderBird": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_HerculesBeetle": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_SakuraSaurus_Water": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FairyDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_LazyDragon_Electric": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Kirin": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_QueenBee": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GrassPanda_Electric": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Mutant": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GrassRabbitMan": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Yeti_Grass": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GrassMammoth": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_VioletFairy": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WhiteMoth": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_DarkScorpion": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Suzaku": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Umihebi": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_KingAlpaca_Ice": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FlowerDinosaur_Electric": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Anubis": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BlackMetalDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_KingBahamut": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_LilyQueen_Dark": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_DarkScorpion_Ground": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WingGolem": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GrimGirl": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BlueThunderHorse": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_AmaterasuWolf_Dark": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FengyunDeeper_Electric": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WhiteDeer": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WhiteShieldDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Horus_Water": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_JetDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_IceHorse": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_SaintCentaur": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_EmitFlame": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Watering": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Seeding": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_GenerateElectricity": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Handcraft": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Collection": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Deforest": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Mining": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_ProductMedicine": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Cool": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_Transport": {
+    "MaxStackCount": 999999
+  },
+  "WorkSuitability_AddTicket_MonsterFarm": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_DarkMechaDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_NightBlueHorse": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_WhiteShieldDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_WhiteDeer": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_PurpleSpider": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_BlueThunderHorse": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_SnowTigerBeastman": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_AmaterasuWolf_Dark": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_FengyunDeeper_Electric": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Horus_Water": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_BlackPuppy": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Kitsunebi_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_RaijinDaughter_Water": {
+    "MaxStackCount": 999999
+  },
+  "RainbowCrystal": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFBow_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFBow_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFBow_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SFBow_5": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BlackPuppy": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GhostRabbit": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_NightBlueHorse": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BlueberryFairy": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BadCatgirl": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GoldenHorse": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_MysteryMask": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_PurpleSpider": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_IceHorse_Dark": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CompoundBow_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CompoundBow_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CompoundBow_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CompoundBow_5": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Kitsunebi_Ice": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_RaijinDaughter_Water": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WhiteTiger_Ground": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BerryGoat_Dark": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Werewolf_Ice": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_PinkRabbit_Grass": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_HerculesBeetle_Ground": {
+    "MaxStackCount": 999999
+  },
+  "PalHealingGrenade": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_YakushimaBoss002": {
+    "MaxStackCount": 999999
+  },
+  "ChargeLaserRifleBullet": {
+    "MaxStackCount": 999999
+  },
+  "OverheatRifleBullet": {
+    "MaxStackCount": 999999
+  },
+  "EnergyShotgunBullet": {
+    "MaxStackCount": 999999
+  },
+  "PalDopingShotBullet": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Hunter_GangFlag": {
+    "MaxStackCount": 999999
+  },
+  "Salvage_TreasureBoxKey01": {
+    "MaxStackCount": 999999
+  },
+  "Salvage_TreasureBoxKey02": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IceWall": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ReflectiveShuriken": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DiversionLaser": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_HydroSlicer": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_NonKilling": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Nocturnal": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_HatchingSpeed_Up": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_CoolTimeReduction_Up_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_CoolTimeReduction_Up_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Stamina_Up_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Stamina_Up_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Stamina_Up_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_MoveSpeed_up_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_MoveSpeed_up_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_MoveSpeed_up_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_FullStomach_Down_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_FullStomach_Down_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_FullStomach_Down_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_Sanity_Down_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_Sanity_Down_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_Sanity_Down_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_ALLAttack_up1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_ALLAttack_up2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_ALLAttack_up3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Deffence_up1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Deffence_up2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Deffence_up3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_CraftSpeed_up1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_CraftSpeed_up2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_CraftSpeed_up3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Noukin": {
+    "MaxStackCount": 999999
+  },
+  "PalGenderReverse": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OverheatRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OverheatRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OverheatRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OverheatRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Lantern_High": {
+    "MaxStackCount": 999999
+  },
+  "YakushimaParts001": {
+    "MaxStackCount": 999999
+  },
+  "YakushimaParts002": {
+    "MaxStackCount": 999999
+  },
+  "YakushimaParts003": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ChargeLaserRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ChargeLaserRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ChargeLaserRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ChargeLaserRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_EnergyShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LilyQueenStatue": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ConservationGroupBannerA": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ConservationGroupBannerB": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Wire_Fence": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WoodenBarricade": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WallTorch02": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FireStand": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_CandleStand": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_RockBeat": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ThunderSpear": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_GravityShot": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_LanternTop": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Shrine_Lantern": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_GuardianDogStatue": {
+    "MaxStackCount": 999999
+  },
+  "TreasureMap01": {
+    "MaxStackCount": 999999
+  },
+  "TreasureMap02": {
+    "MaxStackCount": 999999
+  },
+  "TreasureMap03": {
+    "MaxStackCount": 999999
+  },
+  "TreasureMap04": {
+    "MaxStackCount": 999999
+  },
+  "TreasureMap05": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_DarkLegion": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_ChargeCanon": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IciclePierce": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_RangeThunder": {
+    "MaxStackCount": 999999
+  },
+  "Elixir_hp_Yakushima": {
+    "MaxStackCount": 999999
+  },
+  "YakushimaIngot001": {
+    "MaxStackCount": 999999
+  },
+  "YakushimaIngot002": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_IceNarwhal": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_GhostAnglerfish": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_LeafMomonga": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_IceSeal": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Plesiosaur": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_TropicalOstrich": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_PoseidonOrca": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_BlueDragon_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_GhostAnglerfish_Fire": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_IceNarwhal_Fire": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SF_Desk": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SF_Chair": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_IceNarwhal": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_IceNarwhal_Fire": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_PoseidonOrca": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_1": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_2": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_3": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_1_A": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_1_B": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_2_A": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_2_B": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_3_A": {
+    "MaxStackCount": 999999
+  },
+  "FishingBait_3_B": {
+    "MaxStackCount": 999999
+  },
+  "Meat_OctopusGirl": {
+    "MaxStackCount": 999999
+  },
+  "Meat_JellyfishFairy": {
+    "MaxStackCount": 999999
+  },
+  "Meat_JellyfishGhost": {
+    "MaxStackCount": 999999
+  },
+  "Meat_IceCrocodile": {
+    "MaxStackCount": 999999
+  },
+  "OctopusGirl_Takoyaki": {
+    "MaxStackCount": 999999
+  },
+  "JellyfishFairy_jelly": {
+    "MaxStackCount": 999999
+  },
+  "JellyfishGhost_jelly": {
+    "MaxStackCount": 999999
+  },
+  "BakedMeat_IceCrocodile": {
+    "MaxStackCount": 999999
+  },
+  "ManganeseOre": {
+    "MaxStackCount": 999999
+  },
+  "ManganeseIngot": {
+    "MaxStackCount": 999999
+  },
+  "AffectionFruit_01": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade004": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade004_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade004_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade004_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade004_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade003": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade003_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade003_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade003_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade003_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaGun001": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaGun001_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaGun001_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaGun001_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaGun001_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaLantern001": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_GrassGolem": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_GrassGolem_Dark": {
+    "MaxStackCount": 999999
+  },
+  "PAL_Growth_Stone_L": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_KingSunfish": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_KingSunfish_Thunder": {
+    "MaxStackCount": 999999
+  },
+  "Pal_crystal_S": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaLantern001_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaLantern001_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaLantern001_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaLantern001_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade002": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade002_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade002_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade002_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBlade002_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip001": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip001_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip001_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip001_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip001_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip002": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip002_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip002_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip002_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip002_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaArmor001": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaArmor001_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaArmor001_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaArmor001_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaArmor001_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip003": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip003_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip003_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip003_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip003_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip004": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip004_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip004_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip004_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaHeadEquip004_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_PalSummon_YakushimaBoss002": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Launcher_Meteor_5": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_RipTide": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_CrossWind": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_IceAge": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FishingRod_01_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FishingRod_02_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_FishingRod_03_2": {
+    "MaxStackCount": 999999
+  },
+  "Seafood_Salada": {
+    "MaxStackCount": 999999
+  },
+  "Supplement": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Salvage_TreasureBoxKey01": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Salvage_FishingBait_1_A": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Salvage_FishingBait_1_B": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Salvage_FishingBait_2_A": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Salvage_FishingBait_2_B": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Salvage_FishingBait_3_B": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_YakushimaBoss002_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_YakushimaBoss002_Relic": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_TrainerATK_UP_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_TrainerDEF_UP_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_TrainerWorkSpeed_UP_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_SalePrice_Up_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_SwimSpeed_up_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_TrainerMining_up1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_TrainerLogging_up1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_SalePrice_Up_2": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_SwimSpeed_up_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PAL_CorporateSlave": {
+    "MaxStackCount": 999999
+  },
+  "AffectionFruit_02": {
+    "MaxStackCount": 999999
+  },
+  "LettuceSeeds": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_LegendDeer": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_BlackPuppy_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_NightBlueHorse_Neutral": {
+    "MaxStackCount": 999999
+  },
+  "Sweet_Caramel": {
+    "MaxStackCount": 999999
+  },
+  "WaterBuildKit": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_LegendDeer": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_LegendDeer_Parts": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_LegendDeer_2": {
+    "MaxStackCount": 999999
+  },
+  "PalSummon_LegendDeer_Parts_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Zoe_Halloweenskin_1": {
+    "MaxStackCount": 999999
+  },
+  "PlayerDropItem": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaRevolver_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaRevolver_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaRevolver_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaRevolver_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_OctaviaShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Octavia001_Armor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Octavia002_Armor_5": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Test": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Water": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Electric": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Ground": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Grass": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Fire": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Ice": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Dragon": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Dark": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Neutral": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Water": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Electric": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Ground": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Grass": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Fire": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Ice": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Dragon": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Dark": {
+    "MaxStackCount": 999999
+  },
+  "PalAwakening_Material_Neutral": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_SwimSpeed_ConsumeTest": {
+    "MaxStackCount": 999999
+  },
+  "SkyIslandOre": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeOre": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FlowerPrince": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Mothman": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_BossRush": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_ATK": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_DEF": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Deffence_up3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Rare": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Legend": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Witch": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_EternalFlame": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Invader": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Stamina_Up_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Vampire": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Nushi": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_Salvation": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeRelic_01": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeRelic_02": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeRelic_03": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeRelic_04": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeRelic_05": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeHolyWater": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBow_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBow_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBow_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBow_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkySubmachineGun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkySubmachineGun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkySubmachineGun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkySubmachineGun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyAssaultRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyAssaultRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyAssaultRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyAssaultRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyGrenadeLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyGrenadeLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyGrenadeLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyGrenadeLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBeamSword_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBeamSword_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBeamSword_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_SkyBeamSword_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WidePenetrateShotgun_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WidePenetrateShotgun_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WidePenetrateShotgun_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WidePenetrateShotgun_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DroneLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DroneLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DroneLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_DroneLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ElectricArcAssaultRifle_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ElectricArcAssaultRifle_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ElectricArcAssaultRifle_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_ElectricArcAssaultRifle_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamLauncher_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamLauncher_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamLauncher_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamLauncher_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Sword_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Sword_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Sword_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Sword_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Katana_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Katana_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Katana_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Katana_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamSword_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamSword_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamSword_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_BeamSword_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Spear_ForestBoss_5": {
+    "MaxStackCount": 999999
+  },
+  "UnlockEquipmentSlot_Weapon_01": {
+    "MaxStackCount": 999999
+  },
+  "Relic_01": {
+    "MaxStackCount": 999999
+  },
+  "Relic_02": {
+    "MaxStackCount": 999999
+  },
+  "Relic_03": {
+    "MaxStackCount": 999999
+  },
+  "Relic_04": {
+    "MaxStackCount": 999999
+  },
+  "Relic_05": {
+    "MaxStackCount": 999999
+  },
+  "Relic_06": {
+    "MaxStackCount": 999999
+  },
+  "Relic_07": {
+    "MaxStackCount": 999999
+  },
+  "Relic_08": {
+    "MaxStackCount": 999999
+  },
+  "Relic_09": {
+    "MaxStackCount": 999999
+  },
+  "Relic_10": {
+    "MaxStackCount": 999999
+  },
+  "Relic_11": {
+    "MaxStackCount": 999999
+  },
+  "PAL_Growth_Stone_M": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_GhostDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_GhostDragon_Fire": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_ThunderFluffyBird": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_ThunderBird_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_WhiteDeer_Dark": {
+    "MaxStackCount": 999999
+  },
+  "SkyLightBullet": {
+    "MaxStackCount": 999999
+  },
+  "SkyHeavyBullet": {
+    "MaxStackCount": 999999
+  },
+  "WidePenetrateShotgunBullet": {
+    "MaxStackCount": 999999
+  },
+  "ElectricArcAssaultRifleBullet": {
+    "MaxStackCount": 999999
+  },
+  "BeamLauncherBullet": {
+    "MaxStackCount": 999999
+  },
+  "WingGlider_Fuel": {
+    "MaxStackCount": 999999,
+    "Rank": 1
+  },
+  "SkyislandIngot": {
+    "MaxStackCount": 999999
+  },
+  "WorldTreeIngot": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientHelmet_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientHelmet_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientHelmet_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientHelmet_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmor_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmor_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmor_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmor_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorHeat_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorHeat_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorHeat_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorHeat_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorCold_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorCold_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorCold_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorCold_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorWeight_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorWeight_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorWeight_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_AncientArmorWeight_5": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Ancient_1": {
+    "MaxStackCount": 999999
+  },
+  "PalSphere_Ancient_2": {
+    "MaxStackCount": 999999
+  },
+  "WhaleWhistleFragment_01": {
+    "MaxStackCount": 999999
+  },
+  "WhaleWhistleFragment_02": {
+    "MaxStackCount": 999999
+  },
+  "WhaleWhistleFragment_03": {
+    "MaxStackCount": 999999
+  },
+  "WhaleWhistleFragment_04": {
+    "MaxStackCount": 999999
+  },
+  "WhaleWhistle": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_HP_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_AT_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_defense_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_WorkSpeed_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_HeatResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_CoolResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_NormalResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_FireResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_AquaResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_ThunderResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_LeafResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_IceResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_EarthResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_DarkResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_DragonResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_HeatColdResist_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_MaxWeightUp_01_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Normal_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Fire_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Water_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Electricity_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Leaf_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Ice_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Earth_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Dark_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ElementBoost_Dragon_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_Attack_up1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_Defense_up1_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_PalExp_Increase_1_2": {
+    "MaxStackCount": 999999
+  },
+  "Relic_12": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_PPAT_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_PPDF_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_HCMW_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_HCHP_1": {
+    "MaxStackCount": 999999
+  },
+  "UniqueMaterial_FlowerPrince": {
+    "MaxStackCount": 999999
+  },
+  "UniqueMaterial_Mothman": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_DFHP_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_WKMC_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATNormal_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATFire_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATWater_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATElectricity_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATLeaf_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATIce_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATEarth_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATDark_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_ATDragon_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_NonkChecker_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_JumpAir_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_JumpAir_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_SuperJumpAir_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_SuperJumpAir_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFNormal_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFFire_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFWater_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFElectricity_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFLeaf_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFIce_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFEarth_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFDark_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_HeatFire_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_ColdIce_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Fire_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Water_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Electricity_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Earth_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Leaf_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Dark_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Dargon_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Ice_1": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Otomo_Fire_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Bat3_2": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Bat3_3": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Bat3_4": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Bat3_5": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Spear_ForestBoss2_5": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_WindBurst": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_BubbleShower": {
+    "MaxStackCount": 999999
+  },
+  "SkillCard_SeaGush": {
+    "MaxStackCount": 999999
+  },
+  "UnlockEquipmentSlot_Weapon_02": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_WhaleWhistle": {
+    "MaxStackCount": 999999
+  },
+  "Meat_SwordCutlassFish": {
+    "MaxStackCount": 999999
+  },
+  "GrilledSwordCutlassFish": {
+    "MaxStackCount": 999999
+  },
+  "OctopusGirl_Takoyaki2": {
+    "MaxStackCount": 999999
+  },
+  "SkyBowArrow": {
+    "MaxStackCount": 999999
+  },
+  "SkySubmachineGunBullet": {
+    "MaxStackCount": 999999
+  },
+  "SkyShotgunBullet": {
+    "MaxStackCount": 999999
+  },
+  "SkyAssaultRifleBullet": {
+    "MaxStackCount": 999999
+  },
+  "SkyGrenadeLauncherBullet": {
+    "MaxStackCount": 999999
+  },
+  "Wood_Ancient": {
+    "MaxStackCount": 999999
+  },
+  "Lava_Ancient": {
+    "MaxStackCount": 999999
+  },
+  "BeastBone_Ancient": {
+    "MaxStackCount": 999999
+  },
+  "Cake02": {
+    "MaxStackCount": 999999
+  },
+  "Cake03": {
+    "MaxStackCount": 999999
+  },
+  "Cake04": {
+    "MaxStackCount": 999999
+  },
+  "Cake05": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_PalConfidence_Increase_1_fix": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Accessory_Avoid_1_fix": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_CubeTurtle": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_CubeTurtle_Neutral": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_VolcanoDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_VolcanoDragon_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Kirin_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_Thunderdog_Ice": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_DomeArmorDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_SumoDog": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_IceSeal_Ground": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_ThiefBird": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_BlueSkyDragon": {
+    "MaxStackCount": 999999
+  },
+  "SkillUnlock_LotusDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FireKirin": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_CubeTurtle": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_VolcanicMonster": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_KabukiMan": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_VolcanoDragon_Ice": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GrassGolem": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_MushroomLady": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_WhiteDeer_Dark": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_RockBeast_Ice": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_LotusDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FoxExorcist": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_ThunderFluffyBird": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_ElecLizard": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_ElecSnail": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GhostDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_LilyQueen": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_ElecPanda": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_GrassGolem_Dark": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_Manticore": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FlameBuffalo": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_IceFox": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_FoxMage": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_CubeTurtle_Neutral": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_MoonChild": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_ScorpionMan_Electric": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_RockBeast": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_VolcanoDragon": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_CactusDoll": {
+    "MaxStackCount": 999999
+  },
+  "BossDefeatReward_DomeArmorDragon": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_ReloadSpeedUp_Passive": {
+    "MaxStackCount": 999999
+  },
+  "Blueprint_Otomo_DFDragon_ElementBoost_1": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
+    "MaxStackCount": 999999
+  },
+  "PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
+    "MaxStackCount": 999999
+  },
+  "Money": {
+    "MaxStackCount": 999999999
+  }
+}

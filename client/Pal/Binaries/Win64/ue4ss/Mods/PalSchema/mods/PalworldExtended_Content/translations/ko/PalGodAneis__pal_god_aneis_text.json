@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "신성한 황금 반지",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "신성한 황금 반지 설계도",
+    "ITEM_NAME_Accessory_God_Gaia": "가이아 반지",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "가이아 반지 설계도",
+    "ITEM_NAME_Accessory_God_Cursed": "저주받은 반지",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "저주받은 반지 설계도",
+    "ITEM_NAME_Accessory_God_Warrior": "전사의 반지",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "전사의 반지 설계도"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "신성한 힘의 반지입니다.",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "신성한 황금 반지의 제작법을 해금합니다.",
+    "ITEM_DESC_Accessory_God_Gaia": "신성한 힘의 반지입니다.",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "가이아 반지의 제작법을 해금합니다.",
+    "ITEM_DESC_Accessory_God_Cursed": "신성한 힘의 반지입니다.",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "저주받은 반지의 제작법을 해금합니다.",
+    "ITEM_DESC_Accessory_God_Warrior": "신성한 힘의 반지입니다.",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "전사의 반지의 제작법을 해금합니다."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "용 속성 팰 숙련",
+    "PASSIVE_Pas_God_Golden_Leaf": "풀 속성 팰 숙련",
+    "PASSIVE_Pas_God_Golden_Electricity": "번개 속성 팰 숙련",
+    "PASSIVE_Pas_God_Golden_AllAtk": "모든 팰의 힘",
+    "PASSIVE_Pas_God_Gaia_Earth": "땅 속성 팰 숙련",
+    "PASSIVE_Pas_God_Gaia_Normal": "무속성 팰 숙련",
+    "PASSIVE_Pas_God_Gaia_Fire": "화염 속성 팰 숙련",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "모든 팰의 힘",
+    "PASSIVE_Pas_God_Cursed_Dark": "어둠 속성 팰 숙련",
+    "PASSIVE_Pas_God_Cursed_Ice": "얼음 속성 팰 숙련",
+    "PASSIVE_Pas_God_Cursed_Water": "물 속성 팰 숙련",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "모든 팰의 힘",
+    "PASSIVE_Pas_God_Warrior_Atk": "전사의 힘",
+    "PASSIVE_Pas_God_Warrior_Carry": "전사의 짐",
+    "PASSIVE_Pas_God_Warrior_Speed": "전사의 분노",
+    "PASSIVE_Pas_God_Warrior_Drain": "전사의 갈증"
+  }
+}

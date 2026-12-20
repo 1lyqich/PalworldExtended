@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "Божественное золотое кольцо",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "Чертёж: Божественное золотое кольцо",
+    "ITEM_NAME_Accessory_God_Gaia": "Кольцо Геи",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "Чертёж: Кольцо Геи",
+    "ITEM_NAME_Accessory_God_Cursed": "Проклятое кольцо",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "Чертёж: Проклятое кольцо",
+    "ITEM_NAME_Accessory_God_Warrior": "Кольцо воина",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "Чертёж: Кольцо воина"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "Божественное кольцо силы.",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "Открывает рецепт: Божественное золотое кольцо.",
+    "ITEM_DESC_Accessory_God_Gaia": "Божественное кольцо силы.",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "Открывает рецепт: Кольцо Геи.",
+    "ITEM_DESC_Accessory_God_Cursed": "Божественное кольцо силы.",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "Открывает рецепт: Проклятое кольцо.",
+    "ITEM_DESC_Accessory_God_Warrior": "Божественное кольцо силы.",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "Открывает рецепт: Кольцо воина."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "Мастерство Палов Дракона",
+    "PASSIVE_Pas_God_Golden_Leaf": "Мастерство Палов Травы",
+    "PASSIVE_Pas_God_Golden_Electricity": "Мастерство Палов Молнии",
+    "PASSIVE_Pas_God_Golden_AllAtk": "Мощь всех Палов",
+    "PASSIVE_Pas_God_Gaia_Earth": "Мастерство Палов Земли",
+    "PASSIVE_Pas_God_Gaia_Normal": "Мастерство Нейтральных Палов",
+    "PASSIVE_Pas_God_Gaia_Fire": "Мастерство Палов Огня",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "Мощь всех Палов",
+    "PASSIVE_Pas_God_Cursed_Dark": "Мастерство Палов Тьмы",
+    "PASSIVE_Pas_God_Cursed_Ice": "Мастерство Палов Льда",
+    "PASSIVE_Pas_God_Cursed_Water": "Мастерство Палов Воды",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "Мощь всех Палов",
+    "PASSIVE_Pas_God_Warrior_Atk": "Сила воина",
+    "PASSIVE_Pas_God_Warrior_Carry": "Бремя воина",
+    "PASSIVE_Pas_God_Warrior_Speed": "Ярость воина",
+    "PASSIVE_Pas_God_Warrior_Drain": "Жажда воина"
+  }
+}

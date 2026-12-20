@@ -1,0 +1,4710 @@
+[
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CuteFox",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -460725.0,
+      "Y": 72935.0,
+      "Z": -1415.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CuteFox",
+            "Level": 8,
+            "Level_Max": 8,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_WoolFox",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -108139.5,
+      "Y": -12477.8,
+      "Z": 1227.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_WoolFox",
+            "Level": 8,
+            "Level_Max": 8,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ChickenPal",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -161513.2,
+      "Y": 399707.9,
+      "Z": -1543.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ChickenPal",
+            "Level": 8,
+            "Level_Max": 8,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SheepBall",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -372000.8,
+      "Y": 262742.0,
+      "Z": 4994.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SheepBall",
+            "Level": 8,
+            "Level_Max": 8,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_PinkCat",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -122400.0,
+      "Y": 48030.0,
+      "Z": 2955.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_PinkCat",
+            "Level": 8,
+            "Level_Max": 8,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_PinkRabbit",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -238464.9,
+      "Y": 374998.7,
+      "Z": -1487.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_PinkRabbit",
+            "Level": 8,
+            "Level_Max": 8,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SamuraiDog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -346867.8,
+      "Y": 253291.9,
+      "Z": 2024.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SamuraiDog",
+            "Level": 9,
+            "Level_Max": 9,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Ganesha",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -119855.0,
+      "Y": -102845.0,
+      "Z": -1545.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Ganesha",
+            "Level": 9,
+            "Level_Max": 9,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlyingManta",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -173750.0,
+      "Y": -57750.0,
+      "Z": -1605.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlyingManta",
+            "Level": 9,
+            "Level_Max": 9,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CloverFairy",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -321895.0,
+      "Y": 222760.0,
+      "Z": -825.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CloverFairy",
+            "Level": 10,
+            "Level_Max": 10,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Monkey",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -120020.0,
+      "Y": -52040.0,
+      "Z": 85.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Monkey",
+            "Level": 11,
+            "Level_Max": 11,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlameBambi",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -278788.6,
+      "Y": 330859.0,
+      "Z": 2295.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlameBambi",
+            "Level": 11,
+            "Level_Max": 11,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Carbunclo",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -122580.8,
+      "Y": -14841.3,
+      "Z": 1238.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Carbunclo",
+            "Level": 11,
+            "Level_Max": 11,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_NightFox",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -87616.5,
+      "Y": 23689.8,
+      "Z": 1182.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_NightFox",
+            "Level": 12,
+            "Level_Max": 12,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_DreamDemon",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -399148.9,
+      "Y": 226078.1,
+      "Z": -1289.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_DreamDemon",
+            "Level": 12,
+            "Level_Max": 12,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_NegativeKoala",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -201127.3,
+      "Y": 320527.6,
+      "Z": -1627.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_NegativeKoala",
+            "Level": 12,
+            "Level_Max": 12,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Hedgehog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -346794.5,
+      "Y": 205896.7,
+      "Z": 420.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Hedgehog",
+            "Level": 13,
+            "Level_Max": 13,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_StuffedShark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -329323.9,
+      "Y": 345737.8,
+      "Z": -1562.1999999999998
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_StuffedShark",
+            "Level": 15,
+            "Level_Max": 15,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ClioneTwins",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -308119.6,
+      "Y": 124904.5,
+      "Z": -1662.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ClioneTwins",
+            "Level": 15,
+            "Level_Max": 15,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SweetsSheep",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -351562.4,
+      "Y": 71619.7,
+      "Z": -292.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SweetsSheep",
+            "Level": 15,
+            "Level_Max": 15,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CowPal",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -288839.9,
+      "Y": 321502.6,
+      "Z": -235.10000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CowPal",
+            "Level": 16,
+            "Level_Max": 16,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Boar",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -286531.9,
+      "Y": 176744.2,
+      "Z": 3008.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Boar",
+            "Level": 16,
+            "Level_Max": 16,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ElecCat",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -366294.8,
+      "Y": 154764.2,
+      "Z": 4009.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ElecCat",
+            "Level": 17,
+            "Level_Max": 17,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Monkey_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -289415.2,
+      "Y": 189897.6,
+      "Z": 52.39999999999998
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Monkey_Fire",
+            "Level": 17,
+            "Level_Max": 17,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GhostBlackCat",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -252709.8,
+      "Y": 295762.8,
+      "Z": -1389.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GhostBlackCat",
+            "Level": 17,
+            "Level_Max": 17,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Deer",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -323233.8,
+      "Y": 103666.7,
+      "Z": 1429.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Deer",
+            "Level": 18,
+            "Level_Max": 18,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Kelpie",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -372529.2,
+      "Y": 25902.7,
+      "Z": -1494.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Kelpie",
+            "Level": 19,
+            "Level_Max": 19,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Garm",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -188726.5,
+      "Y": 67350.9,
+      "Z": 4416.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Garm",
+            "Level": 19,
+            "Level_Max": 19,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Eagle",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -164352.9,
+      "Y": 68712.3,
+      "Z": 2843.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Eagle",
+            "Level": 20,
+            "Level_Max": 20,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FluffyBird",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -274225.8,
+      "Y": 138217.5,
+      "Z": 1363.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FluffyBird",
+            "Level": 21,
+            "Level_Max": 21,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SharkKid",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -203737.1,
+      "Y": -33489.2,
+      "Z": -1710.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SharkKid",
+            "Level": 22,
+            "Level_Max": 22,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LittleBriarRose",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -225843.0,
+      "Y": 198228.9,
+      "Z": 1909.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LittleBriarRose",
+            "Level": 23,
+            "Level_Max": 23,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CuteButterfly",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -261158.2,
+      "Y": 119734.2,
+      "Z": 5284.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CuteButterfly",
+            "Level": 23,
+            "Level_Max": 23,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_IceCrocodile",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -568819.5,
+      "Y": 131808.1,
+      "Z": 1406.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_IceCrocodile",
+            "Level": 25,
+            "Level_Max": 25,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_TentacleTurtle",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -205160.5,
+      "Y": 443611.2,
+      "Z": 2550.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_TentacleTurtle",
+            "Level": 25,
+            "Level_Max": 25,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LavaGirl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -276190.8,
+      "Y": -47722.6,
+      "Z": 5278.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LavaGirl",
+            "Level": 25,
+            "Level_Max": 25,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ElecPomeranian",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -272070.0,
+      "Y": 56492.9,
+      "Z": 6789.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ElecPomeranian",
+            "Level": 26,
+            "Level_Max": 26,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Kelpie_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -473901.4,
+      "Y": -151867.5,
+      "Z": -1688.8000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Kelpie_Fire",
+            "Level": 27,
+            "Level_Max": 27,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_WizardOwl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -205214.8,
+      "Y": -4658.1,
+      "Z": 13005.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_WizardOwl",
+            "Level": 27,
+            "Level_Max": 27,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Deer_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -426116.3,
+      "Y": 168230.8,
+      "Z": -297.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Deer_Ground",
+            "Level": 28,
+            "Level_Max": 28,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Hedgehog_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -293782.4,
+      "Y": 109105.3,
+      "Z": 85.89999999999998
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Hedgehog_Ice",
+            "Level": 29,
+            "Level_Max": 29,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlowerRabbit",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -197006.4,
+      "Y": 184881.2,
+      "Z": -1073.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlowerRabbit",
+            "Level": 29,
+            "Level_Max": 29,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GrassMinotaur",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -304860.6,
+      "Y": 80486.9,
+      "Z": 3829.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GrassMinotaur",
+            "Level": 31,
+            "Level_Max": 31,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BerryGoat",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -211511.4,
+      "Y": 157803.4,
+      "Z": 630.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BerryGoat",
+            "Level": 31,
+            "Level_Max": 31,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_NegativeOctopus_Neutral",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -23794.0,
+      "Y": 502081.9,
+      "Z": -1201.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_NegativeOctopus_Neutral",
+            "Level": 33,
+            "Level_Max": 33,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Serpent",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 101889.6,
+      "Y": 394551.2,
+      "Z": -1470.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Serpent",
+            "Level": 33,
+            "Level_Max": 33,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlowerDinosaur",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -205834.1,
+      "Y": 390139.8,
+      "Z": 4509.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlowerDinosaur",
+            "Level": 33,
+            "Level_Max": 33,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlyingManta_Thunder",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -101456.2,
+      "Y": 502177.1,
+      "Z": -1670.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlyingManta_Thunder",
+            "Level": 34,
+            "Level_Max": 34,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ColorfulBird",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 157233.9,
+      "Y": 395012.5,
+      "Z": -1509.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ColorfulBird",
+            "Level": 34,
+            "Level_Max": 34,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LizardMan_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -375722.2,
+      "Y": -17902.9,
+      "Z": 7093.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LizardMan_Fire",
+            "Level": 35,
+            "Level_Max": 35,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlowerDoll",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -146804.1,
+      "Y": 180550.3,
+      "Z": 3484.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlowerDoll",
+            "Level": 35,
+            "Level_Max": 35,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_PandaGirl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -161271.0,
+      "Y": 290529.9,
+      "Z": -1435.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_PandaGirl",
+            "Level": 35,
+            "Level_Max": 35,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LizardMan",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 68651.9,
+      "Y": 444222.4,
+      "Z": -1635.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LizardMan",
+            "Level": 36,
+            "Level_Max": 36,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_DarkCrow",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 22368.8,
+      "Y": 475736.9,
+      "Z": -1752.8000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_DarkCrow",
+            "Level": 36,
+            "Level_Max": 36,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_PinkLizard",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -19860.4,
+      "Y": 210498.5,
+      "Z": -1372.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_PinkLizard",
+            "Level": 38,
+            "Level_Max": 38,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SmallYeti",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -82845.5,
+      "Y": 234035.8,
+      "Z": 21165.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SmallYeti",
+            "Level": 39,
+            "Level_Max": 39,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_RobinHood",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -186784.5,
+      "Y": 281404.8,
+      "Z": 5616.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_RobinHood",
+            "Level": 39,
+            "Level_Max": 39,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Gorilla",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -64827.6,
+      "Y": 259824.9,
+      "Z": 12370.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Gorilla",
+            "Level": 39,
+            "Level_Max": 39,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Baphomet",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -379536.2,
+      "Y": -65172.1,
+      "Z": 20212.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Baphomet",
+            "Level": 39,
+            "Level_Max": 39,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CuteMole",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 1094.0,
+      "Y": 314633.2,
+      "Z": 1302.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CuteMole",
+            "Level": 39,
+            "Level_Max": 39,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Penguin",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -9535.8,
+      "Y": 115049.0,
+      "Z": 8742.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Penguin",
+            "Level": 39,
+            "Level_Max": 39,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_RaijinDaughter",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 27153.4,
+      "Y": 276879.5,
+      "Z": 3876.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_RaijinDaughter",
+            "Level": 40,
+            "Level_Max": 40,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ThunderDog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -48422.3,
+      "Y": 166403.5,
+      "Z": 14478.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ThunderDog",
+            "Level": 40,
+            "Level_Max": 40,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FeatherOstrich",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 168087.9,
+      "Y": 303707.1,
+      "Z": 1090.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FeatherOstrich",
+            "Level": 40,
+            "Level_Max": 40,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CatMage",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -119943.2,
+      "Y": 163372.3,
+      "Z": -1446.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CatMage",
+            "Level": 40,
+            "Level_Max": 40,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BluePlatypus_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -330511.5,
+      "Y": -224986.0,
+      "Z": 1415.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BluePlatypus_Fire",
+            "Level": 41,
+            "Level_Max": 41,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GrassPanda",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -193879.1,
+      "Y": 246003.8,
+      "Z": 2129.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GrassPanda",
+            "Level": 41,
+            "Level_Max": 41,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CactusDoll_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 214636.9,
+      "Y": 305940.7,
+      "Z": -1332.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CactusDoll_Dark",
+            "Level": 41,
+            "Level_Max": 41,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_RobinHood_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -73546.2,
+      "Y": 360019.5,
+      "Z": 44.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_RobinHood_Ground",
+            "Level": 41,
+            "Level_Max": 41,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ThunderDog_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 45620.5,
+      "Y": 183205.6,
+      "Z": 10470.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ThunderDog_Ice",
+            "Level": 42,
+            "Level_Max": 42,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_DrillGame",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -66659.9,
+      "Y": 445596.3,
+      "Z": 11955.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_DrillGame",
+            "Level": 42,
+            "Level_Max": 42,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Werewolf",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -70080.1,
+      "Y": 183837.3,
+      "Z": -1478.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Werewolf",
+            "Level": 42,
+            "Level_Max": 42,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_HerculesBeetle",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -134413.3,
+      "Y": 212450.0,
+      "Z": 13059.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_HerculesBeetle",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_IceSeal",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -115330.1,
+      "Y": 122719.2,
+      "Z": -1696.8000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_IceSeal",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_AmaterasuWolf",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -109246.1,
+      "Y": 254684.5,
+      "Z": 19821.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_AmaterasuWolf",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_RedArmorBird",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -327431.7,
+      "Y": -178913.2,
+      "Z": 24901.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_RedArmorBird",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LeafMomonga",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -505602.1,
+      "Y": -34535.0,
+      "Z": -165.10000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LeafMomonga",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Plesiosaur",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 14294.2,
+      "Y": 354112.8,
+      "Z": 1303.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Plesiosaur",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FireKirin_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -426102.4,
+      "Y": -106915.0,
+      "Z": 24214.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FireKirin_Dark",
+            "Level": 43,
+            "Level_Max": 43,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Baphomet_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -161287.7,
+      "Y": -139501.7,
+      "Z": -1387.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Baphomet_Dark",
+            "Level": 44,
+            "Level_Max": 44,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Gorilla_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 32676.7,
+      "Y": 425190.7,
+      "Z": 15792.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Gorilla_Ground",
+            "Level": 44,
+            "Level_Max": 44,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SharkKid_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -286911.1,
+      "Y": -137145.2,
+      "Z": 29441.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SharkKid_Fire",
+            "Level": 44,
+            "Level_Max": 44,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GrassMammoth_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 60207.1,
+      "Y": 212713.5,
+      "Z": 17790.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GrassMammoth_Ice",
+            "Level": 44,
+            "Level_Max": 44,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Sekhmet",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -109779.4,
+      "Y": 395959.9,
+      "Z": 2416.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Sekhmet",
+            "Level": 47,
+            "Level_Max": 47,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Manticore_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -423319.1,
+      "Y": -177988.8,
+      "Z": 16148.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Manticore_Dark",
+            "Level": 48,
+            "Level_Max": 48,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SwordCutlassfish_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 83006.9,
+      "Y": 498865.9,
+      "Z": 226.60000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SwordCutlassfish_Fire",
+            "Level": 49,
+            "Level_Max": 49,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_MummyPal",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -21059.9,
+      "Y": 453154.2,
+      "Z": 373.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_MummyPal",
+            "Level": 49,
+            "Level_Max": 49,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_TentacleTurtle_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -220825.3,
+      "Y": -188801.4,
+      "Z": -1775.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_TentacleTurtle_Ground",
+            "Level": 50,
+            "Level_Max": 50,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_VenusFlytrap",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 178414.3,
+      "Y": 448018.2,
+      "Z": -508.29999999999995
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_VenusFlytrap",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_IceWitch",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 131355.9,
+      "Y": 37277.5,
+      "Z": 31953.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_IceWitch",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_WhiteTiger",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 151074.0,
+      "Y": 1147.9,
+      "Z": 13496.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_WhiteTiger",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SkyDragon_Grass",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -34928.5,
+      "Y": 41955.6,
+      "Z": 631.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SkyDragon_Grass",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SmallArmadillo",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -119483.2,
+      "Y": -139770.4,
+      "Z": -1413.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SmallArmadillo",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_HadesBird_Electric",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 8042.5,
+      "Y": -68374.7,
+      "Z": -1613.3000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_HadesBird_Electric",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SkyDragon",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 5733.8,
+      "Y": 31657.5,
+      "Z": 15261.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SkyDragon",
+            "Level": 53,
+            "Level_Max": 53,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ScorpionMan",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -61398.8,
+      "Y": -190179.2,
+      "Z": -980.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ScorpionMan",
+            "Level": 54,
+            "Level_Max": 54,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_KendoFrog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -46863.2,
+      "Y": -24945.7,
+      "Z": -943.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_KendoFrog",
+            "Level": 54,
+            "Level_Max": 54,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FoxMage_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -83490.2,
+      "Y": -168056.2,
+      "Z": -1400.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FoxMage_Dark",
+            "Level": 54,
+            "Level_Max": 54,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GhostBeast",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 55302.5,
+      "Y": 32271.0,
+      "Z": 12173.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GhostBeast",
+            "Level": 54,
+            "Level_Max": 54,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_TropicalOstrich",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -24998.9,
+      "Y": 565784.6,
+      "Z": -1577.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_TropicalOstrich",
+            "Level": 55,
+            "Level_Max": 55,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Yeti",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 136359.5,
+      "Y": 74645.7,
+      "Z": 34811.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Yeti",
+            "Level": 57,
+            "Level_Max": 57,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LazyDragon_Electric",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -502716.8,
+      "Y": -263034.4,
+      "Z": 54.10000000000002
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LazyDragon_Electric",
+            "Level": 58,
+            "Level_Max": 58,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GhostRabbit_Grass",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -163376.5,
+      "Y": 591904.8,
+      "Z": -1567.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GhostRabbit_Grass",
+            "Level": 59,
+            "Level_Max": 59,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_OctopusGirl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -485475.6,
+      "Y": -265493.7,
+      "Z": -1532.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_OctopusGirl",
+            "Level": 59,
+            "Level_Max": 59,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BlackGriffon",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 158582.2,
+      "Y": 447822.3,
+      "Z": -166.39999999999998
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BlackGriffon",
+            "Level": 60,
+            "Level_Max": 60,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FairyDragon_Water",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -58551.9,
+      "Y": -141964.3,
+      "Z": 2607.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FairyDragon_Water",
+            "Level": 60,
+            "Level_Max": 60,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ClownRabbit",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -343292.5,
+      "Y": -117832.2,
+      "Z": 75364.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ClownRabbit",
+            "Level": 60,
+            "Level_Max": 60,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GuardianDog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -22697.7,
+      "Y": -94985.0,
+      "Z": 3168.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GuardianDog",
+            "Level": 61,
+            "Level_Max": 61,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SifuDog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -31529.7,
+      "Y": -125142.9,
+      "Z": 5200.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SifuDog",
+            "Level": 61,
+            "Level_Max": 61,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SumoDog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -4432.3,
+      "Y": -114145.4,
+      "Z": 4673.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SumoDog",
+            "Level": 61,
+            "Level_Max": 61,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_WeaselDragon_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -33910.3,
+      "Y": -139496.5,
+      "Z": 3709.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_WeaselDragon_Fire",
+            "Level": 61,
+            "Level_Max": 61,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LeafPrincess",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 5478.6,
+      "Y": -149835.7,
+      "Z": 2857.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LeafPrincess",
+            "Level": 62,
+            "Level_Max": 62,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_JellyfishFairy",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -606959.8,
+      "Y": -125521.6,
+      "Z": -1654.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_JellyfishFairy",
+            "Level": 63,
+            "Level_Max": 63,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_JellyfishGhost",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -608893.9,
+      "Y": -418759.8,
+      "Z": -35.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_JellyfishGhost",
+            "Level": 64,
+            "Level_Max": 64,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BirdDragon",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -549867.8,
+      "Y": -213254.7,
+      "Z": -372.29999999999995
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BirdDragon",
+            "Level": 64,
+            "Level_Max": 64,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BlueDragon_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 187381.1,
+      "Y": 222071.9,
+      "Z": -512.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BlueDragon_Ice",
+            "Level": 65,
+            "Level_Max": 65,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_IceSeal_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -83386.9,
+      "Y": -258899.1,
+      "Z": -1595.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_IceSeal_Ground",
+            "Level": 65,
+            "Level_Max": 65,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SweetsSheep_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -55183.5,
+      "Y": -251172.1,
+      "Z": -1593.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SweetsSheep_Ground",
+            "Level": 65,
+            "Level_Max": 65,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_NegativeOctopus",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -638183.1,
+      "Y": -464851.9,
+      "Z": 8826.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_NegativeOctopus",
+            "Level": 67,
+            "Level_Max": 67,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_KendoFrog_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -565339.8,
+      "Y": -381621.0,
+      "Z": 75.39999999999998
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_KendoFrog_Dark",
+            "Level": 67,
+            "Level_Max": 67,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LazyDragon",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -287886.5,
+      "Y": -14572.1,
+      "Z": -1602.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LazyDragon",
+            "Level": 68,
+            "Level_Max": 68,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Serpent_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -587795.9,
+      "Y": -496950.3,
+      "Z": -1542.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Serpent_Ground",
+            "Level": 68,
+            "Level_Max": 68,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Ronin_Dark",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -678450.9,
+      "Y": -462039.1,
+      "Z": 12215.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Ronin_Dark",
+            "Level": 68,
+            "Level_Max": 68,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BlackPuppy_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -578592.2,
+      "Y": -618592.2,
+      "Z": -1516.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BlackPuppy_Ice",
+            "Level": 69,
+            "Level_Max": 69,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_HadesBird",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -655322.6,
+      "Y": -339029.9,
+      "Z": 29884.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_HadesBird",
+            "Level": 69,
+            "Level_Max": 69,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LongCat",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -803845.0,
+      "Y": -3715.0,
+      "Z": 40719.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LongCat",
+            "Level": 70,
+            "Level_Max": 70,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_DandelionGirl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -799282.2,
+      "Y": 35173.4,
+      "Z": 52165.8
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_DandelionGirl",
+            "Level": 70,
+            "Level_Max": 70,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_OctopusGirl_Neutral",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -823165.0,
+      "Y": -18155.0,
+      "Z": 36834.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_OctopusGirl_Neutral",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SleeveRabbit",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -810981.6,
+      "Y": -37949.0,
+      "Z": 38028.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SleeveRabbit",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BrownRabbit",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -756000.2,
+      "Y": 38540.5,
+      "Z": 44809.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BrownRabbit",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SwordCutlassfish",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -766435.0,
+      "Y": -58430.0,
+      "Z": 29877.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SwordCutlassfish",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_HoodGhost",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -780889.0,
+      "Y": -108327.0,
+      "Z": 50567.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_HoodGhost",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_OniGhostGirl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -823060.0,
+      "Y": -95065.0,
+      "Z": 49200.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_OniGhostGirl",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BirdDragon_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -780775.8,
+      "Y": -426217.7,
+      "Z": 6679.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BirdDragon_Ice",
+            "Level": 71,
+            "Level_Max": 71,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Umihebi_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -680512.9,
+      "Y": -196361.8,
+      "Z": 5540.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Umihebi_Fire",
+            "Level": 72,
+            "Level_Max": 72,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_RedFlowerBird",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -759155.0,
+      "Y": -29950.0,
+      "Z": 30780.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_RedFlowerBird",
+            "Level": 72,
+            "Level_Max": 72,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_VolcanicMonster_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -849585.0,
+      "Y": -392092.1,
+      "Z": 4696.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_VolcanicMonster_Ice",
+            "Level": 72,
+            "Level_Max": 72,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_CandleGhost",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -831485.0,
+      "Y": -352661.9,
+      "Z": 62.39999999999998
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_CandleGhost",
+            "Level": 72,
+            "Level_Max": 72,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_WingGolem_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -986511.9,
+      "Y": -400952.9,
+      "Z": -1440.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_WingGolem_Fire",
+            "Level": 73,
+            "Level_Max": 73,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SnowPeafowl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -796775.0,
+      "Y": -84025.0,
+      "Z": 45940.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SnowPeafowl",
+            "Level": 73,
+            "Level_Max": 73,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Suzaku_Water",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": -785370.0,
+      "Y": -57130.0,
+      "Z": 28405.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Suzaku_Water",
+            "Level": 74,
+            "Level_Max": 74,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_MimicDog",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 502309.3,
+      "Y": -519184.2,
+      "Z": 33249.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_MimicDog",
+            "Level": 77,
+            "Level_Max": 77,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_FlowerDoll_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 545646.2,
+      "Y": -578030.9,
+      "Z": 18115.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_FlowerDoll_Fire",
+            "Level": 78,
+            "Level_Max": 78,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ElecSnail_Ground",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 610310.3,
+      "Y": -653250.7,
+      "Z": 20116.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ElecSnail_Ground",
+            "Level": 81,
+            "Level_Max": 81,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ThunderDragonMan",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 582441.6,
+      "Y": -633173.2,
+      "Z": 18123.5
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ThunderDragonMan",
+            "Level": 81,
+            "Level_Max": 81,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_NightBlueHorse_Neutral",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 496346.3,
+      "Y": -650204.2,
+      "Z": 16421.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_NightBlueHorse_Neutral",
+            "Level": 81,
+            "Level_Max": 81,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ThiefBird",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 570652.3,
+      "Y": -558439.5,
+      "Z": 21868.9
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ThiefBird",
+            "Level": 81,
+            "Level_Max": 81,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GhostDragon_Fire",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 618230.0,
+      "Y": -602856.8,
+      "Z": 27365.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GhostDragon_Fire",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SnakeGirl",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 606420.6,
+      "Y": -606316.8,
+      "Z": 27713.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SnakeGirl",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_DarkFlameFox",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 614414.4,
+      "Y": -590439.7,
+      "Z": 28843.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_DarkFlameFox",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_LanternButler",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 417154.7,
+      "Y": -746977.4,
+      "Z": 19205.3
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_LanternButler",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_GrassMinotaur_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 628246.4,
+      "Y": -713712.2,
+      "Z": 19261.6
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_GrassMinotaur_Ice",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Kirin_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 602911.1,
+      "Y": -680562.4,
+      "Z": 21363.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Kirin_Ice",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_SnowTigerBeastman",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 603356.8,
+      "Y": -693017.6,
+      "Z": 18367.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_SnowTigerBeastman",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_ThunderBird_Ice",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 553591.0,
+      "Y": -722372.6,
+      "Z": 18140.1
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_ThunderBird_Ice",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_WhiteMoth_Neutral",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 423922.2,
+      "Y": -704176.0,
+      "Z": 22309.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_WhiteMoth_Neutral",
+            "Level": 82,
+            "Level_Max": 82,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_MoonQueen",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 517363.8,
+      "Y": -679080.4,
+      "Z": 28496.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_MoonQueen",
+            "Level": 83,
+            "Level_Max": 83,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_Horus",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 454772.4,
+      "Y": -738148.6,
+      "Z": 18873.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_Horus",
+            "Level": 83,
+            "Level_Max": 83,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_MonochromeQueen",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 478696.6,
+      "Y": -750232.8,
+      "Z": 19672.7
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_MonochromeQueen",
+            "Level": 83,
+            "Level_Max": 83,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ],
+        "OnlyTime": "Night"
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_KingSunfish_Thunder",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 487028.8,
+      "Y": -701572.3,
+      "Z": 37925.0
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_KingSunfish_Thunder",
+            "Level": 83,
+            "Level_Max": 83,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Type": "Sheet",
+    "SpawnerName": "FB_BlueSkyDragon",
+    "SpawnerType": "FieldBoss",
+    "Location": {
+      "X": 485946.3,
+      "Y": -593412.2,
+      "Z": 17647.2
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 0.0,
+      "Roll": 0.0
+    },
+    "SpawnGroupList": [
+      {
+        "Weight": 100,
+        "PalList": [
+          {
+            "PalId": "BOSS_BlueSkyDragon",
+            "Level": 83,
+            "Level_Max": 83,
+            "Num": 1,
+            "Num_Max": 1
+          }
+        ]
+      }
+    ]
+  }
+]

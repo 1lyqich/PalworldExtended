@@ -1,0 +1,344 @@
+#!/usr/bin/env python3
+"""Publish Palworld Extended client updates to GitHub.
+
+Usage:
+  python tools/publish.py [--version X.Y.Z] [--notes "text"] [--no-push]
+                          [--game-dir PATH] [--skip-client] [--skip-installer]
+                          [--paks] [--paks-version N] [--raw-base URL] [--asset-base URL]
+
+What it does:
+  1. copies installer sources + built PWE_Setup.exe into the repo (installer/, dist/)
+  2. mirrors the mod "core" (scripts/configs/dlls, no paks) from the game dir into client/
+  3. hashes the 104 paks, and if they changed bumps paks-v<N> and uploads them as Release assets
+  4. regenerates manifest.txt (version, core list, pak list, launcher info)
+  5. git add/commit/push (unless --no-push)
+
+Token: env GITHUB_TOKEN or file C:/PalworldMods/pwe_github_token.txt
+(fine-grained PAT, access only to this repo, permission Contents: Read and write).
+"""
+import os, sys, json, hashlib, shutil, subprocess, datetime, urllib.request, urllib.error, urllib.parse, http.client
+
+REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GAME_DEFAULT = r"C:/Program Files (x86)/Steam/steamapps/common/Palworld"
+INSTALLER_SRC = r"C:/tmp/pwe_setup"
+TOKEN_FILE = r"C:/PalworldMods/pwe_github_token.txt"
+INSTALLER_FILES = ["setup.cpp", "setup.rc", "PWE_Setup.manifest", "app.ico", "make_icon.py", "build.sh"]
+GAME_BUILD = 6044
+GAME_EXE_SIZE = 158141000
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def sha256_file(path, buf=1 << 20):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while True:
+            b = f.read(buf)
+            if not b:
+                break
+            h.update(b)
+    return h.hexdigest()
+
+
+# ------------------------------------------------------------------ core file list
+def skip_pwe(rel, f):
+    low = f.lower()
+    if low.endswith((".log", ".bak", ".mirror")) or low.startswith("log"):
+        return True
+    if rel.split("/")[0] == "bridge":
+        return True
+    if f in ("diag_travadas.txt", "diag_travadas_anterior.txt", "diario_entregas.txt", "mesa_dump.txt"):
+        return True
+    return False
+
+
+def core_sources(game):
+    """rel (forward slashes) -> absolute source path. Mirrors build_client_pack.py payload minus paks."""
+    pal = os.path.join(game, "Pal")
+    cl = os.path.join(pal, "Binaries", "Win64")
+    ue = os.path.join(cl, "ue4ss")
+    mods = os.path.join(ue, "Mods")
+    out = {}
+
+    def add(rel, src):
+        out[rel] = src
+
+    def add_tree(rel_base, src_dir, skip=None):
+        for dp, dn, fn in os.walk(src_dir):
+            rel = os.path.relpath(dp, src_dir).replace("\\", "/")
+            for f in sorted(fn):
+                r = (rel + "/" + f) if rel != "." else f
+                if skip and skip(r, f):
+                    continue
+                add(rel_base + "/" + r, os.path.join(dp, f))
+
+    add("Pal/Binaries/Win64/dwmapi.dll", os.path.join(cl, "dwmapi.dll"))
+    for f in ["LICENSE", "MemberVariableLayout.ini", "UE4SS-settings.ini", "UE4SS.dll"]:
+        add("Pal/Binaries/Win64/ue4ss/" + f, os.path.join(ue, f))
+    add_tree("Pal/Binaries/Win64/ue4ss/UE4SS_SDK_Backends", os.path.join(ue, "UE4SS_SDK_Backends"))
+    for d in ["BPML_GenericFunctions", "BPModLoaderMod", "CheatManagerEnablerMod", "ConsoleCommandsMod",
+              "ConsoleEnablerMod", "Keybinds", "LineTraceMod", "SplitScreenMod", "shared"]:
+        add_tree("Pal/Binaries/Win64/ue4ss/Mods/" + d, os.path.join(mods, d))
+    add("Pal/Binaries/Win64/ue4ss/Mods/mods.txt", os.path.join(mods, "mods.txt"))
+    add("Pal/Binaries/Win64/ue4ss/Mods/PWE_config.lua", os.path.join(mods, "PWE_config.lua"))
+    ps = os.path.join(mods, "PalSchema")
+    add("Pal/Binaries/Win64/ue4ss/Mods/PalSchema/LICENSE", os.path.join(ps, "LICENSE"))
+    add("Pal/Binaries/Win64/ue4ss/Mods/PalSchema/enabled.txt", os.path.join(ps, "enabled.txt"))
+    for d in ["config", "dlls", "mods"]:
+        add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalSchema/" + d, os.path.join(ps, d))
+    pwe = os.path.join(mods, "PalworldExtended")
+    add("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/enabled.txt", os.path.join(pwe, "enabled.txt"))
+    add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts", os.path.join(pwe, "Scripts"), skip_pwe)
+    add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/dificuldades", os.path.join(pwe, "dificuldades"), skip_pwe)
+    add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalboxUI", os.path.join(mods, "PalboxUI"))
+    add_tree("Pal/Binaries/Win64/ue4ss/Mods/HUDLocator", os.path.join(mods, "HUDLocator"))
+    return out
+
+
+def list_paks(game):
+    d = os.path.join(game, "Pal", "Content", "Paks", "~mods")
+    return {f: os.path.join(d, f) for f in sorted(os.listdir(d)) if f.lower().endswith(".pak")}
+
+
+# ------------------------------------------------------------------ github api
+def token():
+    t = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not t and os.path.exists(TOKEN_FILE):
+        t = open(TOKEN_FILE, encoding="utf-8").read().strip()
+    return t
+
+
+def api(method, url, tok, body=None, ok=(200, 201)):
+    data = json.dumps(body).encode("utf-8") if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method)
+    req.add_header("Authorization", "Bearer " + tok)
+    req.add_header("Accept", "application/vnd.github+json")
+    req.add_header("User-Agent", "PWE-publish")
+    if data is not None:
+        req.add_header("Content-Type", "application/json")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+            if r.status not in ok:
+                raise RuntimeError("HTTP %d: %s" % (r.status, raw[:300]))
+            return json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise RuntimeError("HTTP %d %s: %s" % (e.code, url, e.read()[:300]))
+
+
+def upload_asset(upload_url, tok, name, path):
+    base = upload_url.split("{")[0] + "?name=" + urllib.parse.quote(name)
+    u = urllib.parse.urlparse(base)
+    size = os.path.getsize(path)
+    conn = http.client.HTTPSConnection(u.hostname, timeout=1800)
+    conn.putrequest("POST", u.path + ("?" + u.query if u.query else ""))
+    conn.putheader("Authorization", "Bearer " + tok)
+    conn.putheader("Accept", "application/vnd.github+json")
+    conn.putheader("User-Agent", "PWE-publish")
+    conn.putheader("Content-Type", "application/octet-stream")
+    conn.putheader("Content-Length", str(size))
+    conn.endheaders()
+    with open(path, "rb") as f:
+        while True:
+            chunk = f.read(1 << 20)
+            if not chunk:
+                break
+            conn.send(chunk)
+    resp = conn.getresponse()
+    body = resp.read()
+    conn.close()
+    if resp.status not in (200, 201):
+        raise RuntimeError("upload %s failed: HTTP %d %s" % (name, resp.status, body[:300]))
+    return json.loads(body)
+
+
+def ensure_release(repo, tok, tag, title, body):
+    r = api("GET", "https://api.github.com/repos/%s/releases/tags/%s" % (repo, tag), tok)
+    if r:
+        return r
+    log("creating release", tag)
+    return api("POST", "https://api.github.com/repos/%s/releases" % repo, tok,
+               {"tag_name": tag, "name": title, "body": body, "draft": False, "prerelease": False})
+
+
+def release_asset_names(repo, tok, rel_id):
+    names = set()
+    page = 1
+    while True:
+        items = api("GET", "https://api.github.com/repos/%s/releases/%d/assets?per_page=100&page=%d" % (repo, rel_id, page), tok) or []
+        for a in items:
+            names.add(a["name"])
+        if len(items) < 100:
+            break
+        page += 1
+    return names
+
+
+# ------------------------------------------------------------------ main
+def main():
+    args = sys.argv[1:]
+    opt = {"no_push": False, "skip_client": False, "skip_installer": False, "paks": False,
+           "version": None, "notes": None, "paks_version": None, "raw_base": None, "asset_base": None,
+           "game": GAME_DEFAULT}
+    i = 0
+    while i < len(args):
+        a = args[i]
+        if a == "--no-push":
+            opt["no_push"] = True
+        elif a == "--skip-client":
+            opt["skip_client"] = True
+        elif a == "--skip-installer":
+            opt["skip_installer"] = True
+        elif a == "--paks":
+            opt["paks"] = True
+        elif a in ("--version", "--notes", "--paks-version", "--raw-base", "--asset-base", "--game"):
+            opt[a[2:].replace("-", "_")] = args[i + 1]
+            i += 1
+        else:
+            raise SystemExit("unknown arg: " + a)
+        i += 1
+
+    repo_cfg = json.load(open(os.path.join(REPO_DIR, "repo.json"), encoding="utf-8"))
+    owner, name, branch = repo_cfg["owner"], repo_cfg["name"], repo_cfg["branch"]
+    repo_slug = "%s/%s" % (owner, name)
+    raw_base = (opt["raw_base"] or "https://raw.githubusercontent.com/%s/%s/%s/" % (owner, name, branch)).rstrip("/") + "/"
+
+    # ---- version / notes
+    ver_path = os.path.join(REPO_DIR, "VERSION")
+    version = (opt["version"] or open(ver_path, encoding="utf-8").read().strip())
+    if opt["version"]:
+        open(ver_path, "w", encoding="utf-8").write(version)
+    notes_path = os.path.join(REPO_DIR, "notes.txt")
+    if opt["notes"]:
+        notes = " ".join(opt["notes"].split())
+        open(notes_path, "w", encoding="utf-8").write(notes + "\n")
+    else:
+        notes = " ".join(open(notes_path, encoding="utf-8").read().split()) if os.path.exists(notes_path) else ""
+
+    # ---- installer sync
+    if not opt["skip_installer"]:
+        os.makedirs(os.path.join(REPO_DIR, "installer"), exist_ok=True)
+        os.makedirs(os.path.join(REPO_DIR, "dist"), exist_ok=True)
+        for f in INSTALLER_FILES:
+            src = os.path.join(INSTALLER_SRC, f)
+            if os.path.exists(src):
+                shutil.copy2(src, os.path.join(REPO_DIR, "installer", f))
+        exe = os.path.join(INSTALLER_SRC, "PWE_Setup.exe")
+        if os.path.exists(exe):
+            shutil.copy2(exe, os.path.join(REPO_DIR, "dist", "PWE_Setup.exe"))
+        log("installer synced")
+
+    # ---- client sync
+    client_dir = os.path.join(REPO_DIR, "client")
+    game = opt["game"]
+    core = {}
+    if not opt["skip_client"]:
+        src = core_sources(game)
+        if os.path.isdir(client_dir):
+            shutil.rmtree(client_dir)
+        copied = 0
+        total = 0
+        for rel, absp in src.items():
+            dst = os.path.join(client_dir, rel.replace("/", os.sep))
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copy2(absp, dst)
+            copied += 1
+            total += os.path.getsize(dst)
+        log("client synced: %d files, %.1f MB" % (copied, total / 1048576.0))
+        core = {rel: (absp, os.path.getsize(absp)) for rel, absp in src.items()}
+    else:
+        for dp, dn, fn in os.walk(client_dir):
+            for f in fn:
+                ap = os.path.join(dp, f)
+                rel = os.path.relpath(ap, client_dir).replace("\\", "/")
+                core[rel] = (ap, os.path.getsize(ap))
+        log("client kept as is: %d files" % len(core))
+
+    # ---- paks
+    state_path = os.path.join(REPO_DIR, "paks_state.json")
+    pv_path = os.path.join(REPO_DIR, "paks_version.txt")
+    old_state = json.load(open(state_path, encoding="utf-8")) if os.path.exists(state_path) else {"version": 0, "files": {}}
+    pv = int(open(pv_path, encoding="utf-8").read().strip()) if os.path.exists(pv_path) else 0
+    pak_files = list_paks(game)
+    log("hashing %d paks..." % len(pak_files))
+    pak_hashes = {}
+    pak_sizes = {}
+    for nm, ap in pak_files.items():
+        pak_hashes[nm] = sha256_file(ap)
+        pak_sizes[nm] = os.path.getsize(ap)
+    changed = opt["paks"] or (pak_hashes != old_state.get("files", {}))
+    tok = token()
+    if changed:
+        first = not old_state.get("files")
+        new_pv = int(opt["paks_version"]) if opt["paks_version"] else (pv if first else pv + 1)
+        log("paks CHANGED -> paks-v%d (%d files, %.1f MB)" % (new_pv, len(pak_hashes), sum(pak_sizes.values()) / 1048576.0))
+        if not opt["no_push"]:
+            if not tok:
+                raise SystemExit("GITHUB_TOKEN missing (env or %s)" % TOKEN_FILE)
+            rel = ensure_release(repo_slug, tok, "paks-v%d" % new_pv, "Paks v%d" % new_pv,
+                                 "Пак-моды клиента Palworld Extended (версия паков %d)" % new_pv)
+            have = release_asset_names(repo_slug, tok, rel["id"])
+            up = 0
+            for nm, ap in pak_files.items():
+                if nm in have:
+                    log("  skip (already uploaded):", nm)
+                    continue
+                upload_asset(rel["upload_url"], tok, nm, ap)
+                up += 1
+                log("  uploaded %3d/%d  %s (%.1f MB)" % (up, len(pak_files), nm, pak_sizes[nm] / 1048576.0))
+        pv = new_pv
+        open(pv_path, "w", encoding="utf-8").write(str(pv))
+        json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+    else:
+        log("paks unchanged (paks-v%d)" % pv)
+        if not os.path.exists(state_path):
+            json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+
+    asset_base = (opt["asset_base"] or "https://github.com/%s/releases/download/paks-v%d" % (repo_slug, pv)).rstrip("/")
+
+    # ---- manifest.txt
+    lines = ["PWE-MANIFEST 1", "version=" + version, "game_build=%d" % GAME_BUILD,
+             "game_exe_size=%d" % GAME_EXE_SIZE,
+             "released=" + datetime.date.today().isoformat(), "notes=" + notes,
+             "raw_base=" + raw_base, "paks_version=%d" % pv]
+    exe_path = os.path.join(REPO_DIR, "dist", "PWE_Setup.exe")
+    if os.path.exists(exe_path):
+        lines += ["launcher_version=" + version, "launcher_size=%d" % os.path.getsize(exe_path),
+                  "launcher_sha256=" + sha256_file(exe_path), "launcher_url=" + raw_base + "dist/PWE_Setup.exe"]
+    for rel in sorted(core):
+        ap, sz = core[rel]
+        lines.append("core=%s|%d|%s" % (sha256_file(ap), sz, rel))
+    for nm in sorted(pak_hashes):
+        lines.append("pak=%s|%d|%s|%s/%s" % (pak_hashes[nm], pak_sizes[nm], "Pal/Content/Paks/~mods/" + nm, asset_base, nm))
+    man_path = os.path.join(REPO_DIR, "manifest.txt")
+    open(man_path, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
+    log("manifest.txt: %d core, %d paks, version %s, paks-v%d, %.1f KB" % (len(core), len(pak_hashes), version, pv, os.path.getsize(man_path) / 1024.0))
+
+    # ---- git
+    if opt["no_push"]:
+        log("--no-push: skipping git commit/push")
+        return
+    if not tok:
+        raise SystemExit("GITHUB_TOKEN missing (env or %s)" % TOKEN_FILE)
+    subprocess.run(["git", "-C", REPO_DIR, "add", "-A"], check=True)
+    st = subprocess.run(["git", "-C", REPO_DIR, "status", "--porcelain"], capture_output=True, text=True).stdout.strip()
+    if st:
+        msg = "release v%s: %s" % (version, notes or "update")
+        subprocess.run(["git", "-C", REPO_DIR, "commit", "-m", msg], check=True)
+        log("committed:", msg)
+    else:
+        log("git: nothing to commit")
+    push_url = "https://x-access-token:%s@github.com/%s.git" % (tok, repo_slug)
+    r = subprocess.run(["git", "-C", REPO_DIR, "push", push_url, "HEAD:" + branch], capture_output=True, text=True)
+    if r.returncode != 0:
+        err = (r.stderr or "").replace(tok, "***")
+        raise SystemExit("git push failed: " + err[-600:])
+    log("pushed to %s (%s)" % (repo_slug, branch))
+
+
+if __name__ == "__main__":
+    main()

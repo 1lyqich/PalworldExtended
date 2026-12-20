@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "월드 버프 T1",
+    "PASSIVE_NAME_PXBuffT2": "월드 버프 T2",
+    "PASSIVE_NAME_PXBuffT3": "월드 버프 T3",
+    "PASSIVE_NAME_PXBuffT4": "월드 버프 T4",
+    "PASSIVE_NAME_PXBuffT5": "월드 버프 T5",
+    "PASSIVE_NAME_PXBuffT6": "월드 버프 T6",
+    "PASSIVE_NAME_PXBuffT7": "월드 버프 T7",
+    "PASSIVE_NAME_PXBuffT8": "월드 버프 T8",
+    "PASSIVE_NAME_PXBuffT9": "월드 버프 T9",
+    "PASSIVE_NAME_PXBuffT10": "월드 버프 T10",
+    "PASSIVE_NAME_PXBuffT11": "월드 버프 T11",
+    "PASSIVE_NAME_PXBuffT12": "월드 버프 T12",
+    "PASSIVE_NAME_PXBuffT13": "월드 버프 T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "공격력, 방어력, 최대 HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "공격력, 방어력, 최대 HP +{EffectValue1}%"
+  }
+}

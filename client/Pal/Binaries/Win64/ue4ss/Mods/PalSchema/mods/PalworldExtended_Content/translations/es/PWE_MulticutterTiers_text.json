@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "Multicortador de plasma divino",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "Planos del multicortador de plasma divino",
+    "ITEM_NAME_LaserMiningTool_God2": "Multicorte de plasma II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "Planos: Multicorte de plasma II",
+    "ITEM_NAME_LaserMiningTool_God3": "Multicorte de plasma III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "Planos: Multicorte de plasma III",
+    "ITEM_NAME_LaserMiningTool_God4": "Multicorte de plasma IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "Planos: Multicorte de plasma IV",
+    "ITEM_NAME_LaserMiningTool_God5": "Multicorte de plasma V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "Planos: Multicorte de plasma V",
+    "ITEM_NAME_LaserMiningTool_God6": "Multicorte de plasma VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "Planos: Multicorte de plasma VI",
+    "ITEM_NAME_LaserMiningTool_God7": "Multicorte de plasma VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "Planos: Multicorte de plasma VII",
+    "ITEM_NAME_LaserMiningTool_God8": "Multicorte de plasma VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "Planos: Multicorte de plasma VIII"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "Una versión divina del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God2": "Nivel II del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God3": "Nivel III del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God4": "Nivel IV del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God5": "Nivel V del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God6": "Nivel VI del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God7": "Nivel VII del multicortador de plasma.",
+    "ITEM_DESC_LaserMiningTool_God8": "Nivel VIII del multicortador de plasma."
+  }
+}

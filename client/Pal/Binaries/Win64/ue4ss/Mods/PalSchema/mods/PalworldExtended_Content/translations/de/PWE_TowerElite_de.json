@@ -1,0 +1,8 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXTowerElite": "Spießrutenlauf-Elite"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXTowerElite": "Angriff +{EffectValue1} %\r\nVerteidigung +{EffectValue2} %\r\nMax. LP +{EffectValue3}%"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "World Buff T1",
+    "PASSIVE_NAME_PXBuffT2": "World Buff T2",
+    "PASSIVE_NAME_PXBuffT3": "World Buff T3",
+    "PASSIVE_NAME_PXBuffT4": "World Buff T4",
+    "PASSIVE_NAME_PXBuffT5": "World Buff T5",
+    "PASSIVE_NAME_PXBuffT6": "World Buff T6",
+    "PASSIVE_NAME_PXBuffT7": "World Buff T7",
+    "PASSIVE_NAME_PXBuffT8": "World Buff T8",
+    "PASSIVE_NAME_PXBuffT9": "World Buff T9",
+    "PASSIVE_NAME_PXBuffT10": "World Buff T10",
+    "PASSIVE_NAME_PXBuffT11": "World Buff T11",
+    "PASSIVE_NAME_PXBuffT12": "World Buff T12",
+    "PASSIVE_NAME_PXBuffT13": "World Buff T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "Attack, defense and max HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "Attack, defense and max HP +{EffectValue1}%"
+  }
+}

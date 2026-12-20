@@ -1,0 +1,1204 @@
+{
+  "DT_CharacterUpgradeMasterDataTable": {
+    "1": {
+      "Rank": 1,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1,
+      "ResetRequiredMoney": 2
+    },
+    "2": {
+      "Rank": 2,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 10
+    },
+    "3": {
+      "Rank": 3,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 22
+    },
+    "4": {
+      "Rank": 4,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 3,
+      "ResetRequiredMoney": 40
+    },
+    "5": {
+      "Rank": 5,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 4,
+      "ResetRequiredMoney": 62
+    },
+    "6": {
+      "Rank": 6,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 90
+    },
+    "7": {
+      "Rank": 7,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 122
+    },
+    "8": {
+      "Rank": 8,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 6,
+      "ResetRequiredMoney": 160
+    },
+    "9": {
+      "Rank": 9,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 7,
+      "ResetRequiredMoney": 202
+    },
+    "10": {
+      "Rank": 10,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 250
+    },
+    "11": {
+      "Rank": 11,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 302
+    },
+    "12": {
+      "Rank": 12,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 9,
+      "ResetRequiredMoney": 360
+    },
+    "13": {
+      "Rank": 13,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 10,
+      "ResetRequiredMoney": 422
+    },
+    "14": {
+      "Rank": 14,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 490
+    },
+    "15": {
+      "Rank": 15,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 562
+    },
+    "16": {
+      "Rank": 16,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 12,
+      "ResetRequiredMoney": 640
+    },
+    "17": {
+      "Rank": 17,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 13,
+      "ResetRequiredMoney": 722
+    },
+    "18": {
+      "Rank": 18,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 810
+    },
+    "19": {
+      "Rank": 19,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 902
+    },
+    "20": {
+      "Rank": 20,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 15,
+      "ResetRequiredMoney": 1000
+    },
+    "21": {
+      "Rank": 21,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 16,
+      "ResetRequiredMoney": 1100
+    },
+    "22": {
+      "Rank": 22,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 1210
+    },
+    "23": {
+      "Rank": 23,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 1320
+    },
+    "24": {
+      "Rank": 24,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 18,
+      "ResetRequiredMoney": 1440
+    },
+    "25": {
+      "Rank": 25,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 19,
+      "ResetRequiredMoney": 1560
+    },
+    "26": {
+      "Rank": 26,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 1690
+    },
+    "27": {
+      "Rank": 27,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 1820
+    },
+    "28": {
+      "Rank": 28,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 1960
+    },
+    "29": {
+      "Rank": 29,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 21,
+      "ResetRequiredMoney": 2100
+    },
+    "30": {
+      "Rank": 30,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 22,
+      "ResetRequiredMoney": 2250
+    },
+    "31": {
+      "Rank": 31,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1,
+      "ResetRequiredMoney": 2400
+    },
+    "32": {
+      "Rank": 32,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 2560
+    },
+    "33": {
+      "Rank": 33,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 2720
+    },
+    "34": {
+      "Rank": 34,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 3,
+      "ResetRequiredMoney": 2890
+    },
+    "35": {
+      "Rank": 35,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 4,
+      "ResetRequiredMoney": 3060
+    },
+    "36": {
+      "Rank": 36,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 3240
+    },
+    "37": {
+      "Rank": 37,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 3420
+    },
+    "38": {
+      "Rank": 38,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 6,
+      "ResetRequiredMoney": 3610
+    },
+    "39": {
+      "Rank": 39,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 7,
+      "ResetRequiredMoney": 3800
+    },
+    "40": {
+      "Rank": 40,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 4000
+    },
+    "41": {
+      "Rank": 41,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 4200
+    },
+    "42": {
+      "Rank": 42,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 9,
+      "ResetRequiredMoney": 4410
+    },
+    "43": {
+      "Rank": 43,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 10,
+      "ResetRequiredMoney": 4620
+    },
+    "44": {
+      "Rank": 44,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 4840
+    },
+    "45": {
+      "Rank": 45,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 5060
+    },
+    "46": {
+      "Rank": 46,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 12,
+      "ResetRequiredMoney": 5290
+    },
+    "47": {
+      "Rank": 47,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 13,
+      "ResetRequiredMoney": 5520
+    },
+    "48": {
+      "Rank": 48,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 5760
+    },
+    "49": {
+      "Rank": 49,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 6000
+    },
+    "50": {
+      "Rank": 50,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 15,
+      "ResetRequiredMoney": 6250
+    },
+    "51": {
+      "Rank": 51,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 16,
+      "ResetRequiredMoney": 6500
+    },
+    "52": {
+      "Rank": 52,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 6760
+    },
+    "53": {
+      "Rank": 53,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 7020
+    },
+    "54": {
+      "Rank": 54,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 18,
+      "ResetRequiredMoney": 7290
+    },
+    "55": {
+      "Rank": 55,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 19,
+      "ResetRequiredMoney": 7560
+    },
+    "56": {
+      "Rank": 56,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 7840
+    },
+    "57": {
+      "Rank": 57,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 8120
+    },
+    "58": {
+      "Rank": 58,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 8410
+    },
+    "59": {
+      "Rank": 59,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 21,
+      "ResetRequiredMoney": 8700
+    },
+    "60": {
+      "Rank": 60,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 22,
+      "ResetRequiredMoney": 9000
+    },
+    "61": {
+      "Rank": 61,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1,
+      "ResetRequiredMoney": 9300
+    },
+    "62": {
+      "Rank": 62,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 9610
+    },
+    "63": {
+      "Rank": 63,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 9920
+    },
+    "64": {
+      "Rank": 64,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 3,
+      "ResetRequiredMoney": 10240
+    },
+    "65": {
+      "Rank": 65,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 4,
+      "ResetRequiredMoney": 10560
+    },
+    "66": {
+      "Rank": 66,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 10890
+    },
+    "67": {
+      "Rank": 67,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 11220
+    },
+    "68": {
+      "Rank": 68,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 6,
+      "ResetRequiredMoney": 11560
+    },
+    "69": {
+      "Rank": 69,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 7,
+      "ResetRequiredMoney": 11900
+    },
+    "70": {
+      "Rank": 70,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 12250
+    },
+    "71": {
+      "Rank": 71,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 12600
+    },
+    "72": {
+      "Rank": 72,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 9,
+      "ResetRequiredMoney": 12960
+    },
+    "73": {
+      "Rank": 73,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 10,
+      "ResetRequiredMoney": 13320
+    },
+    "74": {
+      "Rank": 74,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 13690
+    },
+    "75": {
+      "Rank": 75,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 14060
+    },
+    "76": {
+      "Rank": 76,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 12,
+      "ResetRequiredMoney": 14440
+    },
+    "77": {
+      "Rank": 77,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 13,
+      "ResetRequiredMoney": 14820
+    },
+    "78": {
+      "Rank": 78,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 15210
+    },
+    "79": {
+      "Rank": 79,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 15600
+    },
+    "80": {
+      "Rank": 80,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 15,
+      "ResetRequiredMoney": 16000
+    },
+    "81": {
+      "Rank": 81,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 16,
+      "ResetRequiredMoney": 16400
+    },
+    "82": {
+      "Rank": 82,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 16810
+    },
+    "83": {
+      "Rank": 83,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 17220
+    },
+    "84": {
+      "Rank": 84,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 18,
+      "ResetRequiredMoney": 17640
+    },
+    "85": {
+      "Rank": 85,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 19,
+      "ResetRequiredMoney": 18060
+    },
+    "86": {
+      "Rank": 86,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 18490
+    },
+    "87": {
+      "Rank": 87,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 18920
+    },
+    "88": {
+      "Rank": 88,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 19360
+    },
+    "89": {
+      "Rank": 89,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 21,
+      "ResetRequiredMoney": 19800
+    },
+    "90": {
+      "Rank": 90,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 22,
+      "ResetRequiredMoney": 20250
+    },
+    "91": {
+      "Rank": 91,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1,
+      "ResetRequiredMoney": 20700
+    },
+    "92": {
+      "Rank": 92,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 21160
+    },
+    "93": {
+      "Rank": 93,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 2,
+      "ResetRequiredMoney": 21620
+    },
+    "94": {
+      "Rank": 94,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 3,
+      "ResetRequiredMoney": 22090
+    },
+    "95": {
+      "Rank": 95,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 4,
+      "ResetRequiredMoney": 22560
+    },
+    "96": {
+      "Rank": 96,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 23040
+    },
+    "97": {
+      "Rank": 97,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 5,
+      "ResetRequiredMoney": 23520
+    },
+    "98": {
+      "Rank": 98,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 6,
+      "ResetRequiredMoney": 24010
+    },
+    "99": {
+      "Rank": 99,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 7,
+      "ResetRequiredMoney": 24500
+    },
+    "100": {
+      "Rank": 100,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 25000
+    },
+    "101": {
+      "Rank": 101,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 8,
+      "ResetRequiredMoney": 25500
+    },
+    "102": {
+      "Rank": 102,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 9,
+      "ResetRequiredMoney": 26010
+    },
+    "103": {
+      "Rank": 103,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 10,
+      "ResetRequiredMoney": 26520
+    },
+    "104": {
+      "Rank": 104,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 27040
+    },
+    "105": {
+      "Rank": 105,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 11,
+      "ResetRequiredMoney": 27560
+    },
+    "106": {
+      "Rank": 106,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 12,
+      "ResetRequiredMoney": 28090
+    },
+    "107": {
+      "Rank": 107,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 13,
+      "ResetRequiredMoney": 28620
+    },
+    "108": {
+      "Rank": 108,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 29160
+    },
+    "109": {
+      "Rank": 109,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 14,
+      "ResetRequiredMoney": 29700
+    },
+    "110": {
+      "Rank": 110,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 15,
+      "ResetRequiredMoney": 30250
+    },
+    "111": {
+      "Rank": 111,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 16,
+      "ResetRequiredMoney": 30800
+    },
+    "112": {
+      "Rank": 112,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 31360
+    },
+    "113": {
+      "Rank": 113,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 17,
+      "ResetRequiredMoney": 31920
+    },
+    "114": {
+      "Rank": 114,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 18,
+      "ResetRequiredMoney": 32490
+    },
+    "115": {
+      "Rank": 115,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 19,
+      "ResetRequiredMoney": 33060
+    },
+    "116": {
+      "Rank": 116,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 33640
+    },
+    "117": {
+      "Rank": 117,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 34220
+    },
+    "118": {
+      "Rank": 118,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 20,
+      "ResetRequiredMoney": 34810
+    },
+    "119": {
+      "Rank": 119,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 21,
+      "ResetRequiredMoney": 35400
+    },
+    "120": {
+      "Rank": 120,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 22,
+      "ResetRequiredMoney": 36000
+    },
+    "121": {
+      "Rank": 121,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 191,
+      "ResetRequiredMoney": 36600
+    },
+    "122": {
+      "Rank": 122,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 382,
+      "ResetRequiredMoney": 37210
+    },
+    "123": {
+      "Rank": 123,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 573,
+      "ResetRequiredMoney": 37820
+    },
+    "124": {
+      "Rank": 124,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 764,
+      "ResetRequiredMoney": 38440
+    },
+    "125": {
+      "Rank": 125,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 955,
+      "ResetRequiredMoney": 39060
+    },
+    "126": {
+      "Rank": 126,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1145,
+      "ResetRequiredMoney": 39690
+    },
+    "127": {
+      "Rank": 127,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1336,
+      "ResetRequiredMoney": 40320
+    },
+    "128": {
+      "Rank": 128,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1527,
+      "ResetRequiredMoney": 40960
+    },
+    "129": {
+      "Rank": 129,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1718,
+      "ResetRequiredMoney": 41600
+    },
+    "130": {
+      "Rank": 130,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1909,
+      "ResetRequiredMoney": 42250
+    },
+    "131": {
+      "Rank": 131,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 191,
+      "ResetRequiredMoney": 42900
+    },
+    "132": {
+      "Rank": 132,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 382,
+      "ResetRequiredMoney": 43560
+    },
+    "133": {
+      "Rank": 133,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 573,
+      "ResetRequiredMoney": 44220
+    },
+    "134": {
+      "Rank": 134,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 764,
+      "ResetRequiredMoney": 44890
+    },
+    "135": {
+      "Rank": 135,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 955,
+      "ResetRequiredMoney": 45560
+    },
+    "136": {
+      "Rank": 136,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1145,
+      "ResetRequiredMoney": 46240
+    },
+    "137": {
+      "Rank": 137,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1336,
+      "ResetRequiredMoney": 46920
+    },
+    "138": {
+      "Rank": 138,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1527,
+      "ResetRequiredMoney": 47610
+    },
+    "139": {
+      "Rank": 139,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1718,
+      "ResetRequiredMoney": 48300
+    },
+    "140": {
+      "Rank": 140,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1909,
+      "ResetRequiredMoney": 49000
+    },
+    "141": {
+      "Rank": 141,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 191,
+      "ResetRequiredMoney": 49700
+    },
+    "142": {
+      "Rank": 142,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 382,
+      "ResetRequiredMoney": 50410
+    },
+    "143": {
+      "Rank": 143,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 573,
+      "ResetRequiredMoney": 51120
+    },
+    "144": {
+      "Rank": 144,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 764,
+      "ResetRequiredMoney": 51840
+    },
+    "145": {
+      "Rank": 145,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 955,
+      "ResetRequiredMoney": 52560
+    },
+    "146": {
+      "Rank": 146,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1145,
+      "ResetRequiredMoney": 53290
+    },
+    "147": {
+      "Rank": 147,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1336,
+      "ResetRequiredMoney": 54020
+    },
+    "148": {
+      "Rank": 148,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1527,
+      "ResetRequiredMoney": 54760
+    },
+    "149": {
+      "Rank": 149,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1718,
+      "ResetRequiredMoney": 55500
+    },
+    "150": {
+      "Rank": 150,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1909,
+      "ResetRequiredMoney": 56250
+    },
+    "151": {
+      "Rank": 151,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 191,
+      "ResetRequiredMoney": 57000
+    },
+    "152": {
+      "Rank": 152,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 382,
+      "ResetRequiredMoney": 57760
+    },
+    "153": {
+      "Rank": 153,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 573,
+      "ResetRequiredMoney": 58520
+    },
+    "154": {
+      "Rank": 154,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 764,
+      "ResetRequiredMoney": 59290
+    },
+    "155": {
+      "Rank": 155,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 955,
+      "ResetRequiredMoney": 60060
+    },
+    "156": {
+      "Rank": 156,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1145,
+      "ResetRequiredMoney": 60840
+    },
+    "157": {
+      "Rank": 157,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1336,
+      "ResetRequiredMoney": 61620
+    },
+    "158": {
+      "Rank": 158,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1527,
+      "ResetRequiredMoney": 62410
+    },
+    "159": {
+      "Rank": 159,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1718,
+      "ResetRequiredMoney": 63200
+    },
+    "160": {
+      "Rank": 160,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1909,
+      "ResetRequiredMoney": 64000
+    },
+    "161": {
+      "Rank": 161,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 439,
+      "ResetRequiredMoney": 64800
+    },
+    "162": {
+      "Rank": 162,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 878,
+      "ResetRequiredMoney": 65610
+    },
+    "163": {
+      "Rank": 163,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1317,
+      "ResetRequiredMoney": 66420
+    },
+    "164": {
+      "Rank": 164,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 1756,
+      "ResetRequiredMoney": 67240
+    },
+    "165": {
+      "Rank": 165,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 2195,
+      "ResetRequiredMoney": 68060
+    },
+    "166": {
+      "Rank": 166,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 2635,
+      "ResetRequiredMoney": 68890
+    },
+    "167": {
+      "Rank": 167,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 3074,
+      "ResetRequiredMoney": 69720
+    },
+    "168": {
+      "Rank": 168,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 3513,
+      "ResetRequiredMoney": 70560
+    },
+    "169": {
+      "Rank": 169,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 3952,
+      "ResetRequiredMoney": 71400
+    },
+    "170": {
+      "Rank": 170,
+      "RequiredStaticItemId": "PalUpgradeStone",
+      "RequiredItemNum": 4391,
+      "ResetRequiredMoney": 72250
+    },
+    "171": {
+      "Rank": 171,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 439,
+      "ResetRequiredMoney": 73100
+    },
+    "172": {
+      "Rank": 172,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 878,
+      "ResetRequiredMoney": 73960
+    },
+    "173": {
+      "Rank": 173,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1317,
+      "ResetRequiredMoney": 74820
+    },
+    "174": {
+      "Rank": 174,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 1756,
+      "ResetRequiredMoney": 75690
+    },
+    "175": {
+      "Rank": 175,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 2195,
+      "ResetRequiredMoney": 76560
+    },
+    "176": {
+      "Rank": 176,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 2635,
+      "ResetRequiredMoney": 77440
+    },
+    "177": {
+      "Rank": 177,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 3074,
+      "ResetRequiredMoney": 78320
+    },
+    "178": {
+      "Rank": 178,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 3513,
+      "ResetRequiredMoney": 79210
+    },
+    "179": {
+      "Rank": 179,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 3952,
+      "ResetRequiredMoney": 80100
+    },
+    "180": {
+      "Rank": 180,
+      "RequiredStaticItemId": "PalUpgradeStone2",
+      "RequiredItemNum": 4391,
+      "ResetRequiredMoney": 81000
+    },
+    "181": {
+      "Rank": 181,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 439,
+      "ResetRequiredMoney": 81900
+    },
+    "182": {
+      "Rank": 182,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 878,
+      "ResetRequiredMoney": 82810
+    },
+    "183": {
+      "Rank": 183,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1317,
+      "ResetRequiredMoney": 83720
+    },
+    "184": {
+      "Rank": 184,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 1756,
+      "ResetRequiredMoney": 84640
+    },
+    "185": {
+      "Rank": 185,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 2195,
+      "ResetRequiredMoney": 85560
+    },
+    "186": {
+      "Rank": 186,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 2635,
+      "ResetRequiredMoney": 86490
+    },
+    "187": {
+      "Rank": 187,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 3074,
+      "ResetRequiredMoney": 87420
+    },
+    "188": {
+      "Rank": 188,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 3513,
+      "ResetRequiredMoney": 88360
+    },
+    "189": {
+      "Rank": 189,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 3952,
+      "ResetRequiredMoney": 89300
+    },
+    "190": {
+      "Rank": 190,
+      "RequiredStaticItemId": "PalUpgradeStone3",
+      "RequiredItemNum": 4391,
+      "ResetRequiredMoney": 90250
+    },
+    "191": {
+      "Rank": 191,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 439,
+      "ResetRequiredMoney": 91200
+    },
+    "192": {
+      "Rank": 192,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 878,
+      "ResetRequiredMoney": 92160
+    },
+    "193": {
+      "Rank": 193,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1317,
+      "ResetRequiredMoney": 93120
+    },
+    "194": {
+      "Rank": 194,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 1756,
+      "ResetRequiredMoney": 94090
+    },
+    "195": {
+      "Rank": 195,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 2195,
+      "ResetRequiredMoney": 95060
+    },
+    "196": {
+      "Rank": 196,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 2635,
+      "ResetRequiredMoney": 96040
+    },
+    "197": {
+      "Rank": 197,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 3074,
+      "ResetRequiredMoney": 97020
+    },
+    "198": {
+      "Rank": 198,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 3513,
+      "ResetRequiredMoney": 98010
+    },
+    "199": {
+      "Rank": 199,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 3952,
+      "ResetRequiredMoney": 99000
+    },
+    "200": {
+      "Rank": 200,
+      "RequiredStaticItemId": "PalUpgradeStone4",
+      "RequiredItemNum": 4391,
+      "ResetRequiredMoney": 100000
+    }
+  }
+}

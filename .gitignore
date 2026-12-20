@@ -1,0 +1,12 @@
+# build artifacts / temp
+*.obj
+*.res
+*.log
+*.new
+*.old
+__pycache__/
+*.pyc
+
+# tokens and local secrets (never commit)
+token*.txt
+*.pfx

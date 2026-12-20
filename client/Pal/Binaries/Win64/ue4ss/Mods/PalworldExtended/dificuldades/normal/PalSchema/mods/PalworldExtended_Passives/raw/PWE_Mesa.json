@@ -1,0 +1,584 @@
+{
+  "DT_OperatingTablePassiveSkillDataTable": {
+    "AutoHPRegeneRate_Passive": {
+      "PassiveSkill": "AutoHPRegeneRate_Passive",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "CoolTimeReduction_Down_1": {
+      "PassiveSkill": "CoolTimeReduction_Down_1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "CoolTimeReduction_Up_1": {
+      "PassiveSkill": "CoolTimeReduction_Up_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "CoolTimeReduction_Up_2": {
+      "PassiveSkill": "CoolTimeReduction_Up_2",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "CraftSpeed_down1": {
+      "PassiveSkill": "CraftSpeed_down1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "CraftSpeed_down2": {
+      "PassiveSkill": "CraftSpeed_down2",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "CraftSpeed_up1": {
+      "PassiveSkill": "CraftSpeed_up1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "CraftSpeed_up2": {
+      "PassiveSkill": "CraftSpeed_up2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "CraftSpeed_up3": {
+      "PassiveSkill": "CraftSpeed_up3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Deffence_down1": {
+      "PassiveSkill": "Deffence_down1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "Deffence_down2": {
+      "PassiveSkill": "Deffence_down2",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "Deffence_up1": {
+      "PassiveSkill": "Deffence_up1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "Deffence_up2": {
+      "PassiveSkill": "Deffence_up2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "Deffence_up2_2": {
+      "PassiveSkill": "Deffence_up2_2",
+      "Price": 25000,
+      "RequireItemId": "None"
+    },
+    "Deffence_up3": {
+      "PassiveSkill": "Deffence_up3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Aqua_1_PAL": {
+      "PassiveSkill": "ElementBoost_Aqua_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Dark_1_PAL": {
+      "PassiveSkill": "ElementBoost_Dark_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Dragon_1_PAL": {
+      "PassiveSkill": "ElementBoost_Dragon_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Earth_1_PAL": {
+      "PassiveSkill": "ElementBoost_Earth_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Fire_1_PAL": {
+      "PassiveSkill": "ElementBoost_Fire_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Ice_1_PAL": {
+      "PassiveSkill": "ElementBoost_Ice_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Leaf_1_PAL": {
+      "PassiveSkill": "ElementBoost_Leaf_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Normal_1_PAL": {
+      "PassiveSkill": "ElementBoost_Normal_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Thunder_1_PAL": {
+      "PassiveSkill": "ElementBoost_Thunder_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Aqua_1_PAL": {
+      "PassiveSkill": "ElementResist_Aqua_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Dark_1_PAL": {
+      "PassiveSkill": "ElementResist_Dark_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Dragon_1_PAL": {
+      "PassiveSkill": "ElementResist_Dragon_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Earth_1_PAL": {
+      "PassiveSkill": "ElementResist_Earth_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Fire_1_PAL": {
+      "PassiveSkill": "ElementResist_Fire_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Ice_1_PAL": {
+      "PassiveSkill": "ElementResist_Ice_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Leaf_1_PAL": {
+      "PassiveSkill": "ElementResist_Leaf_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Normal_1_PAL": {
+      "PassiveSkill": "ElementResist_Normal_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementResist_Thunder_1_PAL": {
+      "PassiveSkill": "ElementResist_Thunder_1_PAL",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "MoveSpeed_up_1": {
+      "PassiveSkill": "MoveSpeed_up_1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "MoveSpeed_up_2": {
+      "PassiveSkill": "MoveSpeed_up_2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "MoveSpeed_up_3": {
+      "PassiveSkill": "MoveSpeed_up_3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "MutationPal_Babysitter": {
+      "PassiveSkill": "MutationPal_Babysitter",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "MutationPal_ExplosionResist": {
+      "PassiveSkill": "MutationPal_ExplosionResist",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "MutationPal_Immortal": {
+      "PassiveSkill": "MutationPal_Immortal",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "MutationPal_Mutant": {
+      "PassiveSkill": "MutationPal_Mutant",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "NightOwl": {
+      "PassiveSkill": "NightOwl",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "Nocturnal": {
+      "PassiveSkill": "Nocturnal",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "NonKilling": {
+      "PassiveSkill": "NonKilling",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "Noukin": {
+      "PassiveSkill": "Noukin",
+      "Price": 25000,
+      "RequireItemId": "None"
+    },
+    "PAL_ALLAttack_down1": {
+      "PassiveSkill": "PAL_ALLAttack_down1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "PAL_ALLAttack_down2": {
+      "PassiveSkill": "PAL_ALLAttack_down2",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "PAL_ALLAttack_up1": {
+      "PassiveSkill": "PAL_ALLAttack_up1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_ALLAttack_up2": {
+      "PassiveSkill": "PAL_ALLAttack_up2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "PAL_ALLAttack_up3": {
+      "PassiveSkill": "PAL_ALLAttack_up3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "PAL_CorporateSlave": {
+      "PassiveSkill": "PAL_CorporateSlave",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_FullStomach_Down_1": {
+      "PassiveSkill": "PAL_FullStomach_Down_1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_FullStomach_Down_2": {
+      "PassiveSkill": "PAL_FullStomach_Down_2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "PAL_FullStomach_Down_3": {
+      "PassiveSkill": "PAL_FullStomach_Down_3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "PAL_FullStomach_Up_1": {
+      "PassiveSkill": "PAL_FullStomach_Up_1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "PAL_FullStomach_Up_2": {
+      "PassiveSkill": "PAL_FullStomach_Up_2",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "PAL_Sanity_Down_1": {
+      "PassiveSkill": "PAL_Sanity_Down_1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_Sanity_Down_2": {
+      "PassiveSkill": "PAL_Sanity_Down_2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "PAL_Sanity_Down_3": {
+      "PassiveSkill": "PAL_Sanity_Down_3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "PAL_Sanity_Up_1": {
+      "PassiveSkill": "PAL_Sanity_Up_1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "PAL_Sanity_Up_2": {
+      "PassiveSkill": "PAL_Sanity_Up_2",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "PAL_conceited": {
+      "PassiveSkill": "PAL_conceited",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_masochist": {
+      "PassiveSkill": "PAL_masochist",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_oraora": {
+      "PassiveSkill": "PAL_oraora",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_rude": {
+      "PassiveSkill": "PAL_rude",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PAL_sadist": {
+      "PassiveSkill": "PAL_sadist",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "PlayerSP_DecreaseRate_Passive": {
+      "PassiveSkill": "PlayerSP_DecreaseRate_Passive",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "Rare": {
+      "PassiveSkill": "Rare",
+      "Price": 5000000,
+      "RequireItemId": "None"
+    },
+    "ReloadSpeedUp_Passive": {
+      "PassiveSkill": "ReloadSpeedUp_Passive",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "RideJumpCount_Increase1": {
+      "PassiveSkill": "RideJumpCount_Increase1",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "RideJumpCount_Increase2": {
+      "PassiveSkill": "RideJumpCount_Increase2",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "SalePrice_Down_1": {
+      "PassiveSkill": "SalePrice_Down_1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "SalePrice_Up_1": {
+      "PassiveSkill": "SalePrice_Up_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "SalePrice_Up_2": {
+      "PassiveSkill": "SalePrice_Up_2",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "SelfDeathAddItemDrop_up_2": {
+      "PassiveSkill": "SelfDeathAddItemDrop_up_2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "SelfDeathAddItemDrop_up_3": {
+      "PassiveSkill": "SelfDeathAddItemDrop_up_3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Stamina_Down_1": {
+      "PassiveSkill": "Stamina_Down_1",
+      "Price": 1000,
+      "RequireItemId": "None"
+    },
+    "Stamina_Up_1": {
+      "PassiveSkill": "Stamina_Up_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "Stamina_Up_2": {
+      "PassiveSkill": "Stamina_Up_2",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "Stamina_Up_3": {
+      "PassiveSkill": "Stamina_Up_3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "SwimSpeed_up_1": {
+      "PassiveSkill": "SwimSpeed_up_1",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "SwimSpeed_up_2": {
+      "PassiveSkill": "SwimSpeed_up_2",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "SwimSpeed_up_3": {
+      "PassiveSkill": "SwimSpeed_up_3",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Test_PalEgg_HatchingSpeed_Up": {
+      "PassiveSkill": "Test_PalEgg_HatchingSpeed_Up",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "TrainerATK_UP_1": {
+      "PassiveSkill": "TrainerATK_UP_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "TrainerDEF_UP_1": {
+      "PassiveSkill": "TrainerDEF_UP_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "TrainerLogging_up1": {
+      "PassiveSkill": "TrainerLogging_up1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "TrainerMining_up1": {
+      "PassiveSkill": "TrainerMining_up1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "TrainerWorkSpeed_UP_1": {
+      "PassiveSkill": "TrainerWorkSpeed_UP_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "Vampire": {
+      "PassiveSkill": "Vampire",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "WorkSuitabilityAddRank_MonsterFarm_1": {
+      "PassiveSkill": "WorkSuitabilityAddRank_MonsterFarm_1",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "WorkSuitabilityAddRank_MonsterFarm_2": {
+      "PassiveSkill": "WorkSuitabilityAddRank_MonsterFarm_2",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_ATK": {
+      "PassiveSkill": "WorldTree_ATK",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_ATK_DEF": {
+      "PassiveSkill": "WorldTree_ATK_DEF",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_CraftSpeed": {
+      "PassiveSkill": "WorldTree_CraftSpeed",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_DEF": {
+      "PassiveSkill": "WorldTree_DEF",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_FullStomach": {
+      "PassiveSkill": "WorldTree_FullStomach",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_MoveSpeed": {
+      "PassiveSkill": "WorldTree_MoveSpeed",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "WorldTree_Sanity": {
+      "PassiveSkill": "WorldTree_Sanity",
+      "Price": 250000,
+      "RequireItemId": "None"
+    },
+    "Alien": {
+      "PassiveSkill": "Alien",
+      "Price": 5000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Aqua_2_PAL": {
+      "PassiveSkill": "ElementBoost_Aqua_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Dark_2_PAL": {
+      "PassiveSkill": "ElementBoost_Dark_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Dragon_2_PAL": {
+      "PassiveSkill": "ElementBoost_Dragon_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Earth_2_PAL": {
+      "PassiveSkill": "ElementBoost_Earth_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Fire_2_PAL": {
+      "PassiveSkill": "ElementBoost_Fire_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Ice_2_PAL": {
+      "PassiveSkill": "ElementBoost_Ice_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Leaf_2_PAL": {
+      "PassiveSkill": "ElementBoost_Leaf_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Normal_2_PAL": {
+      "PassiveSkill": "ElementBoost_Normal_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "ElementBoost_Thunder_2_PAL": {
+      "PassiveSkill": "ElementBoost_Thunder_2_PAL",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "EternalFlame": {
+      "PassiveSkill": "EternalFlame",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Invader": {
+      "PassiveSkill": "Invader",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Legend": {
+      "PassiveSkill": "Legend",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "MiniNushi": {
+      "PassiveSkill": "MiniNushi",
+      "Price": 50000,
+      "RequireItemId": "None"
+    },
+    "Nushi": {
+      "PassiveSkill": "Nushi",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Salvation": {
+      "PassiveSkill": "Salvation",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Witch": {
+      "PassiveSkill": "Witch",
+      "Price": 150000,
+      "RequireItemId": "None"
+    },
+    "Evolution": {
+      "PassiveSkill": "Evolution",
+      "Price": 5000000,
+      "RequireItemId": "None"
+    }
+  }
+}

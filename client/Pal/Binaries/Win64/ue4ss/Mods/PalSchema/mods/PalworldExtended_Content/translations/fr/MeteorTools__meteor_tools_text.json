@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "Pioche en météorite",
+    "ITEM_NAME_Axe_Meteor": "Hache en météorite",
+    "ITEM_NAME_Spear_Meteor": "Lance en météorite",
+    "ITEM_NAME_Armor_Meteor": "Armure en météorite",
+    "ITEM_NAME_Helmet_Meteor": "Casque en météorite",
+    "ITEM_NAME_Accessory_Meteor": "Anneau en météorite"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "Une pioche forgée à partir de fragments de météorite. Brise roches et minerais sans effort.",
+    "ITEM_DESC_Axe_Meteor": "Une hache forgée à partir de fragments de météorite. Abat les arbres sans effort.",
+    "ITEM_DESC_Spear_Meteor": "Une lance forgée avec 750 fragments de météorite. Bien plus puissante que tout le reste à ce stade.",
+    "ITEM_DESC_Armor_Meteor": "Armure légère forgée avec 750 fragments de météorite.",
+    "ITEM_DESC_Helmet_Meteor": "Un casque forgé avec 750 fragments de météorite. Visez un Pal sauvage pour voir ses vraies statistiques, ses talents et ses passifs.",
+    "ITEM_DESC_Accessory_Meteor": "Un anneau forgé avec 750 fragments de météorite. Attaque, butin et vitesse de travail."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "Mineur météorite",
+    "PASSIVE_NAME_PWELogging": "Bûcheron météorite",
+    "PASSIVE_NAME_PWEGather2": "Récolteur II",
+    "PASSIVE_NAME_PWEGather3": "Récolteur III",
+    "PASSIVE_NAME_PWEGather4": "Récolteur IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "Cueilleur météorite",
+    "PASSIVE_NAME_PWEGatherLaser": "Cueilleur laser",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "Meute météorite",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "Puissance météorite",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "Fortune météorite",
+    "PASSIVE_NAME_PWEMeteorRingWork": "Artisan météorite"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "Dégâts d'extraction +1000%",
+    "PASSIVE_DESC_PWELogging": "Dégâts d'abattage +1000%",
+    "PASSIVE_DESC_PWEGather2": "Rendement en bois et en pierre +50%",
+    "PASSIVE_DESC_PWEGather3": "Rendement en bois et en pierre +150%",
+    "PASSIVE_DESC_PWEGather4": "Rendement en bois et en pierre +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "Rendement en bois et en pierre +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "Rendement en bois et en pierre +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "Attaque du Pal partenaire +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "Attaque +{EffectValue1} %",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "Butin d'objets +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "Vitesse de travail +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "Pioche en météorite",
+    "NAME_RECIPE_Axe_Meteor": "Hache en météorite",
+    "NAME_RECIPE_Spear_Meteor": "Lance en météorite",
+    "NAME_RECIPE_Armor_Meteor": "Armure en météorite",
+    "NAME_RECIPE_Helmet_Meteor": "Casque en météorite",
+    "NAME_RECIPE_Accessory_Meteor": "Anneau en météorite"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "Une pioche forgée avec 100 fragments de météorite. Dégâts d'extraction +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "Une hache forgée avec 100 fragments de météorite. Dégâts d'abattage +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "Une lance forgée avec 750 fragments de météorite. Bien plus puissante que tout le reste à ce stade.",
+    "DESC_RECIPE_Armor_Meteor": "Armure légère forgée avec 750 fragments de météorite.",
+    "DESC_RECIPE_Helmet_Meteor": "Un casque forgé avec 750 fragments de météorite. Visez un Pal sauvage pour voir ses vraies statistiques, ses talents et ses passifs.",
+    "DESC_RECIPE_Accessory_Meteor": "Un anneau forgé avec 750 fragments de météorite. Attaque, butin et vitesse de travail."
+  }
+}

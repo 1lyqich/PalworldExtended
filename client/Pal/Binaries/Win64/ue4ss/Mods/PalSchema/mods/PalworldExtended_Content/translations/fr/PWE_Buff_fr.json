@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "Bonus du monde : T1",
+    "PASSIVE_NAME_PXBuffT2": "Bonus du monde : T2",
+    "PASSIVE_NAME_PXBuffT3": "Bonus du monde : T3",
+    "PASSIVE_NAME_PXBuffT4": "Bonus du monde : T4",
+    "PASSIVE_NAME_PXBuffT5": "Bonus du monde : T5",
+    "PASSIVE_NAME_PXBuffT6": "Bonus du monde : T6",
+    "PASSIVE_NAME_PXBuffT7": "Bonus du monde : T7",
+    "PASSIVE_NAME_PXBuffT8": "Bonus du monde : T8",
+    "PASSIVE_NAME_PXBuffT9": "Bonus du monde : T9",
+    "PASSIVE_NAME_PXBuffT10": "Bonus du monde : T10",
+    "PASSIVE_NAME_PXBuffT11": "Bonus du monde : T11",
+    "PASSIVE_NAME_PXBuffT12": "Bonus du monde : T12",
+    "PASSIVE_NAME_PXBuffT13": "Bonus du monde : T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "Attaque, défense et PV max +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "Attaque, défense et PV max +{EffectValue1}%"
+  }
+}

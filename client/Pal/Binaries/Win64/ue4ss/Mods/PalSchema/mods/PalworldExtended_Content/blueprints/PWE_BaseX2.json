@@ -1,0 +1,25 @@
+{
+  "BP_PalGameSetting_C": {
+    "BaseCampAreaRange": 7000.0,
+    "BaseCampExtraWorkAreaRange": 14000.0,
+    "BaseCampPalCombatRange_AddCampRange": 4000.0,
+    "BaseCampFoliageWorkableRange": 100.0,
+    "SpawnerDisableDistanceCM_FromBaseCamp": 8500.0
+  },
+  "BP_BuildObject_PalBoxV2_C": {
+    "AreaRange": {
+      "RelativeScale3D": {
+        "X": 140.0,
+        "Y": 140.0,
+        "Z": 200.0
+      }
+    },
+    "AreaRange1": {
+      "RelativeScale3D": {
+        "X": 140.0,
+        "Y": 140.0,
+        "Z": 200.0
+      }
+    }
+  }
+}

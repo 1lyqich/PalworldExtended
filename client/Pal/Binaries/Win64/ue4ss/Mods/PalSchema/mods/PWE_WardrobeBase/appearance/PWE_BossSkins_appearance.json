@@ -1,0 +1,202 @@
+{
+  "GYM_Head_Grass": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip035.ABP_HeadEquip035_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip035.ABP_HeadEquip035_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassBoss001/SK_NPC_Outfit_GrassBoss001_ALL.SK_NPC_Outfit_GrassBoss001_ALL"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassBoss001/SK_NPC_Outfit_GrassBoss001_ALL.SK_NPC_Outfit_GrassBoss001_ALL"
+      }
+    ]
+  },
+  "GYM_Head_Forest": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip037.ABP_HeadEquip037_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip037.ABP_HeadEquip037_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestBoss001.SK_NPC_ForestBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestBoss001.SK_NPC_ForestBoss001"
+      }
+    ]
+  },
+  "GYM_Head_Desert": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip039.ABP_HeadEquip039_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip039.ABP_HeadEquip039_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertBoss001.SK_NPC_DesertBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertBoss001.SK_NPC_DesertBoss001"
+      }
+    ]
+  },
+  "GYM_Head_Electric": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip036.ABP_HeadEquip036_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip036.ABP_HeadEquip036_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricBoss001.SK_NPC_ElectricBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricBoss001.SK_NPC_ElectricBoss001"
+      }
+    ]
+  },
+  "GYM_Head_Snow": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip038.ABP_HeadEquip038_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip038.ABP_HeadEquip038_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowBoss001.SK_NPC_SnowBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowBoss001.SK_NPC_SnowBoss001"
+      }
+    ]
+  },
+  "GYM_Head_Sakurajima": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip040.ABP_HeadEquip040_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip040.ABP_HeadEquip040_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaBoss001.SK_NPC_SakurajimaBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaBoss001.SK_NPC_SakurajimaBoss001"
+      }
+    ]
+  },
+  "HeadEquip048": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip048.ABP_HeadEquip048_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip048.ABP_HeadEquip048_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaBoss001.SK_NPC_SorajimaBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaBoss001.SK_NPC_SorajimaBoss001"
+      }
+    ]
+  },
+  "HeadEquip049": {
+    "ABPAssetMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip049.ABP_HeadEquip049_C"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Blueprint/Character/Player/HairAttachAccessory/ABP_HeadEquip049.ABP_HeadEquip049_C"
+      }
+    ],
+    "HairAttachSocketNameMap": [],
+    "IsHairAttachAccessory": false,
+    "Type": "Equipment",
+    "SkeletalMeshMap": [
+      {
+        "Key": "TypeA",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeBoss001.SK_NPC_WorldTreeBoss001"
+      },
+      {
+        "Key": "TypeB",
+        "Value": "/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeBoss001.SK_NPC_WorldTreeBoss001"
+      }
+    ]
+  }
+}

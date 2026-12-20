@@ -1,0 +1,904 @@
+{
+  "DT_ItemLotteryDataTable": {
+    "6593": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6594": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6595": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6596": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6597": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6598": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6599": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6600": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6601": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6602": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6603": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6604": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6605": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6606": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6607": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6608": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6880": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6881": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6882": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6883": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6884": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6885": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6886": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6887": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6888": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6889": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6890": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6891": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6892": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6893": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6894": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6895": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6896": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6897": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6898": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6899": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6900": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6901": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6902": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6903": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6904": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6905": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6906": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6907": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6955": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6956": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6957": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6958": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6959": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6960": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6961": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6962": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6963": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6964": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6965": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6966": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6967": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6968": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6969": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "6970": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7242": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7243": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7244": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7245": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7246": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7247": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7248": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7249": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7250": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7251": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7252": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7253": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7254": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7255": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7256": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7257": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7258": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7259": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7260": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7261": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7262": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7263": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7264": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7265": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7266": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7267": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7268": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7269": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7317": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7318": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7319": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7320": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7321": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7322": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7323": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7324": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7325": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7326": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7327": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7328": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7329": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7330": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7331": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7332": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7604": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7605": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7606": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7607": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7608": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7609": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7610": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7611": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7612": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7613": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7614": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7615": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7616": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7617": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7618": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7619": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7620": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7621": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7622": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7623": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7624": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7625": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7626": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7627": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7628": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7629": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7630": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7631": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7679": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7680": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7681": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7682": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7683": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7684": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7685": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7686": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7687": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7688": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7689": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7690": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7691": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7692": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7693": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7694": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7966": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7967": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7968": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7969": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7970": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7971": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7972": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7973": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7974": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7975": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7976": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7977": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7978": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7979": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7980": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7981": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7982": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7983": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7984": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7985": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7986": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7987": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7988": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7989": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7990": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7991": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7992": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "7993": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8041": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8042": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8043": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8044": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8045": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8046": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8047": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8048": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8049": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8050": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8051": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8052": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8053": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8054": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8055": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8056": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8328": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8329": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8330": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8331": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8332": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8333": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8334": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8335": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8336": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8337": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8338": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8339": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8340": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8341": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8342": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8343": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8344": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8345": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8346": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8347": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8348": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8349": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8350": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8351": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8352": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8353": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8354": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8355": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8356": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8357": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8358": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8359": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8360": {
+      "FieldName": "PWE_Recycler_Unused",
+      "WeightInSlot": 0.0
+    }
+  }
+}

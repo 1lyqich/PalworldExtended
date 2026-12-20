@@ -1,0 +1,5168 @@
+{
+  "DT_ItemShopCreateData": {
+    "Vagrant_Trader_1_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wood",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 36,
+          "ProductNum": 1,
+          "Stock": 500
+        },
+        {
+          "StaticItemId": "Wood_Fine",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 50
+        },
+        {
+          "StaticItemId": "Stone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 36,
+          "ProductNum": 1,
+          "Stock": 500
+        },
+        {
+          "StaticItemId": "CopperOre",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 20
+        }
+      ]
+    },
+    "Vagrant_Trader_1_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Pan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 20
+        }
+      ]
+    },
+    "Vagrant_Trader_1_3": {
+      "productDataArray": [
+        {
+          "StaticItemId": "PalSphere",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 100
+        },
+        {
+          "StaticItemId": "PalSphere_Mega",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1380,
+          "ProductNum": 1,
+          "Stock": 20
+        },
+        {
+          "StaticItemId": "PalSphere_Giga",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2670,
+          "ProductNum": 1,
+          "Stock": 10
+        }
+      ]
+    },
+    "Desert_Shop_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Blueprint_Head005_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head007_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head008_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head009_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head014_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head017_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip025_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FurArmorHeat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FurArmorCold",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Musket",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 29820,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Ruby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Sapphire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Eemerald",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Diamond",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 45000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_03",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 37500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_04",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 22500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_05",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 15000,
+          "ProductNum": 1,
+          "Stock": -1
+        }
+      ]
+    },
+    "Volcano_Shop_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Blueprint_Head001_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head002_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head006_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head010_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip026_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip031_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip032_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FurArmorHeat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MakeshiftHandgun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 41910,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Ruby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Sapphire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Eemerald",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Diamond",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 45000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_03",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 37500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_04",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 22500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_05",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 15000,
+          "ProductNum": 1,
+          "Stock": -1
+        }
+      ]
+    },
+    "Caravan_Shop_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ReinforcedArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1110,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSphere",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalOil",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TomatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LettuceSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PotatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CarrotSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OnionSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Tomato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Lettuce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Cloth",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Medicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LuxuryMedicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_3": {
+      "productDataArray": [
+        {
+          "StaticItemId": "ExplosiveBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7650,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LaserBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FlamethrowerBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GrenadeBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1410,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GatlingBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MissileBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9720,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PotatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CarrotSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OnionSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Cloth2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7920,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Poppy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_4": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 0,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_5": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_6": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Deer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 540,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_IceDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1050,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Eagle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_BerryGoat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 510,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_7": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Deer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 540,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_IceDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1050,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Eagle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_BerryGoat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 510,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SwordCutlassFish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1800,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_OctopusGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_JellyfishFairy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 750,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_JellyfishGhost",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 750,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_IceCrocodile",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 750,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_CowPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 570,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SakuraSaurus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_GrassMammoth",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3000,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_8": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_9": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_10": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ExplosiveBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7650,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FlamethrowerBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_11": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ExplosiveBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7650,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FlamethrowerBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MissileBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9720,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GrenadeBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1410,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GatlingBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MeteorBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1080,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "EnergyLauncherBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 6570,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LaserGatlingBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 330,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ChargeLaserRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5220,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OverheatRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "EnergyShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2970,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalDopingShotBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WidePenetrateShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23490,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricArcAssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 11730,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BeamLauncherBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 40980,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyBowArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5190,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkySubmachineGunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3060,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 11610,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyAssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyGrenadeLauncherBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 11910,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LaserBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ReinforcedArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1110,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SFArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3330,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_12": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_13": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TomatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Tomato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Lettuce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LettuceSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_14": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TomatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Tomato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Lettuce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LettuceSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Mushroom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CaveMushroom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PoisonMushroom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2400,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PotatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CarrotSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Carrot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OnionSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Onion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_15": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_16": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Narcotic",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 16200,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Medicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 18540,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_17": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Narcotic",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 16200,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Medicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 18540,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LuxuryMedicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_High",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 37800,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_18": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_19": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MushroomSoup",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2520,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishFairy_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3960,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishGhost_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2160,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_20": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MushroomSoup",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2520,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishFairy_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3960,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishGhost_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2160,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Seafood_Salada",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerLocoMoco",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerStew",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3810,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_21": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MushroomSoup",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2520,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishFairy_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3960,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishGhost_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2160,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Seafood_Salada",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerLocoMoco",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerStew",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3810,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Curry",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 6120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MeatAndPotatoes",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2880,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_22": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_23": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_24": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalOil",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CatMage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CaptainPenguin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_ColorfulBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_PlantSlime",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_25": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalOil",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CatMage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CaptainPenguin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_ColorfulBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_PlantSlime",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_PinkRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_MopBaby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_NegativeOctopus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_RaijinDaughter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_LizardMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Dungeon_Shop_01": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    }
+  },
+  "DT_ItemShopCreateData_Common": {
+    "Vagrant_Trader_1_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wood",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 36,
+          "ProductNum": 1,
+          "Stock": 500
+        },
+        {
+          "StaticItemId": "Wood_Fine",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 50
+        },
+        {
+          "StaticItemId": "Stone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 36,
+          "ProductNum": 1,
+          "Stock": 500
+        },
+        {
+          "StaticItemId": "CopperOre",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 20
+        }
+      ]
+    },
+    "Vagrant_Trader_1_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Pan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 20
+        }
+      ]
+    },
+    "Vagrant_Trader_1_3": {
+      "productDataArray": [
+        {
+          "StaticItemId": "PalSphere",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 100
+        },
+        {
+          "StaticItemId": "PalSphere_Mega",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1380,
+          "ProductNum": 1,
+          "Stock": 20
+        },
+        {
+          "StaticItemId": "PalSphere_Giga",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2670,
+          "ProductNum": 1,
+          "Stock": 10
+        }
+      ]
+    },
+    "Desert_Shop_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Blueprint_Head005_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head007_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head008_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head009_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head014_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head017_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip025_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FurArmorHeat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FurArmorCold",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Musket",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 29820,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Ruby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Sapphire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Eemerald",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Diamond",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 45000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_03",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 37500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_04",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 22500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_05",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 15000,
+          "ProductNum": 1,
+          "Stock": -1
+        }
+      ]
+    },
+    "Volcano_Shop_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Blueprint_Head001_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head002_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head006_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Head010_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip026_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip031_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_HeadEquip032_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FurArmorHeat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MakeshiftHandgun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 41910,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Ruby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Sapphire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Eemerald",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "Diamond",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 45000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30000,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_03",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 37500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_04",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 22500,
+          "ProductNum": 1,
+          "Stock": -1
+        },
+        {
+          "StaticItemId": "PalItem_ToSell_05",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 15000,
+          "ProductNum": 1,
+          "Stock": -1
+        }
+      ]
+    },
+    "Caravan_Shop_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ReinforcedArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1110,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSphere",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_2": {
+      "productDataArray": [
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalOil",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TomatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LettuceSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PotatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CarrotSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OnionSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Tomato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Lettuce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Cloth",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Medicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LuxuryMedicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_3": {
+      "productDataArray": [
+        {
+          "StaticItemId": "ExplosiveBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7650,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LaserBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FlamethrowerBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GrenadeBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1410,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GatlingBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MissileBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9720,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PotatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CarrotSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OnionSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Cloth2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7920,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Poppy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_4": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 0,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_5": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_6": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Deer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 540,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_IceDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1050,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Eagle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_BerryGoat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 510,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_7": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Deer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 540,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_IceDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1050,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Eagle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_BerryGoat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 510,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SwordCutlassFish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1800,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_OctopusGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_JellyfishFairy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 750,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_JellyfishGhost",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 750,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_IceCrocodile",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 750,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_CowPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 570,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SakuraSaurus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_GrassMammoth",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3000,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_8": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_9": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_10": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ExplosiveBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7650,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FlamethrowerBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_11": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ExplosiveBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7650,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FlamethrowerBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MissileBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9720,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GrenadeBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1410,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "GatlingBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MeteorBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1080,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "EnergyLauncherBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 6570,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LaserGatlingBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 330,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ChargeLaserRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5220,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OverheatRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2760,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "EnergyShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2970,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalDopingShotBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 270,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WidePenetrateShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 23490,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricArcAssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 11730,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BeamLauncherBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 40980,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyBowArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5190,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkySubmachineGunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3060,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 11610,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyAssaultRifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkyGrenadeLauncherBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 11910,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LaserBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ReinforcedArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1110,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SFArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3330,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_12": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_13": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TomatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Tomato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Lettuce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LettuceSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_14": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TomatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 90,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Tomato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Lettuce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 240,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LettuceSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Mushroom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CaveMushroom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PoisonMushroom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2400,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PotatoSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potato",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "CarrotSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 180,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Carrot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "OnionSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Onion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_15": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_16": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Narcotic",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 16200,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Medicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 18540,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_17": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Narcotic",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 16200,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Medicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 18540,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LuxuryMedicines",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_High",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 37800,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_18": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_19": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MushroomSoup",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2520,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishFairy_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3960,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishGhost_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2160,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_20": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MushroomSoup",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2520,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishFairy_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3960,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishGhost_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2160,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Seafood_Salada",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerLocoMoco",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerStew",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3810,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_21": {
+      "productDataArray": [
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MushroomSoup",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2520,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishFairy_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3960,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JellyfishGhost_jelly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2160,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Seafood_Salada",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerLocoMoco",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "DeerStew",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 3810,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Curry",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 6120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MeatAndPotatoes",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2880,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_22": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_23": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_24": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalOil",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CatMage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CaptainPenguin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_ColorfulBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_PlantSlime",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Caravan_Shop_25": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalOil",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CatMage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_CaptainPenguin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_ColorfulBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_PlantSlime",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_PinkRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_MopBaby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_NegativeOctopus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_RaijinDaughter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalItem_LizardMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Dungeon_Shop_01": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Meat_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 300,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Egg",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 450,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 420,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Meat_LazyCatfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 660,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Milk",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Poison",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Arrow_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RoughBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HandgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 120,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "RifleBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 840,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ShotgunBullet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 990,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Berries",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 150,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "BerrySeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 30,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WheatSeeds",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 60,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wheat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 210,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Herbs",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2340,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Opium",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 9360,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Potion_Low",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 8460,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "JamBun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1260,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Omelet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1740,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "MarinatedMushrooms",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1440,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Wool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Leather",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Bone",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Horn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 600,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalFluid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "FireOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "IceOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "ElectricOrgan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Venom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 900,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    }
+  }
+}

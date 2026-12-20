@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "雕像祝福：探索者",
+    "PASSIVE_NAME_PXRelicB": "雕像祝福：獵人",
+    "PASSIVE_NAME_PXRelicM": "精通祝福",
+    "PASSIVE_NAME_PXRelicP": "雕像祝福：獵人（帕魯）",
+    "PASSIVE_NAME_PXRelicC": "雕像祝福：家園",
+    "PASSIVE_NAME_PXConquerCD": "征服者：快速恢復",
+    "PASSIVE_NAME_PXAwakenWork": "覺醒勞工"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "墜落傷害 -{EffectValue1}%\r\n斧頭對樹木的傷害 +{EffectValue2}%\r\n鎬對岩石的傷害 +{EffectValue3}%\r\n最大負重 +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "攻擊+{EffectValue1}%\r\n夥伴帕魯攻擊 +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "斧頭對樹木的傷害 +{EffectValue1}%\r\n鎬對岩石的傷害 +{EffectValue2}%\r\n木材和石頭產量 +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "攻擊+{EffectValue1}%",
+    "PASSIVE_DESC_PXRelicC": "據點帕魯：攻擊 +{EffectValue1}%，防禦 +{EffectValue2}%，\r\n最大HP +{EffectValue3}%，工作速度 +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "角色主動技能冷卻時間 -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "工作速度 +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "使用球時提升捕獲力。\r\nExtended：據點帕魯：每級攻擊 +1%",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "讓玩家更不容易飢餓。\r\nExtended：每級最大負重 +1,000",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "提升玩家游泳速度，並減少游泳時的精力消耗。\r\nExtended：每級敵人物品掉落 +2.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "讓揹包中的食物更不容易腐壞。\r\nExtended：據點帕魯：每級防禦 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "提升玩家的跳躍力。\r\nExtended：據點帕魯：每級最大HP +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "提升玩家滑翔速度，並減少滑翔時的精力消耗。\r\nExtended：據點帕魯：每級工作速度 +4%",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "提升玩家攀爬速度，並減少攀爬時的精力消耗。\r\nExtended：每級墜落傷害 -5%",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "讓玩家更不容易陷入異常狀態。\r\nExtended：每級斧頭對樹木的傷害 +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "減少騎乘奔跑時的精力消耗。\r\nExtended：每級鎬對岩石的傷害 +10%",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "投出的球會追蹤目標。\r\nExtended：每級幸運帕魯機率 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "提升獲得的經驗。（部分額外經驗例外）\r\nExtended：每級捕食者帕魯機率 +1.5%",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "提升野生帕魯擁有更好被動技能的機率。\r\nExtended：每級捕食者帕魯掉落 +5%",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "提升玩家的移動速度。\r\nExtended：每級你和夥伴帕魯攻擊 +2%"
+  }
+}

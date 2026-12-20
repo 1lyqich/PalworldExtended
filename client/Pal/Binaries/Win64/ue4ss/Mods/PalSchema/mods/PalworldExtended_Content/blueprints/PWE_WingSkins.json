@@ -1,0 +1,15 @@
+{
+ "/Game/Pal/Blueprint/Equipment/Glider/BP_WingGlider": {
+  "GliderMaxSpeed": 1000.0,
+  "JetpackInitialSpeed": 220.0,
+  "JetpackMaxSpeedAscend": 200.0,
+  "JetpackMaxSpeedDescend": 280.0,
+  "JetpackAscendableSpeed": 110.0,
+  "JetpackBoostAcceleration": 1400.0,
+  "JetpackBoostMaxSpeedAscend": 380.0,
+  "JetpackBoostMaxSpeedDescend": 380.0,
+  "JetpackFuelItemId": "WingGlider_Fuel",
+  "JetpackFuelConsumptionPerSecond": 50.0,
+  "JetpackBoostFuelConsumptionPerSecond": 100.0
+ }
+}

@@ -1,0 +1,3141 @@
+{
+  "DT_CharacterTeamMissionDataTable": {
+    "Dungeon_Grass": {
+      "RecommendedStrength": 37500,
+      "RequiredSeconds": 1200,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Forest": {
+      "RecommendedStrength": 84000,
+      "RequiredSeconds": 1200,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Volcano": {
+      "RecommendedStrength": 216000,
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Desert": {
+      "RecommendedStrength": 313500,
+      "RequiredSeconds": 1800,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Snow": {
+      "RecommendedStrength": 429000,
+      "RequiredSeconds": 2400,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_Sakurajima": {
+      "RecommendedStrength": 562500,
+      "RequiredSeconds": 2400,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_DarkIsland": {
+      "RecommendedStrength": 714000,
+      "RequiredSeconds": 2400,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SkyIsland": {
+      "RecommendedStrength": 883500,
+      "RequiredSeconds": 2400,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_WorldTree": {
+      "RecommendedStrength": 1276500,
+      "RequiredSeconds": 2400,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_GrassHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_ForestHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_VolcanoHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_DesertHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SnowHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SakurajimaHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_DarkIslandHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_SkyIslandHard": {
+      "RecommendedStrength": 2400000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    },
+    "Dungeon_WorldTreeHard": {
+      "RecommendedStrength": 3150000,
+      "RequiredSeconds": 3000,
+      "RequiredElementType": "EPalElementType::None",
+      "RequiredElementNum": 0
+    }
+  },
+  "DT_ItemLotteryDataTable": {
+    "2041": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2042": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2043": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2044": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2045": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2046": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2047": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2048": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2049": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2050": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2051": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2052": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2053": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2054": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2055": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2056": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2057": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2058": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2059": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2060": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2061": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2062": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2063": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2064": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2065": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2066": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2067": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2068": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2069": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2070": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2071": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2072": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2073": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2074": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2075": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2076": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2077": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2078": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2079": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2080": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2081": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2082": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2083": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2084": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2085": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2086": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2087": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2088": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2089": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2090": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2091": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2092": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2093": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2094": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2095": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2096": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2097": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2098": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2099": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2100": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2101": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2102": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2103": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2104": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2105": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2106": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2107": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2108": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2109": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2110": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2111": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2112": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2113": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2114": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2115": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2116": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2117": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2118": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2119": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2120": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2121": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2122": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2123": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2124": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2125": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2126": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2127": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2128": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2129": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2130": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2131": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2132": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2133": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2134": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2135": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2136": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2137": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2138": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2139": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2140": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2141": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2142": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2143": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2144": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2145": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2146": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2147": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2148": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2149": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2150": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2151": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2152": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2153": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2154": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2155": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2156": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2157": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2158": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2159": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2160": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2161": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2162": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2163": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2164": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2165": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2166": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2167": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2168": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2169": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2170": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2171": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2172": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2173": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2174": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2175": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2176": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2177": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2178": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2179": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2180": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2181": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2182": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2183": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2184": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2185": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2186": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2187": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2188": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2189": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2190": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2191": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2192": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2193": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2194": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2195": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2196": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2197": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2198": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2199": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2200": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2201": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2202": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2203": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2204": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2205": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2206": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2207": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2208": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2209": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2210": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "2211": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8672": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8673": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8674": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8675": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8676": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8677": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8678": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8679": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8680": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8681": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8682": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8683": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8684": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8685": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8686": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8687": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8688": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8689": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8690": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8691": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8692": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8693": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8694": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8695": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8696": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8697": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8698": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8699": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8700": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8701": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8702": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8703": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8704": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8705": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8706": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8707": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8708": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8709": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8710": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8711": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8712": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8713": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8714": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8715": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8716": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8717": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8718": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8719": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8720": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8721": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8722": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8723": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8724": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8725": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8726": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8727": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8728": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8729": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8730": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8731": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8732": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8733": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8734": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8735": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8736": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8737": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8738": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8739": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8740": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8741": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8742": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8743": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8744": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8745": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8746": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8747": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8748": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8749": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8750": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8751": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8752": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8753": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8754": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8755": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8756": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8757": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8758": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8759": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8760": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8761": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8762": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8763": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8764": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8765": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8766": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8767": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8768": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8769": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8770": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8771": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8772": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8773": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8774": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8775": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8776": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8777": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8778": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8779": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8780": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "8781": {
+      "FieldName": "PWE_EX_Unused",
+      "WeightInSlot": 0.0
+    },
+    "PWE_EX_Dungeon_Grass_01_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 1000,
+      "MaxNum": 1000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_02_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 2,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_03_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 2,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_04_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_05_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_06_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_07_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_08_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Grass_09_01": {
+      "FieldName": "Expedition_Grass",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_01_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 2000,
+      "MaxNum": 2000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_02_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_03_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_04_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_05_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_06_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_07_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_08_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 2,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_09_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Forest_10_01": {
+      "FieldName": "Expedition_Forest",
+      "SlotNo": 10,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AncientParts3",
+      "MinNum": 56,
+      "MaxNum": 80,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_01_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 3000,
+      "MaxNum": 3000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_02_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_03_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_04_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_05_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_06_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_07_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_08_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Volcano_09_01": {
+      "FieldName": "Expedition_Volcano",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 2,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_01_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 4000,
+      "MaxNum": 4000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_02_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_03_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_04_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_05_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_06_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_07_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_08_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 4,
+      "MaxNum": 4,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_09_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 2,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Desert_10_01": {
+      "FieldName": "Expedition_Desert",
+      "SlotNo": 10,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AncientParts3",
+      "MinNum": 104,
+      "MaxNum": 120,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_01_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 5000,
+      "MaxNum": 5000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_02_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 10,
+      "MaxNum": 10,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_03_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 10,
+      "MaxNum": 10,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_04_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 9,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_05_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 9,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_06_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 9,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_07_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 9,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_08_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_09_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Snow_10_01": {
+      "FieldName": "Expedition_Snow",
+      "SlotNo": 10,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AncientParts3",
+      "MinNum": 120,
+      "MaxNum": 136,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_01_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 6000,
+      "MaxNum": 6000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_02_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 16,
+      "MaxNum": 16,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_03_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 16,
+      "MaxNum": 16,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_04_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 11,
+      "MaxNum": 11,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_05_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 11,
+      "MaxNum": 11,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_06_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 11,
+      "MaxNum": 11,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_07_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 11,
+      "MaxNum": 11,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_08_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 6,
+      "MaxNum": 6,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_09_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_Sakurajima_10_01": {
+      "FieldName": "Expedition_Sakurajima",
+      "SlotNo": 10,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AncientParts3",
+      "MinNum": 136,
+      "MaxNum": 160,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_01_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 7000,
+      "MaxNum": 7000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_02_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 24,
+      "MaxNum": 24,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_03_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 24,
+      "MaxNum": 24,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_04_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 13,
+      "MaxNum": 13,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_05_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 13,
+      "MaxNum": 13,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_06_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 13,
+      "MaxNum": 13,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_07_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 13,
+      "MaxNum": 13,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_08_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_09_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIsland_10_01": {
+      "FieldName": "Expedition_DarkIsland",
+      "SlotNo": 10,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AncientParts3",
+      "MinNum": 160,
+      "MaxNum": 176,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_01_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 8000,
+      "MaxNum": 8000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_02_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 36,
+      "MaxNum": 36,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_03_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 36,
+      "MaxNum": 36,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_04_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 15,
+      "MaxNum": 15,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_05_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 15,
+      "MaxNum": 15,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_06_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 15,
+      "MaxNum": 15,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_07_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 15,
+      "MaxNum": 15,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_08_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 8,
+      "MaxNum": 8,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIsland_09_01": {
+      "FieldName": "Expedition_SkyIsland",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_01_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 9000,
+      "MaxNum": 9000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_02_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 55,
+      "MaxNum": 55,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_03_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 55,
+      "MaxNum": 55,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_04_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 17,
+      "MaxNum": 17,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_05_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 17,
+      "MaxNum": 17,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_06_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 17,
+      "MaxNum": 17,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_07_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 17,
+      "MaxNum": 17,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_08_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AffectionFruit_01",
+      "MinNum": 9,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_09_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_10_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 10,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_11_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 11,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalCrystal_Ex",
+      "MinNum": 8,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_12_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 12,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "AncientParts2",
+      "MinNum": 3,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_13_01": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 13,
+      "WeightInSlot": 50.0,
+      "StaticItemId": "PalSummon_DarkMechaDragon_Parts",
+      "MinNum": 1,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_13_02": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 13,
+      "WeightInSlot": 50.0,
+      "StaticItemId": "PalSummon_LegendDeer_Parts",
+      "MinNum": 1,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTree_13_03": {
+      "FieldName": "Expedition_WorldTree",
+      "SlotNo": 13,
+      "WeightInSlot": 50.0,
+      "StaticItemId": "PalSummon_KingBahamut_Dragon_Parts",
+      "MinNum": 1,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_01_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 10000,
+      "MaxNum": 10000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_02_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 6,
+      "MaxNum": 6,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_03_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 6,
+      "MaxNum": 6,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_04_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 30,
+      "MaxNum": 30,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_05_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 30,
+      "MaxNum": 30,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_06_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 30,
+      "MaxNum": 30,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_07_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 30,
+      "MaxNum": 30,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_08_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_GrassHard_09_01": {
+      "FieldName": "Expedition_Grass_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 2,
+      "MaxNum": 2,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_01_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 11000,
+      "MaxNum": 11000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_02_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 10,
+      "MaxNum": 10,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_03_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 10,
+      "MaxNum": 10,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_04_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 35,
+      "MaxNum": 35,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_05_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 35,
+      "MaxNum": 35,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_06_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 35,
+      "MaxNum": 35,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_07_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 35,
+      "MaxNum": 35,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_08_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_ForestHard_09_01": {
+      "FieldName": "Expedition_Forest_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 3,
+      "MaxNum": 3,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_01_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 12000,
+      "MaxNum": 12000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_02_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 15,
+      "MaxNum": 15,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_03_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 15,
+      "MaxNum": 15,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_04_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 40,
+      "MaxNum": 40,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_05_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 40,
+      "MaxNum": 40,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_06_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 40,
+      "MaxNum": 40,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_07_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 40,
+      "MaxNum": 40,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_08_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_VolcanoHard_09_01": {
+      "FieldName": "Expedition_Volcano_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 4,
+      "MaxNum": 4,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_01_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 13000,
+      "MaxNum": 13000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_02_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 24,
+      "MaxNum": 24,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_03_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 24,
+      "MaxNum": 24,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_04_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 45,
+      "MaxNum": 45,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_05_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 45,
+      "MaxNum": 45,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_06_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 45,
+      "MaxNum": 45,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_07_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 45,
+      "MaxNum": 45,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_08_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DesertHard_09_01": {
+      "FieldName": "Expedition_Desert_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_01_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 14000,
+      "MaxNum": 14000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_02_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 39,
+      "MaxNum": 39,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_03_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 39,
+      "MaxNum": 39,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_04_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 50,
+      "MaxNum": 50,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_05_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 50,
+      "MaxNum": 50,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_06_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 50,
+      "MaxNum": 50,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_07_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 50,
+      "MaxNum": 50,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_08_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SnowHard_09_01": {
+      "FieldName": "Expedition_Snow_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 6,
+      "MaxNum": 6,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_01_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 15000,
+      "MaxNum": 15000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_02_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 62,
+      "MaxNum": 62,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_03_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 62,
+      "MaxNum": 62,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_04_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 55,
+      "MaxNum": 55,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_05_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 55,
+      "MaxNum": 55,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_06_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 55,
+      "MaxNum": 55,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_07_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 55,
+      "MaxNum": 55,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_08_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SakurajimaHard_09_01": {
+      "FieldName": "Expedition_Sakurajima_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 7,
+      "MaxNum": 7,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_01_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 16000,
+      "MaxNum": 16000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_02_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 98,
+      "MaxNum": 98,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_03_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 98,
+      "MaxNum": 98,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_04_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 60,
+      "MaxNum": 60,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_05_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 60,
+      "MaxNum": 60,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_06_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 60,
+      "MaxNum": 60,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_07_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 60,
+      "MaxNum": 60,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_08_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_DarkIslandHard_09_01": {
+      "FieldName": "Expedition_DarkIsland_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 8,
+      "MaxNum": 8,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_01_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 17000,
+      "MaxNum": 17000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_02_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 157,
+      "MaxNum": 157,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_03_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 157,
+      "MaxNum": 157,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_04_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 65,
+      "MaxNum": 65,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_05_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 65,
+      "MaxNum": 65,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_06_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 65,
+      "MaxNum": 65,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_07_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 65,
+      "MaxNum": 65,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_08_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_SkyIslandHard_09_01": {
+      "FieldName": "Expedition_SkyIsland_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 9,
+      "MaxNum": 9,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_01_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "Money",
+      "MinNum": 18000,
+      "MaxNum": 18000,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_02_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 2,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "DogCoin",
+      "MinNum": 250,
+      "MaxNum": 250,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_03_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 3,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BattleTicket",
+      "MinNum": 250,
+      "MaxNum": 250,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_04_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 4,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone",
+      "MinNum": 70,
+      "MaxNum": 70,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_05_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 5,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone2",
+      "MinNum": 70,
+      "MaxNum": 70,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_06_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 6,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone3",
+      "MinNum": 70,
+      "MaxNum": 70,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_07_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 7,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PalUpgradeStone4",
+      "MinNum": 70,
+      "MaxNum": 70,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_08_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 8,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveReroll",
+      "MinNum": 5,
+      "MaxNum": 5,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "PWE_EX_Dungeon_WorldTreeHard_09_01": {
+      "FieldName": "Expedition_WorldTree_Hard",
+      "SlotNo": 9,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "PWE_PassiveEnhancer",
+      "MinNum": 10,
+      "MaxNum": 10,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    }
+  }
+}

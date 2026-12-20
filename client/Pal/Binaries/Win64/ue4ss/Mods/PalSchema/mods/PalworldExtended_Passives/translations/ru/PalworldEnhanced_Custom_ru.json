@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "Божественное благословение II",
+    "PASSIVE_NAME_GodBlessingG3": "Божественное благословение III",
+    "PASSIVE_NAME_GodBlessingG4": "Божественное благословение IV",
+    "PASSIVE_NAME_GodBlessing": "Божественное благословение",
+    "PASSIVE_NAME_EvolutionG2": "Эволюция II",
+    "PASSIVE_NAME_EvolutionG3": "Эволюция III",
+    "PASSIVE_NAME_EvolutionG4": "Эволюция IV",
+    "PASSIVE_NAME_Evolution": "Эволюция",
+    "PASSIVE_NAME_MasterOfMastersG2": "Мастер мастеров II",
+    "PASSIVE_NAME_MasterOfMastersG3": "Мастер мастеров III",
+    "PASSIVE_NAME_MasterOfMastersG4": "Мастер мастеров IV",
+    "PASSIVE_NAME_MasterOfMasters": "Мастер мастеров"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "Атака +{EffectValue1}%\r\nЗащита +{EffectValue2}%\r\nМакс. ЗДР +{EffectValue3}%\r\nСкорость работы +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "Атака +{EffectValue1}%\r\nЗащита +{EffectValue2}%\r\nСкорость движения +{EffectValue3}%\r\nМакс. выносливость +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "Атака игрока +{EffectValue1}%\r\nЗащита игрока +{EffectValue2}%\r\nМакс. ЗДР игрока +{EffectValue3}%\r\nСкорость атаки игрока +{EffectValue4}% (скорость натяжения лука / скорость ближнего боя)"
+  }
+}

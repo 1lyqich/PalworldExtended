@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "God Blessing II",
+    "PASSIVE_NAME_GodBlessingG3": "God Blessing III",
+    "PASSIVE_NAME_GodBlessingG4": "God Blessing IV",
+    "PASSIVE_NAME_GodBlessing": "God Blessing",
+    "PASSIVE_NAME_EvolutionG2": "Evolution II",
+    "PASSIVE_NAME_EvolutionG3": "Evolution III",
+    "PASSIVE_NAME_EvolutionG4": "Evolution IV",
+    "PASSIVE_NAME_Evolution": "Evolution",
+    "PASSIVE_NAME_MasterOfMastersG2": "MasterOfMasters II",
+    "PASSIVE_NAME_MasterOfMastersG3": "MasterOfMasters III",
+    "PASSIVE_NAME_MasterOfMastersG4": "MasterOfMasters IV",
+    "PASSIVE_NAME_MasterOfMasters": "MasterOfMasters"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "Attack +{EffectValue1}%\r\nDefense +{EffectValue2}%\r\nMax HP +{EffectValue3}%\r\nWork Speed +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "Attack +{EffectValue1}%\r\nDefense +{EffectValue2}%\r\nMovement Speed +{EffectValue3}%\r\nMax Stamina +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "Player Attack +{EffectValue1}%\r\nPlayer Defense +{EffectValue2}%\r\nPlayer Max HP +{EffectValue3}%\r\nPlayer Attack Speed +{EffectValue4}% (bow charge speed / melee attack speed)"
+  }
+}

@@ -1,0 +1,4797 @@
+{
+  "DT_ItemShopCreateData": {
+    "Arena_Shop_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "HeadEquip051",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 80,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip062",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 80,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip059",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 80,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip060",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 80,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip058",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 80,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip061",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 80,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip057",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_CoolTimeReduction_Up_1",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_Stamina_Up_1",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_MoveSpeed_up_2",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_SwimSpeed_up_2",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_SalePrice_Up_1",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_AutoHPRegeneRate_Passive",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalPassiveSkillChange_ReloadSpeedUp_Passive",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalGenderReverse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 35,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "LvUP_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_AncientArmor_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_AncientHelmet_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_BeamLauncher_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_DroneLauncher_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_ElectricArcAssaultRifle_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Shield_07_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_SkyBeamSword_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_WidePenetrateShotgun_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_YakushimaBlade003_God",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 10000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_hp_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_hp_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_attack_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_attack_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_stamina_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_stamina_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_weight_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_weight_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_workspeed_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_workspeed_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NightBlueHorse_Neutral",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RockBeast",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RockBeast_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteTiger",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteTiger_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SmallYeti",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Yeti",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Yeti_Grass",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CandleGhost",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_VenusFlytrap",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KingBahamut",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KingBahamut_Dragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassGolem",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassGolem_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Anubis",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Sekhmet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ScorpionMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ScorpionMan_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CubeTurtle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CubeTurtle_Neutral",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BadCatgirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MimicDog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DarkAlien",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteAlienDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlueberryFairy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GhostRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GhostRabbit_Grass",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlackPuppy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlackPuppy_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MysteryMask",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceNarwhal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceNarwhal_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassRabbitMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrimGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GoldenHorse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SifuDog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SumoDog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteDeer_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlackMetalDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WingGolem",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WingGolem_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteShieldDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlueThunderHorse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LongCat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ElecSnail",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ElecSnail_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DandelionGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BrownRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_HoodGhost",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ElecLizard",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_OniGhostGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KingSunfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KingSunfish_Thunder",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SleeveRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GhostDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GhostDragon_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThunderFluffyBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RedFlowerBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FoxExorcist",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LotusDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ClownRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThiefBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SnakeGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MushroomLady",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LanternButler",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MoonChild",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MonochromeQueen",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KabukiMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DomeArmorDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ElecPanda",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LilyQueen",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LilyQueen_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThunderDragonMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Horus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Horus_Water",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlackGriffon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MoonQueen",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SnowTigerBeastman",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlueSkyDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Mothman",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlowerPrince",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NightLady",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NightLady_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DarkMechaDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LegendDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SaintCentaur",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlackCentaur",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceHorse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceHorse_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PoseidonOrca",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_JetDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_YakushimaBoss002",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 100,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Medal_Shop_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "UnlockEquipmentSlot_Accessory_01",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 250,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "UnlockEquipmentSlot_Accessory_02",
+          "ProductType": "EPalItemShopProductType::OnlyPurchaseOne",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip033",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip029",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip056",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip027",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip030",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip024",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip023",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip052",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip053",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 125,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Fruit_hp_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Fruit_attack_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Fruit__defense_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_hp_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_stamina_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_attack_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_workspeed_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Elixir_weight_02",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Rankup_1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 250,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Rankup_2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Rankup_3",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Rankup_4",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_EmitFlame",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Watering",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Seeding",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_GenerateElectricity",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Handcraft",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Collection",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Deforest",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Mining",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_ProductMedicine",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Cool",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_Transport",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "WorkSuitability_AddTicket_MonsterFarm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Accessory_God_Golden",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Accessory_God_Gaia",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Accessory_God_Cursed",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Blueprint_Accessory_God_Warrior",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 2000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SheepBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PinkCat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ChickenPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Carbunclo",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BluePlatypus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BluePlatypus_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CuteFox",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlyingManta",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlyingManta_Thunder",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WoolFox",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KendoFrog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KendoFrog_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LeafMomonga",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Ganesha",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PlantSlime",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SamuraiDog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CloverFairy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Hedgehog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Hedgehog_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NegativeKoala",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Penguin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Penguin_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CaptainPenguin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CaptainPenguin_Black",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WizardOwl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Alpaca",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KingAlpaca",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_KingAlpaca_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DreamDemon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Monkey",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Monkey_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NightFox",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LavaGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlameBambi",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Bastet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Bastet_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Boar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Kitsunebi",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Kitsunebi_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NegativeOctopus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NegativeOctopus_Neutral",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CuteMole",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Deer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Deer_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Garm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BerryGoat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BerryGoat_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MopBaby",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MopKing",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_TentacleTurtle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_TentacleTurtle_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SweetsSheep",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SweetsSheep_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CowPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlueDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BlueDragon_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ElecCat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Kelpie",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Kelpie_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PinkRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PinkRabbit_Grass",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_JellyfishFairy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_JellyfishGhost",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ClioneTwins",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_OctopusGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_OctopusGirl_Neutral",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Eagle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GhostBlackCat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_HawkBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CatBat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ColorfulBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Kirin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Kirin_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SharkKid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SharkKid_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Werewolf",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Werewolf_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DarkCrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlameBuffalo",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FluffyBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LittleBriarRose",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CuteButterfly",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ElecPomeranian",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FairyDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FairyDragon_Water",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BirdDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_BirdDragon_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CatVampire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_VioletFairy",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SoldierBee",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_QueenBee",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PinkLizard",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NaughtyCat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PurpleSpider",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 500,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_AcidRain",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_AirBlade",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_AirCanon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Apocalypse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_AquaJet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_BeamSlicer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_BlastCanon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_BlizzardLance",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_BubbleShot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_BubbleShower",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ChargeCanon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Commet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_CommetRain",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_CreepingBubble",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_CrossWind",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkCanon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkLegion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkPulse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DarkWave",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DiamondFall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DiversionLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DoubleIcicleThrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DragonBreath",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DragonCanon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DragonMeteor",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_DragonWave",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ElecWave",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Eruption",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FireBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FireBlast",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FireSeed",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FlameFunnel",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FlameWall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Flamethrower",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FlareArrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FlareTornado",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_FrostBreath",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_GhostFlame",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_GrassTornado",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_GravityShot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_HolyBlast",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_HydroPump",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_HydroSlicer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_HyperBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IceAge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IceBlade",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IceMissile",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IceWall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IcicleLine",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IciclePierce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_IcicleThrow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Inferno",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_LightningStrike",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_LineGeyser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_LineThunder",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_LockonLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_MudShot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PoisonFog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PoisonShot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PowerBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PowerShot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PredatorBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PredatorLockon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_PredatorWave",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Psychokinesis",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RadiantBarrage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RaidCutter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RangeThunder",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ReflectiveShuriken",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RipTide",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RockBeat",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RockLance",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RootAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_RootLance",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SandTornado",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SandTwister",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SeaGush",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SeedMachinegun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SeedMine",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SelfDestruct",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SelfExplosion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ShadowBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ShokeiLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SolarBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SpecialCutter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SpreadPulse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_StarMine",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_StoneShotgun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThreeCommet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThreeThunder",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThrowRock",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThunderBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThunderFunnel",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThunderRain",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThunderSpear",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_ThunderStorm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Thunderbolt",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Tremor",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_TriSpark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_WallSplash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_WaterBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_WaterGun",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_WindBurst",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_WindCutter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_WindEdge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_SelfDestruct_Bee",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Alpaca_Tackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_AmaterasuWolf_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_AmaterasuWolf_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_AmaterasuWolf_Dark_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_AmaterasuWolf_Dark_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_AmaterasuWolf_Dark_DarkCharge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_AmaterasuWolf_FireCharge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Anubis_GroundPunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Anubis_LowRoundKick",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Anubis_Tackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Baphomet_Dark_DarkKite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Baphomet_SwallowKite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BirdDragon_FireBreath",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BirdDragon_Ice_IceBreath",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlackCentaur_TwoSpearRushes",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlackGriffon_TackleLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlackGriffon_TackleLaser2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlackMetalDragon_FirePunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlackPuppy_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlackPuppy_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BluePlatypus_Toboggan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlueSkyDragon_DrainStorm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlueSkyDragon_SweepBreath",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlueSkyDragon_Tossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlueThunderHorse_FlashDash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_BlueThunderHorse_Tossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Boar_Tackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_CaptainPenguin_Black_BodySlide_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_CaptainPenguin_BodySlide",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ChickenPal_ChickenPeck",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ClownRabbit_TrickShow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_CubeTurtle_CubePress",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_CubeTurtle_Neutral_HolyPress",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_CuteMole_DiggingAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkAlien_JumpScractch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkCrow_TelePoke",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkMechaDragon_BeamSlash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkMechaDragon_ConvergentBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkMechaDragon_FunnelLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkMechaDragon_SetFunnel",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkMechaDragon_WarpComet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DarkScorpion_Pierce",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Deer_Ground_DirtyHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Deer_PushupHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DomeArmorDragon_ExplosiveMissile",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_DrillGame_ShellAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Eagle_GlidingNail",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ElecPanda_ElecScratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ElecPanda_GatlingAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ElecPomeranian_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ElecPomeranian_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ElecSnail_ShellCharge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FairyDragon_FairyTornado",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FeatherOstrich_Tossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FengyunDeeper_CloudTempest",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FengyunDeeper_Electric_ThunderTempest",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FireKirin_Dark_DarkTossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FireKirin_Tackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FlameBuffalo_FlameHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FlowerDinosaur_Electric_ThunderWhip",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FlowerDinosaur_Whip",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FlowerPrince_PoisonGasDance",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_FlowerPrince_PoisonGasTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Garm_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Garm_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GhostAnglerfish_Fire_SweepBait_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GhostAnglerfish_SweepBait",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GhostBeast_Tossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GhostDragon_PhosphorousBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GhostDragon_TailSlash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GoldenHorse_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GoldenHorse_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GoldenHorse_StoneDash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Gorilla_GroundPunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Gorilla_Ground_EarthPunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassGolem_ArmCannon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassGolem_Dark_DarkArmCannon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassGolem_RocketPunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassMinotaur_BullRush",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassMinotaur_BullRush_Lower",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassMinotaur_Ice_BullRush",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassMinotaur_Ice_BullRush_Lower",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassPanda_Electric_ElectricPunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassPanda_MusclePunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrassRabbitMan_GrassRoundKick",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Grassmammoth_Earthquake",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GrimGirl_BrutalMachete",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GuardianDog_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_GuardianDog_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_HawkBird_Storm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_HerculesBeetle_BeetleTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Horus_FlareBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Horus_PerfectStorm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Horus_Water_AquaStorm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_IceCrocodile_SpitAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_IceDeer_IceHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_IceHorse_Dark_DarkBladeAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_IceHorse_IceBladeAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_IceNarwhal_JumpingHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_JetDragon_JumpBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingAlpaca_BodyPress",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingAlpaca_Ice_IcePress",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingBahamut_AirCrash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingBahamut_ArmSmash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingWhale_AquaBlade",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingWhale_AquaTornado",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingWhale_Breaching",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingWhale_HomingBubble",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingWhale_Maelstrom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_KingWhale_WaveTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Kirin_Ice_IceTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Kirin_LightningTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LanternButler_LanternFlame",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LeafMomonga_SomerSault",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LegendDeer_RadiantPurge_Otomo",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LegendDeer_RadiantWingRush",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LegendDeer_WarpPillarBurst",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LilyQueen_LilyHealing",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LilyQueen_WindBarrier",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_LotusDragon_LotusBloom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Manticore_InfernoStrike",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_MonochromeQueen_BalletJump",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_MoonQueen_IceMoonBlade",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_MoonQueen_MoonBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_MoonQueen_MoonBlade",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Mothman_GiantSpore",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Mothman_SporeScatter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_MummyPal_MummyAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_MysteryMask_LifeSteal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NaughtyCat_CatPress",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightBlueHorse_DeathStep",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightBlueHorse_Neutral_AirStep",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightBlueHorse_Neutral_Tossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightBlueHorse_Tossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightLady_FlameNightmare",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightLady_WarpBeam",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_NightLady_WarpBeam_Straight",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_PandaGirl_RapidKick",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_PinkCat_CatPunch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Plesiosaur_LongBreath",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_PoseidonOrca_TorrentLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_PurpleSpider_SpiderRaid",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_QueenBee_SpinLance",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_RedArmorBird_TriplePeck",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_RedFlowerBird_JumpKick",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_RobinHood_BowSnipe",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_RockBeast_Ice_IceHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_RockBeast_RockHorn",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Ronin_Iai",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Ronin_Iai_PartnerSkill",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SaintCentaur_OneSpearRushes",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SakuraSaurus_SideTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SakuraSaurus_Water_SplashTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SamuraiDog_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SamuraiDog_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SamuraiDog_DashSlash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ScorpionMan_Erectric_UpperThunder",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Sekhmet_RollingScratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Sekhmet_SomersaultScratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SheepBall_Roll",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SifuDog_Counter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SnakeGirl_SnakeShot",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SnowTigerBeastman_SnowImpact",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SnowTigerBeastman_TrampleSlash",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SoldierBee_NeedleLance",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_StuffedShark_HiddenWeapon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_SumoDog_SumoStomp",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_TentacleTurtle_HydroSpin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderBird_Ice_SnowStrom",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderBird_ThunderStorm",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDog_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDog_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDog_Ice_Bite",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDog_Ice_BiteV2",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDog_Ice_KoriShorai",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDog_InazumaShorai",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDragonMan_NumerousSwordAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_ThunderDragonMan_ThunderSwordAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_TropicalOstrich_DashKick",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Umihebi_Fire_FireWindingTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Umihebi_WindingTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_VolcanicMonster_Ice_IceAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_VolcanicMonster_MagmaAttack",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_VolcanoDragon_Ice_IceLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_VolcanoDragon_Ice_IcicleSpit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_VolcanoDragon_MagmaSpit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_VolcanoDragon_VolcanicLaser",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WeaselDragon_FlyingTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Werewolf_Ice_SnowScratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Werewolf_Scratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WhiteDeer_Dark_DarkPillar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WhiteDeer_HolyPillar",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WhiteShieldDragon_ShieldTackle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WhiteTiger_Ground_IronScratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WhiteTiger_IceScratch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WingGolem_Fire_FlameCutter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_WingGolem_RoundCutter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaBoss001_Small_DemonEyeCharge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster001_SlimePress_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster001_SlimePress_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster001_SlimePress_Leaf",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster001_SlimePress_Normal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster001_SlimePress_Rainbow",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster001_SlimePress_Water",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster002_SwordCharge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_YakushimaMonster003_BatCharge",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Yakushima_EyeTossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Yakushima_MouthTossin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Yakushima_SummonServant",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Yeti_Grass_GrassBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "SkillCard_God_Unique_Yeti_SnowBall",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1000000,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    },
+    "Bounty_Shop_1": {
+      "productDataArray": [
+        {
+          "StaticItemId": "Money",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 1,
+          "ProductNum": 2000,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "TechnologyBook_G1",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalGenderReverse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 7,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip055",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip050",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "HeadEquip054",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 5,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "AffectionFruit_01",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 15,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "Rankup_Arbitrary",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 50,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceSeal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceSeal_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LizardMan",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LizardMan_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Gorilla",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Gorilla_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Serpent",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Serpent_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RobinHood",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RobinHood_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlowerRabbit",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FoxMage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FoxMage_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CatMage",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CatMage_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_HadesBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_HadesBird_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassMinotaur",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassMinotaur_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Mutant",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FengyunDeeper",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FengyunDeeper_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlowerDinosaur",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlowerDinosaur_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Ronin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Ronin_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceCrocodile",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassMammoth",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassMammoth_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_StuffedShark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_StuffedShark_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlowerDoll",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FlowerDoll_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_PandaGirl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Baphomet",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Baphomet_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RaijinDaughter",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RaijinDaughter_Water",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FireKirin",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FireKirin_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LazyDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LazyDragon_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceFox",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThunderBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThunderBird_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThunderDog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_ThunderDog_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DarkScorpion",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DarkScorpion_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CactusDoll",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_CactusDoll_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceDeer",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassPanda",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GrassPanda_Electric",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WeaselDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WeaselDragon_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_RedArmorBird",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_VolcanoDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_VolcanoDragon_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_TropicalOstrich",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DrillGame",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SakuraSaurus",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SakuraSaurus_Water",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Plesiosaur",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_AmaterasuWolf",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_AmaterasuWolf_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Manticore",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Manticore_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_HerculesBeetle",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_HerculesBeetle_Ground",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SnowPeafowl",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_DarkFlameFox",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteMoth",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_WhiteMoth_Neutral",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GhostBeast",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MushroomDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MushroomDragon_Dark",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_IceWitch",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_MummyPal",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Umihebi",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Umihebi_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Suzaku",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_Suzaku_Water",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_FeatherOstrich",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SkyDragon",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SkyDragon_Grass",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_LeafPrincess",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SmallArmadillo",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_GuardianDog",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SwordCutlassfish",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_SwordCutlassfish_Fire",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_VolcanicMonster",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_VolcanicMonster_Ice",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        },
+        {
+          "StaticItemId": "PalSummon_NightBlueHorse",
+          "ProductType": "EPalItemShopProductType::Normal",
+          "OverridePrice": 25,
+          "ProductNum": 1,
+          "Stock": 0
+        }
+      ]
+    }
+  }
+}

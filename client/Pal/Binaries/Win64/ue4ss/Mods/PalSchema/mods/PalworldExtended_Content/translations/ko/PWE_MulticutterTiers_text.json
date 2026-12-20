@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "신성한 플라즈마 멀티커터",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "신성한 플라즈마 멀티커터 설계도",
+    "ITEM_NAME_LaserMiningTool_God2": "멀티 플라즈마 커터 II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "멀티 플라즈마 커터 II 설계도",
+    "ITEM_NAME_LaserMiningTool_God3": "멀티 플라즈마 커터 III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "멀티 플라즈마 커터 III 설계도",
+    "ITEM_NAME_LaserMiningTool_God4": "멀티 플라즈마 커터 IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "멀티 플라즈마 커터 IV 설계도",
+    "ITEM_NAME_LaserMiningTool_God5": "멀티 플라즈마 커터 V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "멀티 플라즈마 커터 V 설계도",
+    "ITEM_NAME_LaserMiningTool_God6": "멀티 플라즈마 커터 VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "멀티 플라즈마 커터 VI 설계도",
+    "ITEM_NAME_LaserMiningTool_God7": "멀티 플라즈마 커터 VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "멀티 플라즈마 커터 VII 설계도",
+    "ITEM_NAME_LaserMiningTool_God8": "멀티 플라즈마 커터 VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "멀티 플라즈마 커터 VIII 설계도"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "플라즈마 멀티커터의 신성한 버전입니다.",
+    "ITEM_DESC_LaserMiningTool_God2": "플라즈마 멀티커터 II단계.",
+    "ITEM_DESC_LaserMiningTool_God3": "플라즈마 멀티커터 III단계.",
+    "ITEM_DESC_LaserMiningTool_God4": "플라즈마 멀티커터 IV단계.",
+    "ITEM_DESC_LaserMiningTool_God5": "플라즈마 멀티커터 V단계.",
+    "ITEM_DESC_LaserMiningTool_God6": "플라즈마 멀티커터 VI단계.",
+    "ITEM_DESC_LaserMiningTool_God7": "플라즈마 멀티커터 VII단계.",
+    "ITEM_DESC_LaserMiningTool_God8": "플라즈마 멀티커터 VIII단계."
+  }
+}

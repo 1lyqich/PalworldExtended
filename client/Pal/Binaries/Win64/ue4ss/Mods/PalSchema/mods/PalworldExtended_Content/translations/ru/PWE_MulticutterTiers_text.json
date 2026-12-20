@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "Божественный плазменный мультирезак",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "Чертёж: Божественный плазменный мультирезак",
+    "ITEM_NAME_LaserMiningTool_God2": "Плазменный мультирезак II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "Чертёж: Плазменный мультирезак II",
+    "ITEM_NAME_LaserMiningTool_God3": "Плазменный мультирезак III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "Чертёж: Плазменный мультирезак III",
+    "ITEM_NAME_LaserMiningTool_God4": "Плазменный мультирезак IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "Чертёж: Плазменный мультирезак IV",
+    "ITEM_NAME_LaserMiningTool_God5": "Плазменный мультирезак V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "Чертёж: Плазменный мультирезак V",
+    "ITEM_NAME_LaserMiningTool_God6": "Плазменный мультирезак VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "Чертёж: Плазменный мультирезак VI",
+    "ITEM_NAME_LaserMiningTool_God7": "Плазменный мультирезак VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "Чертёж: Плазменный мультирезак VII",
+    "ITEM_NAME_LaserMiningTool_God8": "Плазменный мультирезак VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "Чертёж: Плазменный мультирезак VIII"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "Божественная версия плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God2": "Ступень II плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God3": "Ступень III плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God4": "Ступень IV плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God5": "Ступень V плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God6": "Ступень VI плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God7": "Ступень VII плазменного мультирезака.",
+    "ITEM_DESC_LaserMiningTool_God8": "Ступень VIII плазменного мультирезака."
+  }
+}

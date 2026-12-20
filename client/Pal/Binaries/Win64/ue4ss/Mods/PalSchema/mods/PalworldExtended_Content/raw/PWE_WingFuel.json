@@ -1,0 +1,522 @@
+{
+ "DT_ItemRecipeDataTable": {
+  "PWE_WingFuel_1": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 1,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "None",
+   "Material2_Count": 0,
+   "Material3_Id": "None",
+   "Material3_Count": 0,
+   "Material4_Id": "None",
+   "Material4_Count": 0,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_2": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 3,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "None",
+   "Material3_Count": 0,
+   "Material4_Id": "None",
+   "Material4_Count": 0,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_3": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 7,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "StealIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "None",
+   "Material4_Count": 0,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_4": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 12,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "StealIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "Plastic",
+   "Material4_Count": 1,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_5": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 18,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "StealIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "Plastic",
+   "Material4_Count": 1,
+   "Material5_Id": "StainlessSteel",
+   "Material5_Count": 1
+  },
+  "PWE_WingFuel_6": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 23,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "IronIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "StealIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "Plastic",
+   "Material3_Count": 1,
+   "Material4_Id": "StainlessSteel",
+   "Material4_Count": 1,
+   "Material5_Id": "ManganeseIngot",
+   "Material5_Count": 1
+  },
+  "PWE_WingFuel_7": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 30,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "StealIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "Plastic",
+   "Material2_Count": 1,
+   "Material3_Id": "StainlessSteel",
+   "Material3_Count": 1,
+   "Material4_Id": "ManganeseIngot",
+   "Material4_Count": 1,
+   "Material5_Id": "SkyIslandOre",
+   "Material5_Count": 1
+  },
+  "PWE_WingFuel_8": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 30,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "Plastic",
+   "Material1_Count": 1,
+   "Material2_Id": "StainlessSteel",
+   "Material2_Count": 1,
+   "Material3_Id": "ManganeseIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "SkyIslandOre",
+   "Material4_Count": 1,
+   "Material5_Id": "WorldTreeOre",
+   "Material5_Count": 1
+  }
+ },
+ "DT_ItemRecipeDataTable_Common": {
+  "PWE_WingFuel_1": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 1,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "None",
+   "Material2_Count": 0,
+   "Material3_Id": "None",
+   "Material3_Count": 0,
+   "Material4_Id": "None",
+   "Material4_Count": 0,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_2": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 3,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "None",
+   "Material3_Count": 0,
+   "Material4_Id": "None",
+   "Material4_Count": 0,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_3": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 7,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "StealIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "None",
+   "Material4_Count": 0,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_4": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 12,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "StealIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "Plastic",
+   "Material4_Count": 1,
+   "Material5_Id": "None",
+   "Material5_Count": 0
+  },
+  "PWE_WingFuel_5": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 18,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "CopperIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "IronIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "StealIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "Plastic",
+   "Material4_Count": 1,
+   "Material5_Id": "StainlessSteel",
+   "Material5_Count": 1
+  },
+  "PWE_WingFuel_6": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 23,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "IronIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "StealIngot",
+   "Material2_Count": 1,
+   "Material3_Id": "Plastic",
+   "Material3_Count": 1,
+   "Material4_Id": "StainlessSteel",
+   "Material4_Count": 1,
+   "Material5_Id": "ManganeseIngot",
+   "Material5_Count": 1
+  },
+  "PWE_WingFuel_7": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 30,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "StealIngot",
+   "Material1_Count": 1,
+   "Material2_Id": "Plastic",
+   "Material2_Count": 1,
+   "Material3_Id": "StainlessSteel",
+   "Material3_Count": 1,
+   "Material4_Id": "ManganeseIngot",
+   "Material4_Count": 1,
+   "Material5_Id": "SkyIslandOre",
+   "Material5_Count": 1
+  },
+  "PWE_WingFuel_8": {
+   "Product_Id": "WingGlider_Fuel",
+   "Product_Count": 30,
+   "WorkAmount": 200.0,
+   "WorkableAttribute": 0,
+   "Material1_Id": "Plastic",
+   "Material1_Count": 1,
+   "Material2_Id": "StainlessSteel",
+   "Material2_Count": 1,
+   "Material3_Id": "ManganeseIngot",
+   "Material3_Count": 1,
+   "Material4_Id": "SkyIslandOre",
+   "Material4_Count": 1,
+   "Material5_Id": "WorldTreeOre",
+   "Material5_Count": 1
+  }
+ },
+ "DT_TechnologyRecipeUnlock": {
+  "PWE_Tech_WingFuel_1": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_1"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 14,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_2": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_2"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 43,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_3": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_3"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 52,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_4": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_4"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 57,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_5": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_5"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 60,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_6": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_6"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 63,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_7": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_7"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 68,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_8": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_8"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 79,
+   "Tier": 0,
+   "Cost": 1
+  }
+ },
+ "DT_TechnologyRecipeUnlock_Common": {
+  "PWE_Tech_WingFuel_1": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_1"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 14,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_2": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_2"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 43,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_3": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_3"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 52,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_4": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_4"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 57,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_5": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_5"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 60,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_6": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_6"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 63,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_7": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_7"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 68,
+   "Tier": 0,
+   "Cost": 1
+  },
+  "PWE_Tech_WingFuel_8": {
+   "UnlockBuildObjects": [],
+   "UnlockItemRecipes": [
+    "PWE_WingFuel_8"
+   ],
+   "Name": "NAME_RECIPE_WingGlider_Fuel",
+   "Description": "NAME_RECIPE_WingGlider_Fuel",
+   "IconName": "WingGlider_Fuel",
+   "RequireDefeatTowerBoss": "EPalBossType::None",
+   "RequireTechnology": "None",
+   "RequireResearchId": "None",
+   "IsBossTechnology": false,
+   "LevelCap": 79,
+   "Tier": 0,
+   "Cost": 1
+  }
+ }
+}

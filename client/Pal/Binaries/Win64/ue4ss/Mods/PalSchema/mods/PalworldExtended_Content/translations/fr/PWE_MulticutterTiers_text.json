@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "Multicoupeur à plasma divin",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "Plans du multicoupeur à plasma divin",
+    "ITEM_NAME_LaserMiningTool_God2": "Découpeur multi-plasma II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "Plans : Découpeur multi-plasma II",
+    "ITEM_NAME_LaserMiningTool_God3": "Découpeur multi-plasma III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "Plans : Découpeur multi-plasma III",
+    "ITEM_NAME_LaserMiningTool_God4": "Découpeur multi-plasma IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "Plans : Découpeur multi-plasma IV",
+    "ITEM_NAME_LaserMiningTool_God5": "Découpeur multi-plasma V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "Plans : Découpeur multi-plasma V",
+    "ITEM_NAME_LaserMiningTool_God6": "Découpeur multi-plasma VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "Plans : Découpeur multi-plasma VI",
+    "ITEM_NAME_LaserMiningTool_God7": "Découpeur multi-plasma VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "Plans : Découpeur multi-plasma VII",
+    "ITEM_NAME_LaserMiningTool_God8": "Découpeur multi-plasma VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "Plans : Découpeur multi-plasma VIII"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "Une version divine du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God2": "Niveau II du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God3": "Niveau III du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God4": "Niveau IV du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God5": "Niveau V du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God6": "Niveau VI du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God7": "Niveau VII du multicoupeur à plasma.",
+    "ITEM_DESC_LaserMiningTool_God8": "Niveau VIII du multicoupeur à plasma."
+  }
+}

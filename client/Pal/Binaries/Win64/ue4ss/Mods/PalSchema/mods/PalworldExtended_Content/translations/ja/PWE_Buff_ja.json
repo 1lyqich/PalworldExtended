@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "ワールドボーナス T1",
+    "PASSIVE_NAME_PXBuffT2": "ワールドボーナス T2",
+    "PASSIVE_NAME_PXBuffT3": "ワールドボーナス T3",
+    "PASSIVE_NAME_PXBuffT4": "ワールドボーナス T4",
+    "PASSIVE_NAME_PXBuffT5": "ワールドボーナス T5",
+    "PASSIVE_NAME_PXBuffT6": "ワールドボーナス T6",
+    "PASSIVE_NAME_PXBuffT7": "ワールドボーナス T7",
+    "PASSIVE_NAME_PXBuffT8": "ワールドボーナス T8",
+    "PASSIVE_NAME_PXBuffT9": "ワールドボーナス T9",
+    "PASSIVE_NAME_PXBuffT10": "ワールドボーナス T10",
+    "PASSIVE_NAME_PXBuffT11": "ワールドボーナス T11",
+    "PASSIVE_NAME_PXBuffT12": "ワールドボーナス T12",
+    "PASSIVE_NAME_PXBuffT13": "ワールドボーナス T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "攻撃・防御・最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "攻撃・防御・最大HP +{EffectValue1}%"
+  }
+}

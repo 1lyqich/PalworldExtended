@@ -1,0 +1,11 @@
+PALWORLD EXTENDED - IDIOMAS (so o sistema; nenhum idioma foi traduzido)
+
+Como adicionar um idioma de texto de interface (F10, avisos, HUD):
+  1. python pwe_i18n.py novo pt-BR          (cria Scripts/idiomas/pt-BR.lua a partir do modelo atual)
+  2. preencher os valores ("" = usa ingles). Textos com %d/%s: manter os marcadores (ou {1},{2} para reordenar).
+  3. P.cfg.idioma = "auto" (padrao: idioma do jogo) ou "pt-BR" no PWE_config.lua.
+  4. python pwe_i18n.py conferir pt-BR     (o que falta / esta igual ao ingles)
+Nomes e descricoes do jogo (itens, passivas, skills): pastas translations/<codigo>/ dentro de cada mod PalSchema do PWE
+  (pwe_i18n.py novo <codigo> --palschema copia a pasta 'en' para traduzir no lugar; 'global' vale para todo idioma sem pasta propria).
+Codigos: pt-BR, es, fr, de, ja, ko, zh-Hans, zh-Hant, ru, it, pl, tr, ... (os mesmos do PalSchema).
+Detalhes e regras de manutencao: Atualizacao_Jogo/docs/I18N_SISTEMA.md

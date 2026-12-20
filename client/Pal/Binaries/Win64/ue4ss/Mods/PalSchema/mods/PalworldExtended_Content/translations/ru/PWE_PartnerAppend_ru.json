@@ -1,0 +1,16 @@
+{
+  "DT_PartnerSkillAppendText": {
+    "RideSpeedUp_Rank_2": "(Скорость передвижения верхом:<Status_Up>+30%</>)",
+    "RideSpeedUp_Rank_3": "(Скорость передвижения верхом:<Status_Up>+36%</>)",
+    "RideSpeedUp_Rank_4": "(Скорость передвижения верхом:<Status_Up>+45%</>)",
+    "RideSpeedUp_Rank_5": "(Скорость передвижения верхом:<Status_Up>+60%</>)",
+    "SwimSpeedUp_Rank_2": "(Скорость передвижения по воде:<Status_Up>+30%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_2": "(Скорость передвижения по воде: <Status_Up>+30%</>,\r\nсокращение перезарядки: <Status_Up>Небольшое</>)",
+    "SwimSpeedUp_Rank_3": "(Скорость передвижения по воде:<Status_Up>+42%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_3": "(Скорость передвижения по воде: <Status_Up>+42%</>,\r\nсокращение перезарядки:<Status_Up>Среднее</>)",
+    "SwimSpeedUp_Rank_4": "(Скорость передвижения по воде:<Status_Up>+54%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_4": "(Скорость передвижения по воде: <Status_Up>+54%</>,\r\nсокращение перезарядки:<Status_Up>Большое</>)",
+    "SwimSpeedUp_Rank_5": "(Скорость передвижения по воде:<Status_Up>+75%</>)",
+    "SwimSpeedUp_CooldownReduction_Rank_5": "(Скорость передвижения по воде: <Status_Up>+75%</>,\r\nсокращение перезарядки:<Status_Up>Очень большое</>)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_GodBlessingG2": "Göttlicher Segen II",
+    "PASSIVE_NAME_GodBlessingG3": "Göttlicher Segen III",
+    "PASSIVE_NAME_GodBlessingG4": "Göttlicher Segen IV",
+    "PASSIVE_NAME_GodBlessing": "Göttlicher Segen",
+    "PASSIVE_NAME_EvolutionG2": "Evolution II",
+    "PASSIVE_NAME_EvolutionG3": "Evolution III",
+    "PASSIVE_NAME_EvolutionG4": "Evolution IV",
+    "PASSIVE_NAME_Evolution": "Evolution",
+    "PASSIVE_NAME_MasterOfMastersG2": "Meister der Meister II",
+    "PASSIVE_NAME_MasterOfMastersG3": "Meister der Meister III",
+    "PASSIVE_NAME_MasterOfMastersG4": "Meister der Meister IV",
+    "PASSIVE_NAME_MasterOfMasters": "Meister der Meister"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_GodBlessing": "Angriff +{EffectValue1} %\r\nVerteidigung +{EffectValue2} %\r\nMax. LP +{EffectValue3}%\r\nArbeitstempo +{EffectValue4}%",
+    "PASSIVE_DESC_Evolution": "Angriff +{EffectValue1} %\r\nVerteidigung +{EffectValue2} %\r\nBewegungstempo +{EffectValue3}%\r\nMax. Ausdauer +{EffectValue4}%",
+    "PASSIVE_DESC_MasterOfMasters": "Angriff des Spielers +{EffectValue1}%\r\nVerteidigung des Spielers +{EffectValue2}%\r\nMax. LP des Spielers +{EffectValue3}%\r\nAngriffstempo des Spielers +{EffectValue4}% (Bogenaufladung / Nahkampfangriff)"
+  }
+}

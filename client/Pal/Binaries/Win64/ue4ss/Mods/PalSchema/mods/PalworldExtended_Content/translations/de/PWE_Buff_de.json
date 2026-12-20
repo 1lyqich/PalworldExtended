@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "Weltbonus: T1",
+    "PASSIVE_NAME_PXBuffT2": "Weltbonus: T2",
+    "PASSIVE_NAME_PXBuffT3": "Weltbonus: T3",
+    "PASSIVE_NAME_PXBuffT4": "Weltbonus: T4",
+    "PASSIVE_NAME_PXBuffT5": "Weltbonus: T5",
+    "PASSIVE_NAME_PXBuffT6": "Weltbonus: T6",
+    "PASSIVE_NAME_PXBuffT7": "Weltbonus: T7",
+    "PASSIVE_NAME_PXBuffT8": "Weltbonus: T8",
+    "PASSIVE_NAME_PXBuffT9": "Weltbonus: T9",
+    "PASSIVE_NAME_PXBuffT10": "Weltbonus: T10",
+    "PASSIVE_NAME_PXBuffT11": "Weltbonus: T11",
+    "PASSIVE_NAME_PXBuffT12": "Weltbonus: T12",
+    "PASSIVE_NAME_PXBuffT13": "Weltbonus: T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "Angriff, Verteidigung und Max. LP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "Angriff, Verteidigung und Max. LP +{EffectValue1}%"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "PWE_VanNexus3xNavyApex": {
+    "Name": "Navy Apex Wing",
+    "Description": "A distinctive futuristic three-times-long NEXUS wing.",
+    "Type": "Armor",
+    "IconTexture": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Glider_WingGliB02.T_itemicon_Glider_WingGliB02",
+    "TypeA": "Glider",
+    "TypeB": "Glider",
+    "Rank": 1,
+    "Rarity": 4,
+    "Price": 26000000,
+    "MaxStackCount": 1,
+    "SortID": 53800,
+    "bNotConsumed": true,
+    "Weight": 5.0,
+    "Durability": 10000.0,
+    "AttackValue": 0,
+    "DefenseValue": 0,
+    "HPValue": 0,
+    "ShieldValue": 0,
+    "bLegalInGame": true,
+    "actorClass": "/Game/Pal/Blueprint/Equipment/Glider/BP_WingGliB02.BP_WingGliB02_C"
+  }
+}

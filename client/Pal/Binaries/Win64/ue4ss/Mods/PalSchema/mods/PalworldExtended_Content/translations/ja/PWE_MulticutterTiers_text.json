@@ -1,0 +1,30 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_LaserMiningTool_God": "神聖マルチプラズマカッター",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God": "神聖マルチプラズマカッターの設計図",
+    "ITEM_NAME_LaserMiningTool_God2": "マルチプラズマカッター II",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God2": "マルチプラズマカッター IIの設計図",
+    "ITEM_NAME_LaserMiningTool_God3": "マルチプラズマカッター III",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God3": "マルチプラズマカッター IIIの設計図",
+    "ITEM_NAME_LaserMiningTool_God4": "マルチプラズマカッター IV",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God4": "マルチプラズマカッター IVの設計図",
+    "ITEM_NAME_LaserMiningTool_God5": "マルチプラズマカッター V",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God5": "マルチプラズマカッター Vの設計図",
+    "ITEM_NAME_LaserMiningTool_God6": "マルチプラズマカッター VI",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God6": "マルチプラズマカッター VIの設計図",
+    "ITEM_NAME_LaserMiningTool_God7": "マルチプラズマカッター VII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God7": "マルチプラズマカッター VIIの設計図",
+    "ITEM_NAME_LaserMiningTool_God8": "マルチプラズマカッター VIII",
+    "ITEM_NAME_Blueprint_LaserMiningTool_God8": "マルチプラズマカッター VIIIの設計図"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_LaserMiningTool_God": "マルチプラズマカッターの神聖版。",
+    "ITEM_DESC_LaserMiningTool_God2": "マルチプラズマカッターのティアII。",
+    "ITEM_DESC_LaserMiningTool_God3": "マルチプラズマカッターのティアIII。",
+    "ITEM_DESC_LaserMiningTool_God4": "マルチプラズマカッターのティアIV。",
+    "ITEM_DESC_LaserMiningTool_God5": "マルチプラズマカッターのティアV。",
+    "ITEM_DESC_LaserMiningTool_God6": "マルチプラズマカッターのティアVI。",
+    "ITEM_DESC_LaserMiningTool_God7": "マルチプラズマカッターのティアVII。",
+    "ITEM_DESC_LaserMiningTool_God8": "マルチプラズマカッターのティアVIII。"
+  }
+}

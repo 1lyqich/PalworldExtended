@@ -1,0 +1,2552 @@
+{
+  "DT_PlayerStatusRankMasterDataTable": {
+    "1": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 1,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "2": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 2,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "3": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 3,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "4": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 4,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "5": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 5,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "6": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 6,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "7": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 7,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "8": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 8,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "9": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 9,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "10": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 10,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "11": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 11,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "12": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 12,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "13": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 13,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "14": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 14,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "15": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 15,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "16": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 16,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "17": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 17,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "18": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 18,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "19": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 19,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "20": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 20,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "21": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 21,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "22": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 22,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "23": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 23,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "24": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 24,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "25": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 25,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "26": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 26,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "27": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 27,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "28": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 28,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "29": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 29,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "30": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 30,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "31": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 31,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "32": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 32,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "33": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 33,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "34": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 34,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "35": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 35,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "36": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 36,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "37": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 37,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "38": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 38,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "39": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 39,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "40": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 40,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "41": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 41,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "42": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 42,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "43": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 43,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "44": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 44,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "45": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 45,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "46": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 46,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "47": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 47,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "48": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 48,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "49": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 49,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "50": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 50,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "51": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 51,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "52": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 52,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "53": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 53,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "54": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 54,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "55": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 55,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "56": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 56,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "57": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 57,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "58": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 58,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "59": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 59,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "60": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 60,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "61": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 61,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "62": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 62,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "63": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 63,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "64": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 64,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "65": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 65,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "66": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 66,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "67": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 67,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "68": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 68,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "69": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 69,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "70": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 70,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "71": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 71,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "72": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 72,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "73": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 73,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "74": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 74,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "75": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 75,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "76": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 76,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "77": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 77,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "78": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 78,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "79": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 79,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "80": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 80,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "81": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 81,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "82": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 82,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "83": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 83,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "84": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 84,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "85": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 85,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "86": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 86,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "87": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 87,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "88": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 88,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "89": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 89,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "90": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 90,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "91": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 91,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "92": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 92,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "93": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 93,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "94": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 94,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "95": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 95,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "96": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 96,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 1
+    },
+    "97": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 97,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "98": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 98,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "99": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 99,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "100": {
+      "RelicType": "EPalRelicType::CapturePower",
+      "Rank": 100,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.0,
+      "ResetRequiredMoney": 0
+    },
+    "101": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5,
+      "ResetRequiredMoney": 1
+    },
+    "102": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10,
+      "ResetRequiredMoney": 1
+    },
+    "103": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 15,
+      "ResetRequiredMoney": 1
+    },
+    "104": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20,
+      "ResetRequiredMoney": 1
+    },
+    "105": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 25,
+      "ResetRequiredMoney": 1
+    },
+    "106": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30,
+      "ResetRequiredMoney": 1
+    },
+    "107": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 35,
+      "ResetRequiredMoney": 1
+    },
+    "108": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40,
+      "ResetRequiredMoney": 1
+    },
+    "109": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 45,
+      "ResetRequiredMoney": 1
+    },
+    "110": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 50,
+      "ResetRequiredMoney": 1
+    },
+    "111": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 55,
+      "ResetRequiredMoney": 1
+    },
+    "112": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 60,
+      "ResetRequiredMoney": 1
+    },
+    "113": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 65,
+      "ResetRequiredMoney": 1
+    },
+    "114": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 70,
+      "ResetRequiredMoney": 1
+    },
+    "115": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 75,
+      "ResetRequiredMoney": 1
+    },
+    "116": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 80,
+      "ResetRequiredMoney": 1
+    },
+    "117": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 85,
+      "ResetRequiredMoney": 1
+    },
+    "118": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 90,
+      "ResetRequiredMoney": 1
+    },
+    "119": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 95,
+      "ResetRequiredMoney": 1
+    },
+    "120": {
+      "RelicType": "EPalRelicType::HungerReduction",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "121": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5.0,
+      "ResetRequiredMoney": 1
+    },
+    "122": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10.0,
+      "ResetRequiredMoney": 1
+    },
+    "123": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20.0,
+      "ResetRequiredMoney": 1
+    },
+    "124": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30.0,
+      "ResetRequiredMoney": 1
+    },
+    "125": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40.0,
+      "ResetRequiredMoney": 1
+    },
+    "126": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 60.0,
+      "ResetRequiredMoney": 1
+    },
+    "127": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 80.0,
+      "ResetRequiredMoney": 1
+    },
+    "128": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "129": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 120.0,
+      "ResetRequiredMoney": 1
+    },
+    "130": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 140.0,
+      "ResetRequiredMoney": 1
+    },
+    "131": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 160.0,
+      "ResetRequiredMoney": 1
+    },
+    "132": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 180.0,
+      "ResetRequiredMoney": 1
+    },
+    "133": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 200.0,
+      "ResetRequiredMoney": 1
+    },
+    "134": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 225.0,
+      "ResetRequiredMoney": 1
+    },
+    "135": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 250.0,
+      "ResetRequiredMoney": 1
+    },
+    "136": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 300.0,
+      "ResetRequiredMoney": 1
+    },
+    "137": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 350.0,
+      "ResetRequiredMoney": 1
+    },
+    "138": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 400.0,
+      "ResetRequiredMoney": 1
+    },
+    "139": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 450.0,
+      "ResetRequiredMoney": 1
+    },
+    "140": {
+      "RelicType": "EPalRelicType::SwimSpeed",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 500.0,
+      "ResetRequiredMoney": 1
+    },
+    "141": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5.0,
+      "ResetRequiredMoney": 1
+    },
+    "142": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10.0,
+      "ResetRequiredMoney": 1
+    },
+    "143": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 15.0,
+      "ResetRequiredMoney": 1
+    },
+    "144": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20.0,
+      "ResetRequiredMoney": 1
+    },
+    "145": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 25.0,
+      "ResetRequiredMoney": 1
+    },
+    "146": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30.0,
+      "ResetRequiredMoney": 1
+    },
+    "147": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 35.0,
+      "ResetRequiredMoney": 1
+    },
+    "148": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40.0,
+      "ResetRequiredMoney": 1
+    },
+    "149": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 45.0,
+      "ResetRequiredMoney": 1
+    },
+    "150": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 50.0,
+      "ResetRequiredMoney": 1
+    },
+    "151": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 55.0,
+      "ResetRequiredMoney": 1
+    },
+    "152": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 60.0,
+      "ResetRequiredMoney": 1
+    },
+    "153": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 65.0,
+      "ResetRequiredMoney": 1
+    },
+    "154": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 70.0,
+      "ResetRequiredMoney": 1
+    },
+    "155": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 75.0,
+      "ResetRequiredMoney": 1
+    },
+    "156": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 80.0,
+      "ResetRequiredMoney": 1
+    },
+    "157": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 85,
+      "ResetRequiredMoney": 1
+    },
+    "158": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 90.0,
+      "ResetRequiredMoney": 1
+    },
+    "159": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 95.0,
+      "ResetRequiredMoney": 1
+    },
+    "160": {
+      "RelicType": "EPalRelicType::FoodDecayReduction",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "161": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 0.38,
+      "ResetRequiredMoney": 1
+    },
+    "162": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 0.48,
+      "ResetRequiredMoney": 1
+    },
+    "163": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 0.95,
+      "ResetRequiredMoney": 1
+    },
+    "164": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 1.43,
+      "ResetRequiredMoney": 1
+    },
+    "165": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 1.9,
+      "ResetRequiredMoney": 1
+    },
+    "166": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 2.38,
+      "ResetRequiredMoney": 1
+    },
+    "167": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 2.86,
+      "ResetRequiredMoney": 1
+    },
+    "168": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 3.33,
+      "ResetRequiredMoney": 1
+    },
+    "169": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 3.81,
+      "ResetRequiredMoney": 1
+    },
+    "170": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 4.29,
+      "ResetRequiredMoney": 1
+    },
+    "171": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 4.76,
+      "ResetRequiredMoney": 1
+    },
+    "172": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5.24,
+      "ResetRequiredMoney": 1
+    },
+    "173": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5.71,
+      "ResetRequiredMoney": 1
+    },
+    "174": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 6.19,
+      "ResetRequiredMoney": 1
+    },
+    "175": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 6.67,
+      "ResetRequiredMoney": 1
+    },
+    "176": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 7.14,
+      "ResetRequiredMoney": 1
+    },
+    "177": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 7.62,
+      "ResetRequiredMoney": 1
+    },
+    "178": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 9.05,
+      "ResetRequiredMoney": 1
+    },
+    "179": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 9.52,
+      "ResetRequiredMoney": 1
+    },
+    "180": {
+      "RelicType": "EPalRelicType::JumpPower",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10.0,
+      "ResetRequiredMoney": 1
+    },
+    "181": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5,
+      "ResetRequiredMoney": 1
+    },
+    "182": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10,
+      "ResetRequiredMoney": 1
+    },
+    "183": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20,
+      "ResetRequiredMoney": 1
+    },
+    "184": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30,
+      "ResetRequiredMoney": 1
+    },
+    "185": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40,
+      "ResetRequiredMoney": 1
+    },
+    "186": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 55,
+      "ResetRequiredMoney": 1
+    },
+    "187": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 70,
+      "ResetRequiredMoney": 1
+    },
+    "188": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 85,
+      "ResetRequiredMoney": 1
+    },
+    "189": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100,
+      "ResetRequiredMoney": 1
+    },
+    "190": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 125,
+      "ResetRequiredMoney": 1
+    },
+    "191": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 150,
+      "ResetRequiredMoney": 1
+    },
+    "192": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 175,
+      "ResetRequiredMoney": 1
+    },
+    "193": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 200,
+      "ResetRequiredMoney": 1
+    },
+    "194": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 250,
+      "ResetRequiredMoney": 1
+    },
+    "195": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 300,
+      "ResetRequiredMoney": 1
+    },
+    "196": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 350.0,
+      "ResetRequiredMoney": 1
+    },
+    "197": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 400.0,
+      "ResetRequiredMoney": 1
+    },
+    "198": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 600.0,
+      "ResetRequiredMoney": 1
+    },
+    "199": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 800.0,
+      "ResetRequiredMoney": 1
+    },
+    "200": {
+      "RelicType": "EPalRelicType::GliderSpeed",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 1000.0,
+      "ResetRequiredMoney": 1
+    },
+    "201": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10.0,
+      "ResetRequiredMoney": 1
+    },
+    "202": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 15.0,
+      "ResetRequiredMoney": 1
+    },
+    "203": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20.0,
+      "ResetRequiredMoney": 1
+    },
+    "204": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 25.0,
+      "ResetRequiredMoney": 1
+    },
+    "205": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30.0,
+      "ResetRequiredMoney": 1
+    },
+    "206": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40.0,
+      "ResetRequiredMoney": 1
+    },
+    "207": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 55.0,
+      "ResetRequiredMoney": 1
+    },
+    "208": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 70.0,
+      "ResetRequiredMoney": 1
+    },
+    "209": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 85.0,
+      "ResetRequiredMoney": 1
+    },
+    "210": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "211": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 125.0,
+      "ResetRequiredMoney": 1
+    },
+    "212": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 150.0,
+      "ResetRequiredMoney": 1
+    },
+    "213": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 175.0,
+      "ResetRequiredMoney": 1
+    },
+    "214": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 200.0,
+      "ResetRequiredMoney": 1
+    },
+    "215": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 250.0,
+      "ResetRequiredMoney": 1
+    },
+    "216": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 300.0,
+      "ResetRequiredMoney": 1
+    },
+    "217": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 350.0,
+      "ResetRequiredMoney": 1
+    },
+    "218": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 400.0,
+      "ResetRequiredMoney": 1
+    },
+    "219": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 450.0,
+      "ResetRequiredMoney": 1
+    },
+    "220": {
+      "RelicType": "EPalRelicType::ClimbSpeed",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 500.0,
+      "ResetRequiredMoney": 1
+    },
+    "221": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5,
+      "ResetRequiredMoney": 1
+    },
+    "222": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10,
+      "ResetRequiredMoney": 1
+    },
+    "223": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 15,
+      "ResetRequiredMoney": 1
+    },
+    "224": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20,
+      "ResetRequiredMoney": 1
+    },
+    "225": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 25,
+      "ResetRequiredMoney": 1
+    },
+    "226": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30,
+      "ResetRequiredMoney": 1
+    },
+    "227": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 35,
+      "ResetRequiredMoney": 1
+    },
+    "228": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40,
+      "ResetRequiredMoney": 1
+    },
+    "229": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 45,
+      "ResetRequiredMoney": 1
+    },
+    "230": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 50,
+      "ResetRequiredMoney": 1
+    },
+    "231": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 55,
+      "ResetRequiredMoney": 1
+    },
+    "232": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 60,
+      "ResetRequiredMoney": 1
+    },
+    "233": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 65,
+      "ResetRequiredMoney": 1
+    },
+    "234": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 70,
+      "ResetRequiredMoney": 1
+    },
+    "235": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 75,
+      "ResetRequiredMoney": 1
+    },
+    "236": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 80,
+      "ResetRequiredMoney": 1
+    },
+    "237": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 85,
+      "ResetRequiredMoney": 1
+    },
+    "238": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 90,
+      "ResetRequiredMoney": 1
+    },
+    "239": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 95,
+      "ResetRequiredMoney": 1
+    },
+    "240": {
+      "RelicType": "EPalRelicType::StatusAilmentResist",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "241": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 5,
+      "ResetRequiredMoney": 1
+    },
+    "242": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10,
+      "ResetRequiredMoney": 1
+    },
+    "243": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 15,
+      "ResetRequiredMoney": 1
+    },
+    "244": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20,
+      "ResetRequiredMoney": 1
+    },
+    "245": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 5,
+      "RequiredRelicNum": 5,
+      "EffectRate": 25,
+      "ResetRequiredMoney": 1
+    },
+    "246": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 6,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30,
+      "ResetRequiredMoney": 1
+    },
+    "247": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 7,
+      "RequiredRelicNum": 5,
+      "EffectRate": 35,
+      "ResetRequiredMoney": 1
+    },
+    "248": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 8,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40,
+      "ResetRequiredMoney": 1
+    },
+    "249": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 9,
+      "RequiredRelicNum": 5,
+      "EffectRate": 45,
+      "ResetRequiredMoney": 1
+    },
+    "250": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 10,
+      "RequiredRelicNum": 5,
+      "EffectRate": 50,
+      "ResetRequiredMoney": 1
+    },
+    "251": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 11,
+      "RequiredRelicNum": 5,
+      "EffectRate": 55,
+      "ResetRequiredMoney": 1
+    },
+    "252": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 12,
+      "RequiredRelicNum": 5,
+      "EffectRate": 60,
+      "ResetRequiredMoney": 1
+    },
+    "253": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 13,
+      "RequiredRelicNum": 5,
+      "EffectRate": 65,
+      "ResetRequiredMoney": 1
+    },
+    "254": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 14,
+      "RequiredRelicNum": 5,
+      "EffectRate": 70,
+      "ResetRequiredMoney": 1
+    },
+    "255": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 15,
+      "RequiredRelicNum": 5,
+      "EffectRate": 75,
+      "ResetRequiredMoney": 1
+    },
+    "256": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 16,
+      "RequiredRelicNum": 5,
+      "EffectRate": 80,
+      "ResetRequiredMoney": 1
+    },
+    "257": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 17,
+      "RequiredRelicNum": 5,
+      "EffectRate": 85,
+      "ResetRequiredMoney": 1
+    },
+    "258": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 18,
+      "RequiredRelicNum": 5,
+      "EffectRate": 90,
+      "ResetRequiredMoney": 1
+    },
+    "259": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 19,
+      "RequiredRelicNum": 5,
+      "EffectRate": 95,
+      "ResetRequiredMoney": 1
+    },
+    "260": {
+      "RelicType": "EPalRelicType::StaminaReduction",
+      "Rank": 20,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "261": {
+      "RelicType": "EPalRelicType::SphereHoming",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 25.0,
+      "ResetRequiredMoney": 1
+    },
+    "262": {
+      "RelicType": "EPalRelicType::SphereHoming",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 50.0,
+      "ResetRequiredMoney": 1
+    },
+    "263": {
+      "RelicType": "EPalRelicType::SphereHoming",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 75.0,
+      "ResetRequiredMoney": 1
+    },
+    "264": {
+      "RelicType": "EPalRelicType::SphereHoming",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "265": {
+      "RelicType": "EPalRelicType::ExpBonus",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 100.0,
+      "ResetRequiredMoney": 1
+    },
+    "266": {
+      "RelicType": "EPalRelicType::ExpBonus",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 250.0,
+      "ResetRequiredMoney": 1
+    },
+    "267": {
+      "RelicType": "EPalRelicType::ExpBonus",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 400.0,
+      "ResetRequiredMoney": 1
+    },
+    "268": {
+      "RelicType": "EPalRelicType::ExpBonus",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 600.0,
+      "ResetRequiredMoney": 1
+    },
+    "269": {
+      "RelicType": "EPalRelicType::RainbowPassiveRate",
+      "Rank": 1,
+      "RequiredRelicNum": 5,
+      "EffectRate": 10.0,
+      "ResetRequiredMoney": 1
+    },
+    "270": {
+      "RelicType": "EPalRelicType::RainbowPassiveRate",
+      "Rank": 2,
+      "RequiredRelicNum": 5,
+      "EffectRate": 20.0,
+      "ResetRequiredMoney": 1
+    },
+    "271": {
+      "RelicType": "EPalRelicType::RainbowPassiveRate",
+      "Rank": 3,
+      "RequiredRelicNum": 5,
+      "EffectRate": 30.0,
+      "ResetRequiredMoney": 1
+    },
+    "272": {
+      "RelicType": "EPalRelicType::RainbowPassiveRate",
+      "Rank": 4,
+      "RequiredRelicNum": 5,
+      "EffectRate": 40.0,
+      "ResetRequiredMoney": 1
+    },
+    "273": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 1,
+      "RequiredRelicNum": 1,
+      "EffectRate": 0.03,
+      "ResetRequiredMoney": 1
+    },
+    "274": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 2,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.06,
+      "ResetRequiredMoney": 1
+    },
+    "275": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 3,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.09,
+      "ResetRequiredMoney": 1
+    },
+    "276": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 4,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.12,
+      "ResetRequiredMoney": 1
+    },
+    "277": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 5,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.15,
+      "ResetRequiredMoney": 1
+    },
+    "278": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 6,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.18,
+      "ResetRequiredMoney": 1
+    },
+    "279": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 7,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.21,
+      "ResetRequiredMoney": 1
+    },
+    "280": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 8,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.24,
+      "ResetRequiredMoney": 1
+    },
+    "281": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 9,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.27,
+      "ResetRequiredMoney": 1
+    },
+    "282": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 10,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.3,
+      "ResetRequiredMoney": 1
+    },
+    "283": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 11,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.33,
+      "ResetRequiredMoney": 1
+    },
+    "284": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 12,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.36,
+      "ResetRequiredMoney": 1
+    },
+    "285": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 13,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.39,
+      "ResetRequiredMoney": 1
+    },
+    "286": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 14,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.42,
+      "ResetRequiredMoney": 1
+    },
+    "287": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 15,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.45,
+      "ResetRequiredMoney": 1
+    },
+    "288": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 16,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.48,
+      "ResetRequiredMoney": 1
+    },
+    "289": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 17,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.51,
+      "ResetRequiredMoney": 1
+    },
+    "290": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 18,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.54,
+      "ResetRequiredMoney": 1
+    },
+    "291": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 19,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.57,
+      "ResetRequiredMoney": 1
+    },
+    "292": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 20,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.6,
+      "ResetRequiredMoney": 1
+    },
+    "293": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 21,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.66,
+      "ResetRequiredMoney": 1
+    },
+    "294": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 22,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.72,
+      "ResetRequiredMoney": 1
+    },
+    "295": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 23,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.78,
+      "ResetRequiredMoney": 1
+    },
+    "296": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 24,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.84,
+      "ResetRequiredMoney": 1
+    },
+    "297": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 25,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.9,
+      "ResetRequiredMoney": 1
+    },
+    "298": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 26,
+      "RequiredRelicNum": 3,
+      "EffectRate": 0.96,
+      "ResetRequiredMoney": 1
+    },
+    "299": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 27,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.02,
+      "ResetRequiredMoney": 1
+    },
+    "300": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 28,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.08,
+      "ResetRequiredMoney": 1
+    },
+    "301": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 29,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.14,
+      "ResetRequiredMoney": 1
+    },
+    "302": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 30,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.2,
+      "ResetRequiredMoney": 1
+    },
+    "303": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 31,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.26,
+      "ResetRequiredMoney": 1
+    },
+    "304": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 32,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.32,
+      "ResetRequiredMoney": 1
+    },
+    "305": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 33,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.38,
+      "ResetRequiredMoney": 1
+    },
+    "306": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 34,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.44,
+      "ResetRequiredMoney": 1
+    },
+    "307": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 35,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.5,
+      "ResetRequiredMoney": 1
+    },
+    "308": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 36,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.65,
+      "ResetRequiredMoney": 1
+    },
+    "309": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 37,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.8,
+      "ResetRequiredMoney": 1
+    },
+    "310": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 38,
+      "RequiredRelicNum": 3,
+      "EffectRate": 1.95,
+      "ResetRequiredMoney": 1
+    },
+    "311": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 39,
+      "RequiredRelicNum": 3,
+      "EffectRate": 2.1,
+      "ResetRequiredMoney": 1
+    },
+    "312": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 40,
+      "RequiredRelicNum": 3,
+      "EffectRate": 2.25,
+      "ResetRequiredMoney": 1
+    },
+    "313": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 41,
+      "RequiredRelicNum": 3,
+      "EffectRate": 2.4,
+      "ResetRequiredMoney": 1
+    },
+    "314": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 42,
+      "RequiredRelicNum": 3,
+      "EffectRate": 2.55,
+      "ResetRequiredMoney": 1
+    },
+    "315": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 43,
+      "RequiredRelicNum": 3,
+      "EffectRate": 2.7,
+      "ResetRequiredMoney": 1
+    },
+    "316": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 44,
+      "RequiredRelicNum": 3,
+      "EffectRate": 2.85,
+      "ResetRequiredMoney": 1
+    },
+    "317": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 45,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.0,
+      "ResetRequiredMoney": 1
+    },
+    "318": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 46,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.15,
+      "ResetRequiredMoney": 1
+    },
+    "319": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 47,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.3,
+      "ResetRequiredMoney": 1
+    },
+    "320": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 48,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.45,
+      "ResetRequiredMoney": 1
+    },
+    "321": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 49,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.6,
+      "ResetRequiredMoney": 1
+    },
+    "322": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 50,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.75,
+      "ResetRequiredMoney": 1
+    },
+    "323": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 51,
+      "RequiredRelicNum": 3,
+      "EffectRate": 3.9,
+      "ResetRequiredMoney": 1
+    },
+    "324": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 52,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.05,
+      "ResetRequiredMoney": 1
+    },
+    "325": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 53,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.2,
+      "ResetRequiredMoney": 1
+    },
+    "326": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 54,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.35,
+      "ResetRequiredMoney": 1
+    },
+    "327": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 55,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.5,
+      "ResetRequiredMoney": 1
+    },
+    "328": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 56,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.65,
+      "ResetRequiredMoney": 1
+    },
+    "329": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 57,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.8,
+      "ResetRequiredMoney": 1
+    },
+    "330": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 58,
+      "RequiredRelicNum": 3,
+      "EffectRate": 4.95,
+      "ResetRequiredMoney": 1
+    },
+    "331": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 59,
+      "RequiredRelicNum": 3,
+      "EffectRate": 5.1,
+      "ResetRequiredMoney": 1
+    },
+    "332": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 60,
+      "RequiredRelicNum": 3,
+      "EffectRate": 5.25,
+      "ResetRequiredMoney": 1
+    },
+    "333": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 61,
+      "RequiredRelicNum": 3,
+      "EffectRate": 5.4,
+      "ResetRequiredMoney": 1
+    },
+    "334": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 62,
+      "RequiredRelicNum": 3,
+      "EffectRate": 5.55,
+      "ResetRequiredMoney": 1
+    },
+    "335": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 63,
+      "RequiredRelicNum": 3,
+      "EffectRate": 5.7,
+      "ResetRequiredMoney": 1
+    },
+    "336": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 64,
+      "RequiredRelicNum": 3,
+      "EffectRate": 5.85,
+      "ResetRequiredMoney": 1
+    },
+    "337": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 65,
+      "RequiredRelicNum": 3,
+      "EffectRate": 6.0,
+      "ResetRequiredMoney": 1
+    },
+    "338": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 66,
+      "RequiredRelicNum": 3,
+      "EffectRate": 6.3,
+      "ResetRequiredMoney": 1
+    },
+    "339": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 67,
+      "RequiredRelicNum": 3,
+      "EffectRate": 6.6,
+      "ResetRequiredMoney": 1
+    },
+    "340": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 68,
+      "RequiredRelicNum": 3,
+      "EffectRate": 6.9,
+      "ResetRequiredMoney": 1
+    },
+    "341": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 69,
+      "RequiredRelicNum": 3,
+      "EffectRate": 7.2,
+      "ResetRequiredMoney": 1
+    },
+    "342": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 70,
+      "RequiredRelicNum": 3,
+      "EffectRate": 7.5,
+      "ResetRequiredMoney": 1
+    },
+    "343": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 71,
+      "RequiredRelicNum": 3,
+      "EffectRate": 7.8,
+      "ResetRequiredMoney": 1
+    },
+    "344": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 72,
+      "RequiredRelicNum": 3,
+      "EffectRate": 8.1,
+      "ResetRequiredMoney": 1
+    },
+    "345": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 73,
+      "RequiredRelicNum": 3,
+      "EffectRate": 8.4,
+      "ResetRequiredMoney": 1
+    },
+    "346": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 74,
+      "RequiredRelicNum": 3,
+      "EffectRate": 8.7,
+      "ResetRequiredMoney": 1
+    },
+    "347": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 75,
+      "RequiredRelicNum": 3,
+      "EffectRate": 9.0,
+      "ResetRequiredMoney": 1
+    },
+    "348": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 76,
+      "RequiredRelicNum": 3,
+      "EffectRate": 10.5,
+      "ResetRequiredMoney": 1
+    },
+    "349": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 77,
+      "RequiredRelicNum": 3,
+      "EffectRate": 11.25,
+      "ResetRequiredMoney": 1
+    },
+    "350": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 78,
+      "RequiredRelicNum": 3,
+      "EffectRate": 12.0,
+      "ResetRequiredMoney": 1
+    },
+    "351": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 79,
+      "RequiredRelicNum": 3,
+      "EffectRate": 12.75,
+      "ResetRequiredMoney": 1
+    },
+    "352": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 80,
+      "RequiredRelicNum": 4,
+      "EffectRate": 13.5,
+      "ResetRequiredMoney": 1
+    },
+    "353": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 81,
+      "RequiredRelicNum": 4,
+      "EffectRate": 14.25,
+      "ResetRequiredMoney": 1
+    },
+    "354": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 82,
+      "RequiredRelicNum": 4,
+      "EffectRate": 15.0,
+      "ResetRequiredMoney": 1
+    },
+    "355": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 83,
+      "RequiredRelicNum": 4,
+      "EffectRate": 16.5,
+      "ResetRequiredMoney": 1
+    },
+    "356": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 84,
+      "RequiredRelicNum": 4,
+      "EffectRate": 18.0,
+      "ResetRequiredMoney": 1
+    },
+    "357": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 85,
+      "RequiredRelicNum": 4,
+      "EffectRate": 19.5,
+      "ResetRequiredMoney": 1
+    },
+    "358": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 86,
+      "RequiredRelicNum": 4,
+      "EffectRate": 21.0,
+      "ResetRequiredMoney": 1
+    },
+    "359": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 87,
+      "RequiredRelicNum": 4,
+      "EffectRate": 22.52,
+      "ResetRequiredMoney": 1
+    },
+    "360": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 88,
+      "RequiredRelicNum": 4,
+      "EffectRate": 24.0,
+      "ResetRequiredMoney": 1
+    },
+    "361": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 89,
+      "RequiredRelicNum": 4,
+      "EffectRate": 25.52,
+      "ResetRequiredMoney": 1
+    },
+    "362": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 90,
+      "RequiredRelicNum": 4,
+      "EffectRate": 27.0,
+      "ResetRequiredMoney": 1
+    },
+    "363": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 91,
+      "RequiredRelicNum": 4,
+      "EffectRate": 28.5,
+      "ResetRequiredMoney": 1
+    },
+    "364": {
+      "RelicType": "EPalRelicType::MoveSpeed",
+      "Rank": 92,
+      "RequiredRelicNum": 4,
+      "EffectRate": 30.0,
+      "ResetRequiredMoney": 1
+    }
+  }
+}

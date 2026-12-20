@@ -1,0 +1,8 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXTowerElite": "시련의 정예"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXTowerElite": "공격+{EffectValue1}%\r\n방어+{EffectValue2}%\r\n최대 HP +{EffectValue3}%"
+  }
+}

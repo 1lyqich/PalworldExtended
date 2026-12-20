@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "Бонус мира T1",
+    "PASSIVE_NAME_PXBuffT2": "Бонус мира T2",
+    "PASSIVE_NAME_PXBuffT3": "Бонус мира T3",
+    "PASSIVE_NAME_PXBuffT4": "Бонус мира T4",
+    "PASSIVE_NAME_PXBuffT5": "Бонус мира T5",
+    "PASSIVE_NAME_PXBuffT6": "Бонус мира T6",
+    "PASSIVE_NAME_PXBuffT7": "Бонус мира T7",
+    "PASSIVE_NAME_PXBuffT8": "Бонус мира T8",
+    "PASSIVE_NAME_PXBuffT9": "Бонус мира T9",
+    "PASSIVE_NAME_PXBuffT10": "Бонус мира T10",
+    "PASSIVE_NAME_PXBuffT11": "Бонус мира T11",
+    "PASSIVE_NAME_PXBuffT12": "Бонус мира T12",
+    "PASSIVE_NAME_PXBuffT13": "Бонус мира T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "Атака, защита и макс. ЗДР +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "Атака, защита и макс. ЗДР +{EffectValue1}%"
+  }
+}

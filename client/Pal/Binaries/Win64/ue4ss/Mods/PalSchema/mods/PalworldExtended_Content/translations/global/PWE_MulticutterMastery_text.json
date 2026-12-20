@@ -1,0 +1,24 @@
+{
+ "DT_SkillNameText": {
+  "PASSIVE_NAME_PWEMultiMastery1": "Scholar's Edge I",
+  "PASSIVE_NAME_PWEMultiMastery2": "Scholar's Edge II",
+  "PASSIVE_NAME_PWEMultiMastery3": "Scholar's Edge III",
+  "PASSIVE_NAME_PWEMultiMastery4": "Scholar's Edge IV",
+  "PASSIVE_NAME_PWEMultiMastery5": "Scholar's Edge V",
+  "PASSIVE_NAME_PWEMultiMastery6": "Scholar's Edge VI",
+  "PASSIVE_NAME_PWEMultiMastery7": "Scholar's Edge VII",
+  "PASSIVE_NAME_PWEMultiMastery8": "Scholar's Edge VIII",
+  "PASSIVE_NAME_PWEMultiMastery9": "Scholar's Edge IX"
+ },
+ "DT_SkillDescText": {
+  "PASSIVE_DESC_PWEMultiMastery1": "Master Miner and Master Lumberjack XP +100%",
+  "PASSIVE_DESC_PWEMultiMastery2": "Master Miner and Master Lumberjack XP +250%",
+  "PASSIVE_DESC_PWEMultiMastery3": "Master Miner and Master Lumberjack XP +400%",
+  "PASSIVE_DESC_PWEMultiMastery4": "Master Miner and Master Lumberjack XP +550%",
+  "PASSIVE_DESC_PWEMultiMastery5": "Master Miner and Master Lumberjack XP +700%",
+  "PASSIVE_DESC_PWEMultiMastery6": "Master Miner and Master Lumberjack XP +850%",
+  "PASSIVE_DESC_PWEMultiMastery7": "Master Miner and Master Lumberjack XP +1000%",
+  "PASSIVE_DESC_PWEMultiMastery8": "Master Miner and Master Lumberjack XP +1150%",
+  "PASSIVE_DESC_PWEMultiMastery9": "Master Miner and Master Lumberjack XP +1300%"
+ }
+}

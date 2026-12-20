@@ -1,0 +1,32 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXBuffT1": "世界增益 T1",
+    "PASSIVE_NAME_PXBuffT2": "世界增益 T2",
+    "PASSIVE_NAME_PXBuffT3": "世界增益 T3",
+    "PASSIVE_NAME_PXBuffT4": "世界增益 T4",
+    "PASSIVE_NAME_PXBuffT5": "世界增益 T5",
+    "PASSIVE_NAME_PXBuffT6": "世界增益 T6",
+    "PASSIVE_NAME_PXBuffT7": "世界增益 T7",
+    "PASSIVE_NAME_PXBuffT8": "世界增益 T8",
+    "PASSIVE_NAME_PXBuffT9": "世界增益 T9",
+    "PASSIVE_NAME_PXBuffT10": "世界增益 T10",
+    "PASSIVE_NAME_PXBuffT11": "世界增益 T11",
+    "PASSIVE_NAME_PXBuffT12": "世界增益 T12",
+    "PASSIVE_NAME_PXBuffT13": "世界增益 T13"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXBuffT1": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT2": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT3": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT4": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT5": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT6": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT7": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT8": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT9": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT10": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT11": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT12": "攻擊、防禦和最大HP +{EffectValue1}%",
+    "PASSIVE_DESC_PXBuffT13": "攻擊、防禦和最大HP +{EffectValue1}%"
+  }
+}

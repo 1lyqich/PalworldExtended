@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "운석 곡괭이",
+    "ITEM_NAME_Axe_Meteor": "운석 도끼",
+    "ITEM_NAME_Spear_Meteor": "운석 창",
+    "ITEM_NAME_Armor_Meteor": "운석 갑옷",
+    "ITEM_NAME_Helmet_Meteor": "운석 투구",
+    "ITEM_NAME_Accessory_Meteor": "운석 반지"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "운석 파편으로 단조한 곡괭이입니다. 바위와 광석을 손쉽게 부숩니다.",
+    "ITEM_DESC_Axe_Meteor": "운석 파편으로 단조한 도끼입니다. 나무를 손쉽게 벱니다.",
+    "ITEM_DESC_Spear_Meteor": "운석 파편 750개로 단조한 창입니다. 이 단계의 다른 무엇보다 훨씬 강력합니다.",
+    "ITEM_DESC_Armor_Meteor": "운석 파편 750개로 단조한 경갑입니다.",
+    "ITEM_DESC_Helmet_Meteor": "운석 파편 750개로 단조한 투구입니다. 야생 팰을 조준하면 실제 능력치, 재능, 패시브 스킬을 볼 수 있습니다.",
+    "ITEM_DESC_Accessory_Meteor": "운석 파편 750개로 단조한 반지입니다. 공격력, 드롭, 작업 속도."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "운석 광부",
+    "PASSIVE_NAME_PWELogging": "운석 벌목꾼",
+    "PASSIVE_NAME_PWEGather2": "수집가 II",
+    "PASSIVE_NAME_PWEGather3": "수집가 III",
+    "PASSIVE_NAME_PWEGather4": "수집가 IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "운석 수집가",
+    "PASSIVE_NAME_PWEGatherLaser": "레이저 수집가",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "운석 무리",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "운석의 힘",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "운석의 행운",
+    "PASSIVE_NAME_PWEMeteorRingWork": "운석 장인"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "채굴 피해 +1000%",
+    "PASSIVE_DESC_PWELogging": "벌목 피해 +1000%",
+    "PASSIVE_DESC_PWEGather2": "목재·돌 수확량 +50%",
+    "PASSIVE_DESC_PWEGather3": "목재·돌 수확량 +150%",
+    "PASSIVE_DESC_PWEGather4": "목재·돌 수확량 +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "목재·돌 수확량 +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "목재·돌 수확량 +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "파트너 팰 공격력 +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "공격+{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "아이템 드롭 +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "작업 속도 +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "운석 곡괭이",
+    "NAME_RECIPE_Axe_Meteor": "운석 도끼",
+    "NAME_RECIPE_Spear_Meteor": "운석 창",
+    "NAME_RECIPE_Armor_Meteor": "운석 갑옷",
+    "NAME_RECIPE_Helmet_Meteor": "운석 투구",
+    "NAME_RECIPE_Accessory_Meteor": "운석 반지"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "운석 파편 100개로 단조한 곡괭이입니다. 채굴 피해 +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "운석 파편 100개로 단조한 도끼입니다. 벌목 피해 +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "운석 파편 750개로 단조한 창입니다. 이 단계의 다른 무엇보다 훨씬 강력합니다.",
+    "DESC_RECIPE_Armor_Meteor": "운석 파편 750개로 단조한 경갑입니다.",
+    "DESC_RECIPE_Helmet_Meteor": "운석 파편 750개로 단조한 투구입니다. 야생 팰을 조준하면 실제 능력치, 재능, 패시브 스킬을 볼 수 있습니다.",
+    "DESC_RECIPE_Accessory_Meteor": "운석 파편 750개로 단조한 반지입니다. 공격력, 드롭, 작업 속도."
+  }
+}

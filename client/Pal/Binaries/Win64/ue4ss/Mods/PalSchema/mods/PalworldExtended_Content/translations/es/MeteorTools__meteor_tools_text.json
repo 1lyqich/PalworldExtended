@@ -1,0 +1,60 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Pickaxe_Meteor": "Pico de meteorito",
+    "ITEM_NAME_Axe_Meteor": "Hacha de meteorito",
+    "ITEM_NAME_Spear_Meteor": "Lanza de meteorito",
+    "ITEM_NAME_Armor_Meteor": "Armadura de meteorito",
+    "ITEM_NAME_Helmet_Meteor": "Casco de meteorito",
+    "ITEM_NAME_Accessory_Meteor": "Anillo de meteorito"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Pickaxe_Meteor": "Un pico forjado con fragmentos de meteorito. Rompe rocas y minerales con facilidad.",
+    "ITEM_DESC_Axe_Meteor": "Un hacha forjada con fragmentos de meteorito. Tala árboles con facilidad.",
+    "ITEM_DESC_Spear_Meteor": "Una lanza forjada con 750 fragmentos de meteorito. Mucho más potente que cualquier otra cosa en esta etapa.",
+    "ITEM_DESC_Armor_Meteor": "Armadura ligera forjada con 750 fragmentos de meteorito.",
+    "ITEM_DESC_Helmet_Meteor": "Un casco forjado con 750 fragmentos de meteorito. Apunta a un Pal salvaje para ver sus atributos reales, talentos y pasivas.",
+    "ITEM_DESC_Accessory_Meteor": "Un anillo forjado con 750 fragmentos de meteorito. Ataque, botín y velocidad de trabajo."
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PWEMining": "Minero del meteorito",
+    "PASSIVE_NAME_PWELogging": "Leñador del meteorito",
+    "PASSIVE_NAME_PWEGather2": "Recolector II",
+    "PASSIVE_NAME_PWEGather3": "Recolector III",
+    "PASSIVE_NAME_PWEGather4": "Recolector IV",
+    "PASSIVE_NAME_PWEGatherMeteor": "Recolector del meteorito",
+    "PASSIVE_NAME_PWEGatherLaser": "Recolector láser",
+    "PASSIVE_NAME_PWEMeteorRingPalAtk": "Manada del meteorito",
+    "PASSIVE_NAME_PWEMeteorRingAtk": "Poder del meteorito",
+    "PASSIVE_NAME_PWEMeteorRingDrop": "Fortuna del meteorito",
+    "PASSIVE_NAME_PWEMeteorRingWork": "Artesano del meteorito"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PWEMining": "Daño de minería +1000%",
+    "PASSIVE_DESC_PWELogging": "Daño de tala +1000%",
+    "PASSIVE_DESC_PWEGather2": "Producción de madera y piedra +50%",
+    "PASSIVE_DESC_PWEGather3": "Producción de madera y piedra +150%",
+    "PASSIVE_DESC_PWEGather4": "Producción de madera y piedra +400%",
+    "PASSIVE_DESC_PWEGatherMeteor": "Producción de madera y piedra +600%",
+    "PASSIVE_DESC_PWEGatherLaser": "Producción de madera y piedra +1000%",
+    "PASSIVE_DESC_PWEMeteorRingPalAtk": "Ataque del Pal compañero +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingAtk": "Aumenta el ataque en un {EffectValue1} %,",
+    "PASSIVE_DESC_PWEMeteorRingDrop": "Botín de objetos +{EffectValue1}%",
+    "PASSIVE_DESC_PWEMeteorRingWork": "Velocidad de trabajo +{EffectValue1}%"
+  },
+  "DT_TechnologyNameText": {
+    "NAME_RECIPE_Pickaxe_Meteor": "Pico de meteorito",
+    "NAME_RECIPE_Axe_Meteor": "Hacha de meteorito",
+    "NAME_RECIPE_Spear_Meteor": "Lanza de meteorito",
+    "NAME_RECIPE_Armor_Meteor": "Armadura de meteorito",
+    "NAME_RECIPE_Helmet_Meteor": "Casco de meteorito",
+    "NAME_RECIPE_Accessory_Meteor": "Anillo de meteorito"
+  },
+  "DT_TechnologyDescText": {
+    "DESC_RECIPE_Pickaxe_Meteor": "Un pico forjado con 100 fragmentos de meteorito. Daño de minería +1000%.",
+    "DESC_RECIPE_Axe_Meteor": "Un hacha forjada con 100 fragmentos de meteorito. Daño de tala +1000%.",
+    "DESC_RECIPE_Spear_Meteor": "Una lanza forjada con 750 fragmentos de meteorito. Mucho más potente que cualquier otra cosa en esta etapa.",
+    "DESC_RECIPE_Armor_Meteor": "Armadura ligera forjada con 750 fragmentos de meteorito.",
+    "DESC_RECIPE_Helmet_Meteor": "Un casco forjado con 750 fragmentos de meteorito. Apunta a un Pal salvaje para ver sus atributos reales, talentos y pasivas.",
+    "DESC_RECIPE_Accessory_Meteor": "Un anillo forjado con 750 fragmentos de meteorito. Ataque, botín y velocidad de trabajo."
+  }
+}

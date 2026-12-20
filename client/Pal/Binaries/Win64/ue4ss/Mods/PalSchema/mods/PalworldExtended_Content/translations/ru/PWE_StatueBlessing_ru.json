@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "Благословение статуй: Исследователь",
+    "PASSIVE_NAME_PXRelicB": "Благословение статуй: Охотник",
+    "PASSIVE_NAME_PXRelicM": "Благословение мастерства",
+    "PASSIVE_NAME_PXRelicP": "Благословение статуй: Охотник (Пал)",
+    "PASSIVE_NAME_PXRelicC": "Благословение статуй: Дом",
+    "PASSIVE_NAME_PXConquerCD": "Завоеватель: быстрое восстановление",
+    "PASSIVE_NAME_PXAwakenWork": "Пробуждённый работник"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "Урон от падения -{EffectValue1}%\r\nУрон топором по деревьям +{EffectValue2}%\r\nУрон киркой по камням +{EffectValue3}%\r\nМакс. переносимый вес +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "Атака +{EffectValue1}%\r\nАтака напарника +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "Урон топором по деревьям +{EffectValue1}%\r\nУрон киркой по камням +{EffectValue2}%\r\nДобыча дерева и камня +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "Атака +{EffectValue1}%",
+    "PASSIVE_DESC_PXRelicC": "Палы на базе: атака +{EffectValue1}%, защита +{EffectValue2}%,\r\nмакс. ЗДР +{EffectValue3}%, скорость работы +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "Перезарядка активных навыков персонажа -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "Скорость работы +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "Повышает силу поимки при использовании сфер.\r\nExtended: Палы на базе: +1% к атаке за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "Игрок реже испытывает голод.\r\nExtended: +1 000 к макс. переносимому весу за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "Повышает скорость плавания игрока и снижает расход выносливости при плавании.\r\nExtended: +2,5% к выпадению предметов с врагов за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "Еда в инвентаре портится медленнее.\r\nExtended: Палы на базе: +4% к защите за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "Повышает силу прыжка игрока.\r\nExtended: Палы на базе: +4% к макс. ЗДР за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "Повышает скорость планирования игрока и снижает расход выносливости при планировании.\r\nExtended: Палы на базе: +4% к скорости работы за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "Повышает скорость лазания игрока и снижает расход выносливости при лазании.\r\nExtended: -5% к урону от падения за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "Игрок реже получает негативные эффекты.\r\nExtended: +10% к урону топором по деревьям за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "Снижает расход выносливости при беге верхом.\r\nExtended: +10% к урону киркой по камням за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "Брошенные сферы преследуют цели.\r\nExtended: +1,5% к шансу Палов удачи за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "Повышает получаемый опыт. (Некоторые бонусы к опыту — исключения)\r\nExtended: +1,5% к шансу Палов-хищников за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "Повышает шанс того, что у диких Палов будут лучшие пассивные навыки.\r\nExtended: +5% к добыче с Палов-хищников за уровень",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "Повышает скорость движения игрока.\r\nExtended: +2% к атаке вас и вашего напарника за уровень"
+  }
+}

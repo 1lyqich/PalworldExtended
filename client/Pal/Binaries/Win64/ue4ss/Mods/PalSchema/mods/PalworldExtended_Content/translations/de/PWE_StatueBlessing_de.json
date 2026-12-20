@@ -1,0 +1,35 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXRelicA": "Statuensegen: Entdecker",
+    "PASSIVE_NAME_PXRelicB": "Statuensegen: Jäger",
+    "PASSIVE_NAME_PXRelicM": "Segen der Meisterschaft",
+    "PASSIVE_NAME_PXRelicP": "Statuensegen: Jäger (Pal)",
+    "PASSIVE_NAME_PXRelicC": "Statuensegen: Heimstatt",
+    "PASSIVE_NAME_PXConquerCD": "Eroberer: Schnelle Erholung",
+    "PASSIVE_NAME_PXAwakenWork": "Erwachter Arbeiter"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXRelicA": "Fallschaden -{EffectValue1}%\r\nAxtschaden an Bäumen +{EffectValue2}%\r\nSpitzhackenschaden an Felsen +{EffectValue3}%\r\nMax. Tragkraft +{EffectValue4}",
+    "PASSIVE_DESC_PXRelicB": "Angriff +{EffectValue1} %\r\nAngriff des Partner-Pals +{EffectValue2}%",
+    "PASSIVE_DESC_PXRelicM": "Axtschaden an Bäumen +{EffectValue1}%\r\nSpitzhackenschaden an Felsen +{EffectValue2}%\r\nHolz- und Steinertrag +{EffectValue3}%",
+    "PASSIVE_DESC_PXRelicP": "Angriff +{EffectValue1} %",
+    "PASSIVE_DESC_PXRelicC": "Lager-Pals: Angriff +{EffectValue1}%, Verteidigung +{EffectValue2}%,\r\nMax. LP +{EffectValue3}%, Arbeitstempo +{EffectValue4}%",
+    "PASSIVE_DESC_PXConquerCD": "Abklingzeit aktiver Charakterfähigkeiten -{EffectValue1}%",
+    "PASSIVE_DESC_PXAwakenWork": "Arbeitstempo +{EffectValue1}%"
+  },
+  "DT_UI_Common_Text": {
+    "BUILDUP_PLAYER_STATUS_DESC_00": "Verbessert die Fangkraft beim Einsatz von Kugeln.\r\nExtended: Lager-Pals: +1% Angriff pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_01": "Macht den Spieler weniger anfällig für Hunger.\r\nExtended: +1.000 max. Tragkraft pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_02": "Erhöht das Schwimmtempo des Spielers und verringert den Ausdauerverbrauch beim Schwimmen.\r\nExtended: +2,5 % Beute von Gegnern pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_03": "Macht es unwahrscheinlicher, dass Nahrung im Inventar verdirbt.\r\nExtended: Lager-Pals: +4% Verteidigung pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_04": "Erhöht die Sprungkraft des Spielers.\r\nExtended: Lager-Pals: +4% Max. LP pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_05": "Erhöht das Gleittempo des Spielers und verringert den Ausdauerverbrauch beim Gleiten.\r\nExtended: Lager-Pals: +4% Arbeitstempo pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_06": "Erhöht das Klettertempo des Spielers und verringert den Ausdauerverbrauch beim Klettern.\r\nExtended: -5% Fallschaden pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_07": "Macht den Spieler weniger anfällig für Statusveränderungen.\r\nExtended: +10% Axtschaden an Bäumen pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_08": "Verringert den Ausdauerverbrauch beim Rennen auf einem Reittier.\r\nExtended: +10% Spitzhackenschaden an Felsen pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_09": "Geworfene Kugeln verfolgen ihre Ziele.\r\nExtended: +1,5% Chance auf Außergewöhnliche Pals pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_10": "Erhöht die erhaltenen EP. (Für Bonus-EP gelten einige Ausnahmen)\r\nExtended: +1,5% Chance auf Raubtier-Pals pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_11": "Erhöht die Chance, dass wilde Pals bessere Passivfähigkeiten haben.\r\nExtended: +5% Beute von Raubtier-Pals pro Stufe",
+    "BUILDUP_PLAYER_STATUS_DESC_12": "Erhöht das Bewegungstempo des Spielers.\r\nExtended: +2% Angriff für dich und deinen Partner-Pal pro Stufe"
+  }
+}

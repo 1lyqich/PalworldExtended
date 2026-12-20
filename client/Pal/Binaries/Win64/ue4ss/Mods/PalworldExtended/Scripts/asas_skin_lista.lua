@@ -1,0 +1,15 @@
+return {
+  {"PWE_SkywingT1","Skywing Tier 1"},
+  {"PWE_SkywingT2","Skywing Tier 2"},
+  {"PWE_SkywingT3","Skywing Tier 3"},
+  {"PWE_SkywingT4","Skywing Tier 4"},
+  {"PWE_SkywingT5","Skywing Tier 5"},
+  {"PWE_SkywingT6","Skywing Tier 6"},
+  {"PWE_SkywingT7","Skywing Tier 7"},
+  {"PWE_SkywingT8","Skywing Tier 8"},
+  {"PWE_SkywingT9","Skywing Tier 9"},
+  {"PWE_SkywingT10","Skywing Tier 10"},
+  {"PWE_SkywingT11","Skywing Tier 11"},
+  {"PWE_SkywingT12","Skywing Tier 12"},
+  {"PWE_SkywingT13","Skywing Tier 13"},
+}

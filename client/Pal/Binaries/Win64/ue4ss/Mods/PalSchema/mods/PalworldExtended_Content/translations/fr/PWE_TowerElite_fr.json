@@ -1,0 +1,8 @@
+{
+  "DT_SkillNameText": {
+    "PASSIVE_NAME_PXTowerElite": "Élite du défi"
+  },
+  "DT_SkillDescText": {
+    "PASSIVE_DESC_PXTowerElite": "Attaque +{EffectValue1} %\r\nDéfense +{EffectValue2} %\r\nPV max +{EffectValue3}%"
+  }
+}

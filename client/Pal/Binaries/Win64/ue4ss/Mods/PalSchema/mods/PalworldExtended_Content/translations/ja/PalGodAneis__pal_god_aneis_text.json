@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "神聖な黄金の指輪",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "神聖な黄金の指輪の設計図",
+    "ITEM_NAME_Accessory_God_Gaia": "ガイアの指輪",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "ガイアの指輪の設計図",
+    "ITEM_NAME_Accessory_God_Cursed": "呪われた指輪",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "呪われた指輪の設計図",
+    "ITEM_NAME_Accessory_God_Warrior": "戦士の指輪",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "戦士の指輪の設計図"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "神聖なる力の指輪。",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "神聖な黄金の指輪のレシピを解放する。",
+    "ITEM_DESC_Accessory_God_Gaia": "神聖なる力の指輪。",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "ガイアの指輪のレシピを解放する。",
+    "ITEM_DESC_Accessory_God_Cursed": "神聖なる力の指輪。",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "呪われた指輪のレシピを解放する。",
+    "ITEM_DESC_Accessory_God_Warrior": "神聖なる力の指輪。",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "戦士の指輪のレシピを解放する。"
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "竜パルの熟達",
+    "PASSIVE_Pas_God_Golden_Leaf": "草パルの熟達",
+    "PASSIVE_Pas_God_Golden_Electricity": "雷パルの熟達",
+    "PASSIVE_Pas_God_Golden_AllAtk": "全パルの力",
+    "PASSIVE_Pas_God_Gaia_Earth": "地パルの熟達",
+    "PASSIVE_Pas_God_Gaia_Normal": "無パルの熟達",
+    "PASSIVE_Pas_God_Gaia_Fire": "炎パルの熟達",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "全パルの力",
+    "PASSIVE_Pas_God_Cursed_Dark": "闇パルの熟達",
+    "PASSIVE_Pas_God_Cursed_Ice": "氷パルの熟達",
+    "PASSIVE_Pas_God_Cursed_Water": "水パルの熟達",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "全パルの力",
+    "PASSIVE_Pas_God_Warrior_Atk": "戦士の力",
+    "PASSIVE_Pas_God_Warrior_Carry": "戦士の重荷",
+    "PASSIVE_Pas_God_Warrior_Speed": "戦士の憤怒",
+    "PASSIVE_Pas_God_Warrior_Drain": "戦士の渇望"
+  }
+}

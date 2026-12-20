@@ -1,0 +1,40 @@
+{
+  "DT_ItemNameText": {
+    "ITEM_NAME_Accessory_God_Golden": "神圣黄金戒指",
+    "ITEM_NAME_Blueprint_Accessory_God_Golden": "神圣黄金戒指设计图",
+    "ITEM_NAME_Accessory_God_Gaia": "盖亚戒指",
+    "ITEM_NAME_Blueprint_Accessory_God_Gaia": "盖亚戒指设计图",
+    "ITEM_NAME_Accessory_God_Cursed": "诅咒戒指",
+    "ITEM_NAME_Blueprint_Accessory_God_Cursed": "诅咒戒指设计图",
+    "ITEM_NAME_Accessory_God_Warrior": "战士戒指",
+    "ITEM_NAME_Blueprint_Accessory_God_Warrior": "战士戒指设计图"
+  },
+  "DT_ItemDescriptionText": {
+    "ITEM_DESC_Accessory_God_Golden": "神圣的力量之戒。",
+    "ITEM_DESC_Blueprint_Accessory_God_Golden": "解锁神圣黄金戒指的配方。",
+    "ITEM_DESC_Accessory_God_Gaia": "神圣的力量之戒。",
+    "ITEM_DESC_Blueprint_Accessory_God_Gaia": "解锁盖亚戒指的配方。",
+    "ITEM_DESC_Accessory_God_Cursed": "神圣的力量之戒。",
+    "ITEM_DESC_Blueprint_Accessory_God_Cursed": "解锁诅咒戒指的配方。",
+    "ITEM_DESC_Accessory_God_Warrior": "神圣的力量之戒。",
+    "ITEM_DESC_Blueprint_Accessory_God_Warrior": "解锁战士戒指的配方。"
+  },
+  "DT_SkillNameText": {
+    "PASSIVE_Pas_God_Golden_Dragon": "龙属性帕鲁精通",
+    "PASSIVE_Pas_God_Golden_Leaf": "草属性帕鲁精通",
+    "PASSIVE_Pas_God_Golden_Electricity": "雷属性帕鲁精通",
+    "PASSIVE_Pas_God_Golden_AllAtk": "全帕鲁之力",
+    "PASSIVE_Pas_God_Gaia_Earth": "地属性帕鲁精通",
+    "PASSIVE_Pas_God_Gaia_Normal": "无属性帕鲁精通",
+    "PASSIVE_Pas_God_Gaia_Fire": "火属性帕鲁精通",
+    "PASSIVE_Pas_God_Gaia_AllAtk": "全帕鲁之力",
+    "PASSIVE_Pas_God_Cursed_Dark": "暗属性帕鲁精通",
+    "PASSIVE_Pas_God_Cursed_Ice": "冰属性帕鲁精通",
+    "PASSIVE_Pas_God_Cursed_Water": "水属性帕鲁精通",
+    "PASSIVE_Pas_God_Cursed_AllAtk": "全帕鲁之力",
+    "PASSIVE_Pas_God_Warrior_Atk": "战士之力",
+    "PASSIVE_Pas_God_Warrior_Carry": "战士的重担",
+    "PASSIVE_Pas_God_Warrior_Speed": "战士之怒",
+    "PASSIVE_Pas_God_Warrior_Drain": "战士的渴望"
+  }
+}
