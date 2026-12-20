@@ -104,6 +104,8 @@ def core_sources(game):
 
 def list_paks(game):
     d = os.path.join(game, "Pal", "Content", "Paks", "~mods")
+    if not os.path.isdir(d):
+        return {}
     return {f: os.path.join(d, f) for f in sorted(os.listdir(d)) if f.lower().endswith(".pak")}
 
 
@@ -303,33 +305,49 @@ def main():
     old_state = json.load(open(state_path, encoding="utf-8")) if os.path.exists(state_path) else {"version": 0, "files": {}}
     pv = int(open(pv_path, encoding="utf-8").read().strip()) if os.path.exists(pv_path) else 0
     pak_files = list_paks(game)
-    log("hashing %d paks..." % len(pak_files))
-    pak_hashes = {}
-    pak_sizes = {}
-    for nm, ap in pak_files.items():
-        pak_hashes[nm] = sha256_file(ap)
-        pak_sizes[nm] = os.path.getsize(ap)
-
-    # zlib-compressed copies for online install (cached in .cache/pakz, reused while pak hash is unchanged)
-    zdir = os.path.join(REPO_DIR, ".cache", "pakz")
-    os.makedirs(zdir, exist_ok=True)
     old_z = old_state.get("zsize", {})
     old_files = old_state.get("files", {})
+    pak_hashes = {}
+    pak_sizes = {}
     zsize = {}
-    made = 0
-    for nm in sorted(pak_files):
-        zp = os.path.join(zdir, nm + ".zz")
-        if old_files.get(nm) == pak_hashes[nm] and nm in old_z and os.path.exists(zp) and os.path.getsize(zp) == old_z[nm]:
-            zsize[nm] = old_z[nm]
-            continue
-        data = open(pak_files[nm], "rb").read()
-        z = zlib.compress(data, 6)
-        open(zp, "wb").write(z)
-        zsize[nm] = len(z)
-        made += 1
-    log("compressed paks: %.1f MB (zlib-6; compressed now: %d, cached: %d)" % (sum(zsize.values()) / 1048576.0, made, len(zsize) - made))
-
-    changed = opt["paks"] or (pak_hashes != old_files)
+    changed = False
+    if not pak_files and old_files:
+        # папка ~mods сейчас недоступна (моды удалены или переустанавливаются): паки не менялись, берём прошлое состояние
+        sizes = {}
+        man_path = os.path.join(REPO_DIR, "manifest.txt")
+        if os.path.exists(man_path):
+            for l in open(man_path, encoding="utf-8").read().splitlines():
+                if l.startswith("pak="):
+                    p = l[4:].split("|")
+                    if len(p) >= 4:
+                        sizes[p[2].split("/")[-1]] = int(p[1])
+        pak_hashes = dict(old_files)
+        pak_sizes = {nm: sizes[nm] for nm in pak_hashes if nm in sizes}
+        zsize = dict(old_z)
+        if len(pak_sizes) != len(pak_hashes) or len(zsize) != len(pak_hashes):
+            raise SystemExit("paks dir is missing and manifest.txt/paks_state.json are incomplete")
+        log("paks dir missing/empty: reusing previous state (%d paks, paks-v%d)" % (len(pak_hashes), pv))
+    else:
+        log("hashing %d paks..." % len(pak_files))
+        for nm, ap in pak_files.items():
+            pak_hashes[nm] = sha256_file(ap)
+            pak_sizes[nm] = os.path.getsize(ap)
+        # zlib-compressed copies for online install (cached in .cache/pakz, reused while pak hash is unchanged)
+        zdir = os.path.join(REPO_DIR, ".cache", "pakz")
+        os.makedirs(zdir, exist_ok=True)
+        made = 0
+        for nm in sorted(pak_files):
+            zp = os.path.join(zdir, nm + ".zz")
+            if old_files.get(nm) == pak_hashes[nm] and nm in old_z and os.path.exists(zp) and os.path.getsize(zp) == old_z[nm]:
+                zsize[nm] = old_z[nm]
+                continue
+            data = open(pak_files[nm], "rb").read()
+            z = zlib.compress(data, 6)
+            open(zp, "wb").write(z)
+            zsize[nm] = len(z)
+            made += 1
+        log("compressed paks: %.1f MB (zlib-6; compressed now: %d, cached: %d)" % (sum(zsize.values()) / 1048576.0, made, len(zsize) - made))
+        changed = opt["paks"] or (pak_hashes != old_files)
     tok = token()
     if changed:
         first = not old_files
