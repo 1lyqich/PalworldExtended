@@ -350,13 +350,36 @@ P.log("maestrias: gancho da saida da masmorra " .. (okEx and "instalado" or ("FA
 -- Quem bateu: so conta golpe do PERSONAGEM (pal da base minerando/cortando nao da XP).
 -- Procura o atacante nos parametros do gancho (objeto direto ou campo Attacker/Instigator/... de uma struct).
 local CAMPOS_ATACANTE = { "Attacker", "Instigator", "DamageCauser", "Causer", "AttackerActor", "Owner", "AttackActor" }
+local function enderecoDe(a) return P.safe(function() return a:GetAddress() end) end
+-- o atacante e o personagem do jogador? Montado, o pawn do controle e o PAL da montaria (classe sem "Player"): compara pelo endereco com o pawn
+-- e com quem monta, senao o golpe de quem corta arvore voando/montado nunca contava.
+local function ehPersonagemLocal(ator)
+    if not ator then return false end
+    local ea = enderecoDe(ator)
+    if not ea or ea == 0 then return false end
+    local pc = P.controle and P.safe(function() return P.controle() end)
+    if not P.valid(pc) then return false end
+    local pawn = P.safe(function() return pc.Pawn end)
+    if P.valid(pawn) and enderecoDe(pawn) == ea then return true end
+    local montador = P.safe(function() return pc:GetRiderCharacter() end)
+    if P.valid(montador) and enderecoDe(montador) == ea then return true end
+    return false
+end
+-- Nome da classe so para objeto UE valido. Nulo (endereco 0) e struct nao passam: GetClass num objeto nulo le [0x0+0x10] e derruba o jogo.
 local function classeDe(v)
+    if type(v) ~= "userdata" then return nil end
+    local ea = enderecoDe(v)
+    if ea == 0 then return nil end
     return P.safe(function() return v:GetClass():GetFullName() end)
 end
+-- Quem bateu e achado pelo NOME da classe (Character/Player) ou por ser o pawn/montaria do jogador local.
+-- NAO chamar funcao de Actor (K2_GetActorLocation) em parametro qualquer: no gancho de mineracao o 1o parametro e o
+-- modelo do objeto do mapa (UObject, nao Actor) e ProcessEvent nele derruba o jogo (leitura de 0x10 no GameThread).
 local function acharAtacante(v, prof)
     if type(v) ~= "userdata" or prof > 2 then return nil end
+    if enderecoDe(v) == 0 then return nil end
     local cn = classeDe(v)
-    if type(cn) == "string" and cn:find("Character") or (type(cn) == "string" and P.safe(function() return v:K2_GetActorLocation() end)) then
+    if type(cn) == "string" and (cn:find("Character", 1, true) or cn:find("Player", 1, true) or ehPersonagemLocal(v)) then
         return cn, v
     end
     for _, campo in ipairs(CAMPOS_ATACANTE) do
@@ -368,22 +391,13 @@ local function acharAtacante(v, prof)
     end
     return nil
 end
--- o atacante e o personagem do jogador? Montado, o pawn do controle e o PAL da montaria (classe sem "Player"): compara pelo endereco com o pawn
--- e com quem monta, senao o golpe de quem corta arvore voando/montado nunca contava.
-local function enderecoDe(a) return P.safe(function() return a:GetAddress() end) end
-local function ehPersonagemLocal(ator)
-    if not ator then return false end
-    local ea = enderecoDe(ator)
-    if not ea then return false end
-    local pc = P.controle and P.safe(function() return P.controle() end)
-    if not P.valid(pc) then return false end
-    local pawn = P.safe(function() return pc.Pawn end)
-    if P.valid(pawn) and enderecoDe(pawn) == ea then return true end
-    local montador = P.safe(function() return pc:GetRiderCharacter() end)
-    if P.valid(montador) and enderecoDe(montador) == ea then return true end
-    return false
-end
 local logAtq = { arvores = 0, mineracao = 0 }
+-- No cliente o pawn local existe: so o pawn/montaria DELE conta. Sem isso, o nome "Player" da classe aceitaria o
+-- atacante de outro jogador (ex.: gancho que recebe dano pedido por outro cliente) e o XP iria para quem nao bateu.
+local function temPawnLocal()
+    local pc = P.controle and P.safe(function() return P.controle() end)
+    return P.valid(pc) and P.valid(P.safe(function() return pc.Pawn end))
+end
 local function foiOJogador(quem, ...)
     local achado, ator
     for _, a in ipairs({ ... }) do
@@ -394,10 +408,18 @@ local function foiOJogador(quem, ...)
         end
     end
     local meu = false
-    if achado then meu = achado:find("Player", 1, true) ~= nil or ehPersonagemLocal(ator) end
+    if achado then
+        if ator and temPawnLocal() then meu = ehPersonagemLocal(ator)
+        else meu = achado:find("Player", 1, true) ~= nil or ehPersonagemLocal(ator) end
+    end
     if logAtq[quem] < 8 then
         logAtq[quem] = logAtq[quem] + 1
-        P.log("maestrias: golpe em " .. quem .. ", atacante = " .. tostring(achado) .. " | do jogador/montaria = " .. tostring(meu))
+        local ps = {}
+        for i, a in ipairs({ ... }) do
+            local okp, v = pcall(function() return a:get() end)
+            if okp and v ~= nil then ps[#ps + 1] = string.format("[%d]=%s:%s", i, type(v), tostring(classeDe(v) or "?")) end
+        end
+        P.log("maestrias: golpe em " .. quem .. ", atacante = " .. tostring(achado) .. " | do jogador/montaria = " .. tostring(meu) .. " | parametros: " .. table.concat(ps, " "))
     end
     if not achado then return true end                       -- atacante nao identificado: conta (comportamento antigo)
     if not meu then P.golpeUltAtq = achado end
@@ -411,6 +433,7 @@ local rajada = { arvores = { ult = -10, ini = -10 }, mineracao = { ult = -10, in
 local CAMPOS_DANO = { "Damage", "DamageValue", "NativeDamageValue", "DamageAmount", "FinalDamage", "DamagePoint" }
 local function danoDe(v, prof)
     if type(v) ~= "userdata" or prof > 2 then return nil end
+    if enderecoDe(v) == 0 then return nil end
     for _, c in ipairs(CAMPOS_DANO) do
         local x = P.safe(function() return v[c] end)
         local n = P.num(x)
@@ -427,7 +450,7 @@ local function danoConfirmado(quem, ...)
     local achado
     for i, a in ipairs({ ... }) do
         local ok, v = pcall(function() return a:get() end)
-        if logar then partes[#partes + 1] = string.format("[%d]=%s:%s", i, type(v), tostring(P.safe(function() return v:GetClass():GetFName():ToString() end) or v)) end
+        if logar then partes[#partes + 1] = string.format("[%d]=%s:%s", i, type(v), tostring(classeDe(v) or v)) end
         if ok and v ~= nil and achado == nil then
             local d = danoDe(v, 0)
             if d ~= nil then achado = d end
@@ -471,7 +494,19 @@ local function golpe(quem, ...)
     ExecuteInGameThread(function() pcall(P.maestria.uso, quem) end)
 end
 pcall(RegisterHook, "/Script/Pal.PalFoliageISMComponentBase:OnReceiveDamageInClient", function(self, ...) golpe("arvores", ...) end)
+-- Mineracao: OnDamage_ServerInternal so roda no processo do SERVIDOR (dedicado), e o progresso e salvo no CLIENTE
+-- (PWE_maestrias_<mundo>.lua em ue4ss/Mods): o jogador via servidor dedicado nunca recebia XP de mineracao.
+-- RequestDamageMapObject_ToServer e chamado no CLIENTE de quem bateu (pedido de dano ao objeto do mapa), com o
+-- FPalDamageInfo (Attacker + NativeDamageValue): dispara na hora certa, no processo certo. O gancho do servidor fica
+-- como reserva (single-player: os dois disparam no mesmo golpe e a trava de rajada conta 1 uso so).
+local okPed, errPed = pcall(RegisterHook, "/Script/Pal.PalNetworkMapObjectComponent:RequestDamageMapObject_ToServer", function(self, ...) golpe("mineracao", ...) end)
 pcall(RegisterHook, "/Script/Pal.PalMapObjectItemDropOnDamagModel:OnDamage_ServerInternal", function(self, ...) golpe("mineracao", ...) end)
+P.log("maestrias: gancho de mineracao (pedido do cliente) " .. (okPed and "instalado" or ("FALHOU: " .. tostring(errPed))))
+-- Retorno ao cliente (dano confirmado pelo servidor no objeto do mapa): e o gancho que dispara no CLIENTE quando o
+-- jogador bate na pedra/minerio (o pedido RequestDamageMapObject_ToServer no cliente nao disparou no teste real).
+-- Conta igual ao gancho de arvore: atacante = pawn/montaria local + dano > 0; rajada do mesmo golpe conta 1 uso so.
+local okRec, errRec = pcall(RegisterHook, "/Script/Pal.PalNetworkMapObjectComponent:RecieveDamageMapObject_ToClient", function(self, ...) golpe("mineracao", ...) end)
+P.log("maestrias: gancho de mineracao (retorno ao cliente) " .. (okRec and "instalado" or ("FALHOU: " .. tostring(errRec))))
 P.log("maestrias: gatilhos ligados (chefe de masmorra, arvore, pedra)")
 
 -- ---------------------------------------------------------------- Grand Voyager (expedicoes)

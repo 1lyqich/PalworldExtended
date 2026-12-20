@@ -1,9 +1,9 @@
 PWE-MANIFEST 1
-version=2.3.6
+version=2.3.7
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Лаунчер v2.3.5: при проверке сверяет размеры файлов мода на диске — подменённый или удалённый файл (например, старый PalboxUI после ручной установки) докачивается заново; исправлена проверка размера PalboxUI после установки, офлайн- и онлайн-установка больше не ругаются на новый оверлей.
+notes=Мастерство «Мастер-шахтёр» (Master Miner) снова засчитывается на выделенном сервере: удары по руде и камню считаются на клиенте, а не только в процессе сервера; исправлен офлайн-архив — возвращены install.ps1, Install.bat, uninstall.ps1, Uninstall.bat.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
 launcher_version=2.3.5
@@ -831,7 +831,7 @@ core=833345f8a07f2b6cb7abff6dd0dd608acbd1093216651823b9f91549e62666e4|34391|Pal/
 core=59a48b5921b57c52b61d15c4fe1a5e03dfd7ad447cbd49e0df705bf0009c7294|15650|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/luz.lua
 core=ef78b069a9e2d3def44582b1af8ecf09ce47b1a3426a4442ebe2400be7769900|5224|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestria_lab.lua
 core=ec0408a79ea27483c44cdb98907cd1054bc7b7ed724a8a3fe977defa106dad64|10225|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias.lua
-core=cda99ed564f12fddbd28910f9989486c44b1f42cff613364b3a5fbf282f6faa1|36655|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias_gat.lua
+core=634cfc43542cf30bf2a13c51693893a6faf9a5b9f4067d7b45cdf1bab82fe7b3|39577|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias_gat.lua
 core=c0553fe11e7a9efcc683346ef0d4309ec451c9187297d446f31c4d8fe521ff32|23347|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias_prod.lua
 core=ff7164b084caebda98f910d80165d67d4fe7fad83890679d3f61afe79d2e939f|55936|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/main.lua
 core=b8f8b832cb32af7486118dd868bf82e12222d247d5dd53228e3c7c881c3f7fe3|29322|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/masmorra.lua
