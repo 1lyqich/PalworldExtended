@@ -3,26 +3,31 @@
 
 Usage:
   python tools/publish.py [--version X.Y.Z] [--notes "text"] [--no-push]
-                          [--game-dir PATH] [--skip-client] [--skip-installer]
+                          [--game PATH] [--skip-client] [--skip-installer]
                           [--paks] [--paks-version N] [--raw-base URL] [--asset-base URL]
+                          [--raw-paks] [--skip-release] [--archive PATH]
 
-What it does:
-  1. copies installer sources + built PWE_Setup.exe into the repo (installer/, dist/)
-  2. mirrors the mod "core" (scripts/configs/dlls, no paks) from the game dir into client/
-  3. hashes the 104 paks, and if they changed bumps paks-v<N> and uploads them as Release assets
-  4. regenerates manifest.txt (version, core list, pak list, launcher info)
-  5. git add/commit/push (unless --no-push)
+Steps:
+  1. sync installer sources + built PWE_Setup.exe into installer/, dist/
+  2. sync client/ from the game dir (only changed files; stale files removed)
+  3. hash paks; compress them (zlib, cached in .cache/pakz); bump paks-v<N> when hashes changed
+  4. regenerate manifest.txt (version, core, pak= raw urls, cz= compressed urls, launcher info)
+  5. git add/commit/push
+  6. upload missing pak assets to Release paks-v<N>: compressed .zz always, raw .pak only with --raw-paks
+  7. create/refresh Release v<version> with PWE_Setup.exe (+ offline archive when --archive PATH is given)
 
 Token: env GITHUB_TOKEN or file C:/PalworldMods/pwe_github_token.txt
 (fine-grained PAT, access only to this repo, permission Contents: Read and write).
 """
-import os, sys, json, hashlib, shutil, subprocess, datetime, urllib.request, urllib.error, urllib.parse, http.client
+import os, sys, json, hashlib, shutil, subprocess, datetime, zlib
+import urllib.request, urllib.error, urllib.parse, http.client
 
 REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME_DEFAULT = r"C:/Program Files (x86)/Steam/steamapps/common/Palworld"
 INSTALLER_SRC = r"C:/tmp/pwe_setup"
 TOKEN_FILE = r"C:/PalworldMods/pwe_github_token.txt"
-INSTALLER_FILES = ["setup.cpp", "setup.rc", "PWE_Setup.manifest", "app.ico", "make_icon.py", "build.sh"]
+INSTALLER_FILES = ["setup.cpp", "setup.rc", "PWE_Setup.manifest", "app.ico", "make_icon.py", "build.sh", "miniz.c", "miniz.h"]
+ARCHIVE_ASSET = "PalworldExtended_ClientPack_6044_offline.zip"
 GAME_BUILD = 6044
 GAME_EXE_SIZE = 158141000
 
@@ -134,7 +139,7 @@ def upload_asset(upload_url, tok, name, path):
     base = upload_url.split("{")[0] + "?name=" + urllib.parse.quote(name)
     u = urllib.parse.urlparse(base)
     size = os.path.getsize(path)
-    conn = http.client.HTTPSConnection(u.hostname, timeout=1800)
+    conn = http.client.HTTPSConnection(u.hostname, timeout=3600)
     conn.putrequest("POST", u.path + ("?" + u.query if u.query else ""))
     conn.putheader("Authorization", "Bearer " + tok)
     conn.putheader("Accept", "application/vnd.github+json")
@@ -178,12 +183,28 @@ def release_asset_names(repo, tok, rel_id):
     return names
 
 
+def find_asset(repo, tok, rel_id, name):
+    page = 1
+    while True:
+        items = api("GET", "https://api.github.com/repos/%s/releases/%d/assets?per_page=100&page=%d" % (repo, rel_id, page), tok) or []
+        for a in items:
+            if a["name"] == name:
+                return a
+        if len(items) < 100:
+            return None
+        page += 1
+
+
+def delete_asset(repo, tok, asset_id):
+    api("DELETE", "https://api.github.com/repos/%s/releases/assets/%d" % (repo, asset_id), tok, ok=(200, 204))
+
+
 # ------------------------------------------------------------------ main
 def main():
     args = sys.argv[1:]
-    opt = {"no_push": False, "skip_client": False, "skip_installer": False, "paks": False,
-           "version": None, "notes": None, "paks_version": None, "raw_base": None, "asset_base": None,
-           "game": GAME_DEFAULT}
+    opt = {"no_push": False, "skip_client": False, "skip_installer": False, "paks": False, "raw_paks": False,
+           "skip_release": False, "version": None, "notes": None, "paks_version": None, "raw_base": None,
+           "asset_base": None, "game": GAME_DEFAULT, "archive": None}
     i = 0
     while i < len(args):
         a = args[i]
@@ -195,7 +216,11 @@ def main():
             opt["skip_installer"] = True
         elif a == "--paks":
             opt["paks"] = True
-        elif a in ("--version", "--notes", "--paks-version", "--raw-base", "--asset-base", "--game"):
+        elif a == "--raw-paks":
+            opt["raw_paks"] = True
+        elif a == "--skip-release":
+            opt["skip_release"] = True
+        elif a in ("--version", "--notes", "--paks-version", "--raw-base", "--asset-base", "--game", "--archive"):
             opt[a[2:].replace("-", "_")] = args[i + 1]
             i += 1
         else:
@@ -284,12 +309,32 @@ def main():
     for nm, ap in pak_files.items():
         pak_hashes[nm] = sha256_file(ap)
         pak_sizes[nm] = os.path.getsize(ap)
-    changed = opt["paks"] or (pak_hashes != old_state.get("files", {}))
+
+    # zlib-compressed copies for online install (cached in .cache/pakz, reused while pak hash is unchanged)
+    zdir = os.path.join(REPO_DIR, ".cache", "pakz")
+    os.makedirs(zdir, exist_ok=True)
+    old_z = old_state.get("zsize", {})
+    old_files = old_state.get("files", {})
+    zsize = {}
+    made = 0
+    for nm in sorted(pak_files):
+        zp = os.path.join(zdir, nm + ".zz")
+        if old_files.get(nm) == pak_hashes[nm] and nm in old_z and os.path.exists(zp) and os.path.getsize(zp) == old_z[nm]:
+            zsize[nm] = old_z[nm]
+            continue
+        data = open(pak_files[nm], "rb").read()
+        z = zlib.compress(data, 6)
+        open(zp, "wb").write(z)
+        zsize[nm] = len(z)
+        made += 1
+    log("compressed paks: %.1f MB (zlib-6; compressed now: %d, cached: %d)" % (sum(zsize.values()) / 1048576.0, made, len(zsize) - made))
+
+    changed = opt["paks"] or (pak_hashes != old_files)
     tok = token()
     if changed:
-        first = not old_state.get("files")
+        first = not old_files
         new_pv = int(opt["paks_version"]) if opt["paks_version"] else (pv if first else pv + 1)
-        log("paks CHANGED -> paks-v%d (%d files, %.1f MB)" % (new_pv, len(pak_hashes), sum(pak_sizes.values()) / 1048576.0))
+        log("paks CHANGED -> paks-v%d (%d files, %.1f MB raw, %.1f MB zz)" % (new_pv, len(pak_hashes), sum(pak_sizes.values()) / 1048576.0, sum(zsize.values()) / 1048576.0))
         pv = new_pv
     else:
         log("paks unchanged (paks-v%d)" % pv)
@@ -309,16 +354,18 @@ def main():
         ap, sz = core[rel]
         lines.append("core=%s|%d|%s" % (sha256_file(ap), sz, rel))
     for nm in sorted(pak_hashes):
-        lines.append("pak=%s|%d|%s|%s/%s" % (pak_hashes[nm], pak_sizes[nm], "Pal/Content/Paks/~mods/" + nm, asset_base, nm))
+        relp = "Pal/Content/Paks/~mods/" + nm
+        lines.append("pak=%s|%d|%s|%s/%s" % (pak_hashes[nm], pak_sizes[nm], relp, asset_base, nm))
+        lines.append("cz=%s|%d|%d|%s|%s/%s.zz" % (pak_hashes[nm], pak_sizes[nm], zsize[nm], relp, asset_base, nm))
     man_path = os.path.join(REPO_DIR, "manifest.txt")
     open(man_path, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
-    log("manifest.txt: %d core, %d paks, version %s, paks-v%d, %.1f KB" % (len(core), len(pak_hashes), version, pv, os.path.getsize(man_path) / 1024.0))
+    log("manifest.txt: %d core, %d paks (+%d cz), version %s, paks-v%d, %.1f KB" % (len(core), len(pak_hashes), len(pak_hashes), version, pv, os.path.getsize(man_path) / 1024.0))
 
     if opt["no_push"]:
         if changed:
             open(pv_path, "w", encoding="utf-8").write(str(pv))
-            json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
-        log("--no-push: skipping git commit/push and pak upload")
+            json.dump({"version": pv, "files": pak_hashes, "zsize": zsize}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+        log("--no-push: skipping git commit/push and asset upload")
         return
 
     # ---- git commit + push (first, so the repo is non-empty)
@@ -339,22 +386,45 @@ def main():
         raise SystemExit("git push failed: " + err[-600:])
     log("pushed to %s (%s)" % (repo_slug, branch))
 
-    # ---- paks upload (idempotent: skips assets that already exist in the release)
+    # ---- pak assets upload (idempotent: skips assets that already exist in the release)
     rel = ensure_release(repo_slug, tok, "paks-v%d" % pv, "Paks v%d" % pv,
-                         "Пак-моды клиента Palworld Extended (версия паков %d)" % pv)
+                         "Пак-моды клиента Palworld Extended, версия паков %d. Файлы .zz — те же паки, сжатые zlib (для онлайн-установки лаунчером)." % pv)
     have = release_asset_names(repo_slug, tok, rel["id"])
-    missing = [nm for nm in sorted(pak_files) if nm not in have]
-    if missing:
-        log("uploading %d pak(s) to paks-v%d (%.1f MB)" % (len(missing), pv, sum(pak_sizes[n] for n in missing) / 1048576.0))
-        up = 0
-        for nm in missing:
-            upload_asset(rel["upload_url"], tok, nm, pak_files[nm])
-            up += 1
-            log("  uploaded %3d/%d  %s (%.1f MB)" % (up, len(missing), nm, pak_sizes[nm] / 1048576.0))
+    need = []
+    for nm in sorted(pak_files):
+        if nm + ".zz" not in have:
+            need.append((nm + ".zz", os.path.join(zdir, nm + ".zz")))
+        if opt["raw_paks"] and nm not in have:
+            need.append((nm, pak_files[nm]))
+    if need:
+        tot = sum(os.path.getsize(ap) for _, ap in need)
+        log("uploading %d asset(s) to paks-v%d (%.1f MB)" % (len(need), pv, tot / 1048576.0))
+        for i, (an, ap) in enumerate(need):
+            upload_asset(rel["upload_url"], tok, an, ap)
+            log("  uploaded %3d/%d  %s (%.1f MB)" % (i + 1, len(need), an, os.path.getsize(ap) / 1048576.0))
     else:
-        log("release paks-v%d already has all %d assets" % (pv, len(pak_files)))
+        log("release paks-v%d already has all assets" % pv)
     open(pv_path, "w", encoding="utf-8").write(str(pv))
-    json.dump({"version": pv, "files": pak_hashes}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+    json.dump({"version": pv, "files": pak_hashes, "zsize": zsize}, open(state_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+
+    # ---- launcher release v<version>: PWE_Setup.exe (+ offline archive when --archive is given)
+    if not opt["skip_release"]:
+        ltag = "v" + version
+        lrel = ensure_release(repo_slug, tok, ltag, "Palworld Extended v" + version, notes or ("Palworld Extended v" + version))
+        if os.path.exists(exe_path):
+            old = find_asset(repo_slug, tok, lrel["id"], "PWE_Setup.exe")
+            if old:
+                delete_asset(repo_slug, tok, old["id"])
+            upload_asset(lrel["upload_url"], tok, "PWE_Setup.exe", exe_path)
+            log("release %s: uploaded PWE_Setup.exe (%.1f KB)" % (ltag, os.path.getsize(exe_path) / 1024.0))
+        arch = opt["archive"]
+        if arch and os.path.exists(arch):
+            if find_asset(repo_slug, tok, lrel["id"], ARCHIVE_ASSET):
+                log("release %s: offline archive already present, skip" % ltag)
+            else:
+                log("release %s: uploading offline archive %s (%.2f GB)..." % (ltag, os.path.basename(arch), os.path.getsize(arch) / 1073741824.0))
+                upload_asset(lrel["upload_url"], tok, ARCHIVE_ASSET, arch)
+                log("release %s: offline archive uploaded" % ltag)
     log("DONE: v%s, paks-v%d" % (version, pv))
 
 

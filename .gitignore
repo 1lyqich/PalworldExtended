@@ -10,3 +10,6 @@ __pycache__/
 # tokens and local secrets (never commit)
 token*.txt
 *.pfx
+
+# local caches
+.cache/

@@ -15,6 +15,7 @@ open(r"C:/tmp/pwe_setup/repo_config.h", "w", encoding="utf-8").write('#define PW
 print("repo_config.h:", base)
 PY
 "$SDK/bin/$SDKV/x64/rc.exe" -nologo -fo setup.res setup.rc
-"$MSVC/bin/Hostx64/x64/cl.exe" -nologo -O2 -MD -EHsc -std:c++17 -utf-8 -DUNICODE -D_UNICODE -DNDEBUG -Fe:PWE_Setup.exe -Fo:setup.obj setup.cpp setup.res /link /SUBSYSTEM:WINDOWS
+"$MSVC/bin/Hostx64/x64/cl.exe" -nologo -O2 -MD -EHsc -std:c++17 -utf-8 -DUNICODE -D_UNICODE -DNDEBUG -c -Fo:miniz.obj miniz.c
+"$MSVC/bin/Hostx64/x64/cl.exe" -nologo -O2 -MD -EHsc -std:c++17 -utf-8 -DUNICODE -D_UNICODE -DNDEBUG -Fe:PWE_Setup.exe -Fo:setup.obj setup.cpp miniz.obj setup.res /link /SUBSYSTEM:WINDOWS
 "$SDK/bin/$SDKV/x64/signtool.exe" sign /sha1 DF2302A5CC3B01AF8FB778FED613A02D2EC483F5 /fd sha256 /tr http://timestamp.digicert.com /td sha256 /d "Palworld Extended Setup" PWE_Setup.exe >/dev/null && echo SIGNED
 echo BUILD_OK
