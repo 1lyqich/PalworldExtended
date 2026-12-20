@@ -182,6 +182,22 @@ function M.uidDeAtor(a)
         a = o
     end
 end
+-- servidor: uid do jogador online dono deste ator (pawn ou montaria do PlayerController); nil se nao e de jogador online.
+-- Usado no gancho de mineracao do servidor: FPalDamageInfo.Attacker aponta o pawn (ou a montaria) de quem bateu.
+function M.uidDoAtacante(ator)
+    if not P.valid(ator) then return nil end
+    local ea = P.safe(function() return ator:GetAddress() end)
+    if not ea or ea == 0 then return nil end
+    for _, j in ipairs(atualizarOnline()) do
+        local pawn = j.pawn
+        if P.valid(pawn) and P.safe(function() return pawn:GetAddress() end) == ea then return j.uid end
+        if P.valid(j.pc) then
+            local mont = P.safe(function() return j.pc:GetRiderCharacter() end)
+            if P.valid(mont) and P.safe(function() return mont:GetAddress() end) == ea then return j.uid end
+        end
+    end
+    return nil
+end
 
 -- entrada de progresso (xp/uso) do jogador uid no servidor; no modo local/cliente devolve o proprio prog (arquivo plano)
 local function entradaDe(uid)
@@ -349,6 +365,8 @@ local function fmt(v) return (string.format("%.2f", v):gsub("0+$", ""):gsub("%.$
 -- As funcoes ficam no fim do arquivo; aqui so as variaveis usadas por M.xp/M.uso.
 local espelhoAtivo, ultimaSig, mundoDaSig = false, nil, nil
 local pendUso, fila = {}, {}
+local mcDe = {}            -- servidor: % de XP extra do Multicutter informado pelo cliente de cada jogador ("maestria <uid> mc x <pct>")
+local mcEnviado = nil      -- cliente: ultimo % de Multicutter enviado ao servidor
 local uidCache, uidT = nil, -100
 local enfileirar, uidCliente, motivoLimpo, verificarGlobal
 local ultimoLocal, ultimoRemoto, aplicandoRemoto = {}, {}, false
@@ -476,7 +494,13 @@ function M.uso(id, uid)
         if not okx then P.log("maestria: erro no uso do jogador " .. tostring(uid) .. ": " .. tostring(e)) end
         return
     end
-    local extra = (id == "mineracao" or id == "arvores") and (bonusMulticutter() / 100) or 0
+    -- Multicutter (Scholar's Edge): no cliente/local vale o equipado pelo jogador local; no servidor dedicado, o % que o
+    -- cliente do jogador mandou (mcDe[uid]) — o servidor nao tem o inventario de cada um a mao.
+    local extra = 0
+    if id == "mineracao" or id == "arvores" then
+        if ehServidor() then extra = (tonumber(mcDe[uidAtivo()]) or 0) / 100
+        else extra = bonusMulticutter() / 100 end
+    end
     if espelhoAtivo then                                   -- cliente de servidor dedicado: manda os usos juntos (P.maestriaTick)
         pendUso[id] = (pendUso[id] or 0) + 1 + extra
         return
@@ -685,6 +709,13 @@ function P.maestriaTick(b)
                     ultimoUsoEnvio = agora
                 end
             end
+            -- % de XP extra do Multicutter equipado (mineracao/arvores): o servidor conta a mineracao pelo atacante e
+            -- precisa desse valor para somar os usos extras (como o cliente fazia ao mandar "uso")
+            local mc = math.floor(bonusMulticutter() + 0.5)
+            if mc ~= mcEnviado then
+                mcEnviado = mc
+                enfileirar(string.format("maestria %s mc x %d", uid, mc))
+            end
         end
     end
     local enviados = 0
@@ -705,6 +736,15 @@ local function dentroDoLimite(uid, max)
 end
 function P.maestriaRemoto(uid, acao, id, arg)
     if type(uid) ~= "string" or uid == "" then return "uid invalido" end
+    if acao == "mc" then
+        -- cliente informa o % de XP extra do Multicutter equipado (mineracao/arvores); o servidor usa nos usos que ele
+        -- mesmo conta (mineracao pelo atacante). O id da linha e so um marcador ("x").
+        if not dentroDoLimite(uid, 40) then return "limite de eventos" end
+        local pct = tonumber(arg) or 0
+        if pct < 0 then pct = 0 elseif pct > 2000 then pct = 2000 end
+        mcDe[uid] = pct
+        return "ok"
+    end
     local d = D.maestrias[id]
     if not d then return "maestria desconhecida: " .. tostring(id) end
     local antes = uidForcado
@@ -768,6 +808,7 @@ end
 P.aoNovoMundo(function()
     espelhoAtivo, ultimaSig, mundoDaSig, uidCache = false, nil, nil, nil
     pendUso, fila = {}, {}
+    mcDe, mcEnviado = {}, nil
     online, onlineT, onlineGer = {}, -100, nil
     ultimoLocal, ultimoRemoto, aplicandoRemoto = {}, {}, false
     uidForcado = nil

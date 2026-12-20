@@ -489,19 +489,79 @@ local function resumoGolpes()
         end
     end
 end
-local function golpe(quem, ...)
-    -- Servidor dedicado: cada CLIENTE conta os proprios golpes (pawn/montaria local verificado) e manda os usos pelo
-    -- servcmd (maestrias.lua, progresso do mundo no servidor). Aqui no servidor o atacante nao diz qual jogador bateu
-    -- (e so um PC e comparado), entao contar aqui perderia os golpes do outro jogador ou contaria em dobro.
+-- Cliente de servidor dedicado? (o progresso e do servidor; cache de 2 s)
+local cliRemotoCache, cliRemotoT = nil, -100
+local function clienteDeServidor()
     local S = P.servcmd
-    if S and S.dedicado then return end
+    if not S or not S.clienteRemoto then return false end
+    local agora = P.agora and P.agora() or os.time()
+    if cliRemotoCache ~= nil and agora - cliRemotoT < 2 then return cliRemotoCache end
+    cliRemotoT = agora
+    local ok, r = pcall(S.clienteRemoto)
+    cliRemotoCache = ok and r == true
+    return cliRemotoCache
+end
+-- SERVIDOR: quem bateu? Le o campo Attacker da struct de dano (no servidor o ponteiro do ator e real; no RPC de volta
+-- ao cliente ele vem vazio) e devolve o uid do jogador online dono do ator (pawn ou montaria). Se o ator nao for
+-- legivel, cai no jogador mais proximo do alvo (o gancho de minerio so dispara em no de pedra/minerio, que no servidor
+-- so o jogador quebra) ou no unico jogador online. 2o retorno: o ator foi lido? (sim e uid nil = nao era de jogador)
+local logSrv = { arvores = 0, mineracao = 0 }
+local function atacanteDosParams(...)
+    for _, a in ipairs({ ... }) do
+        local ok, v = pcall(function() return a:get() end)
+        if ok and v ~= nil and type(v) == "userdata" then
+            local at = P.safe(function() return v.Attacker end)
+            if at ~= nil and type(at) == "userdata" and P.valid(at) then
+                local ea = P.safe(function() return at:GetAddress() end)
+                if ea and ea ~= 0 then return at end
+            end
+        end
+    end
+    return nil
+end
+local function uidNoServidor(...)
+    local M = P.maestria
+    if not M then return nil, false end
+    local at = atacanteDosParams(...)
+    if at ~= nil then
+        local u = M.uidDoAtacante and M.uidDoAtacante(at) or nil
+        return u, true
+    end
+    local alvo = nil
+    local a1 = select(1, ...)
+    if a1 ~= nil then local ok, v = pcall(function() return a1:get() end); if ok then alvo = v end end
+    local u = (M.uidPerto and M.uidPerto(alvo)) or (M.uidUnico and M.uidUnico()) or nil
+    return u, false
+end
+local function golpe(quem, ...)
+    local S = P.servcmd
+    local souSrv = S ~= nil and S.ehServidor == true
+    -- Cliente de servidor dedicado: mineracao quem conta e o SERVIDOR (com o atacante real). O antigo gancho
+    -- RecieveDamageMapObject_ToClient chegava aqui para QUALQUER objeto do mapa danificado (inclusive as estruturas de
+    -- producao da base trabalhadas pelos pals, com Attacker vazio), contava tudo como golpe do jogador e ainda travava
+    -- ~40 ms por chamada; foi removido.
+    if quem == "mineracao" and clienteDeServidor() then return end
+    -- Servidor dedicado: arvores/Gauntlet/arena continuam sendo contados pelos clientes (foliage etc.)
+    if souSrv and quem ~= "mineracao" then return end
     local r = rajada[quem]
     local agora = os.clock()
     local g = gst[quem]
     g.f = g.f + 1
     if agora > gProx then gProx = agora + 20; pcall(resumoGolpes) end
     if agora - r.ult < GAP and agora - r.ini < TETO then r.ult = agora; g.m = g.m + 1; return end      -- continuacao da rajada: nada a fazer
-    if not foiOJogador(quem, ...) then g.a = g.a + 1; return end
+    local uid = nil
+    if souSrv then
+        local temAtor
+        uid, temAtor = uidNoServidor(...)
+        if not uid then
+            g.a = g.a + 1
+            if logSrv[quem] < 8 then
+                logSrv[quem] = logSrv[quem] + 1
+                P.log("maestrias: golpe " .. quem .. " no servidor ignorado: " .. (temAtor and "atacante nao e de jogador online" or "atacante nao legivel e nenhum jogador online"))
+            end
+            return
+        end
+    elseif not foiOJogador(quem, ...) then g.a = g.a + 1; return end
     local confirmado, dano = danoConfirmado(quem, ...)
     if not confirmado then
         g.d = g.d + 1
@@ -511,22 +571,19 @@ local function golpe(quem, ...)
     g.ok = g.ok + 1
     r.ult, r.ini = agora, agora
     -- fora da pilha do gancho: o uso (toast, XP, gravacao) roda no jogo logo depois, nao dentro da chamada do jogo
-    ExecuteInGameThread(function() pcall(P.maestria.uso, quem) end)
+    ExecuteInGameThread(function() pcall(P.maestria.uso, quem, uid) end)
 end
 pcall(RegisterHook, "/Script/Pal.PalFoliageISMComponentBase:OnReceiveDamageInClient", function(self, ...) golpe("arvores", ...) end)
--- Mineracao: OnDamage_ServerInternal so roda no processo do SERVIDOR (dedicado), e o progresso e salvo no CLIENTE
--- (PWE_maestrias_<mundo>.lua em ue4ss/Mods): o jogador via servidor dedicado nunca recebia XP de mineracao.
--- RequestDamageMapObject_ToServer e chamado no CLIENTE de quem bateu (pedido de dano ao objeto do mapa), com o
--- FPalDamageInfo (Attacker + NativeDamageValue): dispara na hora certa, no processo certo. O gancho do servidor fica
--- como reserva (single-player: os dois disparam no mesmo golpe e a trava de rajada conta 1 uso so).
+-- Mineracao: o progresso e do SERVIDOR (por jogador, v2.3.8+), entao o golpe e contado no proprio servidor:
+--  - OnDamage_ServerInternal (modelo do no de pedra/minerio: so dispara para objetos que soltam item ao quebrar,
+--    ou seja, nos de pedra/minerio, e nao as estruturas da base trabalhadas pelos pals);
+--  - RequestDamageMapObject_ToServer (pedido de dano ao objeto do mapa) fica como reserva no servidor; o mesmo golpe
+--    pelos dois ganchos cai na trava de rajada (GAP/TETO) e conta 1 uso so.
+-- No single-player/host (mesmo processo) vale o caminho local de sempre (foiOJogador).
 local okPed, errPed = pcall(RegisterHook, "/Script/Pal.PalNetworkMapObjectComponent:RequestDamageMapObject_ToServer", function(self, ...) golpe("mineracao", ...) end)
-pcall(RegisterHook, "/Script/Pal.PalMapObjectItemDropOnDamagModel:OnDamage_ServerInternal", function(self, ...) golpe("mineracao", ...) end)
-P.log("maestrias: gancho de mineracao (pedido do cliente) " .. (okPed and "instalado" or ("FALHOU: " .. tostring(errPed))))
--- Retorno ao cliente (dano confirmado pelo servidor no objeto do mapa): e o gancho que dispara no CLIENTE quando o
--- jogador bate na pedra/minerio (o pedido RequestDamageMapObject_ToServer no cliente nao disparou no teste real).
--- Conta igual ao gancho de arvore: atacante = pawn/montaria local + dano > 0; rajada do mesmo golpe conta 1 uso so.
-local okRec, errRec = pcall(RegisterHook, "/Script/Pal.PalNetworkMapObjectComponent:RecieveDamageMapObject_ToClient", function(self, ...) golpe("mineracao", ...) end)
-P.log("maestrias: gancho de mineracao (retorno ao cliente) " .. (okRec and "instalado" or ("FALHOU: " .. tostring(errRec))))
+local okSrv, errSrv = pcall(RegisterHook, "/Script/Pal.PalMapObjectItemDropOnDamagModel:OnDamage_ServerInternal", function(self, ...) golpe("mineracao", ...) end)
+P.log("maestrias: gancho de mineracao (servidor, pelo atacante) " .. (okSrv and "instalado" or ("FALHOU: " .. tostring(errSrv)))
+    .. "; pedido do cliente " .. (okPed and "instalado" or ("FALHOU: " .. tostring(errPed))))
 P.log("maestrias: gatilhos ligados (chefe de masmorra, arvore, pedra)")
 
 -- ---------------------------------------------------------------- Grand Voyager (expedicoes)

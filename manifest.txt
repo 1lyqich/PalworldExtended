@@ -1,9 +1,9 @@
 PWE-MANIFEST 1
-version=2.3.9
+version=2.3.10
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=Мастерство теперь у каждого игрока своё: на выделенном сервере прогресс всех 13 мастерий хранится отдельно для каждого игрока (по uid), а не один на мир. Каждый видит и прокачивает свои уровни и получает свои бонусы: удары по руде и деревьям, Gauntlet, Last Gladiator и арена идут от своего клиента; крафт, готовка, ферма, ранчо, лаборатория, подземелья, экспедиции, вторжения, сундуки и награды квестов — тому, кто этим занимался (по контексту, владельцу или ближайшему игроку у объекта). Общий прогресс из прошлой версии при первом входе переносится каждому в его личный: оба стартуют с одинаковых значений и дальше идут раздельно. Общие таблицы сервера (скорость и количество крафта, еда, лаборатория, награды экспедиций, арены и вторжений) берут лучший уровень среди игроков онлайн.
+notes=Мастер-шахтёр больше не качается от крафта и безделья: удар по руде и камню теперь считает сервер по реальному атакующему (ваш персонаж или маунт), а не клиент по любому повреждённому объекту карты. Прогресс идёт только за ваши удары киркой: работа палов в базе и чужие действия не учитываются, заодно убран фриз ~40 мс на каждом ударе. Бонус Multicutter (+% опыта) по-прежнему работает — клиент сообщает серверу свой процент.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
 launcher_version=2.3.5
@@ -830,8 +830,8 @@ core=05116665f63fca27dd72a73333012d9d29ebd4e27c45b7933092c4dfa27bfc0b|18649|Pal/
 core=833345f8a07f2b6cb7abff6dd0dd608acbd1093216651823b9f91549e62666e4|34391|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/lote.lua
 core=59a48b5921b57c52b61d15c4fe1a5e03dfd7ad447cbd49e0df705bf0009c7294|15650|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/luz.lua
 core=ce6086667e95b037df6dd30b8c011e03844fc0f13f0d99716a4370065d75a42b|5362|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestria_lab.lua
-core=79a148bc2c95bdbc5318fde314ee2ded645e8888b32820454eb2e08ab395a82e|36216|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias.lua
-core=ce7e8828fd7ba1f8e03a83babec4c5e9efc86a1f1a0e504996d649a4f5af35cd|40853|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias_gat.lua
+core=6ea110e92fbed9fb80043e3ca8e2f13871d75771b0b5b9b515df57e86eb78522|38561|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias.lua
+core=2a07d6a80128d4a430808298ebf2d4b8bdae3286f9e14cfce26126f6c36d8664|43189|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias_gat.lua
 core=9ea5d6713d1ef1294aefbce4767bd66018a607562187a52bc2326d0e8cbab9f1|24043|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/maestrias_prod.lua
 core=70c8dfd7904482549c51f63ee0762221e5ec28ce9dafb56f9f85e3a08f49b3cd|55998|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/main.lua
 core=b8f8b832cb32af7486118dd868bf82e12222d247d5dd53228e3c7c881c3f7fe3|29322|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/masmorra.lua
