@@ -385,7 +385,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.0";
+static const wchar_t* kAppVersion = L"2.3.1";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -431,9 +431,16 @@ static std::wstring UrlEncodePath(const std::wstring& path)
     return Utf8ToWide(o);
 }
 
+// ---- скорость потоков: каждый активный поток публикует свою скорость (КБ/с),
+// чтобы отсеивать «медленные» соединения и переподключаться к более быстрому узлу.
+static std::atomic<long long> g_streamSpeed[16] = {};
+static std::atomic<long long> g_peakAggKBps{ 0 };
+static std::atomic<int> g_streamsNow{ 8 };
+
 // HTTP GET (WinHTTP): редиректы, таймауты, потоковая отдача через sink
 static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::function<bool(const char*, size_t)>& sink,
-                      long long* outTotal = nullptr, const std::function<void(long long, long long)>& prog = nullptr, int timeoutMs = 20000)
+                      long long* outTotal = nullptr, const std::function<void(long long, long long)>& prog = nullptr, int timeoutMs = 20000,
+                      const std::function<bool(long long, long long)>& watchdog = nullptr)
 {
     HINTERNET hSession = WinHttpOpen(L"PWE_Setup/2.2", WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, WINHTTP_NO_PROXY_NAME, WINHTTP_NO_PROXY_BYPASS, 0);
     if (!hSession) hSession = WinHttpOpen(L"PWE_Setup/2.2", WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, WINHTTP_NO_PROXY_NAME, WINHTTP_NO_PROXY_BYPASS, 0);
@@ -497,6 +504,7 @@ static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::f
             if (!sink(buf.data(), rd)) { err = L"ошибка записи на диск"; break; }
             got += rd;
             if (prog) prog(got, total);
+            if (watchdog && !watchdog(got, total)) { err = L"__slow"; break; }
         }
         WinHttpCloseHandle(hReq); WinHttpCloseHandle(hConn);
         break;
@@ -505,10 +513,16 @@ static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::f
     return ok;
 }
 
-static bool HttpGetString(const std::wstring& url, std::string& out, std::wstring& err, int timeoutMs = 15000)
+static bool HttpGetString(const std::wstring& url, std::string& out, std::wstring& err, int timeoutMs = 10000)
 {
-    out.clear();
-    return HttpGetTo(url, err, [&](const char* d, size_t n) { if (out.size() + n > (8u << 20)) return false; out.append(d, n); return true; }, nullptr, nullptr, timeoutMs);
+    for (int attempt = 0; attempt < 3; ++attempt)
+    {
+        out.clear();
+        if (HttpGetTo(url, err, [&](const char* d, size_t n) { if (out.size() + n > (8u << 20)) return false; out.append(d, n); return true; }, nullptr, nullptr, timeoutMs)) return true;
+        if (err.rfind(L"HTTP ", 0) == 0) break;
+        if (attempt < 2) { Log(L"Повтор запроса manifest (" + std::to_wstring(attempt + 1) + L"/2): " + err); Sleep(300); }
+    }
+    return false;
 }
 
 // SHA-256 (BCrypt)
@@ -763,25 +777,81 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
 
 static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, const std::wstring& what, Reporter& rep, long long baseBytes, long long totalBytes, std::wstring& err, const std::function<void(long long, long long)>& onProg = nullptr)
 {
-    DirCreate(ParentDir(dst));
-    DeleteFileW(LPth(dst).c_str());
-    HANDLE h = CreateFileW(LPth(dst).c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
-    if (h == INVALID_HANDLE_VALUE) { err = L"не удалось создать файл на диске"; return false; }
-    ULONGLONG lastTick = 0;
-    auto prog = [&](long long got, long long total)
+    // каждому активному потоку — свой слот скорости; сумма скоростей всех потоков = общая скорость загрузки
+    static std::atomic<int> s_streamSeq{ 0 };
+    const int sid = (int)(s_streamSeq.fetch_add(1) % 16);
+    const int kMaxSlow = 3;          // сколько раз переподключаем «медленное» соединение
+    int slowUsed = 0, netRetry = 0;
+    bool ok = false;
+    for (;;)
     {
-        ULONGLONG now = GetTickCount64();
-        if (now - lastTick < 90 && got != total) return;
-        lastTick = now;
-        if (onProg) onProg(got, total > 0 ? total : 0);
-        else if (totalBytes > 0) rep.progress((int)((baseBytes + got) / 1024), (int)(totalBytes / 1024));
-        wchar_t b[400];
-        swprintf_s(b, L"Скачиваю: %s  (%s / %s)", what.c_str(), FmtSize(got).c_str(), FmtSize(total > 0 ? total : 0).c_str());
-        rep.status(b);
-    };
-    bool ok = HttpGetTo(url, err, [&](const char* d, size_t n) { DWORD wr = 0; return WriteFile(h, d, (DWORD)n, &wr, nullptr) && wr == n; }, nullptr, prog, 60000);
-    CloseHandle(h);
-    if (!ok) DeleteFileW(LPth(dst).c_str());
+        err.clear();
+        DirCreate(ParentDir(dst));
+        DeleteFileW(LPth(dst).c_str());
+        HANDLE h = CreateFileW(LPth(dst).c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+        if (h == INVALID_HANDLE_VALUE) { err = L"не удалось создать файл на диске"; break; }
+        ULONGLONG lastTick = 0, tStart = GetTickCount64(), tSample = 0;
+        long long gotNow = 0;
+        struct Pt { ULONGLONG t; long long got; };
+        Pt ring[8]; int ringN = 0, ringHead = 0;
+        auto curSpeed = [&]() -> long long
+        {
+            if (ringN == 0) return 0;
+            int oldest = (ringHead - ringN + 8) % 8;
+            ULONGLONG dt = GetTickCount64() - ring[oldest].t;
+            if (dt < 300) return 0;
+            return (gotNow - ring[oldest].got) / (long long)dt;   // байт/мс == КБ/с
+        };
+        auto prog = [&](long long got, long long total)
+        {
+            gotNow = got;
+            ULONGLONG now = GetTickCount64();
+            if (now - lastTick < 90 && got != total) return;
+            lastTick = now;
+            if (onProg) onProg(got, total > 0 ? total : 0);
+            else if (totalBytes > 0) rep.progress((int)((baseBytes + got) / 1024), (int)(totalBytes / 1024));
+            wchar_t b[400];
+            swprintf_s(b, L"Скачиваю: %s  (%s / %s)", what.c_str(), FmtSize(got).c_str(), FmtSize(total > 0 ? total : 0).c_str());
+            rep.status(b);
+        };
+        // watchdog: раз в ~0.4 с считает скорость потока и сравнивает с общей.
+        // Если поток сильно отстаёт от остальных (попал на медленный узел CDN/прокси) — рвём и подключаемся заново.
+        auto watchdog = [&](long long got, long long total) -> bool
+        {
+            gotNow = got;
+            ULONGLONG now = GetTickCount64();
+            if (now - tSample < 400) return true;
+            tSample = now;
+            ring[ringHead].t = now; ring[ringHead].got = got;
+            ringHead = (ringHead + 1) % 8; if (ringN < 8) ringN++;
+            long long sp = curSpeed();
+            g_streamSpeed[sid].store(sp);
+            long long agg = 0;
+            for (auto& s : g_streamSpeed) agg += s.load();
+            long long peak = g_peakAggKBps.load();
+            if (agg > peak) { peak = agg; g_peakAggKBps.store(agg); }
+            long long base = (agg > peak / 2) ? agg : peak / 2;
+            long long thr = base * 12 / 100;
+            if (thr < 150) thr = 150;
+            bool bigLeft = (total <= 0) || (total - got) > (256 * 1024);
+            if (slowUsed < kMaxSlow && bigLeft && now - tStart > 5000 && ((sp > 0 && sp < thr) || (sp == 0 && now - tStart > 9000)))
+            {
+                slowUsed++;
+                err = L"__slow";
+                Log(L"Медленное соединение (" + std::to_wstring(sp) + L" КБ/с, порог " + std::to_wstring(thr) + L" КБ/с) — переподключаюсь: " + what);
+                return false;
+            }
+            return true;
+        };
+        ok = HttpGetTo(url, err, [&](const char* d, size_t n) { DWORD wr = 0; return WriteFile(h, d, (DWORD)n, &wr, nullptr) && wr == n; }, nullptr, prog, 20000, watchdog);
+        CloseHandle(h);
+        g_streamSpeed[sid].store(0);
+        if (ok) break;
+        DeleteFileW(LPth(dst).c_str());
+        if (err == L"__slow") continue;                      // переподключаемся к другому узлу
+        if (netRetry == 0 && err.rfind(L"HTTP ", 0) != 0) { netRetry = 1; Sleep(250); continue; }  // одна повторная попытка при обрыве
+        break;
+    }
     return ok;
 }
 
@@ -806,28 +876,60 @@ static bool ReadFileBytesBig(const std::wstring& p, std::string& out, long long 
     return ok;
 }
 
-// распаковка zlib-потока (сжатый пак .zz) в файл dst; usize - ожидаемый размер распакованного пака
+// распаковка zlib-потока (сжатый пак .zz) в файл dst; usize - ожидаемый размер распакованного пака.
+// Потоковая: на входе/выходе буферы по 256 КБ / 1 МБ, поэтому несколько паков можно распаковывать параллельно без сотен МБ RAM.
 static bool InflateToFile(const std::wstring& srcZz, const std::wstring& dst, long long usize, std::wstring& err)
 {
-    std::string zin;
-    if (!ReadFileBytesBig(srcZz, zin, 768LL << 20)) { err = L"не удалось прочитать сжатый файл"; return false; }
     if (usize <= 0 || usize > (2LL << 30)) { err = L"неверный размер распакованного файла"; return false; }
-    std::vector<unsigned char> out((size_t)usize);
-    mz_ulong dlen = (mz_ulong)usize;
-    int rc = mz_uncompress(out.data(), &dlen, (const unsigned char*)zin.data(), (mz_ulong)zin.size());
-    if (rc != MZ_OK || dlen != (mz_ulong)usize) { err = L"ошибка распаковки (" + std::to_wstring(rc) + L")"; return false; }
-    HANDLE h = CreateFileW(LPth(dst).c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
-    if (h == INVALID_HANDLE_VALUE) { err = L"не удалось создать файл на диске"; return false; }
-    bool ok = true; size_t off = 0;
-    while (off < out.size())
+    HANDLE hin = CreateFileW(LPth(srcZz).c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, FILE_FLAG_SEQUENTIAL_SCAN, nullptr);
+    if (hin == INVALID_HANDLE_VALUE) { err = L"не удалось прочитать сжатый файл"; return false; }
+    HANDLE hout = CreateFileW(LPth(dst).c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+    if (hout == INVALID_HANDLE_VALUE) { CloseHandle(hin); err = L"не удалось создать файл на диске"; return false; }
+    mz_stream st{};
+    int zrc = mz_inflateInit(&st);
+    bool ok = true, done = false;
+    std::wstring ierr;
+    if (zrc != MZ_OK) { ok = false; ierr = L"ошибка распаковки (" + std::to_wstring(zrc) + L")"; }
+    std::vector<unsigned char> inbuf(256 * 1024), outbuf(1024 * 1024);
+    long long written = 0;
+    while (ok && !done)
     {
-        DWORD wr = 0;
-        DWORD chunk = (DWORD)std::min<size_t>(out.size() - off, 1u << 24);
-        if (!WriteFile(h, out.data() + off, chunk, &wr, nullptr) || wr != chunk) { ok = false; break; }
-        off += wr;
+        DWORD rd = 0;
+        if (!ReadFile(hin, inbuf.data(), (DWORD)inbuf.size(), &rd, nullptr)) { ok = false; ierr = L"ошибка чтения сжатого файла"; break; }
+        st.next_in = inbuf.data(); st.avail_in = rd;
+        int flush = (rd == 0) ? MZ_FINISH : MZ_NO_FLUSH;
+        for (;;)
+        {
+            st.next_out = outbuf.data(); st.avail_out = (unsigned)outbuf.size();
+            int rc = mz_inflate(&st, flush);
+            size_t have = outbuf.size() - st.avail_out;
+            if (have)
+            {
+                DWORD wr = 0;
+                if (!WriteFile(hout, outbuf.data(), (DWORD)have, &wr, nullptr) || wr != have) { ok = false; ierr = L"ошибка записи на диск"; break; }
+                written += (long long)have;
+                if (written > usize) { ok = false; ierr = L"распакованный файл больше ожидаемого"; break; }
+            }
+            if (rc == MZ_STREAM_END) { done = true; break; }
+            if (rc == MZ_OK)
+            {
+                if (st.avail_out == 0 || st.avail_in > 0) continue;   // ещё есть данные на входе или место на выходе — жмём дальше
+                break;                                                 // вход съеден, нужен следующий кусок
+            }
+            if (rc == MZ_BUF_ERROR)
+            {
+                if (st.avail_out == 0) continue;
+                if (flush == MZ_FINISH) { ok = false; ierr = L"поток zlib оборван"; }
+                break;
+            }
+            ok = false; ierr = L"ошибка распаковки (" + std::to_wstring(rc) + L")"; break;
+        }
+        if (ok && rd == 0 && !done) { ok = false; ierr = L"поток zlib оборван"; }
     }
-    CloseHandle(h);
-    if (!ok) { DeleteFileW(LPth(dst).c_str()); err = L"ошибка записи на диск"; }
+    if (zrc == MZ_OK) mz_inflateEnd(&st);
+    CloseHandle(hin); CloseHandle(hout);
+    if (ok && (!done || written != usize)) { ok = false; ierr = L"размер распакованного файла не совпал"; }
+    if (!ok) { DeleteFileW(LPth(dst).c_str()); err = ierr.empty() ? L"ошибка распаковки" : ierr; }
     return ok;
 }
 
@@ -910,9 +1012,16 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     const int kDlSlots = 8;
     std::vector<DlSlot> slots(kDlSlots);
     std::mutex dlMx;                 // защищает doneBytes, dlFiles и r между потоками
+    std::atomic<long long> lastReportTick{ 0 };
     // Общий прогресс: половина веса — файлы, половина — байты. Полоса двигается ровно и на тысяче мелких файлов ядра, и на больших паках.
     auto reportWork = [&]()
     {
+        {
+            long long now = (long long)GetTickCount64();
+            long long prev = lastReportTick.load();
+            if (now - prev < 60) return;                 // не чаще ~16 раз в секунду, чтобы GUI не захлёбывался
+            if (!lastReportTick.compare_exchange_strong(prev, now)) return;
+        }
         long long db; int df;
         { std::lock_guard<std::mutex> lk(dlMx); db = doneBytes; df = dlFiles; }
         long long inflightBytes = 0;
@@ -933,8 +1042,11 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         rep.progress((int)(f * 1000.0), 1000);
         if (rep.info)
         {
+            long long spKB = 0;
+            for (auto& s : g_streamSpeed) spKB += s.load();
             wchar_t ib[256];
-            swprintf_s(ib, L"%d из %d  ·  %s из %s  ·  %d%%", df, totalFiles, FmtSize(db + inflightBytes).c_str(), FmtSize(totalBytes).c_str(), (int)(f * 100.0 + 0.5));
+            if (spKB > 0) swprintf_s(ib, L"%d из %d  ·  %s из %s  ·  %d%%  ·  %s/с", df, totalFiles, FmtSize(db + inflightBytes).c_str(), FmtSize(totalBytes).c_str(), (int)(f * 100.0 + 0.5), FmtSize(spKB * 1024).c_str());
+            else swprintf_s(ib, L"%d из %d  ·  %s из %s  ·  %d%%", df, totalFiles, FmtSize(db + inflightBytes).c_str(), FmtSize(totalBytes).c_str(), (int)(f * 100.0 + 0.5));
             rep.info(ib);
         }
     };
@@ -993,54 +1105,64 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         return true;
     };
     // сжатый пак: скачать .zz с GitHub Release, распаковать (zlib/miniz), проверить sha256 распакованного
-    auto applyPacked = [&](const Ent& e, const wchar_t* kind) -> bool
+    auto applyPacked = [&](const Ent& e, const wchar_t* kind, int slot, Reporter& rp) -> bool
     {
         std::wstring dst = JoinPath(gameDir, e.path);
         std::wstring tmp = dst + L".pwe_tmp";
         std::wstring zz = tmp + L".zz";
         std::wstring what = e.path.substr(e.path.find_last_of(L"\\/") + 1);
         std::wstring werr;
-        if (!DownloadToFile(e.curl, zz, what, rep, 0, 0, werr, [&](long long got, long long total) { slots[0].got = got; slots[0].total = total > 0 ? total : 0; reportWork(); }))
+        auto fail = [&](const wchar_t* title, const std::wstring& msg, const std::wstring& logMsg) -> bool
         {
-            r.title = L"Ошибка загрузки";
-            r.msg = L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.";
-            Log(L"ОШИБКА загрузки: " + e.path + L": " + werr);
+            slots[slot].got = 0; slots[slot].total = 0;
+            {
+                std::lock_guard<std::mutex> lk(dlMx);
+                if (r.title.empty()) { r.title = title; r.msg = msg; }
+            }
+            Log(logMsg);
             return false;
+        };
+        if (!DownloadToFile(e.curl, zz, what, rp, 0, 0, werr, [&](long long got, long long total) { slots[slot].got = got; slots[slot].total = total > 0 ? total : 0; reportWork(); }))
+            return fail(L"Ошибка загрузки",
+                L"Не удалось скачать:\n" + e.path + L"\n(" + werr + L")\n\nПроверь интернет и нажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.",
+                L"ОШИБКА загрузки: " + e.path + L": " + werr);
+        {
+            std::lock_guard<std::mutex> lk(dlMx);
+            doneBytes += e.csize;
         }
-        doneBytes += e.csize;
-        slots[0].got = 0; slots[0].total = 0;
+        slots[slot].got = 0; slots[slot].total = 0;
         reportWork();
-        rep.status(L"Распаковываю: " + what);
+        rp.status(L"Распаковываю: " + what);
         std::wstring ierr;
         if (!InflateToFile(zz, tmp, e.usize, ierr))
         {
             DeleteFileW(LPth(zz).c_str());
-            r.title = L"Ошибка распаковки";
-            r.msg = L"Не удалось распаковать файл:\n" + e.path + L"\n(" + ierr + L")\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.";
-            Log(L"ОШИБКА распаковки: " + e.path + L": " + ierr);
-            return false;
+            return fail(L"Ошибка распаковки",
+                L"Не удалось распаковать файл:\n" + e.path + L"\n(" + ierr + L")\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз.",
+                L"ОШИБКА распаковки: " + e.path + L": " + ierr);
         }
         DeleteFileW(LPth(zz).c_str());
         std::string h;
         if (!Sha256File(tmp, h) || h != e.sha)
         {
             DeleteFileW(LPth(tmp).c_str());
-            r.title = L"Файл повреждён";
-            r.msg = L"Контрольная сумма не совпала после распаковки:\n" + e.path + L"\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз (возможно, сеть обрывает загрузку).";
-            Log(L"ОШИБКА sha256: " + e.path);
-            return false;
+            return fail(L"Файл повреждён",
+                L"Контрольная сумма не совпала после распаковки:\n" + e.path + L"\n\nНажми " + (installMode ? L"«Установить»" : L"«Обновить»") + L" ещё раз (возможно, сеть обрывает загрузку).",
+                L"ОШИБКА sha256: " + e.path);
         }
         DirCreate(ParentDir(dst));
         if (!MoveFileExW(LPth(tmp).c_str(), LPth(dst).c_str(), MOVEFILE_REPLACE_EXISTING))
         {
             DeleteFileW(LPth(tmp).c_str());
-            r.title = L"Не удалось записать файл";
-            r.msg = L"Не удалось заменить файл:\n" + e.path + L"\n\nЗакрой игру и повтори (возможно, файл занят антивирусом).";
-            Log(L"ОШИБКА MoveFile: " + e.path);
-            return false;
+            return fail(L"Не удалось записать файл",
+                L"Не удалось заменить файл:\n" + e.path + L"\n\nЗакрой игру и повтори (возможно, файл занят антивирусом).",
+                L"ОШИБКА MoveFile: " + e.path);
         }
-        dlFiles++;
-        slots[0].got = 0; slots[0].total = 0;
+        {
+            std::lock_guard<std::mutex> lk(dlMx);
+            dlFiles++;
+        }
+        slots[slot].got = 0; slots[slot].total = 0;
         reportWork();
         Log((std::wstring(kind) + L": " + e.path));
         return true;
@@ -1052,6 +1174,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         if (!rawBase.empty() && rawBase.back() != L'/') rawBase += L'/';
         int nThreads = (std::min)(kDlSlots, (int)plan.coreDl.size());
         if (nThreads < 1) nThreads = 1;
+        g_streamsNow.store(nThreads);
         std::atomic<size_t> nextIdx{ 0 };
         std::atomic<bool> failed{ false };
         std::atomic<long long> lastStatusTick{ 0 };
@@ -1091,14 +1214,49 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         for (auto& th : pool) th.join();
         if (failed.load()) return r;
     }
-    // 2) паки (только изменённые): сжатые с GitHub Release (cz=) или обычные
-    for (auto& e : plan.pakDl)
+    // 2) паки (только изменённые): сжатые с GitHub Release (cz=) или обычные — пул потоков,
+    //    как в браузере: несколько соединений параллельно, иначе один поток упирается в скорость одного узла CDN.
+    if (!plan.pakDl.empty())
     {
-        if (!e.curl.empty() && e.csize > 0 && e.usize > 0)
+        const int kPakThreads = 6;
+        int nThreads = (std::min)(kPakThreads, (int)plan.pakDl.size());
+        if (nThreads < 1) nThreads = 1;
+        g_streamsNow.store(nThreads);
+        std::atomic<size_t> nextIdx{ 0 };
+        std::atomic<bool> failed{ false };
+        std::atomic<long long> lastStatusTick{ 0 };
+        std::vector<std::thread> pool;
+        pool.reserve((size_t)nThreads);
+        for (int t = 0; t < nThreads; ++t)
         {
-            if (!applyPacked(e, installMode ? L"Установлен пак" : L"Обновлён пак")) return r;
+            pool.emplace_back([&, t]()
+            {
+                Reporter wrep;
+                wrep.status = [&](const std::wstring& s)
+                {
+                    long long now = (long long)GetTickCount64();
+                    long long prev = lastStatusTick.load();
+                    if (now - prev < 150) return;
+                    if (!lastStatusTick.compare_exchange_strong(prev, now)) return;
+                    rep.status(s);
+                };
+                wrep.progress = [](int, int) {};
+                wrep.info = [](const std::wstring&) {};
+                for (;;)
+                {
+                    if (failed.load()) break;
+                    size_t i = nextIdx.fetch_add(1);
+                    if (i >= plan.pakDl.size()) break;
+                    const Ent& e = plan.pakDl[i];
+                    bool ok;
+                    if (!e.curl.empty() && e.csize > 0 && e.usize > 0) ok = applyPacked(e, installMode ? L"Установлен пак" : L"Обновлён пак", t, wrep);
+                    else ok = applyOne(e, e.url, installMode ? L"Установлен пак" : L"Обновлён пак", t, &wrep);
+                    if (!ok) { failed.store(true); break; }
+                }
+            });
         }
-        else if (!applyOne(e, e.url, installMode ? L"Установлен пак" : L"Обновлён пак")) return r;
+        for (auto& th : pool) th.join();
+        if (failed.load()) return r;
     }
     rep.progress(1000, 1000);
     if (rep.info) rep.info(L"");
@@ -2536,7 +2694,7 @@ static void PaintWindow(HWND hwnd)
                     statV[2] = FmtSize(g_upd.totalBytes);
                 }
                 else { statV[0] = L"—"; statV[1] = L"—"; statV[2] = L"—"; }
-                statV[3] = L"8"; statS[3] = L"параллельно";
+                statV[3] = std::to_wstring(g_streamsNow.load()); statS[3] = L"параллельно";
                 for (int i = 0; i < 4; i++)
                 {
                     RectF r = L.stat[i];
