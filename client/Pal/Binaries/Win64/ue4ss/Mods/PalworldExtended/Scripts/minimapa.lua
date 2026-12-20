@@ -674,11 +674,11 @@ local TP = tx(UI, "T_icon_map_player")
 local PIVO = { X = 0.5, Y = 0.5 }
 local primeiroErro = false
 local quadro = 0
+local corPoi = nil
 
--- ------------------------------------------------------------------ desenho Aurora (cantos arredondados, contorno com brilho)
--- O canvas do HUD so tem retangulo/textura/linha: os cantos arredondados saem de faixas (DrawRect) e o contorno de
--- seguimentos de reta (DrawLine). O visual segue o overlay: placa de vidro escura, contorno fino e um brilho parcial
--- na borda esquerda -> canto superior esquerdo -> topo (sumindo), igual ao EdgeGlow do overlay.
+-- ------------------------------------------------------------------ desenho "nucleo do dragao": radar circular
+-- O canvas do HUD so tem retangulo/textura/linha: o disco sai de faixas horizontais (DrawRect), os aneis e o
+-- contorno de seguimentos de reta (DrawLine) e o mapa do jogo e recortado no circulo faixa a faixa (DrawTexture).
 local COR_CIANO = { 0.208, 0.886, 1.0 }
 local COR_VIOLETA = { 0.608, 0.482, 1.0 }
 local COR_NAVY = { 0.027, 0.043, 0.086 }
@@ -739,105 +739,83 @@ local function larguraTxt(txt, esc)
     end
     return soma * 13.2 * esc
 end
--- retangulo arredondado preenchido: faixas de ~1 px nos cantos; cada faixa usa o encosto mais largo (fica um pouco
--- alem da curva, <1 px, escondido sob a linha do contorno) -> canto liso sem degraus escuros aparecendo fora da linha
-local function rrFill(hud, c, x, y, w, h, r)
-    if w <= 0 or h <= 0 then return end
-    r = math.max(0, math.min(r or 0, w * 0.5, h * 0.5))
-    if r < 1 then hud:DrawRect(c, x, y, w, h); return end
-    local n = math.max(1, math.ceil(r))
-    local st = r / n
-    if h - 2 * r > 0.01 then hud:DrawRect(c, x, y + r, w, h - 2 * r) end
-    for i = 0, n - 1 do
-        local dy = (i + 1) * st
-        local ins = r - math.sqrt(math.max(0, r * r - (r - dy) * (r - dy)))
-        hud:DrawRect(c, x + ins, y + i * st, w - 2 * ins, st + 0.6)
-        hud:DrawRect(c, x + ins, y + h - (i + 1) * st, w - 2 * ins, st + 0.6)
-    end
-end
--- contorno arredondado num unico passe: base fraca em toda a volta + brilho parcial (esquerda -> canto sup. esq. -> topo
--- sumindo), igual ao EdgeGlow do overlay. nc = seguimentos por canto (2 = rapido, 3 = mais liso).
-local function rrFrame(hud, x, y, w, h, r, R, G, B, aBase, aGlow, span, th, nc)
-    if not podeLinha(hud) then return end
-    r = math.max(0, math.min(r or 0, w * 0.5, h * 0.5))
-    nc = nc or 2
-    local function seg(x1, y1, x2, y2, ag)
-        local a = math.max(aBase, aGlow * ag)
-        if a > 0.004 then linha(hud, x1, y1, x2, y2, rgba(R, G, B, a), th) end
-    end
-    local yT, yB = y + r, y + h * 0.62
-    if yB > yT + 1 then
-        local ym = (yT + yB) * 0.5
-        seg(x, yB, x, ym, 0.2125)
-        seg(x, ym, x, yT, 0.6375)
-    end
-    local px, py = x, y + r
-    for i = 0, nc - 1 do
-        local a0 = math.pi + (i / nc) * math.pi * 0.5
-        local a1 = math.pi + ((i + 1) / nc) * math.pi * 0.5
-        local qx, qy = x + r + math.cos(a1) * r, y + r + math.sin(a1) * r
-        seg(px, py, qx, qy, 0.85 + 0.15 * ((i + 0.5) / nc))
-        px, py = qx, qy
-    end
-    local full = math.max(0, math.min(1, span or 0.6))
-    local x1 = x + r + (w - r) * full
-    local xa = x + r
-    if x1 > x + r + 0.5 then
-        local xm = x + r + (x1 - (x + r)) * 0.5
-        seg(x + r, y, xm, y, 0.925)
-        seg(xm, y, x1, y, 0.425)
-        xa = x1
-    end
-    if x + w - r > xa + 0.5 then seg(xa, y, x + w - r, y, 0) end
-    local function arc(cx, cy, a0)
-        local ax, ay = cx + math.cos(a0) * r, cy + math.sin(a0) * r
-        for i = 1, nc do
-            local an = a0 + (math.pi * 0.5) * (i / nc)
-            local bx, by = cx + math.cos(an) * r, cy + math.sin(an) * r
-            seg(ax, ay, bx, by, 0)
-            ax, ay = bx, by
-        end
-    end
-    arc(x + w - r, y + r, -math.pi * 0.5)
-    if y + h - r > y + r + 0.5 then seg(x + w, y + r, x + w, y + h - r, 0) end
-    arc(x + w - r, y + h - r, 0)
-    if x + w - r > x + r + 0.5 then seg(x + w - r, y + h, x + r, y + h, 0) end
-    arc(x + r, y + h - r, math.pi * 0.5)
-    if y + h - r > yB + 0.5 then seg(x, y + h - r, x, yB, 0) end
-end
-
 
 -- cores sRGB (0..255, como no overlay/menu) -> linear: o HUD do jogo desenha em espaco linear (MakeColor converte p/ sRGB)
 local function s2l(v) if v <= 0.04045 then return v / 12.92 end return ((v + 0.055) / 1.055) ^ 2.4 end
 local function srgb(r, g, b, a) return rgba(s2l(r / 255), s2l(g / 255), s2l(b / 255), a) end
-local function s2lf(r, g, b) return s2l(r / 255), s2l(g / 255), s2l(b / 255) end
 local function TT(s) local f = P.T; if f then local ok, r = pcall(f, s); if ok and r ~= nil then return r end end return s end
+-- maiusculas tambem para cirilico (string.upper do Lua so cobre ASCII)
+local MAIUSC = { ["а"] = "А", ["б"] = "Б", ["в"] = "В", ["г"] = "Г", ["д"] = "Д", ["е"] = "Е", ["ё"] = "Ё", ["ж"] = "Ж", ["з"] = "З",
+    ["и"] = "И", ["й"] = "Й", ["к"] = "К", ["л"] = "Л", ["м"] = "М", ["н"] = "Н", ["о"] = "О", ["п"] = "П", ["р"] = "Р", ["с"] = "С",
+    ["т"] = "Т", ["у"] = "У", ["ф"] = "Ф", ["х"] = "Х", ["ц"] = "Ц", ["ч"] = "Ч", ["ш"] = "Ш", ["щ"] = "Щ", ["ъ"] = "Ъ", ["ы"] = "Ы",
+    ["ь"] = "Ь", ["э"] = "Э", ["ю"] = "Ю", ["я"] = "Я" }
+local function maiusculo(t)
+    return (t:gsub("[\192-\244][\128-\191]*", function(ch) return MAIUSC[ch] or ch:upper() end))
+end
 
--- painel do mini-mapa: mapa (X0,Y0,L) + margem (pad) + cabecalho (hdr) = placa retangular de lado PW = L + 2*pad, altura PW + hdr
-local PAD, HDR, RAIO = 8, 26, 16
+-- circulo aproximado por seguimentos de reta (DrawLine)
+local function anel(hud, cx, cy, r, c, th, seg)
+    if not podeLinha(hud) or r <= 0 then return end
+    seg = seg or 32
+    local px, py = cx + r, cy
+    for i = 1, seg do
+        local ang = (i / seg) * math.pi * 2
+        local nx, ny = cx + math.cos(ang) * r, cy + math.sin(ang) * r
+        linha(hud, px, py, nx, ny, c, th)
+        px, py = nx, ny
+    end
+end
+-- triangulo preenchido por varredura horizontal (seta do jogador)
+local function triFill(hud, ax, ay, bx, by, cx, cy, col, step)
+    local minY = math.min(ay, by, cy)
+    local maxY = math.max(ay, by, cy)
+    step = step or 1.2
+    local y = minY
+    while y < maxY - 0.001 do
+        local y1 = math.min(maxY, y + step)
+        local ym = (y + y1) * 0.5
+        local n, xa, xb = 0, 0, 0
+        local function cruza(x1, y1e, x2, y2e)
+            if (y1e <= ym and y2e > ym) or (y2e <= ym and y1e > ym) then
+                local x = x1 + (x2 - x1) * ((ym - y1e) / (y2e - y1e))
+                if n == 0 then xa = x elseif n == 1 then xb = x end
+                n = n + 1
+            end
+        end
+        cruza(ax, ay, bx, by); cruza(bx, by, cx, cy); cruza(cx, cy, ax, ay)
+        if n >= 2 then
+            local xl, xr = math.min(xa, xb), math.max(xa, xb)
+            if xr - xl > 0.3 then hud:DrawRect(col, xl, y, xr - xl, (y1 - y) + 0.6) end
+        end
+        y = y1
+    end
+end
+
+-- radar: caixa externa = aro escuro (BEZ) em volta do circulo + legenda (CAP) abaixo
+local BEZ, CAP = 8, 26
 local function caixa(c, VW, VH)
     local s = (VH and VH > 0) and (VH / 1080) or 1.0
     local L = c.mapaTam * s
-    local pad, hdr = PAD * s, HDR * s
-    local PH = L + 2 * pad + hdr
-    local X0 = c.mapaLado == "direita" and ((VW or 1920) - L - pad - 16 * s) or (pad + 16 * s)
-    local Y0 = (hdr + pad + 16 * s) + (c.mapaAltura or 0) * math.max(0, (VH or 1080) - PH - 32 * s)
-    -- nunca deixa a placa sair da tela (janela redimensionada / resolucao diferente da esperada)
+    local bez, cap = BEZ * s, CAP * s
+    local PW, PH = L + 2 * bez, L + 2 * bez + cap
+    local X0 = c.mapaLado == "direita" and ((VW or 1920) - PW - 16 * s) or (16 * s)
+    local Y0 = 16 * s + (c.mapaAltura or 0) * math.max(0, (VH or 1080) - PH - 32 * s)
+    -- nunca deixa o radar sair da tela (janela redimensionada / resolucao diferente da esperada)
     local mg = 6 * s
     if VW then
-        if X0 + L + pad > VW - mg then X0 = VW - mg - pad - L end
-        if X0 - pad < mg then X0 = mg + pad end
+        if X0 + PW > VW - mg then X0 = VW - mg - PW end
+        if X0 < mg then X0 = mg end
     end
     if VH then
-        if Y0 + L + pad > VH - mg then Y0 = VH - mg - pad - L end
-        if Y0 - pad - hdr < mg then Y0 = mg + pad + hdr end
+        if Y0 + PH > VH - mg then Y0 = VH - mg - PH end
+        if Y0 < mg then Y0 = mg end
     end
-    return X0, Y0, L, s, pad, hdr
+    return X0, Y0, L, s, bez, cap
 end
 -- placa inteira (para o HUD de Revive se ancorar logo abaixo dela): x, y, largura, altura, escala
 function M.retangulo(VW, VH)
-    local X0, Y0, L, s, pad, hdr = caixa(cfg(), VW, VH)
-    return X0 - pad, Y0 - pad - hdr, L + 2 * pad, L + 2 * pad + hdr, s
+    local X0, Y0, L, s, bez, cap = caixa(cfg(), VW, VH)
+    return X0, Y0, L + 2 * bez, L + 2 * bez + cap, s
 end
 function M.desenhar(hud, VW, VH, cor, fonte)
     local c = cfg()
@@ -845,7 +823,10 @@ function M.desenhar(hud, VW, VH, cor, fonte)
     if quadro % 2 == 0 or not jog.ok then lerJogador() end      -- posicao/yaw: 2 chamadas de reflexao, a cada 2 frames basta (o relogio ja atualiza 4x/s)
     if not jog.ok then return end
     local nIcones = 0
-    local X0, Y0, L, s, pad, hdr = caixa(c, VW, VH)
+    local BX, BY, L, s, bez, cap = caixa(c, VW, VH)
+    local R = L * 0.5
+    local CX, CY = BX + bez + R, BY + bez + R
+    local X0, Y0 = CX - R, CY - R
     local m = mapaAtual()
     local larg = m.y1 - m.y0                       -- metros que a textura inteira cobre
     local alt = m.x1 - m.x0
@@ -856,90 +837,109 @@ function M.desenhar(hud, VW, VH, cor, fonte)
     local hw, hh = (janela / 2) / larg, (janela / 2) / alt
     local u0 = math.min(math.max(u - hw, 0), 1 - 2 * hw)
     local v0 = math.min(math.max(v - hh, 0), 1 - 2 * hh)
-    -- mapa com cantos arredondados + contorno com brilho (estilo Aurora)
-    local R = math.min(11 * s, L * 0.1)
     local tm = tex[m.tex]
     if tm and not P.valid(tm) then tex[m.tex] = nil; tm = nil end
-    -- painel estilo Aurora (igual ao painel do menu): sombra, fundo azul-noite, cabecalho e mapa (sem contorno)
-    local PX0, PY0, PW = X0 - pad, Y0 - pad - hdr, L + 2 * pad
-    local PH = PW + hdr
-    local RP = RAIO * s
-    local cr, cg, cb = s2lf(10, 15, 33)
-    local hr, hg, hb = s2lf(25, 35, 76)
-    rrFill(hud, rgba(0, 0, 0, 0.32), PX0 + 2 * s, PY0 + 3 * s, PW, PH, RP)
-    rrFill(hud, rgba(cr, cg, cb, 0.97), PX0, PY0, PW, PH, RP)
-    -- cabecalho: tampa arredondada (25,35,76) que some no fundo, como no painel do menu
-    rrFill(hud, rgba(hr, hg, hb, 0.98), PX0 + 1 * s, PY0 + 1 * s, PW - 2 * s, hdr + RP, math.max(1, RP - 1 * s))
+
+    -- recorte circular: faixas horizontais adaptativas; a largura de cada faixa e a do circulo na borda mais perto do
+    -- centro -> as faixas SEMPRE cobrem o disco (sem frestas escuras na borda) e a sobra (<= tol) some sob o aro dourado.
+    local RC = R - 0.62 * s
+    local faixas = {}
     do
-        local n = 6
-        for i = 0, n - 1 do
-            local k = (i + 0.5) / n
-            local y = PY0 + hdr - 2 * s + (RP + 2 * s) * i / n
-            local hh = (RP + 2 * s) / n + 0.6
-            hud:DrawRect(rgba(hr + (cr - hr) * k, hg + (cg - hg) * k, hb + (cb - hb) * k, 0.97), PX0 + 1 * s, y, PW - 2 * s, hh)
+        local tol, maxStep, minStep = 1.35 * s, 9.0 * s, 1.2 * s
+        local y = -RC
+        while y < RC - 0.001 do
+            local ay = math.abs(y)
+            local hw0 = math.sqrt(math.max(0, RC * RC - y * y))
+            local h = (tol * hw0) / math.max(ay, 1e-3)
+            if h > maxStep then h = maxStep elseif h < minStep then h = minStep end
+            local y1 = math.min(RC, y + h)
+            local yin = (math.abs(y) < math.abs(y1)) and math.abs(y) or math.abs(y1)
+            local hwRow = math.sqrt(math.max(0, RC * RC - yin * yin))
+            if hwRow > 0.3 then faixas[#faixas + 1] = { y, y1, (y + y1) * 0.5, hwRow } end
+            y = y1
         end
     end
-    -- linha divisoria do cabecalho
-    linha(hud, PX0 + 1 * s, PY0 + hdr, PX0 + PW - 1 * s, PY0 + hdr, srgb(126, 170, 255, 0.16), 1 * s)
-    -- conteudo do cabecalho: ponto ciano + titulo a esquerda, zoom a direita
-    do
-        local dot = 6 * s
-        rrFill(hud, srgb(53, 226, 255, 0.95), PX0 + 12 * s, PY0 + (hdr - dot) * 0.5, dot, dot, 2 * s)
-        local ft = 0.70 * s
-        local tit = TT("Миникарта")
-        local tw1, th1 = medirTxt(hud, tit, fonte, ft)
-        if not tw1 then tw1 = larguraTxt(tit, ft); th1 = 22 * ft end
-        hud:DrawText(tit, srgb(246, 249, 255, 0.96), PX0 + 24 * s, PY0 + (hdr - th1) * 0.5 + th1 * 0.16, fonte, ft, false)
-        local etxt = string.format("%d m", c.mapaZoom)
-        local tw2, th2 = medirTxt(hud, etxt, fonte, ft)
-        if not tw2 then tw2 = larguraTxt(etxt, ft); th2 = 22 * ft end
-        hud:DrawText(etxt, srgb(159, 232, 255, 0.96), PX0 + PW - 12 * s - tw2, PY0 + (hdr - th2) * 0.5 + th2 * 0.16, fonte, ft, false)
+
+    -- 1) fundo do radar (noite esmeralda): so quando a textura do mapa ainda nao chegou (ou falhou)
+    if not tm then
+        for i = 1, #faixas do
+            local f = faixas[i]
+            local y, y1, ym, hwRow = f[1], f[2], f[3], f[4]
+            local k = math.min(1, math.abs((ym + RC) / (2 * RC) - 0.42) * 1.7)
+            hud:DrawRect(srgb(26 + (10 - 26) * k, 78 + (38 - 78) * k, 66 + (34 - 66) * k, 0.98), CX - hwRow, CY + y, hwRow * 2, (y1 - y) + 0.5)
+        end
     end
+
+    -- 2) mapa do jogo recortado no circulo (faixas com UV recortado) + tinta esmeralda escura (radar discreto)
     if tm then
-        -- textura recortada no retangulo arredondado: faixa central + faixas curtas nos cantos (UV recortado por faixa)
-        local function faixa(xl, yt, wf, hf)
+        local tinta = rgba(0.17, 0.34, 0.31, 1.0)
+        for i = 1, #faixas do
+            local f = faixas[i]
+            local y, y1, hwRow = f[1], f[2], f[4]
+            local xl = (CX - hwRow) - X0
             local uu = u0 + (xl / L) * 2 * hw
-            local vv = v0 + (yt / L) * 2 * hh
-            local ok, e = pcall(hud.DrawTexture, hud, tm, X0 + xl, Y0 + yt, wf, hf, uu, vv, (wf / L) * 2 * hw, (hf / L) * 2 * hh, BRANCO, 2, 1.0, false, 0.0, PIVO)
-            if not ok and not primeiroErro then primeiroErro = true; P.log("mapa: DrawTexture falhou: " .. tostring(e)) end
+            local vv = v0 + ((CY + y - Y0) / L) * 2 * hh
+            local ok, e = pcall(hud.DrawTexture, hud, tm, CX - hwRow, CY + y, hwRow * 2, (y1 - y) + 0.5, uu, vv, (hwRow * 2 / L) * 2 * hw, ((y1 - y) / L) * 2 * hh, tinta, 2, 1.0, false, 0.0, PIVO)
+            if not ok then
+                if not primeiroErro then primeiroErro = true; P.log("mapa: DrawTexture falhou: " .. tostring(e)) end
+                break
+            end
         end
-        faixa(0, R, L, L - 2 * R)
-        local nf = math.max(2, math.ceil(R))
-        local fh = R / nf
-        for i = 0, nf - 1 do
-            local dy = (i + 1) * fh
-            local ins = R - math.sqrt(math.max(0, R * R - (R - dy) * (R - dy)))
-            faixa(ins, i * fh, L - 2 * ins, fh + 0.8)
-            faixa(ins, L - (i + 1) * fh, L - 2 * ins, fh + 0.8)
-        end
-    else
-        rrFill(hud, FUNDO, X0, Y0, L, L, R, 3)
     end
+
+    -- 3) aro dourado fino e redondo: anel de verdade, montado com faixas horizontais (DrawRect), nao com seguimentos de reta
+    do
+        local th = 1.5 * s
+        local Ro, Ri = R + th * 0.5, R - th * 0.5
+        local cor = srgb(247, 186, 40, 0.86)
+        local tol, maxStep, minStep = 1.6 * s, 14.0 * s, 1.1 * s
+        local y = -Ro
+        while y < Ro - 0.001 do
+            local ay = math.abs(y)
+            local hw0 = math.sqrt(math.max(0, Ro * Ro - y * y))
+            local h = (tol * hw0) / math.max(ay, 1e-3)
+            if h > maxStep then h = maxStep elseif h < minStep then h = minStep end
+            local y1 = math.min(Ro, y + h)
+            local ym = (y + y1) * 0.5
+            local hwO = math.sqrt(math.max(0, Ro * Ro - ym * ym))
+            local hwI = math.abs(ym) < Ri and math.sqrt(math.max(0, Ri * Ri - ym * ym)) or 0
+            local hh = (y1 - y) + 0.5
+            if hwO - hwI > 0.05 then
+                if hwI <= 0 then
+                    hud:DrawRect(cor, CX - hwO, CY + y, hwO * 2, hh)
+                else
+                    hud:DrawRect(cor, CX - hwO, CY + y, hwO - hwI, hh)
+                    hud:DrawRect(cor, CX + hwI, CY + y, hwO - hwI, hh)
+                end
+            end
+            y = y1
+        end
+    end
+
+    -- 4) marcas do aro (a cada 15 graus)
+    for i = 0, 23 do
+        local ang = i * math.pi / 12
+        local ca, sa = math.cos(ang), math.sin(ang)
+        linha(hud, CX + ca * R * 0.94, CY + sa * R * 0.94, CX + ca * R * 0.985, CY + sa * R * 0.985, srgb(253, 230, 138, 0.42), 1.0 * s)
+    end
+
     -- metros -> pixels
     local function tela(x, y)
         local uu = (y - m.y0) / larg
         local vv = (m.x1 - x) / alt
         return X0 + (uu - u0) / (2 * hw) * L, Y0 + (vv - v0) / (2 * hh) * L
     end
-    -- pontos
+    local lim = R - 8 * s
+
+    -- 5) pontos proximos: icones originais (pals, baus, chefes...) recortados no circulo
     local base = 26 * s
-    local function dentro(sx, sy, mg)
-        if sx < X0 + mg or sx > X0 + L - mg or sy < Y0 + mg or sy > Y0 + L - mg then return false end
-        local bx = (sx < X0 + R) or (sx > X0 + L - R)
-        local by = (sy < Y0 + R) or (sy > Y0 + L - R)
-        if not (bx and by) then return true end
-        local cx = (sx < X0 + R) and (X0 + R) or (X0 + L - R)
-        local cy = (sy < Y0 + R) and (Y0 + R) or (Y0 + L - R)
-        local dx, dy = sx - cx, sy - cy
-        local lim = math.max(0, R - mg)
-        return dx * dx + dy * dy <= lim * lim
-    end
     for i = 1, nPerto do
         local e = perto[i]
         local sx, sy = tela(e[1], e[2])
         local w = base * e[5]
         if e[10] then sx = sx + e[10] * w * 1.1 end
-        if dentro(sx, sy, w * 0.5 + 2 * s) then
+        local dx, dy = sx - CX, sy - CY
+        if dx * dx + dy * dy <= (lim - w * 0.5) * (lim - w * 0.5) then
             local t = e[3]
             if t and M.semGuarda and not P.valid(t) then t = nil; e[3] = nil end
             nIcones = nIcones + 1
@@ -947,11 +947,10 @@ function M.desenhar(hud, VW, VH, cor, fonte)
                 if e[10] then hud:DrawRect(FUNDO, sx - w * 0.56, sy - w * 0.56, w * 1.12, w * 1.12) end
                 hud:DrawTexture(t, sx - w / 2, sy - w / 2, w, w, 0, 0, 1, 1, e[6] or BRANCO, 2, 1.0, false, 0.0, PIVO)
                 if e[9] then                                  -- so nasce a noite: lua no canto superior direito
-                    local bs = (w >= 20 * s) and math.max(w * 0.42, 14 * s) or (w * 0.55)   -- lado do selo; nas miniaturas de captura (w ~ 13) o selo antigo (14) cobria o icone inteiro
+                    local bs = (w >= 20 * s) and math.max(w * 0.42, 14 * s) or (w * 0.55)
                     local u = bs / 6
                     local bx, by = sx + w * 0.5 - bs * 0.8, sy - w * 0.5 - bs * 0.2
                     hud:DrawRect(NOITE, bx, by, bs, bs)
-                    -- lua em "C" com 3 retangulos (eram 9 pontinhos)
                     hud:DrawRect(AMARELO, bx + 2 * u, by + 1 * u, 2 * u, u)
                     hud:DrawRect(AMARELO, bx + 1 * u, by + 2 * u, u, 3 * u)
                     hud:DrawRect(AMARELO, bx + 2 * u, by + 5 * u, 2 * u, u)
@@ -961,7 +960,6 @@ function M.desenhar(hud, VW, VH, cor, fonte)
                     local u = bw * 0.15
                     local bx, by = sx + w * 0.02, sy + w * 0.02
                     hud:DrawRect(VERDE, bx, by, bw, bw)
-                    -- visto com 3 retangulos (eram 5 pontinhos)
                     hud:DrawRect(BRANCO, bx + 0.9 * u, by + 2.9 * u, u, u)
                     hud:DrawRect(BRANCO, bx + 1.9 * u, by + 3.9 * u, 2 * u, u)
                     hud:DrawRect(BRANCO, bx + 3.9 * u, by + 0.9 * u, u, 3 * u)
@@ -972,15 +970,45 @@ function M.desenhar(hud, VW, VH, cor, fonte)
             end
         end
     end
-    -- jogador (seta girada pelo yaw da camera: 0 = norte)
+
+    -- 6) jogador: icone original girado pelo yaw da camera (0 = norte); sem aneis piscando
     local sx, sy = tela(jog.x, jog.y)
     local tp = tex[TP]
     if tp and not P.valid(tp) then tex[TP] = nil; tp = nil end
-    local w = 34 * s
-    if tp then
-        hud:DrawTexture(tp, sx - w / 2, sy - w / 2, w, w, 0, 0, 1, 1, BRANCO, 2, 1.0, false, jog.yaw, PIVO)
-    else
-        hud:DrawRect(cor.ouro, sx - 5 * s, sy - 5 * s, 10 * s, 10 * s)
+    do
+        local w = 34 * s
+        if tp then
+            hud:DrawTexture(tp, sx - w / 2, sy - w / 2, w, w, 0, 0, 1, 1, BRANCO, 2, 1.0, false, jog.yaw, PIVO)
+        else
+            hud:DrawRect(cor.ouro or BRANCO, sx - 5 * s, sy - 5 * s, 10 * s, 10 * s)
+        end
+    end
+
+    -- 7) bussola (N/E/S/W) + legenda abaixo do radar
+    do
+        local fc = 0.74 * s
+        local function letra(txt, x, y)
+            local w, h = medirTxt(hud, txt, fonte, fc)
+            if not w then w = larguraTxt(txt, fc); h = 22 * fc end
+            hud:DrawText(txt, srgb(253, 230, 138, 0.95), x - w * 0.5, y - h * 0.5 + h * 0.16, fonte, fc, false)
+        end
+        letra("N", CX, CY - R + 18 * s)
+        letra("S", CX, CY + R - 17 * s)
+        letra("W", CX - R + 18 * s, CY)
+        letra("E", CX + R - 18 * s, CY)
+    end
+    do
+        local cy0 = CY + R + bez + 5 * s
+        local tit = maiusculo(TT("Миникарта"))
+        local ft = 0.82 * s
+        local tw1, th1 = medirTxt(hud, tit, fonte, ft)
+        if not tw1 then tw1 = larguraTxt(tit, ft); th1 = 22 * ft end
+        hud:DrawText(tit, srgb(253, 230, 138, 0.96), CX - R + 4 * s, cy0, fonte, ft, false)
+        local etxt = string.format("%d m", c.mapaZoom)
+        local ft2 = 0.72 * s
+        local tw2, th2 = medirTxt(hud, etxt, fonte, ft2)
+        if not tw2 then tw2 = larguraTxt(etxt, ft2); th2 = 22 * ft2 end
+        hud:DrawText(etxt, srgb(184, 198, 214, 0.95), CX + R - 4 * s - tw2, cy0 + ((th1 or 18) - (th2 or 15)) * 0.5, fonte, ft2, false)
     end
     if P.perfAdd then P.perfAdd("mapa.icones", nIcones) end      -- (no PERF: 'med' = media de icones desenhados por frame; o 'ms' e so a unidade do contador)
 end

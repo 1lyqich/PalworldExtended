@@ -1230,7 +1230,7 @@ local ESPERA_MENU = 25
 function U.pronto()
     local desde = P.mundoDesde
     if desde and (P.t - desde) < ESPERA_MENU then
-        pcall(P.aviso, P.TF("Loading the world... menu opens in %d s", math.ceil(ESPERA_MENU - (P.t - desde))), 3)
+        pcall(P.aviso, P.TF("Loading the world... menu opens in %d s", math.ceil(ESPERA_MENU - (P.t - desde))), 3, true)
         return false
     end
     return true

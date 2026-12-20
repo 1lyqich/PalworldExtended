@@ -527,6 +527,185 @@ local function hIconeAurora(hud, x, y, sz, a)
     hRrFill(hud, hRgb(255, 255, 255, 0.98 * a), cx - c, cy - c, c * 2, c * 2, c)
 end
 
+-- ------------------------------------------------------------------ HUD "nucleo do dragao": avisos
+-- Placa chanfrada (clip-path octogonal), aro em gradiente ouro -> teal, losango dourado com faisca escura,
+-- brilho que varre a placa e barra de vida no rodape. O canvas do HUD so tem retangulo/linha/texto:
+-- as formas saem de faixas horizontais (DrawRect) e o contorno de 8 seguimentos (DrawLine).
+local function hChamferFill(hud, x, y, w, h, cut, c0, c1, a, step)
+    if w <= 0 or h <= 0 then return end
+    cut = math.max(0, math.min(cut or 0, w * 0.5, h * 0.5))
+    step = step or 1.5
+    local yy = 0
+    while yy < h - 0.01 do
+        local y1 = math.min(h, yy + step)
+        local ym = (yy + y1) * 0.5
+        local ins = 0
+        if cut > 0 then
+            if ym < cut then ins = cut - ym
+            elseif ym > h - cut then ins = cut - (h - ym) end
+        end
+        local t = ym / h
+        local c = hRgb(c0[1] + (c1[1] - c0[1]) * t, c0[2] + (c1[2] - c0[2]) * t, c0[3] + (c1[3] - c0[3]) * t, a)
+        if w - 2 * ins > 0.5 then hud:DrawRect(c, x + ins, y + yy, w - 2 * ins, (y1 - yy) + 0.6) end
+        yy = y1
+    end
+end
+
+local function hChamferRim(hud, x, y, w, h, cut, a, th)
+    if not hPodeLinha(hud) then return end
+    local p = {
+        { x + cut, y }, { x + w - cut, y }, { x + w, y + cut }, { x + w, y + h - cut },
+        { x + w - cut, y + h }, { x + cut, y + h }, { x, y + h - cut }, { x, y + cut },
+    }
+    local col = {
+        { 253, 230, 138, 0.85 }, { 251, 191, 36, 0.62 }, { 251, 191, 36, 0.55 }, { 45, 212, 191, 0.50 },
+        { 45, 212, 191, 0.45 }, { 251, 191, 36, 0.50 }, { 251, 191, 36, 0.58 }, { 253, 230, 138, 0.85 },
+    }
+    for i = 1, 8 do
+        local j = (i % 8) + 1
+        local a0, a1 = col[i], col[j]
+        local c = hRgb((a0[1] + a1[1]) * 0.5, (a0[2] + a1[2]) * 0.5, (a0[3] + a1[3]) * 0.5, ((a0[4] + a1[4]) * 0.5) * a)
+        hLinha(hud, p[i][1], p[i][2], p[j][1], p[j][2], c, th)
+    end
+end
+
+-- losango (quadrado girado 45 graus) preenchido em faixas, degrade vertical cTop -> cBot
+local function hDiamondFill(hud, cx, cy, r, cTop, cBot, a, step)
+    if r <= 0 then return end
+    step = step or 1.6
+    local y = -r
+    while y < r - 0.001 do
+        local y1 = math.min(r, y + step)
+        local ym = (y + y1) * 0.5
+        local hw = r - math.abs(ym)
+        if hw > 0.4 then
+            local t = (ym + r) / (2 * r)
+            local c = hRgb(cTop[1] + (cBot[1] - cTop[1]) * t, cTop[2] + (cBot[2] - cTop[2]) * t, cTop[3] + (cBot[3] - cTop[3]) * t, a)
+            hud:DrawRect(c, cx - hw, cy + y, hw * 2, (y1 - y) + 0.6)
+        end
+        y = y1
+    end
+end
+
+-- faisca de 4 pontas (cantos concavos): largura por linha = size * (1 - |t|)^2
+local function hSparkFill(hud, cx, cy, size, r, g, b, a)
+    local n = 11
+    local sth = size / n
+    for i = 0, n - 1 do
+        local t = ((i + 0.5) / n) * 2 - 1
+        local f = 1 - math.abs(t)
+        local w = size * f * f * 0.9
+        if w > 0.5 then
+            hud:DrawRect(hRgb(r, g, b, a), cx - w * 0.5, cy - size * 0.5 + i * sth, w, sth + 0.6)
+        end
+    end
+end
+
+local function desenharAviso(hud, f)
+    local s = ((VH and VH > 0) and (VH / 1080) or 1.0) * (P.cfg.escala or 1.0)
+    local bruto = TT(P.toast.t)
+    -- "titulo · subtitulo" (mesmo formato dos avisos do overlay); sem separador fica so o titulo
+    local SEP = " \194\183 "
+    local sp = bruto:find(SEP, 1, true)
+    local titulo, sub = bruto, nil
+    if sp then titulo = bruto:sub(1, sp - 1); sub = bruto:sub(sp + #SEP) end
+    local agora = P.agora()
+    local ate = P.toast.ate
+    local ini = P.toast.ini or (ate - 4.6)
+    local dur = P.toast.dur or math.max(0.5, ate - ini)
+    local rest = ate - agora
+    local age = agora - ini
+    local a = math.max(0, math.min(1, rest / 0.45)) * math.max(0, math.min(1, age / 0.16))
+    if a <= 0.01 then return end
+    local ease = math.max(0, math.min(1, age / 0.24))
+    ease = 1 - (1 - ease) * (1 - ease) * (1 - ease)
+    local fT, fS = 1.06 * s, 0.80 * s
+    local tw, thT = medir(hud, titulo, f, fT)
+    if not tw then tw = estLargura(titulo, fT); thT = 22 * fT end
+    local sw2, thS = 0, 0
+    if sub then
+        sw2, thS = medir(hud, sub, f, fS)
+        if not sw2 then sw2 = estLargura(sub, fS); thS = 22 * fS end
+    end
+    local padL, padR = 68 * s, 20 * s
+    local w = math.max(260 * s, math.min(470 * s, math.max(tw, sw2) + padL + padR))
+    if VW and w > VW - 32 * s then w = VW - 32 * s end
+    local h = 58 * s
+    local cut = 13 * s
+    local x = VW and (VW - w) * 0.5 or 40
+    local y = (VH and VH * 0.105 or 100) - (1 - ease) * 12 * s
+
+    -- placa chanfrada (verde-noite -> azul-noite) + aro em gradiente
+    hChamferFill(hud, x, y, w, h, cut, { 7, 26, 22 }, { 6, 10, 24 }, 0.96 * a)
+    hChamferRim(hud, x, y, w, h, cut, a, 1.4 * s)
+
+    -- brilho dourado que varre a placa (3,6 s)
+    do
+        local ph = (age % 3.6) / 3.6
+        local bx = x + (ph * 1.7 - 0.35) * w
+        local bw = 64 * s
+        local n = 12
+        for i = 0, n - 1 do
+            local t = (i + 0.5) / n
+            local al = math.sin(t * math.pi) * 0.10 * a
+            local sx0 = bx - bw + t * bw * 2
+            local xx0 = math.max(x + cut, sx0)
+            local xx1 = math.min(x + w - cut, sx0 + (bw * 2) / n + 0.6)
+            if xx1 > xx0 then hud:DrawRect(hRgb(253, 230, 138, al), xx0, y + cut, xx1 - xx0, h - 2 * cut) end
+        end
+    end
+
+    -- losango dourado (brilho + corpo) com faisca escura no centro
+    do
+        local cx, cy = x + 13 * s + 24 * s, y + h * 0.5 - 1 * s
+        local r = 24 * s
+        hDiamondFill(hud, cx, cy, r + 5 * s, { 251, 191, 36 }, { 251, 191, 36 }, 0.13 * a, 2.2 * s)
+        hDiamondFill(hud, cx, cy, r, { 254, 243, 199 }, { 245, 158, 11 }, a, 1.6 * s)
+        hSparkFill(hud, cx, cy, 15 * s, 26, 18, 4, a)
+    end
+
+    -- texto: encolhe se nao couber na faixa
+    local disp = w - padL - padR
+    local mx = math.max(tw, sw2)
+    local k = (mx > disp and mx > 0) and (disp / mx) or 1
+    local tx = x + padL
+    if sub then
+        hud:DrawText(titulo, hRgb(255, 248, 225, a), tx, y + 11 * s, f, fT * k, false)
+        hud:DrawText(sub, hRgb(184, 198, 214, a), tx, y + 31 * s, f, fS * k, false)
+    else
+        local th2 = thT or (22 * fT)
+        hud:DrawText(titulo, hRgb(255, 248, 225, a), tx, y + (h - th2) * 0.5 + th2 * 0.16, f, fT * k, false)
+    end
+
+    -- barra de vida no rodape: ouro -> ouro escuro -> esmeralda, encolhe com o tempo
+    do
+        local pr = math.max(0, math.min(1, rest / dur))
+        local bx0, bx1 = x + cut, x + w - cut
+        local by, bh = y + h - 2.8 * s, 2.4 * s
+        local full = bx1 - bx0
+        hud:DrawRect(hRgb(255, 255, 255, 0.10 * a), bx0, by, full, bh)
+        local fw = full * pr
+        local n = 10
+        for i = 0, n - 1 do
+            local x0 = (i / n) * full
+            if x0 < fw - 0.01 then
+                local tt = ((i + 0.5) / n)
+                local r, g, b
+                if tt < 0.5 then
+                    local q = tt / 0.5
+                    r, g, b = 253 + (245 - 253) * q, 230 + (158 - 230) * q, 138 + (11 - 138) * q
+                else
+                    local q = (tt - 0.5) / 0.5
+                    r, g, b = 245 + (52 - 245) * q, 158 + (211 - 158) * q, 11 + (153 - 11) * q
+                end
+                local xa = bx0 + x0
+                local xb = math.min(bx0 + fw, bx0 + ((i + 1) / n) * full)
+                if xb > xa then hud:DrawRect(hRgb(r, g, b, a), xa, by, xb - xa, bh) end
+            end
+        end
+    end
+end
+
 local function desenhar(self, sx, sy)
     ultimaBatida = relogioHud
     local temAviso = P.toast ~= nil and P.agora() < P.toast.ate
@@ -616,34 +795,7 @@ local function desenhar(self, sx, sy)
             end
         end
     end
-    if temAviso then
-        local s = ((VH and VH > 0) and (VH / 1080) or 1.0) * (P.cfg.escala or 1.0)
-        local txt = TT(P.toast.t)
-        local fs = 1.0 * s
-        local tw, tht = medir(hud, txt, f, fs)
-        if not tw then tw = estLargura(txt, fs); tht = 22 * s end
-        local padL, padR = 56 * s, 22 * s
-        local w = math.max(220 * s, tw + padL + padR)
-        if VW and w > VW - 32 * s then w = VW - 32 * s end
-        local h = math.max(44 * s, tht + 16 * s)
-        local r = 13 * s
-        local x = VW and (VW - w) / 2 or 40
-        local y = VH and VH * 0.105 or 100
-        local a = math.max(0, math.min(1, (P.toast.ate - P.agora()) / 0.45))      -- some suavemente no fim
-        -- sombra suave + placa azul-noite (cores sRGB do painel do menu, convertidas para o espaco linear do HUD), sem contorno
-        hRrFill(hud, hRgb(0, 0, 0, 0.34 * a), x + 1.5 * s, y + 2.5 * s, w, h, r)
-        hRrFill(hud, hRgb(10, 15, 33, 0.97 * a), x, y, w, h, r)
-        -- icone: faisca Aurora (selo com degrade ciano -> violeta + estrela branca) com halo suave
-        local sz = 30 * s
-        local ix, iy = x + 14 * s, y + (h - sz) * 0.5
-        hRrFill(hud, hRgb(53, 226, 255, 0.13 * a), ix - 3 * s, iy - 3 * s, sz + 6 * s, sz + 6 * s, sz * 0.40)
-        hIconeAurora(hud, ix, iy, sz, a)
-        -- texto branco (como os titulos do menu); encolhe se nao couber na faixa
-        local esc = fs
-        if tw > w - padL - padR and tw > 0 then esc = fs * (w - padL - padR) / tw end
-        local th2 = tht and (tht * esc / fs) or 22 * s
-        hud:DrawText(txt, hRgb(246, 249, 255, a), x + padL, y + (h - th2) * 0.5 + th2 * 0.16, f, esc, false)
-    end
+    if temAviso then desenharAviso(hud, f) end
 end
 
 local function armar()

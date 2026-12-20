@@ -49,7 +49,7 @@ end
 -- limpa um pouco o tempo todo.
 pcall(collectgarbage, "generational", 20, 100)
 P.MOD = "PalworldExtended"
-P.VERSAO = "1.5.2"
+P.VERSAO = "1.5.3"
 
 -- pastas (caminho absoluto a partir deste arquivo)
 do
@@ -176,8 +176,21 @@ function P.agora() return P.t end
 
 -- aviso na tela (canto superior esquerdo)
 P.toast = nil
-function P.aviso(texto, segundos)
-    P.toast = { t = tostring(texto), ate = P.agora() + (segundos or 6) }
+function P.aviso(texto, segundos, mesmo)
+    local dur = segundos or 6
+    local agora = P.agora()
+    local t = tostring(texto)
+    local ant = P.toast
+    -- 'mesmo' = atualizacao do MESMO aviso (ex.: contagem "меню откроется через N с"): mantem o inicio (fade-in nao
+    -- recomeca -> o toast nao pisca), so troca o texto e empurra o fim
+    if mesmo and type(ant) == "table" and agora < (ant.ate or 0) then
+        ant.t = t
+        ant.ate = agora + dur
+        ant.dur = math.max(ant.ate - (ant.ini or agora), dur)
+        P.log(texto)
+        return
+    end
+    P.toast = { t = t, ate = agora + dur, ini = agora, dur = dur }
     P.log(texto)
 end
 

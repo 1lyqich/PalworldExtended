@@ -473,6 +473,44 @@ end
 B.acoes.conqBuy = function(v) local C = P.conquerer; if C and v then pcall(C.comprarHabilidade, tostring(v)) end end
 B.acoes.awaken = function() local C = P.conquerer; if C and C.ativarAwakening then pcall(C.ativarAwakening) end end
 
+-- total de pals do jogador (Palbox + equipe + bases), com cache: varrer os slots custa caro para rodar a cada gravacao
+local palsCache, palsQuando = nil, -1e9
+local function contarPals()
+    local now = agora()
+    if palsCache ~= nil and now - palsQuando < 12 then return palsCache end
+    palsQuando = now
+    local total = 0
+    local function conta(cont)
+        if not P.valid(cont) then return end
+        pcall(function()
+            cont.SlotArray:ForEach(function(_, e)
+                local sl = e:get()
+                local h = P.valid(sl) and P.safe(function() return sl:GetHandle() end)
+                local ip = P.valid(h) and P.safe(function() return h:TryGetIndividualParameter() end)
+                if P.valid(ip) then total = total + 1 end
+            end)
+        end)
+    end
+    local ok = pcall(function()
+        local ps = P.safe(function() return FindFirstOf("PalPlayerState") end)
+        if not P.valid(ps) then return end
+        local st = P.safe(function() return ps.PalStorage end)
+        if not P.valid(st) then st = P.safe(function() return ps:GetPalStorage() end) end
+        local box = P.valid(st) and P.safe(function() return st.TargetContainer end)
+        conta(box)
+        local util = P.safe(function() return StaticFindObject("/Script/Pal.Default__PalUtility") end)
+        local pc = P.controle()
+        local oh = P.valid(util) and P.valid(pc) and P.safe(function() return util:GetOtomoHolderComponent(pc) end)
+        conta(P.valid(oh) and (P.safe(function() return oh:TryGetContainer() end) or P.safe(function() return oh.CharacterContainer end)))
+        for _, camp in ipairs(P.safe(function() return FindAllOf("PalBaseCampModel") end) or {}) do
+            local wd = P.valid(camp) and P.safe(function() return camp.WorkerDirector end)
+            conta(P.valid(wd) and P.safe(function() return wd.CharacterContainer end))
+        end
+    end)
+    if ok and total > 0 then palsCache = total end
+    return palsCache
+end
+
 local function escrever()
     local c = P.cfg or {}
     local parts = {}
@@ -487,6 +525,7 @@ local function escrever()
     if P.nivelJogador then local ok, r = pcall(P.nivelJogador); if ok then nivel = r end end
     local pals = nil
     if P.palbox and P.palbox.total then local ok, r = pcall(P.palbox.total); if ok then pals = r end end
+    if pals == nil then pals = contarPals() end
     local pronto = true
     if P.ui and P.ui.pronto then local ok, r = pcall(P.ui.pronto); if ok then pronto = r end end
     local cont = { 0, 0, 0 }

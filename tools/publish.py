@@ -4,8 +4,13 @@
 Usage:
   python tools/publish.py [--version X.Y.Z] [--notes "text"] [--no-push]
                           [--game PATH] [--skip-client] [--skip-installer]
+                          [--launcher-version X.Y.Z]
                           [--paks] [--paks-version N] [--raw-base URL] [--asset-base URL]
                           [--raw-paks] [--skip-release] [--archive PATH]
+
+--launcher-version: version of dist/PWE_Setup.exe written to manifest as launcher_version.
+  Defaults to --version. Pass the launcher's own version when only mod files change,
+  otherwise the launcher would keep offering an update of itself to the same exe.
 
 Steps:
   1. sync installer sources + built PWE_Setup.exe into installer/, dist/
@@ -206,7 +211,7 @@ def main():
     args = sys.argv[1:]
     opt = {"no_push": False, "skip_client": False, "skip_installer": False, "paks": False, "raw_paks": False,
            "skip_release": False, "version": None, "notes": None, "paks_version": None, "raw_base": None,
-           "asset_base": None, "game": GAME_DEFAULT, "archive": None}
+           "asset_base": None, "game": GAME_DEFAULT, "archive": None, "launcher_version": None}
     i = 0
     while i < len(args):
         a = args[i]
@@ -222,7 +227,7 @@ def main():
             opt["raw_paks"] = True
         elif a == "--skip-release":
             opt["skip_release"] = True
-        elif a in ("--version", "--notes", "--paks-version", "--raw-base", "--asset-base", "--game", "--archive"):
+        elif a in ("--version", "--notes", "--paks-version", "--raw-base", "--asset-base", "--game", "--archive", "--launcher-version"):
             opt[a[2:].replace("-", "_")] = args[i + 1]
             i += 1
         else:
@@ -366,7 +371,7 @@ def main():
              "raw_base=" + raw_base, "paks_version=%d" % pv]
     exe_path = os.path.join(REPO_DIR, "dist", "PWE_Setup.exe")
     if os.path.exists(exe_path):
-        lines += ["launcher_version=" + version, "launcher_size=%d" % os.path.getsize(exe_path),
+        lines += ["launcher_version=" + (opt["launcher_version"] or version), "launcher_size=%d" % os.path.getsize(exe_path),
                   "launcher_sha256=" + sha256_file(exe_path), "launcher_url=" + raw_base + "dist/PWE_Setup.exe"]
     for rel in sorted(core):
         ap, sz = core[rel]
