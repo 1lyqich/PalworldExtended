@@ -407,7 +407,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.8";
+static const wchar_t* kAppVersion = L"2.3.9";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -1073,6 +1073,61 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     }
     long long totalBytes = plan.bytes;
     Log(L"План: скачать ядро " + std::to_wstring(plan.coreDl.size()) + L", паков " + std::to_wstring(plan.pakDl.size()) + L", удалить " + std::to_wstring(plan.removePaths.size()) + L", лаунчер " + (plan.launcherNew ? L"да" : L"нет") + L", объём " + FmtSize(totalBytes));
+    // Сначала обновляется сам лаунчер (если есть новая версия), и только потом — файлы сборки:
+    // новая версия перезапустится с /autoupdate и сама докачает файлы сборки. Файлы сборки этой (старой) версией не трогаются.
+    if (withLauncher && plan.launcherNew && !installMode)
+    {
+        if (RunningFromTemp())
+        {
+            Log(L"Лаунчер: пропускаю самообновление (запущен из временной папки)");
+        }
+        else
+        {
+            rep.status(L"Скачиваю новую версию лаунчера…");
+            std::wstring newExe = JoinPath(g_exeDir, L"PWE_Setup.exe.new");
+            std::wstring werr;
+            long long ltotal = man.launcherSize > 0 ? man.launcherSize : 0;
+            long long llastInfo = 0;
+            auto onProgL = [&](long long got, long long t)
+            {
+                long long tt = t > 0 ? t : ltotal;
+                if (tt > 0) rep.progress((int)(got / 1024), (int)(tt / 1024));
+                long long now = (long long)GetTickCount64();
+                if (rep.info && now - llastInfo > 120)
+                {
+                    llastInfo = now;
+                    wchar_t b[200];
+                    swprintf_s(b, L"Лаунчер v%s  ·  %s из %s", man.launcherVersion.c_str(), FmtSize(got).c_str(), FmtSize(tt).c_str());
+                    rep.info(b);
+                }
+            };
+            bool ldl = DownloadToFile(man.launcherUrl, newExe, L"PWE_Setup.exe", rep, 0, 0, werr, onProgL);
+            if (RunCancelled()) { DeleteFileW(LPth(newExe).c_str()); return cancelledResult(); }
+            if (ldl)
+            {
+                std::string h;
+                if (Sha256File(newExe, h) && h == man.launcherSha)
+                {
+                    g_pendingLauncherUpdate = true;
+                    if (rep.info) rep.info(L"");
+                    rep.status(L"Готово!"); rep.progress(1, 1);
+                    Log(L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L") — обновится первым, файлы сборки докачает уже новая версия.");
+                    r.ok = true;
+                    r.title = L"Обновляю лаунчер до v" + man.launcherVersion;
+                    r.msg = L"Сначала обновляется лаунчер: v" + man.launcherVersion + L" (" + FmtSize(man.launcherSize) + L").\n\nСейчас лаунчер закроется, откроется заново уже новой версии и сам докачает свежие файлы сборки (v" + man.version + L").";
+                    return r;
+                }
+                DeleteFileW(LPth(newExe).c_str());
+                Log(L"Лаунчер: sha256 не совпал — файлы сборки обновляю без обновления лаунчера");
+            }
+            else Log(L"Лаунчер: не скачался (" + werr + L") — файлы сборки обновляю без обновления лаунчера");
+        }
+        // обновить лаунчер не получилось — не блокируем обновление файлов сборки
+        plan.bytes -= man.launcherSize;
+        if (plan.bytes < 0) plan.bytes = 0;
+        totalBytes = plan.bytes;
+        plan.launcherNew = false;
+    }
     if (plan.coreDl.empty() && plan.pakDl.empty() && plan.removePaths.empty() && !plan.launcherNew)
     {
         LocalState ns; ns.valid = true; ns.version = man.version; ns.paksVersion = man.paksVersion;
@@ -1378,30 +1433,6 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         for (auto& e : man.paks) inst.insert(e.path);
         SaveManifest(JoinPath(gameDir, L"_PWE_ClientPack_installed.txt"), inst);
     }
-    // 5) самообновление лаунчера
-    bool launcherDone = false;
-    if (plan.launcherNew)
-    {
-        if (RunningFromTemp()) Log(L"Лаунчер: пропускаю самообновление (запущен из временной папки)");
-        else
-        {
-            std::wstring newExe = JoinPath(g_exeDir, L"PWE_Setup.exe.new");
-            rep.status(L"Скачиваю новую версию лаунчера…");
-            std::wstring werr;
-            if (DownloadToFile(man.launcherUrl, newExe, L"PWE_Setup.exe", rep, doneBytes, totalBytes, werr, [](long long, long long) {}))
-            {
-                std::string h;
-                if (Sha256File(newExe, h) && h == man.launcherSha)
-                {
-                    g_pendingLauncherUpdate = true;
-                    launcherDone = true;
-                    Log(L"Лаунчер скачан (" + FmtSize(man.launcherSize) + L") — подменится при выходе.");
-                }
-                else { DeleteFileW(LPth(newExe).c_str()); Log(L"Лаунчер: sha256 не совпал, пропускаю"); }
-            }
-            else Log(L"Лаунчер: не скачался: " + werr);
-        }
-    }
     if (RunCancelled()) return cancelledResult();
     rep.status(L"Готово!");
     rep.progress(1, 1);
@@ -1434,7 +1465,6 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     r.ok = true;
     r.title = L"Обновлено до v" + man.version;
     r.msg = L"Файлов: " + std::to_wstring(dlFiles) + L" · " + FmtSize(plan.bytes) + L".";
-    if (launcherDone) r.msg += L"\nЛаунчер обновится при выходе и откроется заново уже новой версии.";
     return r;
 }
 
@@ -1536,7 +1566,7 @@ static WorkerResult DoLauncherUpdate(const std::wstring& root, const std::wstrin
     Log(L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L") — подменится при выходе.");
     r.ok = true;
     r.title = L"Лаунчер обновлён до v" + man.launcherVersion;
-    r.msg = L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L").\n\nСейчас лаунчер закроется, откроется заново уже новой версии и сам докачает свежие файлы сборки.";
+    r.msg = L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L").\n\nСейчас лаунчер закроется, откроется заново уже новой версии и сам докачает свежие файлы сборки (если они есть).";
     return r;
 }
 
@@ -2483,19 +2513,25 @@ static Layout GetLayout(int W, int H)
     return L;
 }
 
-// главная кнопка активна, только когда есть что ставить/обновлять (или проверка не удалась — тогда пробуем установку)
+// главная кнопка активна, когда есть что ставить/обновлять — сборку или сам лаунчер (или проверка не удалась — тогда пробуем установку)
 static bool PrimaryEnabled()
 {
     if (g_state == 1) return false;
     if (g_gameDir.empty()) return false;
     if (g_checking.load() || !g_upd.done) return false;
     if (g_upd.error) return true;
-    return g_upd.modAvailable;
+    return g_upd.modAvailable || g_upd.launcherAvailable;
 }
 
+// что делает главная кнопка: если есть новый лаунчер — сначала он (потом новая версия сама докачает файлы сборки с /autoupdate),
+// иначе — обновление файлов сборки
 static int PrimaryBtnId()
 {
-    if (g_upd.done && !g_upd.error && g_upd.modAvailable) return g_upd.installed ? BTN_UPDATE : BTN_INSTALL;
+    if (g_upd.done && !g_upd.error)
+    {
+        if (g_upd.launcherAvailable && (g_upd.installed || !g_upd.modAvailable)) return BTN_UPDATE_LAUNCHER;
+        if (g_upd.modAvailable) return g_upd.installed ? BTN_UPDATE : BTN_INSTALL;
+    }
     return BTN_INSTALL;
 }
 
@@ -2521,8 +2557,6 @@ static int HitTest(const Layout& L, POINT pt)
         if (InRect(L.bClean, pt.x, pt.y)) return BTN_CLEAN;
         if (InRect(L.browse, pt.x, pt.y)) return BTN_BROWSE;
         if (!g_gameDir.empty() && InRect(L.field, pt.x, pt.y)) return BTN_OPEN;
-        if (InRect(L.bStrip, pt.x, pt.y)) return BTN_UPDATE;
-        if (InRect(L.bStrip2, pt.x, pt.y)) return BTN_UPDATE_LAUNCHER;
     }
     else if (g_page == 1)
     {
@@ -2947,18 +2981,21 @@ static void PaintWindow(HWND hwnd)
                 else if (g_upd.available)
                 {
                     chipC = Color(255, 252, 211, 77);
-                    if (g_upd.modAvailable)
+                    chipTxt = L"ДОСТУПНО ОБНОВЛЕНИЕ";
+                    if (g_upd.modAvailable && g_upd.launcherAvailable)
                     {
-                        chipTxt = L"ДОСТУПНО ОБНОВЛЕНИЕ";
+                        h1 = L"Доступно обновление v" + g_upd.version;
+                        hsub = L"Сначала лаунчер v" + g_upd.launcherVersion + L", затем файлы сборки: " + std::to_wstring(g_upd.modFiles) + L" файлов  ·  " + FmtSize(g_upd.modBytes);
+                    }
+                    else if (g_upd.modAvailable)
+                    {
                         h1 = L"Доступно обновление v" + g_upd.version;
                         hsub = L"Сборка модов: файлов " + std::to_wstring(g_upd.modFiles) + L"  ·  " + FmtSize(g_upd.modBytes);
-                        if (g_upd.launcherAvailable) hsub += L"  ·  лаунчер v" + g_upd.launcherVersion;
                     }
                     else
                     {
-                        chipTxt = L"ДОСТУПНО ОБНОВЛЕНИЕ ЛАУНЧЕРА";
                         h1 = L"Доступно обновление лаунчера v" + g_upd.launcherVersion;
-                        hsub = L"Сборка модов v" + g_upd.version + L" актуальна  ·  " + FmtSize(g_upd.launcherSize);
+                        hsub = L"Лаунчер обновится и перезапустится  ·  сборка модов v" + g_upd.version + L" актуальна";
                     }
                 }
                 else
@@ -3006,8 +3043,9 @@ static void PaintWindow(HWND hwnd)
                         if (g_total > 0) { wchar_t b[24]; swprintf_s(b, L"%d%%", (int)(frac * 100 + 0.5f)); pct = b; }
                     }
                     else if (g_state == 2) { frac = 1.0f; info = L"Операция завершена"; pct = L"100%"; }
+                    else if (launcherAvail && updAvail) { frac = 0; info = L"Сначала лаунчер v" + g_upd.launcherVersion + L", затем файлы сборки: " + std::to_wstring(g_upd.modFiles) + L" файлов"; pct = L"0%"; }
+                    else if (launcherAvail) { frac = 1.0f; info = L"Сборка модов актуальна  ·  доступен лаунчер v" + g_upd.launcherVersion; pct = L"100%"; }
                     else if (updAvail) { frac = 0; info = L"Готово к загрузке: " + std::to_wstring(g_upd.modFiles) + L" файлов"; pct = L"0%"; }
-                    else if (launcherAvail) { frac = 1.0f; info = L"Сборка модов актуальна  ·  доступен новый лаунчер"; pct = L"100%"; }
                     else if (updReady) { frac = 1.0f; info = L"Изменений нет — всё на месте"; pct = L"100%"; }
                     else if (g_state == 0 && !haveGame) { info = L"Жду папку игры"; }
                     float rowY = bar.Y - S(29);
@@ -3101,9 +3139,9 @@ static void PaintWindow(HWND hwnd)
                 }
             }
 
-            // ---- полосы обновлений: сборка модов и лаунчер (проверяются и скачиваются отдельно)
+            // ---- полосы статуса: сборка модов и лаунчер (только информация; кнопка одна — главная)
             {
-                auto drawStrip = [&](const RectF& strip, const RectF& btn, int btnId, Color sc, Color stc, const std::wstring& text, const std::wstring& blabel, bool bPrimary, bool bEnabled, bool pulseOn)
+                auto drawStrip = [&](const RectF& strip, Color sc, Color stc, const std::wstring& text, bool pulseOn)
                 {
                     SolidBrush fb(Tint(sc, 22));
                     Pen fp(Tint(sc, 72), S(1));
@@ -3113,30 +3151,9 @@ static void PaintWindow(HWND hwnd)
                     FillRadial(g, dx, dy, S(14), S(14), Tint(sc, (int)(110 * pulse)), Tint(sc, 0));
                     SolidBrush db(Tint(sc, (int)(255 * pulse)));
                     g.FillEllipse(&db, dx - ds * 0.5f, dy - ds * 0.5f, ds, ds);
-
                     Font fB(pSemi, S(12.5f), hasSemi ? FontStyleRegular : FontStyleBold, UnitPixel);
                     SolidBrush tb(stc);
-                    float bw = btn.Width;
-                    DrawTextLeft(g, text, fB, tb, strip.X + S(36), strip.Y, strip.Width - S(36) - bw - S(26), strip.Height, StringAlignmentNear, StringTrimmingEllipsisCharacter);
-
-                    bool hov = (g_hover == btnId) && bEnabled;
-                    RectF r = btn;
-                    if (bPrimary && bEnabled)
-                    {
-                        FillRadial(g, r.X + r.Width * 0.4f, r.Y + r.Height * 0.5f, r.Width * 0.75f, r.Height * 1.8f, Color(hov ? 90 : 54, 245, 158, 11), Color(0, 245, 158, 11));
-                        LinearGradientBrush b(PointF(r.X, r.Y), PointF(r.X + r.Width, r.Y + r.Height), hov ? Color(255, 254, 243, 199) : Color(255, 253, 230, 138), hov ? Color(255, 251, 191, 36) : Color(255, 245, 158, 11));
-                        FillRound(g, r, S(9), &b);
-                        SolidBrush btb(Color(255, 28, 19, 5));
-                        DrawTextLeft(g, blabel, fB, btb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
-                    }
-                    else
-                    {
-                        SolidBrush b(Color(hov ? 30 : 16, 255, 255, 255));
-                        Pen p(Color(hov ? 50 : 32, 255, 255, 255), S(1));
-                        FillRound(g, r, S(9), &b, &p);
-                        SolidBrush btb(bEnabled ? Color(255, hov ? 244 : 226, hov ? 248 : 232, 255) : Color(255, 130, 146, 180));
-                        DrawTextLeft(g, blabel, fB, btb, r.X, r.Y, r.Width, r.Height, StringAlignmentCenter, StringTrimmingEllipsisCharacter);
-                    }
+                    DrawTextLeft(g, text, fB, tb, strip.X + S(36), strip.Y, strip.Width - S(36) - S(20), strip.Height, StringAlignmentNear, StringTrimmingEllipsisCharacter);
                 };
 
                 const Color cViolet(255, 167, 139, 250), cVioletT(255, 221, 211, 255);
@@ -3146,45 +3163,42 @@ static void PaintWindow(HWND hwnd)
 
                 // --- сборка модов
                 {
-                    Color sc = cGreen, stc = cGreenT; std::wstring text, btn; bool prim = false, en = true, pul = false;
+                    Color sc = cGreen, stc = cGreenT; std::wstring text; bool pul = false;
                     bool busyMod = busy && (g_lastOp == OP_UPDATE || g_lastOp == OP_ONLINE || g_lastOp == OP_INSTALL);
                     if (busyMod)
                     {
-                        sc = cViolet; stc = cVioletT; pul = true; en = false;
+                        sc = cViolet; stc = cVioletT; pul = true;
                         bool onl = (g_lastOp == OP_ONLINE || g_lastOp == OP_INSTALL);
                         text = onl ? L"Сборка модов: устанавливаю из интернета…" : L"Сборка модов: обновляю с GitHub…";
-                        btn = onl ? L"Устанавливаю…" : L"Обновляю…";
                     }
-                    else if (checking) { sc = cViolet; stc = cVioletT; pul = true; en = false; text = L"Сборка модов: проверяю обновления…"; btn = L"Проверяю…"; }
-                    else if (g_upd.error) { sc = cRed; stc = cRedT; text = g_upd.needGameDir ? L"Сборка модов: укажи папку игры" : (L"Сборка модов: GitHub недоступен — " + g_upd.err); btn = L"Проверить"; }
+                    else if (checking) { sc = cViolet; stc = cVioletT; pul = true; text = L"Сборка модов: проверяю обновления…"; }
+                    else if (g_upd.error) { sc = cRed; stc = cRedT; text = g_upd.needGameDir ? L"Сборка модов: укажи папку игры" : (L"Сборка модов: GitHub недоступен — " + g_upd.err); }
                     else if (g_upd.modAvailable)
                     {
-                        sc = cAmber; stc = cAmberT; prim = true;
+                        sc = cAmber; stc = cAmberT;
                         text = L"Сборка модов: доступно обновление v" + g_upd.version;
                         if (g_upd.modFiles > 0) text += L"  ·  файлов: " + std::to_wstring(g_upd.modFiles) + L", " + FmtSize(g_upd.modBytes);
-                        btn = L"Обновить";
                     }
-                    else { text = L"Сборка модов: установлена последняя версия — v" + g_upd.version; btn = L"Проверить"; }
-                    drawStrip(L.strip, L.bStrip, BTN_UPDATE, sc, stc, text, btn, prim, en, pul);
+                    else { text = L"Сборка модов: установлена последняя версия — v" + g_upd.version; }
+                    drawStrip(L.strip, sc, stc, text, pul);
                 }
                 // --- лаунчер
                 {
-                    Color sc = cGreen, stc = cGreenT; std::wstring text, btn; bool prim = false, en = true, pul = false;
+                    Color sc = cGreen, stc = cGreenT; std::wstring text; bool pul = false;
                     if (busy && g_lastOp == OP_LAUNCHER)
                     {
-                        sc = cViolet; stc = cVioletT; pul = true; en = false;
-                        text = L"Лаунчер: скачиваю новую версию…"; btn = L"Скачиваю…";
+                        sc = cViolet; stc = cVioletT; pul = true;
+                        text = L"Лаунчер: скачиваю новую версию…";
                     }
-                    else if (checking) { sc = cViolet; stc = cVioletT; pul = true; en = false; text = L"Лаунчер: проверяю обновления…"; btn = L"Проверяю…"; }
-                    else if (g_upd.error) { sc = cRed; stc = cRedT; text = L"Лаунчер: нет связи с GitHub"; btn = L"Проверить"; }
+                    else if (checking) { sc = cViolet; stc = cVioletT; pul = true; text = L"Лаунчер: проверяю обновления…"; }
+                    else if (g_upd.error) { sc = cRed; stc = cRedT; text = L"Лаунчер: нет связи с GitHub"; }
                     else if (g_upd.launcherAvailable)
                     {
-                        sc = cAmber; stc = cAmberT; prim = true;
-                        text = L"Лаунчер: доступно обновление v" + g_upd.launcherVersion + L"  ·  " + FmtSize(g_upd.launcherSize);
-                        btn = L"Обновить";
+                        sc = cAmber; stc = cAmberT;
+                        text = L"Лаунчер: доступно обновление v" + g_upd.launcherVersion + L"  ·  " + FmtSize(g_upd.launcherSize) + L" — обновится первым, до файлов сборки";
                     }
-                    else { text = L"Лаунчер: последняя версия — v" + std::wstring(kAppVersion); btn = L"Проверить"; }
-                    drawStrip(L.strip2, L.bStrip2, BTN_UPDATE_LAUNCHER, sc, stc, text, btn, prim, en, pul);
+                    else { text = L"Лаунчер: последняя версия — v" + std::wstring(kAppVersion); }
+                    drawStrip(L.strip2, sc, stc, text, pul);
                 }
             }
 
@@ -3269,7 +3283,8 @@ static void PaintWindow(HWND hwnd)
                 else
                 {
                     bool en = PrimaryEnabled();
-                    if (en && updAvail && g_upd.installed) lab = L"Обновить до v" + g_upd.version;
+                    if (en && pid == BTN_UPDATE_LAUNCHER) lab = (g_upd.modAvailable && g_upd.installed) ? (L"Обновить до v" + g_upd.version) : L"Обновить лаунчер";
+                    else if (en && pid == BTN_UPDATE) lab = L"Обновить до v" + g_upd.version;
                     else lab = L"Установить";
                     drawPrimary(L.primary, pid, lab, en, false, 0);
                     drawGhost(L.bUninstall, BTN_UNINSTALL, L"Удалить", true, 14, 12.5f, false);
@@ -3744,8 +3759,11 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             {
                 std::wstring msg = L"Обновить лаунчер до v" + g_upd.launcherVersion + L"?";
                 if (g_upd.launcherSize > 0) msg += L"\nРазмер: " + FmtSize(g_upd.launcherSize) + L".";
-                msg += L"\nЛаунчер закроется и откроется заново уже новой версии.";
-                if (MessageBoxW(hwnd, msg.c_str(), L"Palworld Extended — обновление лаунчера", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1) == IDYES)
+                if (g_upd.modAvailable && g_upd.modFiles > 0)
+                    msg += L"\n\nСначала обновится лаунчер, а затем новая версия сама докачает файлы сборки до v" + g_upd.version + L":\n" + std::to_wstring(g_upd.modFiles) + L" файлов, " + FmtSize(g_upd.modBytes) + L".\nЛаунчер закроется и откроется заново уже новой версии.";
+                else
+                    msg += L"\n\nСборка модов уже актуальна — лаунчер обновится и откроется заново.";
+                if (MessageBoxW(hwnd, msg.c_str(), L"Palworld Extended — обновление", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1) == IDYES)
                     StartWorker(OP_LAUNCHER, false);
             }
             else StartCheck();
@@ -3805,10 +3823,10 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             delete r;
             if (relaunch)
             {
-                // новая версия лаунчера применится при выходе; перезапускаемся уже с ней.
-                // после обновления только лаунчера — сразу продолжаем обновление файлов сборки (/autoupdate)
+                // новая версия лаунчера применится при выходе; перезапускаемся уже с ней
+                // и сразу продолжаем обновление файлов сборки (/autoupdate): лаунчер всегда обновляется первым.
                 g_relaunchAfterUpdate = true;
-                g_relaunchAutoUpdate = (g_lastOp == OP_LAUNCHER);
+                g_relaunchAutoUpdate = true;
                 DestroyWindow(hwnd);
                 return 0;
             }

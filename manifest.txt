@@ -1,14 +1,14 @@
 PWE-MANIFEST 1
-version=2.3.15
+version=2.3.16
 game_build=6044
 game_exe_size=158141000
 released=2026-12-20
-notes=v2.3.15: исправлена причина «синего меню» (резервного меню Lua) на чистой установке — папка bridge (канал связи Lua-мода и оверлея Aurora) теперь создаётся сама: оверлей v2.3.15 (main.dll 891904 б, sha256 0865b97f…) создаёт её при старте, лаунчер v2.3.8 (PWE_Setup.exe 575288 б) — при установке и обновлении. Скрипт диагностики PWE_check v3.
+notes=Лаунчер v2.3.9: одна главная кнопка (кнопки «Проверить» на полосах статуса убраны), при доступном обновлении окно пишет «Доступно обновление», сначала обновляется лаунчер и только потом файлы сборки. В офлайн-архиве обновлён PWE_Setup.exe.
 raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/
 paks_version=1
-launcher_version=2.3.8
-launcher_size=575288
-launcher_sha256=ecacebda48f15721f07fbd924cf449d939d8c6ae56fb262995101fe79ef2d20f
+launcher_version=2.3.9
+launcher_size=576312
+launcher_sha256=7eb0b25b7a0d68cb13c4e5d0387e19c264e98bf51a704c036b76f20f668ff719
 launcher_url=https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe
 core=21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42|279552|Pal/Binaries/Win64/dwmapi.dll
 core=99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e|1085|Pal/Binaries/Win64/ue4ss/LICENSE
