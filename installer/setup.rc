@@ -5,8 +5,8 @@
 1 24 "PWE_Setup.manifest"
 
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 2,3,3,0
- PRODUCTVERSION 2,3,3,0
+ FILEVERSION 2,3,4,0
+ PRODUCTVERSION 2,3,4,0
  FILEFLAGSMASK 0x3fL
  FILEFLAGS 0x0L
  FILEOS VOS_NT_WINDOWS32
@@ -19,12 +19,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "Palworld Extended Team"
             VALUE "FileDescription", "Palworld Extended - установщик модпака (Palworld build 6044)"
-            VALUE "FileVersion", "2.3.3.0"
+            VALUE "FileVersion", "2.3.4.0"
             VALUE "InternalName", "PWE_Setup"
             VALUE "LegalCopyright", "Palworld Extended fan modpack. Palworld (c) Pocketpair, Inc."
             VALUE "OriginalFilename", "PWE_Setup.exe"
             VALUE "ProductName", "Palworld Extended Setup"
-            VALUE "ProductVersion", "2.3.3.0"
+            VALUE "ProductVersion", "2.3.4.0"
             VALUE "Comments", "Установка, удаление, очистка игры и автообновление с GitHub"
         END
     END
