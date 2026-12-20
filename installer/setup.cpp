@@ -382,7 +382,7 @@ static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::w
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.2.0";
+static const wchar_t* kAppVersion = L"2.2.1";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -2086,7 +2086,7 @@ static void PaintWindow(HWND hwnd)
 
         // --- подпись
         DrawTextLeft(g, L"Игра должна быть закрыта  ·  F10 — меню Aurora  ·  Alt+F6 — HUD Locator  ·  лог: install_log.txt", fFoot, brFoot, L.content.X + S(30), L.footerY, L.content.Width - S(130), S(16), StringAlignmentNear, StringTrimmingEllipsisCharacter);
-        DrawTextLeft(g, L"v2.2.0", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
+        DrawTextLeft(g, L"v2.2.1", fFoot, brFoot, L.content.X + L.content.Width - S(30) - S(70), L.footerY, S(70), S(16), StringAlignmentFar, StringTrimmingNone);
     }
 
     RECT wr; GetWindowRect(hwnd, &wr);
@@ -2144,14 +2144,22 @@ static void StartWorker(int op, bool elevated)
     }
     if (!GameDirWritable(g_gameDir) && !elevated && !IsUserAnAdmin())
     {
-        // перезапуск от администратора
+        // перезапуск от администратора: сначала объясняем, что окно закроется и появится UAC
         std::wstring args = L"/elevated ";
         args += (op == OP_UPDATE) ? L"/update " : (op == OP_ONLINE) ? L"/online " : (op == OP_CLEAN) ? L"/clean " : (op == OP_UNINSTALL) ? L"/uninstall " : L"/install ";
         args += L"/game \"" + g_gameDir + L"\"";
+        MessageBoxW(g_hwnd,
+            L"Игра установлена в защищённую папку (Program Files), поэтому для записи в неё нужны права администратора.\n\n"
+            L"Сейчас появится окно UAC «Разрешить этому приложению вносить изменения на этом устройстве?» — нажми «Да».\n\n"
+            L"Окно лаунчера при этом закроется и сразу откроется заново с правами администратора — операция начнётся автоматически.",
+            L"Palworld Extended — права администратора", MB_ICONINFORMATION | MB_OK);
         SHELLEXECUTEINFOW sei{}; sei.cbSize = sizeof(sei);
         sei.lpVerb = L"runas"; sei.lpFile = ExePath().c_str(); sei.lpParameters = args.c_str(); sei.nShow = SW_SHOWNORMAL;
         if (ShellExecuteExW(&sei)) { PostMessageW(g_hwnd, WM_CLOSE, 0, 0); return; }
-        MessageBoxW(g_hwnd, L"Не удалось запросить права администратора.\nЗапусти PWE_Setup.exe правым кликом → «Запуск от имени администратора».", L"Palworld Extended — установка", MB_ICONERROR | MB_OK);
+        if (GetLastError() == ERROR_CANCELLED)
+            MessageBoxW(g_hwnd, L"Запрос прав администратора отменён — ничего не изменилось.\n\nЧтобы установить модпак: закрой лаунчер, нажми на PWE_Setup.exe правой кнопкой → «Запуск от имени администратора» и повтори.", L"Palworld Extended — установка", MB_ICONWARNING | MB_OK);
+        else
+            MessageBoxW(g_hwnd, L"Не удалось запросить права администратора.\nЗапусти PWE_Setup.exe правым кликом → «Запуск от имени администратора».", L"Palworld Extended — установка", MB_ICONERROR | MB_OK);
         return;
     }
     g_state = 1;
@@ -2283,6 +2291,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
                 int r = MessageBoxW(hwnd,
                     L"Рядом с лаунчером нет папки payload — офлайн-файлов модпака.\n\n"
                     L"Установить модпак из интернета? Файлы скачаются с GitHub (~1.3 ГБ) и распакуются автоматически. Нужен стабильный интернет.\n\n"
+                    L"Если игра стоит в Program Files, Windows попросит права администратора (UAC) — нажми «Да».\n\n"
                     L"Если интернет медленный — скачай офлайн-архив со страницы релизов и распакуй его рядом с PWE_Setup.exe, тогда установка пойдёт с диска.",
                     L"Palworld Extended — установка из интернета", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1);
                 if (r == IDYES) StartWorker(OP_ONLINE, false);
@@ -2496,7 +2505,7 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
     else if (a.uninstall) g_autoOp = OP_UNINSTALL;
     else g_autoOp = OP_INSTALL;
     if ((a.install || a.uninstall || a.clean || a.update || a.online) && !g_gameDir.empty()) g_autoStart = true;
-    Log(L"PWE_Setup v2.2 запущен. Репозиторий обновлений: " + g_repoBase);
+    Log(std::wstring(L"PWE_Setup v") + kAppVersion + L" запущен. Репозиторий обновлений: " + g_repoBase);
     if (g_gameDir.empty()) Log(L"Palworld не найден автоматически — выбери папку игры кнопкой «Обзор…».");
     else Log(L"Папка игры: " + g_gameDir);
     Log(L"Закрой игру и нажми «Установить» (или «Удалить» / «Очистить игру»).");

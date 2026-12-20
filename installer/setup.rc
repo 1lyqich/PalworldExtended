@@ -19,12 +19,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "Palworld Extended Team"
             VALUE "FileDescription", "Palworld Extended - установщик модпака (Palworld build 6044)"
-            VALUE "FileVersion", "2.2.0.0"
+            VALUE "FileVersion", "2.2.1.0"
             VALUE "InternalName", "PWE_Setup"
             VALUE "LegalCopyright", "Palworld Extended fan modpack. Palworld (c) Pocketpair, Inc."
             VALUE "OriginalFilename", "PWE_Setup.exe"
             VALUE "ProductName", "Palworld Extended Setup"
-            VALUE "ProductVersion", "2.2.0.0"
+            VALUE "ProductVersion", "2.2.1.0"
             VALUE "Comments", "Установка, удаление, очистка игры и автообновление с GitHub"
         END
     END
