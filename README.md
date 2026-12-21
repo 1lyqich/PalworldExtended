@@ -6,7 +6,7 @@
 
 [![Скачать лаунчер для Windows](assets/reborn-download.svg)](https://github.com/1lyqich/PalworldExtended/releases/latest/download/PWE_Setup.exe)
 
-**[Что нового в 2.3.22](https://github.com/1lyqich/PalworldExtended/releases/latest)**　 · 　[Офлайн-архив](https://github.com/1lyqich/PalworldExtended/releases/latest/download/PalworldExtended_ClientPack_6044_offline.zip)　 · 　[Помощь](#help)
+**[Что нового в 2.3.22](https://github.com/1lyqich/PalworldExtended/releases/latest)**　 · 　[Офлайн-установка](#offline)　 · 　[Помощь](#help)
 
 <sub>Windows 10/11 x64　 · 　Steam　 · 　Palworld 1.1.0 (6044)</sub>
 
@@ -69,7 +69,9 @@
 <details>
 <summary><strong>Как установить сборку без интернета?</strong></summary>
 
-Скачай [офлайн-архив](https://github.com/1lyqich/PalworldExtended/releases/latest/download/PalworldExtended_ClientPack_6044_offline.zip) заранее. Распакуй его целиком и запусти PWE_Setup.exe рядом с папкой payload. В архивах Source code от GitHub игровых паков нет.
+<a id="offline"></a>
+
+Скачай все три архива — [часть 1](https://github.com/1lyqich/PalworldExtended/releases/latest/download/Reborn_6044_part1.zip), [часть 2](https://github.com/1lyqich/PalworldExtended/releases/latest/download/Reborn_6044_part2.zip), [часть 3](https://github.com/1lyqich/PalworldExtended/releases/latest/download/Reborn_6044_part3.zip). Распакуй их в одну папку без отдельных подпапок для каждой части и запусти PWE_Setup.exe рядом с папкой payload. В архивах Source code от GitHub игровых паков нет.
 
 </details>
 
