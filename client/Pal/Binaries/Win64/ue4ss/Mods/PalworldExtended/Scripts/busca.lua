@@ -951,7 +951,7 @@ function P.cirDados()
         local ps = {}
         local ids = P.grausPassivas(p.ip)
         for k = 1, 4 do local id = ids[k]; ps[k] = (id and id ~= "None") and (P.grausNome(id) or id) or "" end
-        out.pals[i] = { n = (p.nome or "?"):sub(1, 18), ps = ps }
+        out.pals[i] = { species = P.safe(function() return p.ip.SaveParameter.CharacterID:ToString() end) or P.safe(function() return p.ip:GetCharacterID():ToString() end), n = (p.nome or "?"):sub(1, 18), ps = ps }
     end
     local p = Q.cirPal and pals[Q.cirPal]
     local atuais = p and P.grausPassivas(p.ip) or {}

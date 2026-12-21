@@ -173,6 +173,19 @@ local function sg(v, fn) local ok, r = pcall(fn); if ok and r ~= nil then return
 local function tr(s) if P.T and type(s) == "string" then local ok, r = pcall(P.T, s); if ok and type(r) == "string" then return r end end return s end
 local function agora() return (P.agora and P.agora()) or os.time() end
 
+local shop = {seq=0, slots={capacete=true,traje=true,asas=true,fullskin=true}}
+local function shopState(S,cat)
+    local extra = ',"shop":true,"shopMsg":' .. jstr(shop.msg or "")
+    if not B.menuAberto or not shop.open or shop.open~=cat then return extra end
+    local offers = S.bloqueadas(cat)
+    local balance = S.ouro()
+    local items = jlist(offers,function(e)
+        return '{"id":'..jstr(e[1])..',"n":'..jstr(tr(e[3] or e[1]))..'}'
+    end)
+    return extra..',"shopCat":'..jstr(cat)..',"ticket":'..jnum(shop.seq)..',"balance":'..jnum(balance or -1)
+        ..',"randomPrice":'..jnum(S.PRECO_RANDOM)..',"pickPrice":'..jnum(S.PRECO_SKIN)..',"offers":'..items
+end
+
 function B.ext()
     local now = agora()
     local ttl = B.menuAberto and 0.45 or 1.6     -- menu fechado: recalcula o estado completo com menos frequencia (custo na thread do jogo)
@@ -251,7 +264,7 @@ function B.ext()
         local d = sg(nil, function() return P.evoDados and P.evoDados() end)
         if d then
             local pals = jlist(d.pals, function(p)
-                return '{"n":' .. jstr(p.n) .. ',"lvl":' .. jnum(p.lvl) .. ',"ps":' .. jlist(p.ps, function(x) return jstr(tr(x)) end) .. '}'
+                return '{"species":' .. jstr(p.species or "") .. ',"n":' .. jstr(p.n) .. ',"lvl":' .. jnum(p.lvl) .. ',"ps":' .. jlist(p.ps, function(x) return jstr(tr(x)) end) .. '}'
             end)
             out[#out + 1] = '"evo":{"qE":' .. jnum(d.qE) .. ',"qR":' .. jnum(d.qR) .. ',"pal":' .. jnum(d.pal) .. ',"slot":' .. jnum(d.slot) .. ',"pend":' .. jb(d.pend) .. ',"ptext":' .. jstr(tr(d.ptext)) ..
                 ',"msg":' .. jstr(tr(d.msg)) .. ',"solto":' .. jb(d.solto) .. ',"cur":' .. jstr(tr(d.curNome)) .. ',"next":' .. jstr(tr(d.nextNome)) .. ',"nextCusto":' .. jnum(d.nextCusto) ..
@@ -281,7 +294,7 @@ function B.ext()
     do
         local d = sg(nil, function() return P.cirDados and P.cirDados() end)
         if d then
-            local pals = jlist(d.pals, function(p) return '{"n":' .. jstr(p.n) .. ',"ps":' .. jlist(p.ps, function(x) return jstr(tr(x)) end) .. '}' end)
+            local pals = jlist(d.pals, function(p) return '{"species":' .. jstr(p.species or "") .. ',"n":' .. jstr(p.n) .. ',"ps":' .. jlist(p.ps, function(x) return jstr(tr(x)) end) .. '}' end)
             local itens = jlist(d.itens, function(it) return '{"id":' .. jstr(it.id or "") .. ',"n":' .. jstr(tr(it.nome or "?")) .. ',"preco":' .. jnum(it.preco) .. ',"on":' .. jb(it.on) .. '}' end)
             out[#out + 1] = '"cir":{"pals":' .. pals .. ',"itens":' .. itens .. ',"pag":' .. jnum(d.pag) .. ',"pags":' .. jnum(d.pags) .. ',"pend":' .. jb(d.pend) ..
                 ',"ptext":' .. jstr(tr(d.ptext)) .. ',"msg":' .. jstr(tr(d.msg)) .. ',"selPal":' .. jnum(d.selPal) .. ',"selSlot":' .. jnum(d.selSlot) ..
@@ -325,7 +338,7 @@ function B.ext()
                 local c = 0; if pr then for _ in pairs(pr) do c = c + 1 end end
                 presets[n] = '{"n":' .. jstr(tr(sg("Пресет " .. n, function() return S.nomePreset(n) end))) .. ',"cnt":' .. c .. '}'
             end
-            out[#out + 1] = '"asas":{"cat":' .. jstr(cat) .. ',"cur":' .. jstr(sg("", function() return S.sel and S.sel[cat] or "" end)) .. ',"skins":' .. skins .. ',"presets":[' .. table.concat(presets, ",") .. ']}'
+            out[#out + 1] = '"asas":{"cat":' .. jstr(cat) .. ',"cur":' .. jstr(sg("", function() return S.sel and S.sel[cat] or "" end)) .. ',"skins":' .. skins .. sg('',function() return shopState(S,cat) end) .. ',"presets":[' .. table.concat(presets, ",") .. ']}'
         end
     end
     -- quests
@@ -465,6 +478,43 @@ B.acoes.grupoLoad = function(v) local Bs = P.bases; local i = tonumber(v); if Bs
 B.acoes.grupoUpdate = function(v) local Bs = P.bases; local i = tonumber(v); if Bs and i then noJogo(function() Bs.grupoAtualizar(i) end) end end
 B.acoes.grupoDelete = function(v) local Bs = P.bases; local i = tonumber(v); if Bs and i then noJogo(function() Bs.grupoApagar(i) end) end end
 -- wardrobe
+B.acoes.shopOpen = function(cat)
+    shop.seq=shop.seq+1
+    shop.open=shop.slots[cat] and cat or nil
+    shop.msg=nil
+    extT=-10
+end
+B.acoes.shopBuy = function(args)
+    local ticket,cat,price,id=tostring(args):match("^(%d+) (%w+) (%d+) (%S+)$")
+    if not B.menuAberto or not cat or shop.open~=cat or tonumber(ticket)~=shop.seq then return end
+    shop.seq=shop.seq+1
+    local seq=shop.seq
+    shop.msg="Проверяем покупку…"
+    noJogo(function()
+        if seq~=shop.seq or not B.menuAberto then return end
+        local function buy()
+            local S=P.skinAsa
+            if (S.cat or "capacete")~=cat then return "Категория изменилась" end
+            local random=id=="*"
+            local cost=random and S.PRECO_RANDOM or S.PRECO_SKIN
+            if not cost or cost<=0 or cost~=tonumber(price) then return "Цена изменилась" end
+            local allowed=false
+            for _,e in ipairs(S.bloqueadas(cat)) do
+                if (random or e[1]==id) and S.liberada(e[1])==false then allowed=true;break end
+            end
+            if not allowed then return "Скин недоступен" end
+            local gold=S.ouro()
+            if not gold or gold<cost then return "Недостаточно золота в рюкзаке" end
+            local ok,msg=S.comprar({tipo=random and "random" or "skin",gn=cat,id=id,preco=cost})
+            if not ok then return "Покупка не выполнена" end
+            return "Открыто  "..tr((msg or ""):gsub("^Unlocked: ",""))
+        end
+        local ok,result=pcall(buy)
+        shop.msg=ok and result or "Проверь баланс и гардероб"
+        extT=-10
+    end)
+end
+
 B.acoes.asasCat = function(v) local S = P.skinAsa; if S and v then S.cat = tostring(v) end end
 B.acoes.asasPick = function(v)
     local S = P.skinAsa

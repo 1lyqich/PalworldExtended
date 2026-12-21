@@ -102,6 +102,8 @@ def core_sources(game):
     add("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/enabled.txt", os.path.join(pwe, "enabled.txt"))
     add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts", os.path.join(pwe, "Scripts"), skip_pwe)
     add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/dificuldades", os.path.join(pwe, "dificuldades"), skip_pwe)
+    # Only the static portrait atlas belongs in the client package.
+    add("Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/bridge/portraits.bin", os.path.join(pwe, "bridge", "portraits.bin"))
     add_tree("Pal/Binaries/Win64/ue4ss/Mods/PalboxUI", os.path.join(mods, "PalboxUI"))
     add_tree("Pal/Binaries/Win64/ue4ss/Mods/HUDLocator", os.path.join(mods, "HUDLocator"))
     return out

@@ -389,6 +389,55 @@ function M.duplicado(id, uid)
     end
     return false
 end
+-- Defense rolls are personal. Only the server (or a local world) rolls.
+local lastDefense = {}
+local function defenseRoll(uid,tier)
+    if not P.saveId() or ehClienteDedicado() then return end
+    if ehServidor() and (not uid or uid=="") then return end
+    local key=tostring(P.saveId())..":"..tostring(uid or "local")
+    local now=os.time()
+    if now-(lastDefense[key] or 0)<120 then return end
+    lastDefense[key]=now
+    local chance=9+math.max(1,math.min(13,math.floor(tonumber(tier) or 1)))
+    local roll=math.random(100)
+    P.log(string.format("Defense skin: tier %s, roll %d of %d%%, player %s",tostring(tier),roll,chance,tostring(uid)))
+    if roll>chance then return end
+    if ehServidor() then
+        local e=entradaDe(uid)
+        e.defenseWins=(tonumber(e.defenseWins) or 0)+1
+        salvar()
+    elseif P.skinPool then
+        P.skinPool.dar(1,"defense")
+    end
+end
+function M.defenseVictory(base,tier)
+    if ehClienteDedicado() then return end
+    if not ehServidor() then return defenseRoll(nil,tier) end
+    local x,y,z=posDe(base)
+    if not x then P.log("Defense skin: no base position");return end
+    for _,j in ipairs(atualizarOnline(true)) do
+        if j.x and (j.x-x)^2+(j.y-y)^2+((j.z or 0)-(z or 0))^2<=15000^2 then
+            defenseRoll(j.uid,tier)
+        end
+    end
+end
+local function defenseXP(uid)
+    local siege=P.cerco
+    if not siege or siege.ativo or os.time()<(siege.skipDefenseUntil or 0) then return end
+    defenseRoll(uid,P.defenseTier and P.defenseTier() or 1)
+end
+local function claimDefense(est,uid)
+    local count=tonumber(est.defenseWins)
+    if not count or count<1 or not P.skinPool or not P.skinAsa then return end
+    local receipts=prog.defenseClaimed or {}
+    local claimed=tonumber(receipts[uid]) or 0
+    if claimed>=count then return end
+    if P.skinPool.dar(1,"defense")~=1 then return end
+    receipts[uid]=claimed+1
+    prog.defenseClaimed=receipts
+    salvar()
+end
+
 local semDono = {}
 local xpInterno
 -- cliente de servidor dedicado (espelho ligado): o evento vai para o servidor, que soma no SEU progresso (pelo uid)
@@ -425,6 +474,7 @@ xpInterno = function(id, n, motivo)
         return
     end
     if M.duplicado(id, alvo) then return end
+    if id=="invasao" and motivo=="invasao vencida" then pcall(defenseXP,alvo) end
     if not aplicandoRemoto then
         local k = alvo or "*"
         local t = ultimoLocal[k]
@@ -595,7 +645,8 @@ function M.estado(uid)
         uso[id] = tonumber(e.uso[id]) or 0
         partes[#partes + 1] = tostring(xp[id]) .. "/" .. tostring(uso[id])
     end
-    return { sig = table.concat(partes, ","), xp = xp, uso = uso }
+    local wins=tonumber(e.defenseWins) or 0
+    return { sig = table.concat(partes, ",")..":"..wins, xp = xp, uso = uso, defenseWins=wins }
 end
 -- CLIENTE: espelha o SEU progresso publicado pelo servidor. O arquivo local vira a copia do seu progresso (o XP que so
 -- existia aqui, de antes desta versao, e levado uma vez para o servidor pelo comando "import").
@@ -611,9 +662,10 @@ function M.aplicarRemoto(est)
     local sid = P.saveId()
     if not sid then return end
     if sid ~= mundoDaSig then mundoDaSig, ultimaSig = sid, nil end
-    if est.sig == ultimaSig then return end
     local uid = uidCliente()
     if not uid then return end
+    pcall(claimDefense,est,uid)
+    if est.sig == ultimaSig then return end
     local primeira = not espelhoAtivo
     if prog.espelho ~= 2 then
         local partes = {}

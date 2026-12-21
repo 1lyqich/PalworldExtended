@@ -408,6 +408,7 @@ local function tierDe(Pl)
     for i, x in ipairs(TIERS) do if Pl >= x.min then t = i end end
     return t or 1
 end
+function P.defenseTier() return tierDe(P.nivelJogador() or 1) end
 local function nivelDo(t, Pl)
     return math.max(1, math.min(t.max or 200, Pl + (t.bonus or 0)))
 end
@@ -534,6 +535,7 @@ local function encerrarIncidentes()
 end
 
 local function terminar(msg)
+    S.skipDefenseUntil=os.time()+120
     S.ativo, S.etapa, S.grupo = false, "", nil
     S.calma = (CF.calmaMin or 0) * 60
     S.seg, S.prox = 0, sortear()
@@ -607,6 +609,7 @@ local function iniciar(soChefes)
     preparar()
     local Pl = P.nivelJogador() or 1
     S.ativo, S.seg = true, 0
+    S.defenseCancelled=false
     avisado = {}
     S.tier = tierDe(Pl)
     S.tema = sortearTema(S.tier)
@@ -622,6 +625,7 @@ local function iniciar(soChefes)
 end
 
 local function cancelar()
+    S.defenseCancelled=true
     for _, inc in ipairs(P.safe(function() return FindAllOf("PalInvaderIncidentBase") end) or {}) do
         if P.valid(inc) then
             if not pcall(function() inc:EndInvadeByTimelimit() end) then pcall(function() inc:Finish() end) end
@@ -650,6 +654,9 @@ local function fimDeEtapa()
     if S.i and S.etapas and S.i < #S.etapas then
         prepararEtapa(S.i + 1, CF.esperaChefesSeg or 10)
     else
+        if not S.defenseCancelled and P.maestria and P.maestria.defenseVictory then
+            pcall(P.maestria.defenseVictory,ctx,S.tier)
+        end
         terminar(string.format("[SIEGE] Victory! %s defeated (tier %d). The rewards are at your base.", S.tema and P.T(S.tema.nome) or P.T("Siege"), S.tier or 1))
     end
 end
@@ -664,6 +671,7 @@ local function adotar()
     S.ativo, S.seg = true, 0
     avisado = {}
     local o = S.ocioso or { tier = tierDe(P.nivelJogador() or 1) }
+    S.defenseCancelled=false
     S.tier, S.tema = o.tier, o.tema or sortearTema(o.tier)
     if not S.tema then S.ativo = false; return end
     S.etapas, S.i, S.grupo = S.tema.etapas, 1, S.tema.etapas[1]
@@ -726,7 +734,7 @@ local ultimaInvasaoXp = -1000
 -- so conta se houve luta: pagar o negociador cancela a invasao (BroadcastInvaderCancel) e nao da XP
 local invasaoCancelada = false
 pcall(RegisterHook, "/Script/Pal.PalInvaderManager:BroadcastInvaderDeclaration", function() invasaoCancelada = false end)
-pcall(RegisterHook, "/Script/Pal.PalInvaderManager:BroadcastInvaderCancel", function() invasaoCancelada = true end)
+pcall(RegisterHook, "/Script/Pal.PalInvaderManager:BroadcastInvaderCancel", function() invasaoCancelada = true; if S.ativo and not S.forcado then S.defenseCancelled=true end end)
 pcall(RegisterHook, "/Script/Pal.PalInvaderManager:BroadcastInvaderEnd", function()
     if invasaoCancelada then return end
     if S.ativo and (S.i or 1) > 1 then return end
@@ -742,6 +750,7 @@ pcall(RegisterHook, "/Script/Pal.PalInvaderManager:BroadcastInvaderEnd", functio
 end)
 -- mundo trocado: esquece premios, cerco em andamento e tema armado; o mundo novo recalcula tudo
 P.aoNovoMundo(function()
+    S.skipDefenseUntil=nil
     tierPremio, premioAtual, nivelVisto = nil, nil, nil
     ctx = nil                                                  -- (preparado fica: os atacantes x4 sao gravados uma vez por sessao)
     limparPend = true                                          -- (antes: armar(nil) aqui = ~800 ms; o cercoTick arma o grupo ocioso logo depois)

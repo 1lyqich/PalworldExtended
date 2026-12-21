@@ -608,7 +608,7 @@ function P.evoDados()
         local ps = {}
         local ids = passivas(p.ip)
         for k = 1, 4 do local id = ids[k]; ps[k] = id and nomeP(id) or "" end
-        out.pals[i] = { n = (p.nome or "?"):sub(1, 18), lvl = p.nivel or 0, ps = ps }
+        out.pals[i] = { species = P.safe(function() return p.ip.SaveParameter.CharacterID:ToString() end) or P.safe(function() return p.ip:GetCharacterID():ToString() end), n = (p.nome or "?"):sub(1, 18), lvl = P.num(P.safe(function() return p.ip.SaveParameter.Level end)) or p.nivel or 0, ps = ps }
     end
     local p = EV.pal and pals[EV.pal]
     local ids = p and passivas(p.ip)
