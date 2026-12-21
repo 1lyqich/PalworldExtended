@@ -5,8 +5,8 @@
 1 24 "PWE_Setup.manifest"
 
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 2,3,10,0
- PRODUCTVERSION 2,3,10,0
+ FILEVERSION 2,3,11,0
+ PRODUCTVERSION 2,3,11,0
  FILEFLAGSMASK 0x3fL
  FILEFLAGS 0x0L
  FILEOS VOS_NT_WINDOWS32
@@ -18,13 +18,13 @@ BEGIN
         BLOCK "040904b0"
         BEGIN
             VALUE "CompanyName", "Palworld Extended Team"
-            VALUE "FileDescription", "Palworld Extended - установщик модпака (Palworld build 6044)"
-            VALUE "FileVersion", "2.3.10.0"
+            VALUE "FileDescription", "Palworld Reborn - установщик модпака (Palworld build 6044)"
+            VALUE "FileVersion", "2.3.11.0"
             VALUE "InternalName", "PWE_Setup"
             VALUE "LegalCopyright", "Palworld Extended fan modpack. Palworld (c) Pocketpair, Inc."
             VALUE "OriginalFilename", "PWE_Setup.exe"
-            VALUE "ProductName", "Palworld Extended Setup"
-            VALUE "ProductVersion", "2.3.10.0"
+            VALUE "ProductName", "Palworld Reborn Launcher"
+            VALUE "ProductVersion", "2.3.11.0"
             VALUE "Comments", "Установка, удаление, очистка игры и автообновление с GitHub"
         END
     END
@@ -33,3 +33,64 @@ BEGIN
         VALUE "Translation", 0x409, 1200
     END
 END
+
+201 RCDATA "reborn/base.png"
+202 RCDATA "reborn/rotor.png"
+203 RCDATA "reborn/energy.png"
+204 RCDATA "reborn/light.png"
+205 RCDATA "reborn/smoke.png"
+206 RCDATA "reborn/spray.png"
+207 RCDATA "reborn/spark.png"
+208 RCDATA "reborn/logo.png"
+209 RCDATA "reborn/play.png"
+210 RCDATA "reborn/panel.png"
+211 RCDATA "reborn/forge.png"
+212 RCDATA "reborn/mill.png"
+213 RCDATA "reborn/small.png"
+214 RCDATA "reborn/play-hot.png"
+
+215 RCDATA "reborn/dialogs/frame.png"
+216 RCDATA "reborn/dialogs/normal.png"
+217 RCDATA "reborn/dialogs/gold.png"
+218 RCDATA "reborn/dialogs/danger.png"
+219 RCDATA "reborn/dialogs/icon0.png"
+220 RCDATA "reborn/dialogs/icon1.png"
+221 RCDATA "reborn/dialogs/icon2.png"
+222 RCDATA "reborn/dialogs/icon3.png"
+223 RCDATA "reborn/dialogs/icon4.png"
+224 RCDATA "reborn/center/closed.png"
+225 RCDATA "reborn/center/fill.png"
+226 RCDATA "reborn/center/frame.png"
+227 RCDATA "reborn/center/gold.png"
+228 RCDATA "reborn/center/icon0.png"
+229 RCDATA "reborn/center/icon1.png"
+230 RCDATA "reborn/center/icon2.png"
+231 RCDATA "reborn/center/icon3.png"
+232 RCDATA "reborn/center/locked.png"
+233 RCDATA "reborn/center/normal.png"
+234 RCDATA "reborn/center/off.png"
+235 RCDATA "reborn/center/on.png"
+236 RCDATA "reborn/center/open.png"
+237 RCDATA "reborn/center/option.png"
+238 RCDATA "reborn/center/selected.png"
+239 RCDATA "reborn/center/tab.png"
+240 RCDATA "reborn/center/thumb.png"
+241 RCDATA "reborn/center/track.png"
+280 RCDATA "reborn/living/morning.png"
+281 RCDATA "reborn/living/day.png"
+282 RCDATA "reborn/living/evening.png"
+283 RCDATA "reborn/living/night.png"
+284 RCDATA "reborn/living/glow-morning.png"
+285 RCDATA "reborn/living/glow-day.png"
+286 RCDATA "reborn/living/glow-evening.png"
+287 RCDATA "reborn/living/glow-night.png"
+288 RCDATA "reborn/living/aura.png"
+289 RCDATA "reborn/living/firefly.png"
+290 RCDATA "reborn/living/icon-auto.png"
+291 RCDATA "reborn/living/icon-morning.png"
+292 RCDATA "reborn/living/icon-day.png"
+293 RCDATA "reborn/living/icon-evening.png"
+294 RCDATA "reborn/living/icon-night.png"
+295 RCDATA "reborn/living/toast-success.png"
+296 RCDATA "reborn/living/toast-info.png"
+297 RCDATA "reborn/living/toast-warning.png"

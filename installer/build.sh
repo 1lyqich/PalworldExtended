@@ -4,7 +4,7 @@ set -e
 MSVC="C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207"
 SDK="C:/Program Files (x86)/Windows Kits/10"
 SDKV="10.0.26100.0"
-export INCLUDE="$MSVC/include;$SDK/Include/$SDKV/ucrt;$SDK/Include/$SDKV/um;$SDK/Include/$SDKV/shared"
+export INCLUDE="$MSVC/include;$SDK/Include/$SDKV/ucrt;$SDK/Include/$SDKV/um;$SDK/Include/$SDKV/shared;$SDK/Include/$SDKV/cppwinrt;$SDK/Include/$SDKV/winrt"
 export LIB="$MSVC/lib/x64;$SDK/Lib/$SDKV/ucrt/x64;$SDK/Lib/$SDKV/um/x64"
 export MSYS2_ARG_CONV_EXCL="*"
 cd "$(dirname "$0")"

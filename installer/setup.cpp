@@ -1,9 +1,13 @@
-// PWE_Setup v2 - графический установщик/удалятор/чистильщик клиентского модпака Palworld Extended (Aurora).
+﻿// PWE_Setup v2 - графический установщик/удалятор/чистильщик клиентского модпака Palworld Reborn (Aurora).
 // Окно на Win32 + GDI+ (слоёное, с прозрачностью и скруглением), без консоли. Вся логика (копирование, бэкап,
 // манифест, длинные пути >260, очистка папки игры до ванильного состояния) - внутри.
 // Тихий режим для тестов: PWE_Setup.exe /install|/online|/update|/uninstall|/clean|/check /game "путь" [/payload "путь"] [/repo "url"] [/log "файл"] /quiet
+#ifndef UNICODE
 #define UNICODE
+#endif
+#ifndef _UNICODE
 #define _UNICODE
+#endif
 #include <windows.h>
 #include <windowsx.h>
 #include <objidl.h>
@@ -53,10 +57,9 @@ static std::vector<std::wstring> g_logLines;
 static bool g_quiet = false;
 static bool g_logStarted = false;
 static float g_scale = 1.0f;           // масштаб по DPI (1.0 = 96 dpi)
-static bool g_pendingLauncherUpdate = false;   // PWE_Setup.exe.new ждёт подмены при выходе
-static bool g_relaunchAfterUpdate = false;     // после подмены перезапустить лаунчер
-static bool g_relaunchAutoUpdate = false;      // перезапустить с /autoupdate: новым лаунчером сразу докачать файлы сборки
-
+static bool g_pendingLauncherUpdate=false;
+static std::string stagedLauncherHash;
+static std::wstring stagedGame;
 static inline float S(float v) { return v * g_scale; }
 
 static std::wstring NowStamp(bool fileSafe)
@@ -89,7 +92,7 @@ static void OutLine(const std::string& s)
 {
     std::string line = s + "\n";
     HANDLE h = GetStdHandle(STD_OUTPUT_HANDLE);
-    if (h && h != INVALID_HANDLE_VALUE && h != (HANDLE)0xFFFFFFFF)
+    if (h && h != INVALID_HANDLE_VALUE && h != reinterpret_cast<HANDLE>(UINT_PTR(0xffffffffu)))
     {
         DWORD wr = 0;
         if (WriteFile(h, line.data(), (DWORD)line.size(), &wr, nullptr)) return;
@@ -358,25 +361,45 @@ static bool RunningFromTemp()
     return d.find(L"\\appdata\\local\\temp\\") != std::wstring::npos || d.find(L"\\temp\\temp") != std::wstring::npos;
 }
 
-static void ApplyPendingLauncherUpdate()
+static bool Sha256File(const std::wstring& path, std::string& hexOut);
+static std::wstring StagedLauncherPath()
 {
-    if (!g_pendingLauncherUpdate) return;
-    std::wstring exe = ExePath(), newExe = JoinPath(g_exeDir, L"PWE_Setup.exe.new"), oldExe = exe + L".old";
-    g_pendingLauncherUpdate = false;
-    if (!FileExistsL(newExe)) return;
-    DeleteFileW(LPth(oldExe).c_str());
-    if (MoveFileExW(LPth(exe).c_str(), LPth(oldExe).c_str(), MOVEFILE_REPLACE_EXISTING) &&
-        MoveFileExW(LPth(newExe).c_str(), LPth(exe).c_str(), MOVEFILE_REPLACE_EXISTING))
-    {
-        DeleteFileW(LPth(oldExe).c_str());
-        if (g_relaunchAfterUpdate)
-        {
-            g_relaunchAfterUpdate = false;
-            const wchar_t* params = g_relaunchAutoUpdate ? L"/autoupdate" : nullptr;
-            g_relaunchAutoUpdate = false;
-            ShellExecuteW(nullptr, L"open", exe.c_str(), params, nullptr, SW_SHOWNORMAL);
+    return ExePath()+L"."+std::to_wstring(GetCurrentProcessId())+L".new";
+}
+static bool ApplyPendingLauncherUpdate(bool restart)
+{
+    if(!g_pendingLauncherUpdate)return true;
+    g_pendingLauncherUpdate=false;
+    const auto exe=ExePath(), staged=StagedLauncherPath();
+    auto backup=exe+L".old";
+    if(FileExistsL(backup))backup+=L"."+std::to_wstring(GetTickCount64());
+    auto fail=[&](const std::wstring& reason){
+        Log(reason);
+        if(!g_quiet)MessageBoxW(nullptr,reason.c_str(),L"Обновление Palworld Reborn",MB_ICONERROR);
+        return false;
+    };
+    std::string hash;
+    if(!Sha256File(staged,hash)||hash!=stagedLauncherHash)
+        return fail(L"Новая версия отсутствует или изменилась. Текущий лаунчер сохранён.");
+    auto move=[](const std::wstring& src,const std::wstring& dst){
+        return MoveFileExW(LPth(src).c_str(),LPth(dst).c_str(),MOVEFILE_WRITE_THROUGH)!=FALSE;
+    };
+    if(!move(exe,backup))return fail(L"Не удалось сохранить предыдущую версию. Обновление остановлено.");
+    auto rollback=[&](){
+        if(move(backup,exe))return fail(L"Не удалось применить обновление. Предыдущая версия восстановлена.");
+        return fail(L"Автоматический откат не удался. Предыдущая версия сохранена в файле:\n"+backup);
+    };
+    if(!move(staged,exe))return rollback();
+    if(restart){
+        std::wstring args;
+        if(!stagedGame.empty())args=L"/autoupdate /game \""+stagedGame+L"\"";
+        auto result=ShellExecuteW(nullptr,L"open",exe.c_str(),args.empty()?nullptr:args.c_str(),g_exeDir.c_str(),SW_SHOWNORMAL);
+        if(reinterpret_cast<INT_PTR>(result)<=32){
+            if(!move(exe,staged))return fail(L"Запуск не удался. Предыдущая версия сохранена в файле:\n"+backup);
+            return rollback();
         }
     }
+    return true;
 }
 
 static std::set<std::wstring> LoadManifest(const std::wstring& manifestPath)
@@ -394,20 +417,35 @@ static std::set<std::wstring> LoadManifest(const std::wstring& manifestPath)
     }
     return s;
 }
+// Preserve the previous installation record if a write or replacement fails.
+static bool WriteInstallRecord(const std::wstring& path,const std::string& bytes)
+{
+    auto tmp=path+L"."+std::to_wstring(GetCurrentProcessId())+L".tmp";
+    if(WriteAllBytes(tmp,bytes) && MoveFileExW(LPth(tmp).c_str(),LPth(path).c_str(),
+        MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH))return true;
+    DeleteFileW(LPth(tmp).c_str());
+    return false;
+}
+static WorkerResult RecordFailure()
+{
+    Log(L"Ошибка записи данных установленной сборки.");
+    return {false,false,L"Не удалось сохранить данные установки",
+        L"Файлы могли быть скопированы. Проверьте свободное место и права записи в папке игры, затем повторите операцию."};
+}
 static bool SaveManifest(const std::wstring& manifestPath, const std::set<std::wstring>& s)
 {
     std::vector<std::wstring> v(s.begin(), s.end());
     std::sort(v.begin(), v.end(), [](const std::wstring& a, const std::wstring& b) { return _wcsicmp(a.c_str(), b.c_str()) < 0; });
     std::string out = "\xEF\xBB\xBF";
     for (auto& l : v) out += WideToUtf8(l) + "\r\n";
-    return WriteAllBytes(manifestPath, out);
+    return WriteInstallRecord(manifestPath, out);
 }
 
 // ------------------------------------------------------------------ сеть, SHA-256, манифест обновлений
 #ifndef PWE_DEFAULT_REPO
 #define PWE_DEFAULT_REPO L"https://raw.githubusercontent.com/OWNER/PalworldExtended/main/"
 #endif
-static const wchar_t* kAppVersion = L"2.3.10";
+static const wchar_t* kAppVersion = L"2.3.11";
 static std::wstring g_repoBase = PWE_DEFAULT_REPO;
 
 static std::wstring FmtSize(long long bytes)
@@ -454,9 +492,8 @@ static std::wstring UrlEncodePath(const std::wstring& path)
 }
 
 // ---- скорость потоков: каждый активный поток публикует свою скорость (КБ/с),
-// чтобы отсеивать «медленные» соединения и переподключаться к более быстрому узлу.
+// чтобы показывать общую скорость загрузки.
 static std::atomic<long long> g_streamSpeed[32] = {};
-static std::atomic<long long> g_peakAggKBps{ 0 };
 static std::atomic<int> g_streamsNow{ 16 };
 
 // ---- управление ходом операции: 0 — работаем, 1 — пауза, 2 — отмена
@@ -482,7 +519,15 @@ static bool WaitWhilePaused()
     return g_runMode.load() != 2;
 }
 
+#include "preferences.h"
 // HTTP GET (WinHTTP): редиректы, таймауты, потоковая отдача через sink
+static bool transientFailure(const W& err){
+    return err==L"HTTP 408"||err==L"HTTP 429"||err==L"HTTP 500"||err==L"HTTP 502"||
+           err==L"HTTP 503"||err==L"HTTP 504"||err==L"обрыв соединения"||
+           err==L"сеть недоступна (12002)"||err==L"сеть недоступна (12007)"||
+           err==L"сеть недоступна (12029)"||err==L"сеть недоступна (12030)"||
+           err==L"сеть недоступна (12032)";
+}
 static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::function<bool(const char*, size_t)>& sink,
                       long long* outTotal = nullptr, const std::function<void(long long, long long)>& prog = nullptr, int timeoutMs = 20000,
                       const std::function<bool(long long, long long)>& watchdog = nullptr)
@@ -547,11 +592,13 @@ static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::f
             if (!WaitWhilePaused()) { err = L"__cancelled"; break; }
             DWORD rd = 0;
             if (!WinHttpReadData(hReq, buf.data(), (DWORD)buf.size(), &rd)) { err = L"обрыв соединения"; break; }
-            if (rd == 0) { ok = true; break; }
+            if (rd == 0) { ok = total <= 0 || got == total; if(!ok)err=L"обрыв соединения"; break; }
+            if (prog && !pace(rd)) {err=L"__cancelled";break;}
+            if(prog)transferred+=rd;
             if (!sink(buf.data(), rd)) { err = L"ошибка записи на диск"; break; }
             got += rd;
             if (prog) prog(got, total);
-            if (watchdog && !watchdog(got, total)) { err = L"__slow"; break; }
+            if (watchdog && !watchdog(got, total)) { err = L"__cancelled"; break; }
         }
         WinHttpCloseHandle(hReq); WinHttpCloseHandle(hConn);
         break;
@@ -562,12 +609,12 @@ static bool HttpGetTo(const std::wstring& urlIn, std::wstring& err, const std::f
 
 static bool HttpGetString(const std::wstring& url, std::string& out, std::wstring& err, int timeoutMs = 10000)
 {
-    for (int attempt = 0; attempt < 3; ++attempt)
+    for (int attempt = 0; attempt <= retryCount.load(); ++attempt)
     {
         out.clear();
         if (HttpGetTo(url, err, [&](const char* d, size_t n) { if (out.size() + n > (8u << 20)) return false; out.append(d, n); return true; }, nullptr, nullptr, timeoutMs)) return true;
-        if (err.rfind(L"HTTP ", 0) == 0 || err == L"__cancelled") break;
-        if (attempt < 2) { Log(L"Повтор запроса manifest (" + std::to_wstring(attempt + 1) + L"/2): " + err); Sleep(300); }
+        if (!transientFailure(err))break;
+        if (attempt < retryCount.load()) { Log(L"Повтор запроса manifest (" + std::to_wstring(attempt + 1) + L"/"+std::to_wstring(retryCount.load())+L"): " + err); Sleep(300); }
     }
     return false;
 }
@@ -685,6 +732,16 @@ static bool IsUserConfigPath(const std::wstring& rel)
     return k == L"pal/binaries/win64/ue4ss/mods/pwe_config.lua" || k == L"pal/binaries/win64/ue4ss/mods/pwe_settings.lua";
 }
 
+// qol.lua toggles this blueprint by renaming it. Keep the manifest and URL canonical.
+static std::wstring InstalledPath(const std::wstring& game, const std::wstring& rel)
+{
+    auto path = JoinPath(game, rel);
+    if (NormKey(rel) == L"pal/binaries/win64/ue4ss/mods/palschema/mods/palworldextended_content/blueprints/pwe_basex2.json"
+        && !FileExistsL(path) && FileExistsL(path + L".off"))
+        return path + L".off";
+    return path;
+}
+
 static RemoteManifest ParseRemoteManifest(const std::string& text)
 {
     RemoteManifest m;
@@ -767,7 +824,7 @@ static bool SaveState(const std::wstring& gameDir, const LocalState& s)
     std::string out = "PWE-STATE 1\r\nversion=" + WideToUtf8(s.version) + "\r\npaks_version=" + WideToUtf8(s.paksVersion) + "\r\n";
     for (auto& e : s.core) out += "core=" + e.sha + "|" + std::to_string(e.size) + "|" + WideToUtf8(e.path) + "\r\n";
     for (auto& e : s.paks) out += "pak=" + e.sha + "|" + std::to_string(e.size) + "|" + WideToUtf8(e.path) + "\r\n";
-    return WriteAllBytes(StatePath(gameDir), out);
+    return WriteInstallRecord(StatePath(gameDir), out);
 }
 
 struct UpdatePlan
@@ -779,7 +836,7 @@ struct UpdatePlan
     int filesToDownload = 0;
 };
 
-static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, const std::wstring& gameDir)
+static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, const std::wstring& gameDir, const std::atomic<bool>* stop=nullptr, bool verifyDisk=false)
 {
     UpdatePlan p;
     auto KeyOf = [](std::wstring q) { return NormKey(q); };
@@ -789,10 +846,16 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
     for (auto& e : man.core) manCore[KeyOf(e.path)] = e;
     for (auto& e : man.core)
     {
+        if((stop && stop->load())||(verifyDisk&&RunCancelled()))return {};
         std::wstring low = KeyOf(e.path);
         auto it = stCore.find(low);
-        std::wstring full = JoinPath(gameDir, e.path);
+        std::wstring full = InstalledPath(gameDir, e.path);
         if (IsUserConfigPath(e.path) && FileExistsL(full)) continue;   // конфиг игрока: не трогаем, даже если отличается от манифеста
+        if(verifyDisk && !e.sha.empty()){
+            std::string hash;
+            if(!Sha256File(full,hash)||_stricmp(hash.c_str(),e.sha.c_str())!=0)p.coreDl.push_back(e);
+            continue;
+        }
         if (it != stCore.end() && !it->second.sha.empty() && it->second.sha == e.sha)
         {
             // состояние совпадает, но файл на диске могли удалить или подменить старым
@@ -815,13 +878,19 @@ static UpdatePlan BuildPlan(const RemoteManifest& man, const LocalState& st, con
     for (auto& e : st.core) if (!manCore.count(KeyOf(e.path)) && !IsUserConfigPath(e.path)) p.removePaths.push_back(e.path);
 
     bool paksSame = st.valid && !st.paksVersion.empty() && st.paksVersion == man.paksVersion && st.paks.size() == man.paks.size();
-    if (!paksSame)
+    if (!paksSame || verifyDisk)
     {
         for (auto& e : man.paks)
         {
+            if((stop && stop->load())||(verifyDisk&&RunCancelled()))return {};
+            if(verifyDisk && !e.sha.empty()){
+                std::string hash;
+                if(!Sha256File(JoinPath(gameDir,e.path),hash)||_stricmp(hash.c_str(),e.sha.c_str())!=0)p.pakDl.push_back(e);
+                continue;
+            }
             auto it = stPak.find(KeyOf(e.path));
             if (it != stPak.end() && !e.sha.empty() && it->second.sha == e.sha) continue;
-            std::wstring full = JoinPath(gameDir, e.path);
+            std::wstring full = InstalledPath(gameDir, e.path);
             if (FileExistsL(full) && FileSizeL(full) == e.size)
             {
                 // файл уже на месте (поставлен локально/старым установщиком): доверяем размеру
@@ -843,8 +912,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
     // каждому активному потоку — свой слот скорости; сумма скоростей всех потоков = общая скорость загрузки
     static std::atomic<int> s_streamSeq{ 0 };
     const int sid = (sidHint >= 0) ? (sidHint % 32) : (int)(s_streamSeq.fetch_add(1) % 32);
-    const int kMaxSlow = 3;          // сколько раз переподключаем «медленное» соединение
-    int slowUsed = 0, netRetry = 0;
+    int netRetry = 0;
     bool ok = false;
     for (;;)
     {
@@ -853,7 +921,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
         DeleteFileW(LPth(dst).c_str());
         HANDLE h = CreateFileW(LPth(dst).c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
         if (h == INVALID_HANDLE_VALUE) { err = L"не удалось создать файл на диске"; break; }
-        ULONGLONG lastTick = 0, tStart = GetTickCount64(), tSample = 0;
+        ULONGLONG lastTick = 0, tSample = 0;
         unsigned myEpoch = g_pauseEpoch.load();
         long long gotNow = 0;
         struct Pt { ULONGLONG t; long long got; };
@@ -878,8 +946,8 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
             swprintf_s(b, L"Скачиваю: %s  (%s / %s)", what.c_str(), FmtSize(got).c_str(), FmtSize(total > 0 ? total : 0).c_str());
             rep.status(b);
         };
-        // watchdog: раз в ~0.4 с считает скорость потока и сравнивает с общей.
-        // Если поток сильно отстаёт от остальных (попал на медленный узел CDN/прокси) — рвём и подключаемся заново.
+        // Обновляем скорость потока каждые 400 мс.
+
         auto watchdog = [&](long long got, long long total) -> bool
         {
             if (RunCancelled()) { err = L"__cancelled"; return false; }
@@ -889,7 +957,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
             if (ep != myEpoch)
             {
                 // после паузы скорость считаем заново, чтобы простой не приняли за медленное соединение
-                myEpoch = ep; ringN = 0; ringHead = 0; tStart = now; tSample = now;
+                myEpoch = ep; ringN = 0; ringHead = 0; tSample = now;
                 return true;
             }
             if (now - tSample < 400) return true;
@@ -898,26 +966,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
             ringHead = (ringHead + 1) % 8; if (ringN < 8) ringN++;
             long long sp = curSpeed();
             g_streamSpeed[sid].store(sp);
-            long long agg = 0; int active = 0;
-            for (auto& s : g_streamSpeed) { long long v = s.load(); agg += v; if (v > 0) active++; }
-            long long peak = g_peakAggKBps.load();
-            if (agg > peak) { peak = agg; g_peakAggKBps.store(agg); }
-            // порог ~30% от типичной скорости одного потока (средняя среди активных или пик / число потоков):
-            // при большем числе потоков средняя на поток падает, и фиксированный процент от суммы давал бы ложные переподключения
-            int ns = g_streamsNow.load(); if (ns < 1) ns = 1;
-            long long ref1 = active > 0 ? agg / active : 0;
-            long long ref2 = peak / ns;
-            long long ref = ref1 > ref2 ? ref1 : ref2;
-            long long thr = ref * 30 / 100;
-            if (thr < 150) thr = 150;
-            bool bigLeft = (total <= 0) || (total - got) > (256 * 1024);
-            if (slowUsed < kMaxSlow && bigLeft && now - tStart > 5000 && ((sp > 0 && sp < thr) || (sp == 0 && now - tStart > 9000)))
-            {
-                slowUsed++;
-                err = L"__slow";
-                Log(L"Медленное соединение (" + std::to_wstring(sp) + L" КБ/с, порог " + std::to_wstring(thr) + L" КБ/с) — переподключаюсь: " + what);
-                return false;
-            }
+            // Повторяем запрос только при временной ошибке WinHTTP или HTTP.
             return true;
         };
         ok = HttpGetTo(url, err, [&](const char* d, size_t n) { DWORD wr = 0; return WriteFile(h, d, (DWORD)n, &wr, nullptr) && wr == n; }, nullptr, prog, 20000, watchdog);
@@ -926,8 +975,7 @@ static bool DownloadToFile(const std::wstring& url, const std::wstring& dst, con
         if (ok) break;
         DeleteFileW(LPth(dst).c_str());
         if (err == L"__cancelled") break;                    // отмена — выходим без повторов
-        if (err == L"__slow") continue;                      // переподключаемся к другому узлу
-        if (netRetry == 0 && err.rfind(L"HTTP ", 0) != 0) { netRetry = 1; Sleep(250); continue; }  // одна повторная попытка при обрыве
+        if(netRetry<retryCount.load()&&transientFailure(err)){++netRetry;Sleep(250);continue;}
         break;
     }
     return ok;
@@ -1050,6 +1098,11 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         Log(L"ОШИБКА: папка игры не доступна для записи");
         return r;
     }
+    if(!backupPreferences(gameDir)){
+        r.title=L"Ошибка резервного копирования";
+        r.msg=L"Не удалось создать копию launcher.json. Обновление остановлено.";
+        return r;
+    }
     Log(L"Папка игры: " + gameDir);
     rep.status(installMode ? L"Скачиваю список файлов с GitHub…" : L"Проверяю обновления на GitHub…");
     rep.progress(0, 0);
@@ -1072,7 +1125,8 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     }
     Log(L"Манифест: версия " + man.version + L", ядро " + std::to_wstring(man.core.size()) + L", паков " + std::to_wstring(man.paks.size()) + L" (paks-v" + man.paksVersion + L")");
     LocalState st = LoadState(gameDir);
-    UpdatePlan plan = BuildPlan(man, st, gameDir);
+    UpdatePlan plan = BuildPlan(man, st, gameDir, nullptr, true);
+    if(RunCancelled())return cancelledResult();
     if (!withLauncher && plan.launcherNew)
     {
         // лаунчер теперь обновляется отдельной кнопкой — в план сборки его не включаем
@@ -1093,14 +1147,15 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         else
         {
             rep.status(L"Скачиваю новую версию лаунчера…");
-            std::wstring newExe = JoinPath(g_exeDir, L"PWE_Setup.exe.new");
+            std::wstring newExe = StagedLauncherPath();
             std::wstring werr;
             long long ltotal = man.launcherSize > 0 ? man.launcherSize : 0;
             long long llastInfo = 0;
             auto onProgL = [&](long long got, long long t)
             {
                 long long tt = t > 0 ? t : ltotal;
-                if (tt > 0) rep.progress((int)(got / 1024), (int)(tt / 1024));
+                measure(got,tt,tt>0&&got>=tt,1,L"Загрузка лаунчера");
+        if (tt > 0) rep.progress((int)(got / 1024), (int)(tt / 1024));
                 long long now = (long long)GetTickCount64();
                 if (rep.info && now - llastInfo > 120)
                 {
@@ -1115,9 +1170,11 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             if (ldl)
             {
                 std::string h;
-                if (Sha256File(newExe, h) && h == man.launcherSha)
+                if (FileSizeL(newExe)==man.launcherSize && Sha256File(newExe,h) && h==man.launcherSha)
                 {
-                    g_pendingLauncherUpdate = true;
+                    stagedLauncherHash=h;
+                    stagedGame=CleanPath(gameDirIn);
+                    g_pendingLauncherUpdate=true;
                     if (rep.info) rep.info(L"");
                     rep.status(L"Готово!"); rep.progress(1, 1);
                     Log(L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L") — обновится первым, файлы сборки докачает уже новая версия.");
@@ -1141,7 +1198,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     {
         LocalState ns; ns.valid = true; ns.version = man.version; ns.paksVersion = man.paksVersion;
         ns.core = man.core; ns.paks = man.paks;
-        SaveState(gameDir, ns);
+        if(!SaveState(gameDir, ns))return RecordFailure();
         {
             // самолечение: список установленных файлов для «Удалить» мог потеряться (старые версии/ручное удаление)
             std::wstring instPath = JoinPath(gameDir, L"_PWE_ClientPack_installed.txt");
@@ -1149,7 +1206,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             for (auto& e : man.core) inst.insert(e.path);
             for (auto& e : man.paks) inst.insert(e.path);
             if (!FileExistsL(instPath)) Log(L"Список установленных файлов отсутствовал — восстановлен (" + std::to_wstring(inst.size()) + L" файлов)");
-            SaveManifest(instPath, inst);
+            if(!SaveManifest(instPath, inst))return RecordFailure();
         }
         rep.status(L"Готово!"); rep.progress(1, 1);
         r.ok = true; r.title = installMode ? L"Уже установлено" : L"Обновлений нет"; r.msg = L"Установлена последняя версия — v" + man.version + L".";
@@ -1161,11 +1218,12 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     const int totalFiles = (int)(plan.coreDl.size() + plan.pakDl.size());
     // Слоты прогресса: по одному на поток загрузки ядра (слот 0 — последовательные паки).
     struct DlSlot { std::atomic<long long> got{ 0 }, total{ 0 }; };
-    const int kDlSlots = 24;
+    const int kDlSlots = prefs.threads;
     std::vector<DlSlot> slots(kDlSlots);
     std::mutex dlMx;                 // защищает doneBytes, dlFiles и r между потоками
     std::atomic<long long> lastReportTick{ 0 };
     // Общий прогресс: половина веса — файлы, половина — байты. Полоса двигается ровно и на тысяче мелких файлов ядра, и на больших паках.
+    std::atomic<bool> pakStage{false};
     auto reportWork = [&]()
     {
         {
@@ -1175,7 +1233,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             if (!lastReportTick.compare_exchange_strong(prev, now)) return;
         }
         long long db; int df;
-        { std::lock_guard<std::mutex> lk(dlMx); db = doneBytes; df = dlFiles; }
+        std::unique_lock<std::mutex> snapshot(dlMx);db=doneBytes;df=dlFiles;
         long long inflightBytes = 0;
         double inflightFrac = 0.0;
         for (auto& s : slots)
@@ -1184,6 +1242,8 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
             inflightBytes += g;
             if (t > 0) inflightFrac += (double)g / (double)t;
         }
+        snapshot.unlock();
+        measure(db+inflightBytes,totalBytes,df,totalFiles,pakStage?L"Загрузка паков":L"Загрузка ядра");
         double fFiles = (totalFiles > 0) ? ((double)df + inflightFrac) / (double)totalFiles : 0.0;
         double fBytes = (totalBytes > 0) ? (double)(db + inflightBytes) / (double)totalBytes : 0.0;
         if (fFiles > 1.0) fFiles = 1.0;
@@ -1205,7 +1265,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     reportWork();
     auto applyOne = [&](const Ent& e, const std::wstring& url, const wchar_t* kind, int slot = 0, Reporter* repOpt = nullptr) -> bool
     {
-        std::wstring dst = JoinPath(gameDir, e.path);
+        std::wstring dst = InstalledPath(gameDir, e.path);
         if (IsUserConfigPath(e.path) && FileExistsL(dst))
         {
             Log(L"Конфиг игрока сохранён (не перезаписываю): " + e.path);
@@ -1257,6 +1317,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         }
         {
             std::lock_guard<std::mutex> lk(dlMx);
+            slots[slot].got=0;slots[slot].total=0;
             doneBytes += e.size;
             dlFiles++;
         }
@@ -1268,7 +1329,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     // сжатый пак: скачать .zz с GitHub Release, распаковать (zlib/miniz), проверить sha256 распакованного
     auto applyPacked = [&](const Ent& e, const wchar_t* kind, int slot, Reporter& rp) -> bool
     {
-        std::wstring dst = JoinPath(gameDir, e.path);
+        std::wstring dst = InstalledPath(gameDir, e.path);
         std::wstring tmp = dst + L".pwe_tmp";
         std::wstring zz = tmp + L".zz";
         std::wstring what = e.path.substr(e.path.find_last_of(L"\\/") + 1);
@@ -1292,6 +1353,7 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         }
         {
             std::lock_guard<std::mutex> lk(dlMx);
+            slots[slot].got=0;slots[slot].total=0;
             doneBytes += e.csize;
         }
         if (RunCancelled()) { DeleteFileW(LPth(zz).c_str()); slots[slot].got = 0; slots[slot].total = 0; return false; }
@@ -1386,7 +1448,8 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
     //    как в браузере: несколько соединений параллельно, иначе один поток упирается в скорость одного узла CDN.
     if (!plan.pakDl.empty())
     {
-        const int kPakThreads = 16;
+        pakStage=true;
+        const int kPakThreads = prefs.threads;
         int nThreads = (std::min)(kPakThreads, (int)plan.pakDl.size());
         if (nThreads < 1) nThreads = 1;
         g_streamsNow.store(nThreads);
@@ -1428,24 +1491,25 @@ static WorkerResult DoUpdate(const std::wstring& root, const std::wstring& gameD
         if (failed.load()) return r;
     }
     if (RunCancelled()) return cancelledResult();
+    measure(doneBytes,totalBytes,dlFiles,totalFiles,L"Завершение установки");
     rep.progress(1000, 1000);
     if (rep.info) rep.info(L"");
     // 3) устаревшие файлы
     for (auto& rel : plan.removePaths)
     {
-        std::wstring full = JoinPath(gameDir, rel);
+        std::wstring full = InstalledPath(gameDir, rel);
         if (FileExistsL(full) && DeleteFileW(LPth(full).c_str())) Log(L"Удалён устаревший файл: " + rel);
     }
     EnsureBridgeDir(gameDir);
     // 4) состояние + список файлов для «Удалить»
     LocalState ns; ns.valid = true; ns.version = man.version; ns.paksVersion = man.paksVersion;
     ns.core = man.core; ns.paks = man.paks;
-    SaveState(gameDir, ns);
+    if(!SaveState(gameDir, ns))return RecordFailure();
     {
         std::set<std::wstring> inst;
         for (auto& e : man.core) inst.insert(e.path);
         for (auto& e : man.paks) inst.insert(e.path);
-        SaveManifest(JoinPath(gameDir, L"_PWE_ClientPack_installed.txt"), inst);
+        if(!SaveManifest(JoinPath(gameDir, L"_PWE_ClientPack_installed.txt"), inst))return RecordFailure();
     }
     if (RunCancelled()) return cancelledResult();
     rep.status(L"Готово!");
@@ -1490,8 +1554,14 @@ static WorkerResult DoOnlineInstall(const std::wstring& root, const std::wstring
 // обновление только лаунчера: скачивает PWE_Setup.exe.new с GitHub Release и подменяет exe при выходе
 static WorkerResult DoLauncherUpdate(const std::wstring& root, const std::wstring& gameDirIn, Reporter& rep)
 {
+    if(!backupPreferences()){
+        WorkerResult error;
+        error.title=L"Ошибка резервного копирования";
+        error.msg=L"Не удалось создать копию launcher.json.";
+        return error;
+    }
     WorkerResult r;
-    (void)root; (void)gameDirIn;
+    (void)root;
     auto cancelledResult = [&]() -> WorkerResult
     {
         WorkerResult cr;
@@ -1538,13 +1608,14 @@ static WorkerResult DoLauncherUpdate(const std::wstring& root, const std::wstrin
         Log(L"ОШИБКА: лаунчер запущен из временной папки: " + g_exeDir);
         return r;
     }
-    std::wstring newExe = JoinPath(g_exeDir, L"PWE_Setup.exe.new");
+    std::wstring newExe = StagedLauncherPath();
     long long total = man.launcherSize > 0 ? man.launcherSize : 0;
     rep.status(L"Скачиваю лаунчер v" + man.launcherVersion + L"…");
     long long lastInfo = 0;
     auto onProg = [&](long long got, long long t)
     {
         long long tt = t > 0 ? t : total;
+        measure(got,tt,tt>0&&got>=tt,1,L"Загрузка лаунчера");
         if (tt > 0) rep.progress((int)(got / 1024), (int)(tt / 1024));
         long long now = (long long)GetTickCount64();
         if (rep.info && now - lastInfo > 120)
@@ -1566,7 +1637,7 @@ static WorkerResult DoLauncherUpdate(const std::wstring& root, const std::wstrin
     }
     if (RunCancelled()) { DeleteFileW(LPth(newExe).c_str()); return cancelledResult(); }
     std::string h;
-    if (!Sha256File(newExe, h) || h != man.launcherSha)
+    if (FileSizeL(newExe)!=man.launcherSize || !Sha256File(newExe,h) || h!=man.launcherSha)
     {
         DeleteFileW(LPth(newExe).c_str());
         r.title = L"Файл повреждён";
@@ -1574,18 +1645,22 @@ static WorkerResult DoLauncherUpdate(const std::wstring& root, const std::wstrin
         Log(L"ОШИБКА sha256 лаунчера: получено " + Utf8ToWide(h));
         return r;
     }
-    g_pendingLauncherUpdate = true;
+    stagedLauncherHash=h;
+    stagedGame=CleanPath(gameDirIn);
+    g_pendingLauncherUpdate=true;
     rep.status(L"Готово!"); rep.progress(1, 1);
     if (rep.info) rep.info(L"");
     Log(L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L") — подменится при выходе.");
     r.ok = true;
-    r.title = L"Лаунчер обновлён до v" + man.launcherVersion;
+    r.title = L"Подготовлен лаунчер v" + man.launcherVersion;
     r.msg = L"Лаунчер v" + man.launcherVersion + L" скачан (" + FmtSize(man.launcherSize) + L").\n\nСейчас лаунчер закроется, откроется заново уже новой версии и сам докачает свежие файлы сборки (если они есть).";
     return r;
 }
 
+static std::atomic<bool> checkStop{false};
 struct UpdateCheck
 {
+    std::wstring localVersion;
     bool done = false, available = false, error = false, launcherNew = false, needGameDir = false;
     std::wstring err, version, notes;
     int files = 0;
@@ -1605,11 +1680,22 @@ static UpdateCheck g_upd;
 static std::atomic<bool> g_checking{ false };
 static std::thread g_checkThread;
 
+static void ReadInstalledForOfflinePlay(UpdateCheck& u, const std::wstring& game)
+{
+    if (!LooksLikeGameDir(game)) return;
+    auto local = LoadState(game);
+    if (!local.valid || local.core.empty()) return;
+    u.installed = true;
+    u.localVersion = u.version = local.version;
+}
+
 static UpdateCheck DoCheck(const std::wstring& gameDirIn)
 {
     UpdateCheck u;
+    ReadInstalledForOfflinePlay(u, CleanPath(gameDirIn));
     std::string mtext; std::wstring err;
     if (!HttpGetString(g_repoBase + L"manifest.txt", mtext, err, 12000)) { u.error = true; u.err = err; return u; }
+    if(checkStop.load())return u;
     RemoteManifest man = ParseRemoteManifest(mtext);
     if (!man.valid) { u.error = true; u.err = L"некорректный manifest.txt"; return u; }
     u.version = man.version; u.notes = man.notes;
@@ -1622,7 +1708,8 @@ static UpdateCheck DoCheck(const std::wstring& gameDirIn)
     std::wstring gameDir = CleanPath(gameDirIn);
     if (gameDir.empty() || !LooksLikeGameDir(gameDir)) { u.error = true; u.needGameDir = true; u.err = L"сначала укажи папку игры"; return u; }
     LocalState st = LoadState(gameDir);
-    UpdatePlan plan = BuildPlan(man, st, gameDir);
+    UpdatePlan plan = BuildPlan(man, st, gameDir,&checkStop);
+    u.localVersion=st.version;
     u.installed = st.valid;
     u.modFiles = plan.filesToDownload;
     u.modBytes = plan.bytes - (plan.launcherNew ? man.launcherSize : 0);
@@ -1710,13 +1797,13 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
 
     auto backupFile = [&](const std::wstring& rel)
     {
-        std::wstring src = JoinPath(gameDir, rel);
+        std::wstring src = InstalledPath(gameDir, rel);
         if (FileExistsL(src))
         {
-            std::wstring dst = JoinPath(backupRoot, rel);
-            DirCreate(ParentDir(dst));
-            CopyLong(src, dst);
+            std::wstring dst = JoinPath(backupRoot, src.size() > JoinPath(gameDir, rel).size() ? rel + L".off" : rel);
+            return DirCreate(ParentDir(dst)) && CopyLong(src,dst);
         }
+        return false;
     };
 
     int total = (int)files.size();
@@ -1734,7 +1821,7 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
         }
         const std::wstring& src = files[i].first;
         const std::wstring& rel = files[i].second;
-        std::wstring dst = JoinPath(gameDir, rel);
+        std::wstring dst = InstalledPath(gameDir, rel);
         try
         {
             if (IsUserConfigPath(rel) && FileExistsL(dst))
@@ -1744,7 +1831,7 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
             else
             {
                 if (!DirCreate(ParentDir(dst))) throw std::runtime_error("не удалось создать папку");
-                if (FileExistsL(dst) && !manifest.count(rel)) { backupFile(rel); backed++; }   // свои же файлы с прошлой установки не бэкапим
+                if (FileExistsL(dst) && !manifest.count(rel)) { if(!backupFile(rel))throw std::runtime_error("не удалось сохранить резервную копию"); backed++; }   // свои же файлы с прошлой установки не бэкапим
                 if (!CopyLong(src, dst)) throw std::runtime_error("ошибка копирования");
             }
         }
@@ -1814,10 +1901,11 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
                 if (low.rfind(pref, 0) != 0) continue;
                 std::wstring sub = f.second.substr(modRel.size() + 1);
                 std::wstring rel = L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\HUDLocator\\" + sub;
-                std::wstring dst = JoinPath(gameDir, rel);
+                std::wstring dst = InstalledPath(gameDir, rel);
                 DirCreate(ParentDir(dst));
-                if (FileExistsL(dst) && !manifest.count(rel)) backupFile(rel);
-                CopyLong(f.first, dst);
+                if (FileExistsL(dst) && !manifest.count(rel) && !backupFile(rel))
+                    return {false,false,L"Ошибка резервного копирования",rel};
+                if(!CopyLong(f.first, dst))return {false,false,L"Ошибка установки HUD Locator",rel};
                 manifest.insert(rel);
             }
             std::wstring mt = JoinPath(gameDir, L"Pal\\Binaries\\Win64\\ue4ss\\Mods\\mods.txt");
@@ -1851,21 +1939,21 @@ static WorkerResult DoInstall(const std::wstring& root, const std::wstring& payl
         }
     }
 
-    if (!SaveManifest(manifestPath, manifest)) Log(L"ВНИМАНИЕ: не удалось записать манифест " + manifestPath);
+    if (!SaveManifest(manifestPath, manifest))return RecordFailure();
     // локальное состояние для автообновления (хэши ядра; для паков достаточно размера)
     {
         rep.status(L"Считаю контрольные суммы…");
         LocalState st; st.valid = true; st.version = L""; st.paksVersion = L"";
         for (auto& rel : manifest)
         {
-            std::wstring full = JoinPath(gameDir, rel);
+            std::wstring full = InstalledPath(gameDir, rel);
             std::wstring low = Lower(rel);
             Ent e; e.path = rel; for (auto& c : e.path) if (c == L'\\') c = L'/'; e.size = FileSizeL(full); e.sha.clear();
             if (low.rfind(L"pal\\content\\paks\\~mods\\", 0) == 0) st.paks.push_back(e);
             else { Sha256File(full, e.sha); st.core.push_back(e); }
         }
         EnsureBridgeDir(gameDir);
-        SaveState(gameDir, st);
+        if(!SaveState(gameDir, st))return RecordFailure();
         Log(L"Состояние для автообновления записано (ядро " + std::to_wstring(st.core.size()) + L", паков " + std::to_wstring(st.paks.size()) + L")");
     }
     // Офлайн-архив мог быть старым (payload с прошлой версией — например, старый оверлей).
@@ -2005,8 +2093,13 @@ static WorkerResult DoUninstall(const std::wstring& root, const std::wstring& ga
     int total = (int)manifest.size(), i = 0, removed = 0, lastPct = -1;
     for (auto& rel : manifest)
     {
-        std::wstring p = JoinPath(gameDir, rel);
-        if (FileExistsL(p) && DeleteFileW(LPth(p).c_str())) removed++;
+        if(IsUserConfigPath(rel))continue;
+        std::wstring p = InstalledPath(gameDir, rel);
+        if(FileExistsL(p)){
+            if(!DeleteFileW(LPth(p).c_str()))
+                return {false,false,L"Удаление не завершено",L"Не удалось удалить файл. Закройте использующие его программы и повторите удаление.\n"+rel};
+            removed++;
+        }
         i++;
         int pct = (int)((long long)i * 100 / (total ? total : 1));
         if (pct != lastPct && pct % 5 == 0)
@@ -2055,8 +2148,10 @@ static WorkerResult DoUninstall(const std::wstring& root, const std::wstring& ga
         for (auto& f : bkFiles)
         {
             std::wstring dst = JoinPath(gameDir, f.second);
-            DirCreate(ParentDir(dst));
-            if (CopyLong(f.first, dst)) restored++;
+            if(IsUserConfigPath(f.second) && FileExistsL(dst))continue;
+            if(!DirCreate(ParentDir(dst)) || !CopyLong(f.first,dst))
+                return {false,false,L"Восстановление не завершено",L"Повторите удаление после проверки прав записи.\n"+f.second};
+            restored++;
             k++;
             if (k % 20 == 0) { rep.progress(k, (int)bkFiles.size()); if (rep.info) rep.info(L"файлов: " + std::to_wstring(k) + L" из " + std::to_wstring(bkFiles.size())); }
         }
@@ -2263,7 +2358,7 @@ static int g_lastOp = 0;
 static bool g_closeAfterCancel = false;
 enum { BTN_INSTALL = 1, BTN_UNINSTALL = 2, BTN_BROWSE = 3, BTN_EXIT = 4, BTN_CLEAN = 5, BTN_MIN = 6, BTN_CLOSE = 7, BTN_UPDATE = 8,
        BTN_NAV0 = 9, BTN_NAV1 = 10, BTN_NAV2 = 11, BTN_GITHUB = 12, BTN_OPEN = 13, BTN_OPENLOG = 14, BTN_PAUSE = 15, BTN_CANCEL = 16,
-       BTN_UPDATE_LAUNCHER = 17 };
+       BTN_UPDATE_LAUNCHER = 17, BTN_PLAY = 18 };
 enum { OP_INSTALL = 0, OP_UNINSTALL = 1, OP_CLEAN = 2, OP_UPDATE = 3, OP_ONLINE = 4, OP_LAUNCHER = 5 };
 
 // пауза и отмена доступны для операций с загрузкой/копированием файлов
@@ -2534,30 +2629,58 @@ static Layout GetLayout(int W, int H)
     return L;
 }
 
-// главная кнопка активна, когда есть что ставить/обновлять — сборку или сам лаунчер (или проверка не удалась — тогда пробуем установку)
-static bool PrimaryEnabled()
+// Shared by the scene, hit testing and the main button.
+static constexpr int BaseAction(bool installed, bool mod, bool launcher)
 {
-    if (g_state == 1) return false;
-    if (g_gameDir.empty()) return false;
-    if (g_checking.load() || !g_upd.done) return false;
-    if (g_upd.error) return true;
-    return g_upd.modAvailable || g_upd.launcherAvailable;
+    if (launcher && (installed || !mod)) return BTN_UPDATE_LAUNCHER;
+    if (mod) return installed ? BTN_UPDATE : BTN_INSTALL;
+    return installed ? BTN_PLAY : -1;
 }
+static_assert(BaseAction(true,false,false) == BTN_PLAY);
+static_assert(BaseAction(false,false,false) == -1);
+static_assert(BaseAction(true,true,false) == BTN_UPDATE);
+static_assert(BaseAction(true,true,true) == BTN_UPDATE_LAUNCHER);
+static_assert(BaseAction(false,true,true) == BTN_INSTALL);
+static_assert(BaseAction(false,true,false) == BTN_INSTALL);
+static_assert(BaseAction(true,false,true) == BTN_UPDATE_LAUNCHER);
+static_assert(BaseAction(false,false,true) == BTN_UPDATE_LAUNCHER);
 
-// что делает главная кнопка: если есть новый лаунчер — сначала он (потом новая версия сама докачает файлы сборки с /autoupdate),
-// иначе — обновление файлов сборки
 static int PrimaryBtnId()
 {
-    if (g_upd.done && !g_upd.error)
-    {
-        if (g_upd.launcherAvailable && (g_upd.installed || !g_upd.modAvailable)) return BTN_UPDATE_LAUNCHER;
-        if (g_upd.modAvailable) return g_upd.installed ? BTN_UPDATE : BTN_INSTALL;
-    }
-    return BTN_INSTALL;
+    if (g_checking.load() || !g_upd.done) return -1;
+    if (!g_upd.error)
+        return BaseAction(g_upd.installed, g_upd.modAvailable, g_upd.launcherAvailable);
+    return g_upd.installed ? BTN_PLAY : BTN_INSTALL;
 }
 
+static bool PrimaryEnabled()
+{
+    return g_state != 1 && !g_gameDir.empty() && PrimaryBtnId() != -1;
+}
+
+static void PlayViaSteam(HWND hwnd)
+{
+    if (!PrimaryEnabled() || PrimaryBtnId() != BTN_PLAY) return;
+    if (!LooksLikeGameDir(g_gameDir) || !LoadState(g_gameDir).valid)
+    {
+        MessageBoxW(hwnd, L"Проверь папку игры и установку сборки.", L"Palworld Reborn", MB_ICONWARNING);
+        return;
+    }
+    if (IsGameRunning())
+    {
+        MessageBoxW(hwnd, L"Palworld уже запущен.", L"Palworld Reborn", MB_ICONINFORMATION);
+        return;
+    }
+    auto result = ShellExecuteW(hwnd, L"open", L"steam://rungameid/1623730", nullptr, nullptr, SW_SHOWNORMAL);
+    if (reinterpret_cast<INT_PTR>(result) <= 32)
+        MessageBoxW(hwnd, L"Не удалось открыть Steam. Проверь установку клиента и повтори запуск.", L"Palworld Reborn", MB_ICONERROR);
+    else if(prefs.close)PostMessageW(hwnd,WM_CLOSE,0,0);
+}
+
+#include "scene.h"
 static int HitTest(const Layout& L, POINT pt)
 {
+    if(live){ RECT rc; GetClientRect(g_hwnd,&rc); return Scene(nullptr,pt,rc.right,rc.bottom); }
     if (InRect(L.bMin, pt.x, pt.y)) return BTN_MIN;
     if (InRect(L.bClose, pt.x, pt.y)) return BTN_CLOSE;
     for (int i = 0; i < 3; i++) if (InRect(L.nav[i], pt.x, pt.y)) return BTN_NAV0 + i;
@@ -2591,26 +2714,50 @@ static int HitTest(const Layout& L, POINT pt)
     return -1;
 }
 
+struct PaintSurface {
+    HDC device=nullptr;
+    HBITMAP bitmap=nullptr;
+    HGDIOBJ previous=nullptr;
+    void* pixels=nullptr;
+    int width=0,height=0;
+
+    void reset(){
+        if(bitmap){
+            SelectObject(device,previous);
+            DeleteObject(bitmap);
+        }
+        if(device)DeleteDC(device);
+        device=nullptr;bitmap=nullptr;pixels=nullptr;
+    }
+    ~PaintSurface(){reset();}
+
+    bool ensure(int w,int h){
+        if(bitmap && w==width && h==height)return true;
+        reset();
+        device=CreateCompatibleDC(nullptr);
+        if(!device)return false;
+        BITMAPINFO info{};
+        info.bmiHeader.biSize=sizeof(BITMAPINFOHEADER);
+        info.bmiHeader.biWidth=w;
+        info.bmiHeader.biHeight=-h;
+        info.bmiHeader.biPlanes=1;
+        info.bmiHeader.biBitCount=32;
+        bitmap=CreateDIBSection(device,&info,DIB_RGB_COLORS,&pixels,nullptr,0);
+        if(!bitmap){reset();return false;}
+        previous=SelectObject(device,bitmap);
+        width=w;height=h;
+        return true;
+    }
+};
+static PaintSurface paintSurface;
+
 static void PaintWindow(HWND hwnd)
 {
     RECT rc; GetClientRect(hwnd, &rc);
     int W = rc.right, H = rc.bottom;
-    if (W <= 0 || H <= 0) return;
-
-    HDC hdcScreen = GetDC(nullptr);
-    HDC hdcMem = CreateCompatibleDC(hdcScreen);
-    BITMAPINFO bmi{};
-    bmi.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);
-    bmi.bmiHeader.biWidth = W;
-    bmi.bmiHeader.biHeight = -H;
-    bmi.bmiHeader.biPlanes = 1;
-    bmi.bmiHeader.biBitCount = 32;
-    bmi.bmiHeader.biCompression = BI_RGB;
-    void* bits = nullptr;
-    HBITMAP hbm = CreateDIBSection(hdcMem, &bmi, DIB_RGB_COLORS, &bits, nullptr, 0);
-    if (!hbm) { DeleteDC(hdcMem); ReleaseDC(nullptr, hdcScreen); return; }
-    HGDIOBJ old = SelectObject(hdcMem, hbm);
-    memset(bits, 0, (size_t)W * H * 4);
+    if (W <= 0 || H <= 0 || !paintSurface.ensure(W,H)) return;
+    void* bits=paintSurface.pixels;
+    if(!live)memset(bits,0,size_t(W)*H*4);
 
     {
         Bitmap bmp(W, H, W * 4, PixelFormat32bppPARGB, (BYTE*)bits);
@@ -2620,6 +2767,8 @@ static void PaintWindow(HWND hwnd)
         g.SetPixelOffsetMode(PixelOffsetModeHalf);
         g.SetInterpolationMode(InterpolationModeHighQualityBicubic);
 
+        if(live) Scene(&g,{-1,-1},W,H);
+        else {
         Layout L = GetLayout(W, H);
         float o = S(SHADOW);
 
@@ -2716,13 +2865,13 @@ static void PaintWindow(HWND hwnd)
             SolidBrush br1(Color(255, 143, 230, 218));
             DrawTracked(g, L"PALWORLD", fW1, br1, L.content.X + S(SIDEW * 0.5f), L.content.Y + S(106), S(14), S(4.2f), StringAlignmentCenter);
 
-            // EXTENDED — золотой градиент по контуру букв
+            // REBORN — золотой градиент по контуру букв
             {
                 float ty = L.content.Y + S(121), th = S(30);
                 Font fT(pDisp, S(27), FontStyleBold, UnitPixel);
                 StringFormat sf; sf.SetAlignment(StringAlignmentCenter); sf.SetLineAlignment(StringAlignmentCenter); sf.SetFormatFlags(StringFormatFlagsNoWrap);
                 GraphicsPath tp;
-                tp.AddString(L"EXTENDED", 8, pDisp, FontStyleBold, S(27), RectF(L.content.X, ty, S(SIDEW), th), &sf);
+                tp.AddString(L"REBORN", 6, pDisp, FontStyleBold, S(27), RectF(L.content.X, ty, S(SIDEW), th), &sf);
                 LinearGradientBrush gb(PointF(0, ty), PointF(0, ty + th), Color(255, 254, 243, 199), Color(255, 245, 158, 11));
                 Color gc[] = { Color(255, 254, 243, 199), Color(255, 251, 191, 36), Color(255, 245, 158, 11) };
                 REAL gp[] = { 0.0f, 0.52f, 1.0f };
@@ -2744,7 +2893,7 @@ static void PaintWindow(HWND hwnd)
         }
         // навигация
         {
-            const wchar_t* navLab[3] = { L"Обзор", L"Журнал", L"О моде" };
+            const wchar_t* navLab[3] = { g_page==0 ? L"На базу" : L"Обзор", L"Журнал", L"О моде" };
             for (int i = 0; i < 3; i++)
             {
                 RectF r = L.nav[i];
@@ -3306,6 +3455,7 @@ static void PaintWindow(HWND hwnd)
                     bool en = PrimaryEnabled();
                     if (en && pid == BTN_UPDATE_LAUNCHER) lab = (g_upd.modAvailable && g_upd.installed) ? (L"Обновить до v" + g_upd.version) : L"Обновить лаунчер";
                     else if (en && pid == BTN_UPDATE) lab = L"Обновить до v" + g_upd.version;
+                    else if (en && pid == BTN_PLAY) lab = L"Играть";
                     else lab = L"Установить";
                     drawPrimary(L.primary, pid, lab, en, false, 0);
                     drawGhost(L.bUninstall, BTN_UNINSTALL, L"Удалить", true, 14, 12.5f, false);
@@ -3481,17 +3631,13 @@ static void PaintWindow(HWND hwnd)
         }
     }
 
+    }
     RECT wr; GetWindowRect(hwnd, &wr);
     POINT ptDst{ wr.left, wr.top };
     SIZE sz{ W, H };
     POINT ptSrc{ 0, 0 };
     BLENDFUNCTION bf{ AC_SRC_OVER, 0, 255, AC_SRC_ALPHA };
-    UpdateLayeredWindow(hwnd, hdcScreen, &ptDst, &sz, hdcMem, &ptSrc, 0, &bf, ULW_ALPHA);
-
-    SelectObject(hdcMem, old);
-    DeleteObject(hbm);
-    DeleteDC(hdcMem);
-    ReleaseDC(nullptr, hdcScreen);
+    UpdateLayeredWindow(hwnd,nullptr,&ptDst,&sz,paintSurface.device,&ptSrc,0,&bf,ULW_ALPHA);
 }
 
 static std::wstring BrowseFolder(HWND owner, const std::wstring& initial)
@@ -3521,40 +3667,42 @@ static std::wstring BrowseFolder(HWND owner, const std::wstring& initial)
     return res;
 }
 
-static void StartWorker(int op, bool elevated)
+static void StartWorker(int op, bool elevated, bool resumeMods=false)
 {
     if (g_state == 1) return;
     if (op != OP_LAUNCHER && (g_gameDir.empty() || !LooksLikeGameDir(g_gameDir)))
     {
-        MessageBoxW(g_hwnd, L"Сначала выбери папку игры.", L"Palworld Extended", MB_ICONWARNING | MB_OK);
+        MessageBoxW(g_hwnd, L"Сначала выбери папку игры.", L"Palworld Reborn", MB_ICONWARNING | MB_OK);
         return;
     }
     if (op != OP_LAUNCHER && IsGameRunning())
     {
-        MessageBoxW(g_hwnd, L"Palworld запущен — закрой игру и повтори.", L"Palworld Extended", MB_ICONWARNING | MB_OK);
+        MessageBoxW(g_hwnd, L"Palworld запущен — закрой игру и повтори.", L"Palworld Reborn", MB_ICONWARNING | MB_OK);
         return;
     }
     if (op != OP_LAUNCHER && !GameDirWritable(g_gameDir) && !elevated && !IsUserAnAdmin())
     {
         // перезапуск от администратора: сначала объясняем, что окно закроется и появится UAC
         std::wstring args = L"/elevated ";
-        args += (op == OP_UPDATE) ? L"/update " : (op == OP_ONLINE) ? L"/online " : (op == OP_CLEAN) ? L"/clean " : (op == OP_UNINSTALL) ? L"/uninstall " : L"/install ";
+        args += resumeMods ? L"/autoupdate " : (op == OP_UPDATE) ? L"/update " : (op == OP_ONLINE) ? L"/online " : (op == OP_CLEAN) ? L"/clean " : (op == OP_UNINSTALL) ? L"/uninstall " : L"/install ";
         args += L"/game \"" + g_gameDir + L"\"";
         MessageBoxW(g_hwnd,
             L"Для записи в папку игры нужны права администратора.\n\nСейчас появится окно UAC — нажми «Да». Лаунчер закроется и откроется заново.",
-            L"Palworld Extended — права администратора", MB_ICONINFORMATION | MB_OK);
+            L"Palworld Reborn — права администратора", MB_ICONINFORMATION | MB_OK);
         SHELLEXECUTEINFOW sei{}; sei.cbSize = sizeof(sei);
-        sei.lpVerb = L"runas"; sei.lpFile = ExePath().c_str(); sei.lpParameters = args.c_str(); sei.nShow = SW_SHOWNORMAL;
+        auto launcherPath=ExePath();
+        sei.lpVerb = L"runas"; sei.lpFile = launcherPath.c_str(); sei.lpParameters = args.c_str(); sei.nShow = SW_SHOWNORMAL;
         if (ShellExecuteExW(&sei)) { PostMessageW(g_hwnd, WM_CLOSE, 0, 0); return; }
         if (GetLastError() == ERROR_CANCELLED)
-            MessageBoxW(g_hwnd, L"Запрос прав администратора отменён.", L"Palworld Extended", MB_ICONWARNING | MB_OK);
+            MessageBoxW(g_hwnd, L"Запрос прав администратора отменён.", L"Palworld Reborn", MB_ICONWARNING | MB_OK);
         else
-            MessageBoxW(g_hwnd, L"Не удалось запросить права администратора.\nЗапусти PWE_Setup.exe от имени администратора.", L"Palworld Extended", MB_ICONERROR | MB_OK);
+            MessageBoxW(g_hwnd, L"Не удалось запросить права администратора.\nЗапусти PWE_Setup.exe от имени администратора.", L"Palworld Reborn", MB_ICONERROR | MB_OK);
         return;
     }
     if (g_worker.joinable()) g_worker.join();     // предыдущая операция уже завершилась (WM_APP_DONE отправлен последним действием)
     SetRunMode(0);
     g_closeAfterCancel = false;
+    measure(0,0,0,0,L"");resetRate();deadline=0;
     g_state = 1;
     g_lastOp = op;
     g_status = (op == OP_UNINSTALL) ? L"Удаляю модпак…" : (op == OP_CLEAN) ? L"Чищу папку игры…" : (op == OP_UPDATE) ? L"Обновляю модпак с GitHub…" : (op == OP_ONLINE) ? L"Устанавливаю модпак из интернета…" : (op == OP_LAUNCHER) ? L"Скачиваю новую версию лаунчера…" : L"Устанавливаю модпак…";
@@ -3568,7 +3716,7 @@ static void StartWorker(int op, bool elevated)
 
     HWND hwnd = g_hwnd;
     std::wstring root = g_exeDir, payload = JoinPath(g_exeDir, L"payload"), game = g_gameDir;
-    g_worker = std::thread([hwnd, op, root, payload, game]()
+    g_worker = std::thread([hwnd, op, root, payload, game, resumeMods]()
     {
         Reporter rep;
         rep.status = [&](const std::wstring& s)
@@ -3592,7 +3740,7 @@ static void StartWorker(int op, bool elevated)
         WorkerResult res;
         if (op == OP_UNINSTALL) res = DoUninstall(root, game, rep);
         else if (op == OP_CLEAN) res = DoClean(root, game, rep);
-        else if (op == OP_UPDATE) res = DoUpdate(root, game, rep, false, true);
+        else if (op == OP_UPDATE) res = DoUpdate(root, game, rep, false, !resumeMods);
         else if (op == OP_ONLINE) res = DoOnlineInstall(root, game, rep);
         else if (op == OP_LAUNCHER) res = DoLauncherUpdate(root, game, rep);
         else res = DoInstall(root, payload, game, rep);
@@ -3604,9 +3752,11 @@ static void StartWorker(int op, bool elevated)
     });
 }
 
+static UpdateCheck pendingCheck;
 static void StartCheck()
 {
     if (g_checking.exchange(true)) return;
+    checkStop=false;
     if (g_hwnd) SetTimer(g_hwnd, 1, 50, nullptr);
     if (g_checkThread.joinable()) g_checkThread.join();
     std::wstring game = g_gameDir;
@@ -3615,29 +3765,61 @@ static void StartCheck()
     {
         UpdateCheck u = DoCheck(game);
         u.done = true;
-        g_upd = u;
-        g_checking = false;
+        pendingCheck = std::move(u);
         if (hwnd) PostMessageW(hwnd, WM_APP_UPD, 0, 0);
     });
 }
 
+#include "settings_actions.h"
 static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
 {
+    static ULONGLONG lastInput=0;
+    if(msg!=WM_TIMER&&msg!=WM_PAINT&&msg!=WM_ERASEBKGND&&msg!=WM_NCHITTEST&&msg!=WM_SETCURSOR)lastInput=GetTickCount64();
     switch (msg)
     {
+    case WM_UTILITY:
+        if(utility.joinable())utility.join();
+        doing=false;
+        if(utilityKind==TEST_NET)network=utilityResult;
+        else {
+            feedback=utilityResult;
+            if(utilityKind==VERIFY)repairAvailable=mismatches>0;
+        }
+        diagnosticAt=NowStamp(false);
+        Log(L"Диагностика: "+utilityResult);
+        InvalidateRect(hwnd,nullptr,FALSE);return 0;
     case WM_CREATE:
         g_hwnd = hwnd;
+        if(live) cadence(hwnd);
         return 0;
+    case WM_POWERBROADCAST:
+        if(wp==PBT_APMRESUMEAUTOMATIC||wp==PBT_APMRESUMESUSPEND){
+            nextClock=0;
+            InvalidateRect(hwnd,nullptr,FALSE);
+        }
+        return TRUE;
+    case WM_SIZE:
+        if(live){
+            if(wp==SIZE_MINIMIZED)stopFrames(hwnd);
+            else cadence(hwnd);
+        }
+        break;
     case WM_PAINT:
     {
         PAINTSTRUCT ps; BeginPaint(hwnd, &ps);
-        PaintWindow(hwnd);
+        if(savedUntil&&GetTickCount64()>=savedUntil)savedUntil=0;
+        if(worldNoticeUntil&&GetTickCount64()>=worldNoticeUntil)worldNoticeUntil=0;
+        if(!IsIconic(hwnd))PaintWindow(hwnd);
         EndPaint(hwnd, &ps);
         return 0;
     }
     case WM_ERASEBKGND: return 1;
     case WM_TIMER:
-        if (g_state == 1 || g_checking.load()) InvalidateRect(hwnd, nullptr, FALSE);
+        if(wp==7){
+            if(live && !IsIconic(hwnd) && ((moving()&&(prefs.mill||prefs.energy||prefs.sparks||prefs.lights))||doing||g_checking||g_state==1||skyAnimating||requestedPhase()!=attemptedPhase||GetTickCount64()-lastInput<300||(savedUntil&&GetTickCount64()>=savedUntil)||(worldNoticeUntil&&GetTickCount64()>=worldNoticeUntil))) InvalidateRect(hwnd,nullptr,FALSE);
+            return 0;
+        }
+        if (!live && (g_state == 1 || g_checking.load())) InvalidateRect(hwnd, nullptr, FALSE);
         return 0;
     case WM_NCHITTEST:
     {
@@ -3645,6 +3827,10 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         ScreenToClient(hwnd, &pt);
         RECT rc; GetClientRect(hwnd, &rc);
         Layout L = GetLayout(rc.right, rc.bottom);
+        if(live){
+            float scale=(std::min)(float(rc.right)/gridW,float(rc.bottom)/gridH);
+            return pt.y < (rc.bottom-gridH*scale)/2+90*scale && HitTest(L,pt)<0 ? HTCAPTION : HTCLIENT;
+        }
         if (!InRect(L.content, pt.x, pt.y)) return HTTRANSPARENT;
         if (InRect(L.bMin, pt.x, pt.y) || InRect(L.bClose, pt.x, pt.y)) return HTCLIENT;
         if (pt.x > L.side.X + L.side.Width && pt.y < L.content.Y + S(TOPH)) return HTCAPTION;
@@ -3659,6 +3845,10 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         POINT pt{ GET_X_LPARAM(lp), GET_Y_LPARAM(lp) };
         RECT rc; GetClientRect(hwnd, &rc);
         int h = HitTest(GetLayout(rc.right, rc.bottom), pt);
+        if(pressedAction==LIMIT){
+            slideValue(pressedAction,logicalX(rc,pt.x));
+            InvalidateRect(hwnd,nullptr,FALSE);
+        }
         if (h != g_hover) { g_hover = h; InvalidateRect(hwnd, nullptr, FALSE); }
         return 0;
     }
@@ -3667,14 +3857,111 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
     case WM_SETCURSOR:
         if (LOWORD(lp) == HTCLIENT && g_hover >= 0) { SetCursor(LoadCursorW(nullptr, IDC_HAND)); return TRUE; }
         break;
+    case WM_MOUSEWHEEL:
+        if(live && dialogPage()>=0){
+            scrollLine=std::clamp(scrollLine-(GET_WHEEL_DELTA_WPARAM(wp)>0?1:-1),0,scrollMax);
+            InvalidateRect(hwnd,nullptr,FALSE);return 0;
+        }
+        break;
     case WM_KEYDOWN:
+        if(live && dialogPage()>=0){
+            if(lp & (1LL<<30))return 0;
+            int p=dialogPage();auto list=choices(p);
+            if(wp==VK_UP||wp==VK_DOWN)scrollLine=std::clamp(scrollLine+(wp==VK_UP?-1:1),0,scrollMax);
+            if(doing)return 0;
+            if(p==2&&(wp==VK_LEFT||wp==VK_RIGHT||wp==VK_UP||wp==VK_DOWN)){
+                int step=wp==VK_LEFT||wp==VK_UP?-1:1;
+                if(dropdown){
+                    int n=optionCount(dropdown);
+                    route.focus=OPT0+(route.focus-OPT0+step+n)%n;
+                }else if(route.focus==LIMIT){
+                    draft.limit=std::clamp(draft.limit+step,0,100);feedback=L"Есть несохранённые изменения";
+                }else if(route.focus==PARALLEL||route.focus==RETRIES||route.focus==FPS||route.focus==PHASE){
+                    preferenceAction(hwnd,route.focus);
+                }else preferenceAction(hwnd,TAB_MAIN+(section+step+4)%4);
+                InvalidateRect(hwnd,nullptr,FALSE);return 0;
+            }
+            if(wp==VK_ESCAPE){
+                if(dropdown){route.focus=dropdown;dropdown=0;return 0;}
+                if(p==6||p==7||p==8){
+                    if(!list.empty()){stopClose=false;pushPage(13,D_BACK);}
+                }else if(p==11)PostMessageW(hwnd,WM_CLOSE,0,0);
+                else if(p==9){if(g_upd.installed && g_state!=3)home();else if(!g_upd.error)g_state=0;else pushPage(0,D_HOME);}
+                else goBack();
+            }
+            if(wp==VK_TAB&&!list.empty()){
+                int n=int(list.size()),i=0;
+                while(i<n&&list[i].id!=route.focus)++i;
+                bool prev=(GetKeyState(VK_SHIFT)&0x8000)!=0;
+                route.focus=list[i==n?(prev?n-1:0):(i+n+(prev?-1:1))%n].id;
+            }
+            if(wp==VK_RETURN)for(auto c:list)if(c.id==route.focus){
+                SendMessageW(hwnd,WM_APP+77,c.id,0);return 0;
+            }
+            InvalidateRect(hwnd,nullptr,FALSE);return 0;
+        }
         if (wp == VK_ESCAPE && g_state != 1) { PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }
         break;
+    case WM_CAPTURECHANGED:
+        pressedAction=-1;
+        InvalidateRect(hwnd,nullptr,FALSE);
+        return 0;
+    case WM_APP+77:
+    case WM_LBUTTONUP:
     case WM_LBUTTONDOWN:
     {
         POINT pt{ GET_X_LPARAM(lp), GET_Y_LPARAM(lp) };
         RECT rc; GetClientRect(hwnd, &rc);
         int h = HitTest(GetLayout(rc.right, rc.bottom), pt);
+        int page=live?dialogPage():-1;
+        if(msg==WM_APP+77){
+            h=int(wp);bool valid=false;
+            for(auto c:choices(page))if(c.id==h&&route.focus==h)valid=true;
+            if(!valid)return 0;
+        }else if(msg==WM_LBUTTONUP){
+            int original=pressedAction;pressedAction=-1;
+            if(GetCapture()==hwnd)ReleaseCapture();
+            if(original==LIMIT){slideValue(original,logicalX(rc,pt.x));feedback=L"Есть несохранённые изменения";return 0;}
+            if(original<0 || original!=h || page!=pressedPage)return 0;
+        }else if(live){
+            if(h<0||h==D_PATH){if(dropdown)route.focus=dropdown;dropdown=0;return 0;}
+            if(h==LIMIT){route.focus=h;slideValue(h,logicalX(rc,pt.x));}
+            pressedPage=page;pressedAction=g_hover=h;SetCapture(hwnd);
+            InvalidateRect(hwnd,nullptr,FALSE);return 0;
+        }
+        if(live && h!=BTN_MIN && h!=BTN_CLOSE){
+            if(preferenceAction(hwnd,h))return 0;
+            if(h==FORGE||h==ADVANCED){pushPage(h==FORGE?2:0);return 0;}
+            if(h==D_HOME){home();return 0;}
+            if(h==D_BACK){goBack();stopClose=false;return 0;}
+            if(h==D_LOG||h==D_SETTINGS||h==D_REMOVE||h==D_CLEAN){
+                route.focus=h;
+                pushPage(h==D_LOG?1:h==D_SETTINGS?2:h==D_REMOVE?3:4,D_BACK);return 0;
+            }
+            if(h==D_STOP){stopClose=false;pushPage(13,D_BACK);return 0;}
+            if(h==D_ABORT && page==13){
+                home();
+                if(g_state==1 && CanControlRun()){g_closeAfterCancel=stopClose;SetRunMode(2);}
+                else if(g_checking.load())checkStop=true;
+                stopClose=false;return 0;
+            }
+            if(h==D_ACCEPT && (page==3||page==4)){
+                home();StartWorker(page==3?OP_UNINSTALL:OP_CLEAN,false);return 0;
+            }
+            if(h==MILL||h==D_CHECK||h==D_RETRY){
+                home();g_state=0;showResult=true;StartCheck();return 0;
+            }
+            if(h==BTN_UPDATE||h==BTN_UPDATE_LAUNCHER){pushPage(5);return 0;}
+            if(h==D_APPLY&&page==5){
+                int op=PrimaryBtnId();if(!PrimaryEnabled())return 0;
+                home();
+                if(op==BTN_INSTALL)h=BTN_INSTALL;
+                else if(op==BTN_UPDATE||op==BTN_UPDATE_LAUNCHER){
+                    StartWorker(op==BTN_UPDATE?OP_UPDATE:OP_LAUNCHER,false);return 0;
+                }else return 0;
+            }
+            if(h==BTN_PLAY&&page==10)home();
+        }
         if (h == BTN_MIN) { ShowWindow(hwnd, SW_MINIMIZE); return 0; }
         if (h == BTN_CLOSE) { PostMessageW(hwnd, WM_CLOSE, 0, 0); return 0; }
         if (h == BTN_NAV0 || h == BTN_NAV1 || h == BTN_NAV2) { g_page = h - BTN_NAV0; g_hover = -1; InvalidateRect(hwnd, nullptr, FALSE); return 0; }
@@ -3695,12 +3982,11 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             {
                 int rm = g_runMode.load();
                 if (rm == 2) return 0;                       // уже отменяем
-                if (rm == 1) SetRunMode(0);                  // продолжить
+                if (rm == 1) {resetRate();SetRunMode(0);}                  // продолжить
                 else
                 {
                     SetRunMode(1);                           // пауза
                     for (auto& s : g_streamSpeed) s.store(0);
-                    g_peakAggKBps.store(0);
                 }
                 InvalidateRect(hwnd, nullptr, FALSE);
                 return 0;
@@ -3709,7 +3995,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             {
                 if (g_runMode.load() != 2 && MessageBoxW(hwnd,
                     L"Отменить операцию?\nУже скачанные файлы останутся на месте — при следующем запуске установка продолжится.",
-                    L"Palworld Extended — отмена", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) == IDYES)
+                    L"Palworld Reborn — отмена", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) == IDYES)
                 {
                     SetRunMode(2);
                     InvalidateRect(hwnd, nullptr, FALSE);
@@ -3728,12 +4014,13 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             std::wstring d = BrowseFolder(hwnd, g_gameDir);
             if (!d.empty())
             {
-                if (LooksLikeGameDir(d)) { g_gameDir = d; g_status = L"Готов к установке"; g_state = 0; g_lastMsg.clear(); }
-                else MessageBoxW(hwnd, L"В этой папке нет Palworld.", L"Palworld Extended", MB_ICONWARNING | MB_OK);
+                if (LooksLikeGameDir(d)) { home();prefs.game=g_gameDir=d;persist(hwnd); g_status = L"Готов к установке"; g_state = 0; g_lastMsg.clear(); }
+                else MessageBoxW(hwnd, L"В этой папке нет Palworld.", L"Palworld Reborn", MB_ICONWARNING | MB_OK);
             }
             InvalidateRect(hwnd, nullptr, FALSE);
-            if (!g_gameDir.empty()) StartCheck();
+            if (!g_gameDir.empty() && (!live || route.page==-1)) StartCheck();
         }
+        else if (h == BTN_PLAY) PlayViaSteam(hwnd);
         else if (h == BTN_INSTALL)
         {
             std::wstring payload = JoinPath(g_exeDir, L"payload");
@@ -3742,7 +4029,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             {
                 int r = MessageBoxW(hwnd,
                     L"Установить модпак из интернета? (~1.3 ГБ)",
-                    L"Palworld Extended — установка", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1);
+                    L"Palworld Reborn — установка", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1);
                 if (r == IDYES) StartWorker(OP_ONLINE, false);
                 return 0;
             }
@@ -3750,14 +4037,14 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         }
         else if (h == BTN_UNINSTALL)
         {
-            int r = MessageBoxW(hwnd, L"Удалить модпак из папки игры?", L"Palworld Extended — удаление", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2);
+            int r = MessageBoxW(hwnd, L"Удалить модпак из папки игры?", L"Palworld Reborn — удаление", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2);
             if (r == IDYES) StartWorker(OP_UNINSTALL, false);
         }
         else if (h == BTN_CLEAN)
         {
             int r = MessageBoxW(hwnd,
                 L"Удалить все моды из папки игры?\nИгра вернётся к ванильному состоянию, сохранения не тронутся.",
-                L"Palworld Extended — очистка игры", MB_ICONWARNING | MB_YESNO | MB_DEFBUTTON2);
+                L"Palworld Reborn — очистка игры", MB_ICONWARNING | MB_YESNO | MB_DEFBUTTON2);
             if (r == IDYES) StartWorker(OP_CLEAN, false);
         }
         else if (h == BTN_UPDATE)
@@ -3767,7 +4054,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             {
                 std::wstring msg = L"Обновить сборку модов до v" + g_upd.version + L"?";
                 if (g_upd.modFiles > 0) msg += L"\nФайлов: " + std::to_wstring(g_upd.modFiles) + L", " + FmtSize(g_upd.modBytes) + L".";
-                if (MessageBoxW(hwnd, msg.c_str(), L"Palworld Extended — обновление сборки", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1) == IDYES)
+                if (MessageBoxW(hwnd, msg.c_str(), L"Palworld Reborn — обновление сборки", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1) == IDYES)
                     StartWorker(OP_UPDATE, false);
             }
             else StartCheck();
@@ -3784,7 +4071,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
                     msg += L"\n\nСначала обновится лаунчер, а затем новая версия сама докачает файлы сборки до v" + g_upd.version + L":\n" + std::to_wstring(g_upd.modFiles) + L" файлов, " + FmtSize(g_upd.modBytes) + L".\nЛаунчер закроется и откроется заново уже новой версии.";
                 else
                     msg += L"\n\nСборка модов уже актуальна — лаунчер обновится и откроется заново.";
-                if (MessageBoxW(hwnd, msg.c_str(), L"Palworld Extended — обновление", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1) == IDYES)
+                if (MessageBoxW(hwnd, msg.c_str(), L"Palworld Reborn — обновление", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON1) == IDYES)
                     StartWorker(OP_LAUNCHER, false);
             }
             else StartCheck();
@@ -3804,16 +4091,33 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
                 if (m->total >= 0) { g_done = m->done; g_total = m->total; }
             }
             delete m;
-            InvalidateRect(hwnd, nullptr, FALSE);
+            if(!live)InvalidateRect(hwnd, nullptr, FALSE);
         }
         return 0;
     }
     case WM_APP_UPD:
+        if(g_checkThread.joinable())g_checkThread.join();
+        g_upd=std::move(pendingCheck);
+        if(checkStop.exchange(false)){g_upd.error=true;g_upd.err=L"Проверка остановлена.";}
+        g_checking=false;
+        if(g_upd.error)Log(L"Проверка: "+g_upd.err);
+        else Log(L"Проверка завершена. Версия "+g_upd.version+L", файлов к загрузке: "+std::to_wstring(g_upd.files));
+        if(live && g_state!=1){
+            if(route.page==13){home();stopClose=false;}
+            if(showResult && g_upd.error && g_upd.installed && g_state!=3)navigate(9);
+            if(showResult && !g_upd.error && g_state!=3 && !g_gameDir.empty()){
+                int action=PrimaryBtnId();
+                if(action==BTN_PLAY)navigate(10);
+                else if(action>=0)navigate(5);
+            }
+            showResult=false;
+        }
         if (g_state != 1) KillTimer(hwnd, 1);
         InvalidateRect(hwnd, nullptr, FALSE);
         return 0;
     case WM_APP_DONE:
     {
+        if(live){home();stopClose=false;}
         auto* r = (WorkerResult*)lp;
         KillTimer(hwnd, 1);
         SetRunMode(0);
@@ -3839,15 +4143,14 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             g_done = 0; g_total = 0;
             g_progInfo.clear();
             InvalidateRect(hwnd, nullptr, FALSE);
-            MessageBoxW(hwnd, r->msg.c_str(), (L"Palworld Extended — " + r->title).c_str(), (r->ok ? MB_ICONINFORMATION : MB_ICONERROR) | MB_OK);
-            bool relaunch = r->ok && (g_lastOp == OP_LAUNCHER || (g_lastOp == OP_UPDATE && g_pendingLauncherUpdate));
+            if(live && r->ok && g_lastOp!=OP_CLEAN && g_lastOp!=OP_UNINSTALL)showResult=true;
+            if(!live || (r->ok && (g_lastOp==OP_CLEAN || g_lastOp==OP_UNINSTALL))) MessageBoxW(hwnd, r->msg.c_str(), (L"Palworld Reborn — " + r->title).c_str(), (r->ok ? MB_ICONINFORMATION : MB_ICONERROR) | MB_OK);
+            bool relaunch = r->ok && g_pendingLauncherUpdate;
             delete r;
             if (relaunch)
             {
                 // новая версия лаунчера применится при выходе; перезапускаемся уже с ней
                 // и сразу продолжаем обновление файлов сборки (/autoupdate): лаунчер всегда обновляется первым.
-                g_relaunchAfterUpdate = true;
-                g_relaunchAutoUpdate = true;
                 DestroyWindow(hwnd);
                 return 0;
             }
@@ -3857,12 +4160,16 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         return 0;
     }
     case WM_CLOSE:
+        if(live && g_state==1 && CanControlRun() && g_runMode.load()!=2){
+            if(route.page!=13)pushPage(13,D_BACK);
+            stopClose=true;return 0;
+        }
         if (g_state == 1)
         {
             // во время работы крестик предлагает отменить операцию и закрыть лаунчер
             if (CanControlRun() && g_runMode.load() != 2 &&
                 MessageBoxW(hwnd, L"Идёт операция. Отменить её и закрыть лаунчер?\nУже скачанные файлы останутся на месте.",
-                    L"Palworld Extended", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) == IDYES)
+                    L"Palworld Reborn", MB_ICONQUESTION | MB_YESNO | MB_DEFBUTTON2) == IDYES)
             {
                 g_closeAfterCancel = true;
                 SetRunMode(2);
@@ -3873,6 +4180,8 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         DestroyWindow(hwnd);
         return 0;
     case WM_DESTROY:
+        stopFrames(hwnd);
+        paintSurface.reset();
         PostQuitMessage(0);
         return 0;
     }
@@ -3936,8 +4245,12 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
     }
     InitLogPath(a.log);
 
+    dataRoot=storeDir();
     if (a.quiet)
     {
+        winrt::init_apartment();
+        preferenceFile(false);
+        rateLimit=prefs.limit;retryCount=prefs.retries;
         // тихий режим (тесты/автоматизация): без окна, код возврата 0/1
         HANDLE hOut0 = GetStdHandle(STD_OUTPUT_HANDLE);
         bool haveOut = (hOut0 != nullptr && hOut0 != INVALID_HANDLE_VALUE);
@@ -3969,21 +4282,24 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
         if (a.launcher)
         {
             r = DoLauncherUpdate(g_exeDir, a.game, rep);
-            if (r.ok) ApplyPendingLauncherUpdate();
         }
-        else if (a.update)
+        else if (a.update || a.autoupdate)
         {
             r = DoUpdate(g_exeDir, a.game, rep);
-            if (r.ok) ApplyPendingLauncherUpdate();
         }
         else if (a.online)
         {
             r = DoOnlineInstall(g_exeDir, a.game, rep);
-            if (r.ok) ApplyPendingLauncherUpdate();
         }
         else if (a.clean) r = DoClean(g_exeDir, a.game, rep);
         else if (a.uninstall) r = DoUninstall(g_exeDir, a.game, rep);
         else r = DoInstall(g_exeDir, payload, a.game, rep);
+        bool replacing=r.ok && g_pendingLauncherUpdate;
+        if(replacing && ApplyPendingLauncherUpdate(false)){
+            r.title=L"Лаунчер обновлён";
+            r.msg=L"Новая версия установлена. Автозапуск в тихом режиме отключён.";
+        }else if(replacing)
+            r={false,false,L"Ошибка замены лаунчера",L"Подробности в журнале установки."};
         OutLine(r.ok ? "RESULT OK" : "RESULT FAIL");
         OutLine(WideToUtf8(r.title + L"\n" + r.msg));
         return r.ok ? 0 : 1;
@@ -3993,6 +4309,8 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
     CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
     GdiplusStartupInput gi; ULONG_PTR gtok = 0;
     GdiplusStartup(&gtok, &gi, nullptr);
+    live=loadScene();
+
 
     UINT dpi = 96;
     {
@@ -4007,7 +4325,20 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
         if (hi) { g_iconBmp = Bitmap::FromHICON(hi); DestroyIcon(hi); }
     }
 
-    g_gameDir = FindPalworld(a.game);
+    dataRoot=storeDir();
+    if(!preferenceFile(false))Log(L"Предупреждение: ошибка чтения launcher.json, применены стандартные параметры.");
+    rateLimit=prefs.limit;retryCount=prefs.retries;
+    if((a.autoupdate || a.elevated) && !a.game.empty()){
+        // Do not redirect an interrupted update to another Steam library.
+        g_gameDir=CleanPath(a.game);
+        if(!LooksLikeGameDir(g_gameDir)){
+            Log(L"Автообновление остановлено: исходная папка игры недоступна.");
+            g_gameDir.clear();
+        }
+    }else g_gameDir = FindPalworld(a.game.empty()?prefs.game:a.game);
+    if(!dataRoot.empty()&&!FileExistsL(JoinPath(dataRoot,L"launcher.json"))){
+        prefs.game=g_gameDir;preferenceFile(true);
+    }
     if (a.launcher) g_autoOp = OP_LAUNCHER;
     else if (a.update || a.autoupdate) g_autoOp = OP_UPDATE;
     else if (a.online) g_autoOp = OP_ONLINE;
@@ -4015,7 +4346,7 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
     else if (a.uninstall) g_autoOp = OP_UNINSTALL;
     else g_autoOp = OP_INSTALL;
     if ((a.install || a.uninstall || a.clean || a.update || a.online || a.launcher || a.autoupdate) && !g_gameDir.empty()) g_autoStart = true;
-    if (a.autoupdate) Log(L"Автопродолжение после обновления лаунчера: сразу обновляю файлы сборки.");
+    if (a.autoupdate && g_autoStart) Log(L"Автопродолжение после обновления лаунчера: сразу обновляю файлы сборки.");
     Log(std::wstring(L"PWE_Setup v") + kAppVersion + L" запущен. Репозиторий обновлений: " + g_repoBase);
     if (g_gameDir.empty()) Log(L"Palworld не найден автоматически — выбери папку игры кнопкой «Обзор…».");
     else Log(L"Папка игры: " + g_gameDir);
@@ -4033,15 +4364,25 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
     RegisterClassExW(&wc);
 
     int W = (int)((CW + 2 * SHADOW) * g_scale), H = (int)((CH + 2 * SHADOW) * g_scale);
+    if(live){
+        RECT work{};SystemParametersInfoW(SPI_GETWORKAREA,0,&work,0);
+        if(work.right>work.left)W=(std::min)(W,(std::min)(int(work.right-work.left),int((work.bottom-work.top)*float(gridW)/gridH)));
+        H=int(W*float(gridH)/gridW+.5f);
+    }
     int sx = (GetSystemMetrics(SM_CXSCREEN) - W) / 2, sy = (GetSystemMetrics(SM_CYSCREEN) - H) / 2;
-    HWND hwnd = CreateWindowExW(WS_EX_LAYERED | WS_EX_APPWINDOW, kClassName, L"Palworld Extended", WS_POPUP, sx, sy, W, H, nullptr, nullptr, hInst, nullptr);
+    HWND hwnd = CreateWindowExW(WS_EX_LAYERED | WS_EX_APPWINDOW, kClassName, L"Palworld Reborn", WS_POPUP, sx, sy, W, H, nullptr, nullptr, hInst, nullptr);
     if (!hwnd) return 1;
     PaintWindow(hwnd);
     ShowWindow(hwnd, SW_SHOW);
     UpdateWindow(hwnd);
 
-    DeleteFileW(LPth(ExePath() + L".old").c_str());
-    StartCheck();
+    if(prefs.startup && !g_autoStart)StartCheck();
+    else {
+        ReadInstalledForOfflinePlay(g_upd,g_gameDir);
+        g_upd.done=true;
+        g_upd.modAvailable=!g_upd.installed;
+        InvalidateRect(hwnd,nullptr,FALSE);
+    }
     if (g_autoStart)
     {
         // запуск от администратора после UAC: сразу начинаем операцию
@@ -4049,21 +4390,28 @@ int WINAPI wWinMain(HINSTANCE hInst, HINSTANCE, PWSTR, int)
     }
 
     MSG msg;
-    while (GetMessageW(&msg, nullptr, 0, 0))
+    if(live){
+        frameClock=CreateWaitableTimerExW(nullptr,nullptr,CREATE_WAITABLE_TIMER_HIGH_RESOLUTION,TIMER_MODIFY_STATE|SYNCHRONIZE);
+        cadence(hwnd);
+    }
+    while (nextMessage(hwnd,msg))
     {
         if (msg.message == WM_APP + 3)
         {
-            StartWorker(g_autoOp, true);
+            StartWorker(g_autoOp, a.elevated, a.autoupdate && g_autoOp==OP_UPDATE);
             continue;
         }
         TranslateMessage(&msg);
         DispatchMessageW(&msg);
     }
+    if(frameClock){CloseHandle(frameClock);frameClock=nullptr;}
+    finishUtility=true;if(utility.joinable())utility.join();
     if (g_worker.joinable()) g_worker.join();
     if (g_checkThread.joinable()) g_checkThread.join();
-    ApplyPendingLauncherUpdate();
+    bool applied=ApplyPendingLauncherUpdate(true);
     if (g_iconBmp) { delete g_iconBmp; g_iconBmp = nullptr; }
+    releaseScene();
     GdiplusShutdown(gtok);
     CoUninitialize();
-    return 0;
+    return applied?0:1;
 }
