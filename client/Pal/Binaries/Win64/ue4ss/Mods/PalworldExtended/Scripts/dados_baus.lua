@@ -1,5 +1,32 @@
 -- gerado pelo launcher: baus do mundo por nivel (nao edite)
 return {
+  -- W6 candidate branch: exact server lottery keys, not display names or coordinates.
+  -- "terminal" protects native keys that mundo.lua can also target via endgame remapping.
+  regionalW6 = {
+    Grass01={"grass",1}, Grass02={"grass",2},
+    Forest01={"forest",1}, Forest02={"forest",2},
+    Desert01={"desert",1}, Desert02={"desert",2},
+    Volcano01={"volcano",1}, Volcano02={"volcano",2},
+    Snow01={"snow",1}, Snow02={"snow",2},
+    Sakurajima_Treasure={"sakura",1,true}, Sakurajima02={"sakura",2,true},
+    DarkIsland_Treasure={"dark",1,true}, DarkIsland02={"dark",2,true},
+    SkyIsland_Treasure={"sky",1,true}, SkyIsland02={"sky",2,true},
+    Yakushima_Treasure={"yakushima",1,true}, Yakushima02={"yakushima",2,true},
+    WorldTree_Treasure={"worldtree",1,true},
+  },
+  regionalW6Items = {
+    grass={{"Wool",70,1,2,2,3},{"Leather",25,1,1,1,2},{"Honey",5,1,1,1,1}},
+    forest={{"Bone",70,1,2,2,3},{"Venom",25,1,1,1,2},{"Mushroom",5,1,1,1,1}},
+    desert={{"Sulfur",70,1,2,2,3},{"PalOil",25,1,1,1,2},{"Coal",5,1,1,1,1}},
+    volcano={{"FireOrgan",70,1,2,2,3},{"Coal",25,1,1,1,2},{"Sulfur",5,1,1,1,1}},
+    snow={{"IceOrgan",70,1,2,2,3},{"Quartz",25,1,1,1,2},{"PalOil",5,1,1,1,1}},
+    sakura={{"Mushroom",70,1,2,2,3},{"CrudeOil",25,1,1,1,1},{"PoisonMushroom",5,1,1,1,1}},
+    dark={{"Chromium",70,1,1,1,1},{"Coal",25,1,1,1,2},{"Pal_crystal_S",5,1,1,1,1}},
+    sky={{"ElectricOrgan",70,1,2,2,3},{"PalFluid",25,1,1,1,2},{"RainbowCrystal",5,1,1,1,1}},
+    yakushima={{"PalFluid",70,1,2,2,3},{"Meat_LazyCatfish",25,1,1,1,2},{"Meat_SwordCutlassFish",5,1,1,1,1}},
+    worldtree={{"Quartz",74,1,2,2,3},{"ElectricOrgan",26,1,1,1,2}},
+  },
+
   originais = {
   ["AffectionFruit_01"] = true,
   ["AncientParts2"] = true,

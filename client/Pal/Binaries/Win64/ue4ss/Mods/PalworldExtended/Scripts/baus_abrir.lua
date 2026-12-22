@@ -271,6 +271,82 @@ local function bauDeMasmorra(modelo, ator)
     local z = zDoBau(modelo, ator)
     return z ~= nil and z < DENTRO_Z_BAU
 end
+-- Server-only open-time region identity. The old reflection's first lottery hit is
+-- not authority; use explicit exact fields and reject conflicts. No map guessing.
+local function regiaoDoBau(modelo, ator, lot, campo, tipo, grau, elemental, camp, tes)
+    if elemental or camp or tes or (tipo and tipo ~= "W") or not grau or grau < 1 or grau > 6 then return end
+    local mid = txtBau(P.safe(function()return modelo:GetMapObjectId()end))
+    if mid ~= "TreasureBox" and mid ~= "TreasureBox_RequiredLongHold" then return end
+    local z = zDoBau(modelo, ator)
+    if not z or z < DENTRO_Z_BAU or bauDeMasmorra(modelo, ator) then return end
+    local original,current
+    if P.mundo and type(P.mundo.chestOriginalLottery)=="function" then
+        local authOk,tag,after,rejected=pcall(P.mundo.chestOriginalLottery,modelo,ator)
+        if not authOk or rejected then return end -- do not fall back on a known conflicting tag
+        original,current=tag,after
+    end
+    if original and not DB.regionalW6[original] then return end
+    local key
+    local function agree(v)
+        if v==nil or v=="" or v=="None" then return true end
+        if original then return v==original or v==current end
+        if not DB.regionalW6[v] or (key and key~=v) then return false end
+        key=v
+        return true
+    end
+    for _,obj in ipairs({modelo, ator or modelo}) do
+        if P.valid(obj) then
+            if not agree(txtBau(P.safe(function()return obj.CachedFieldLotteryName end))) then return end
+            if not agree(txtBau(P.safe(function()return obj.FieldLotteryName end))) then return end
+        end
+    end
+    -- Do not promote the existing fuzzy reflection alone into a trusted region.
+    if not original and not key then return end
+    if not agree(lot) or not agree(campo) then return end
+    key=original or key
+    local cfg=DB.regionalW6[key]
+    -- These terminal names are also outputs of mundo.lua's endgame remapper.
+    -- No verified original-spawner association exists yet. Leave them unchanged
+    -- whenever that remapper can run; do not infer geography from the final key.
+    if cfg[3] and not original then
+        local limit=tonumber(P.M and P.M.config and P.M.config.endgame)
+        if not limit or limit<255 then return end
+    end
+    return cfg
+end
+
+-- Evaluate the actual table used for this opening, not only the draft-generation snapshot.
+local function equivalentSlots(g)
+    local a,b=g[5],g[6]
+    if type(a)~="table" or type(b)~="table" or #a==0 or #a~=#b then return false end
+    local hasBP=false
+    for i,x in ipairs(a) do
+        local y=b[i]
+        if type(x)~="table" or type(y)~="table" or x[5]~=5 or y[5]~=6 then return false end
+        for j=1,4 do if x[j]~=y[j] then return false end end
+        if type(x[1])~="string" or type(x[4])~="number" or x[4]<0 or x[4]~=x[4] then return false end
+        if x[4]>0 then
+            if not x[1]:find("^Blueprint_") then return false end
+            hasBP=true
+        end
+    end
+    return hasBP
+end
+-- Original blueprint gate, currencies and slot priority are resolved first.
+-- If an item was already finalized for slot 6, this can only replace that one.
+local function regionalW6Pick(entry, nSlots, nPlanned, cfg, grau, rng)
+    if not entry or nSlots<nPlanned or not cfg or type(entry.id)~="string"
+        or not entry.id:find("^Blueprint_") then return end
+    local list = DB.regionalW6Items[cfg[1]]
+    if not list then return end
+    if rng() >= 0.25 then return end
+    local k = rng()*100
+    local high=cfg[2]==2 or grau>=4
+    for _,v in ipairs(list) do
+        k=k-v[2]
+        if k<0 then return v[1],rng(high and v[5] or v[3], high and v[6] or v[4]) end
+    end
+end
 local function xpBau(modelo, ator)
     local M = P.maestria
     if not (M and M.xp) then return end
@@ -399,6 +475,7 @@ local function refazer(modelo, origem, ator)
     local antes = nLog < 6 and conteudo(cont) or nil
     -- sorteio de cada slot da tabela
     local res = {}
+    local regionalEntry
     for _, slot in ipairs(G.ordem) do
         local e = sortearSlot(G.g[slot])
         if e and slot >= 5 and e[1]:find("^Blueprint_") then      -- diagrama lendario: chance pelo grau do bau e pela dificuldade
@@ -422,6 +499,7 @@ local function refazer(modelo, origem, ator)
                 elseif pr == 2 then pr = 4 end
             end
             res[#res + 1] = { id = e[1], q = math.max(1, math.floor(q * m + 0.5)), p = pr }
+            if slot == 6 and e[1]:find("^Blueprint_") then regionalEntry=res[#res] end
         end
     end
     if camp and DB.mapas then                                              -- acampamento: sempre vem um mapa do tesouro (lendario +1% por tier)
@@ -438,10 +516,25 @@ local function refazer(modelo, origem, ator)
     local ex = tes and (DB.tesouroExtra or {})[campo]
     if ex then res[#res + 1] = { id = ex[1], q = ex[2], p = 0 } end        -- raro: passive reroll; lendario: passive enhancer
     table.sort(res, function(a, b) return a.p < b.p end)
+    local regionalItem, regionalCount
+    if regionalEntry and nSlots>=#res and equivalentSlots(G.g) then
+        local rok, reg = pcall(regiaoDoBau,modelo,ator,lot,campo,tipo,grau,elemental,camp,tes)
+        if rok and reg then regionalItem,regionalCount=regionalW6Pick(regionalEntry,nSlots,#res,reg,grau,math.random) end
+    end
     local ok = true
     for i = 1, math.min(nSlots, #res) do
         local sl = P.safe(function() return arr[i] end)
-        if sl then ok = escreverSlot(sl, res[i].id, res[i].q) and ok end
+        if sl then
+            local wrote
+            if regionalItem and res[i]==regionalEntry then
+                -- No currency/mastery multiplier on materials. Preserve the stock blueprint
+                -- if the native setter rejects the regional item; every other slot is unchanged.
+                local completed, accepted=pcall(escreverSlot,sl,regionalItem,regionalCount)
+                wrote=completed and accepted and P.num(P.safe(function() return sl:GetStackCount() end))==regionalCount
+            end
+            if not wrote then wrote=escreverSlot(sl,res[i].id,res[i].q) end
+            ok=wrote and ok
+        end
     end
     if antes then
         nLog = nLog + 1

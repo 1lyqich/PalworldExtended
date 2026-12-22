@@ -500,8 +500,103 @@ local function campTick()
     end
     campFila = resto
 end
+-- An instance association, not nearest-spawner geography. Snapshot before lootFinal.
+-- Only native single-lottery world treasure spawners; weak UObject references.
+local chestProvSlots=setmetatable({}, {__mode="v"})
+local chestProvMeta=setmetatable({}, {__mode="k"})
+local chestProvById={}
+local chestProvByAddress={}
+local chestProvAtIndex={}
+local chestProvNext=0
+local chestProvCursor=0
+P.aoTrocar(chestProvSlots,chestProvMeta,chestProvById,chestProvAtIndex,chestProvByAddress)
+local function lootGuid(v)
+    if not v then return end
+    local ok,a,b,c,d=pcall(function()
+        return P.num(v.A),P.num(v.B),P.num(v.C),P.num(v.D)
+    end)
+    if not ok or not(a and b and c and d) or (a==0 and b==0 and c==0 and d==0) then return end
+    if a%1~=0 or b%1~=0 or c%1~=0 or d%1~=0 then return end
+    return table.concat({a,b,c,d},":")
+end
+local function spField(sp) return P.safe(function()return sp.FieldLotteryName.Key:ToString()end) end
+local function spSpawnedId(sp) return lootGuid(P.safe(function()return sp.SpawnedMapObjectInstanceId end)) end
+local function clearProv(meta)
+    if meta and meta.id and chestProvById[meta.id]==meta then chestProvById[meta.id]=nil end
+end
+local function stampProv(sp,allowNew)
+    local meta=chestProvMeta[sp]
+    if meta and chestProvAtIndex[meta.idx]~=meta then chestProvMeta[sp]=nil;meta=nil end
+    local address=P.safe(function()return sp:GetAddress() end)
+    if type(address)~="number" or address<=0 or address%1~=0 then address=nil end
+    if not meta and address then
+        local prevMeta=chestProvByAddress[address]
+        local prev=prevMeta and chestProvSlots[prevMeta.idx]
+        local sid=spSpawnedId(sp)
+        -- Lua table keys use wrapper identity even when two UE handles wrap the same spawner.
+        -- Require the same native address and current nonzero spawned instance GUID.
+        if prevMeta and sid and sid==prevMeta.id and P.valid(prev)
+            and P.safe(function()return prev:GetAddress()end)==address and spSpawnedId(prev)==sid then
+            meta=prevMeta;chestProvSlots[meta.idx]=sp;chestProvMeta[sp]=meta
+        end
+    end
+    if not meta then
+        if not allowNew or P.safe(function()return sp.bLotteryByMultiTreasureBoxLotteryParameters end)~=false then return end
+        local objId=P.safe(function()return sp.SpawnMapObjectId.Key:ToString()end)
+            or P.safe(function()return sp.SpawnMapObjectId:ToString()end)
+        if objId~="TreasureBox" and objId~="TreasureBox_RequiredLongHold" then return end
+        local field=spField(sp)
+        if type(field)~="string" or not field:match("^[%a][%w_]*$") or field=="None" then return end
+        chestProvNext=chestProvNext%4096+1
+        local removed=chestProvSlots[chestProvNext]
+        local evicted=chestProvAtIndex[chestProvNext]
+        if evicted and evicted.address and chestProvByAddress[evicted.address]==evicted then chestProvByAddress[evicted.address]=nil end
+        clearProv(evicted)
+        if removed then chestProvMeta[removed]=nil end
+        chestProvSlots[chestProvNext]=sp
+        meta={idx=chestProvNext,original=field,address=address}
+        if address then chestProvByAddress[address]=meta end
+        chestProvMeta[sp]=meta
+        chestProvAtIndex[chestProvNext]=meta
+    end
+    local id=spSpawnedId(sp)
+    if meta.id~=id then clearProv(meta);meta.id=id end
+    if not id then return end
+    local old=chestProvById[id]
+    if old and old~=meta then
+        local prev=chestProvSlots[old.idx]
+        if P.valid(prev) and chestProvMeta[prev]==old and spSpawnedId(prev)==id then
+            -- Two live claims for one object: never resolve either.
+            old.conflict=true; meta.conflict=true; return
+        end
+    end
+    if not meta.conflict then chestProvById[id]=meta end
+end
+function W.chestOriginalLottery(modelo,ator)
+    local idM=P.valid(modelo) and lootGuid(P.safe(function()return modelo.ModelInstanceId end))
+    local idA=P.valid(ator) and lootGuid(P.safe(function()return ator.ModelInstanceId end))
+    if idM and idA and idM~=idA then return nil,nil,true end
+    local id=idM or idA
+    local meta=id and chestProvById[id]
+    if not meta then return end -- no association; explicit nonterminal tags may still be considered
+    local sp=not meta.conflict and chestProvSlots[meta.idx]
+    if not P.valid(sp) or chestProvMeta[sp]~=meta or spSpawnedId(sp)~=id then return nil,nil,true end
+    local current=spField(sp)
+    if type(current)~="string" or not current:match("^[%a][%w_]*$") or current=="None" then return nil,nil,true end
+    return meta.original,current
+end
+local function refreshChestProvenance()
+    if chestProvNext==0 then return end
+    -- Six existing tracked spawners per established queue tick; no FindAllOf.
+    for _=1,6 do
+        chestProvCursor=chestProvCursor%4096+1
+        local sp=chestProvSlots[chestProvCursor]
+        if P.valid(sp) then stampProv(sp,false) end
+    end
+end
 local function ajustarBau(sp, final)
         if P.valid(sp) then
+            pcall(stampProv,sp,true)  -- before mutating FieldLotteryName
             local alvoMin = (C.reaparecer or 0) > 0 and C.reaparecer or nil
             local nomeLoot = P.safe(function() return sp.FieldLotteryName.Key:ToString() end)
             if type(nomeLoot) == "string" and nomeLoot:find("^Oilrig") then   -- oil rigs voltam em 15 min (ou menos, se a dificuldade pedir)
@@ -535,6 +630,7 @@ local function baus(Pl)
     bauFinal = final
 end
 local function bausFila(Pl)
+    pcall(refreshChestProvenance)
     pcall(campTick)
     if #bauFila == 0 then return end
     local final = Pl and Pl > (C.endgame or 999)
