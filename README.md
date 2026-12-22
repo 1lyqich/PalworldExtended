@@ -4,9 +4,9 @@
 
 **Собери отряд, защити базу и открой новые образы в Palworld.**
 
-[![Скачать лаунчер для Windows](assets/reborn-download.svg)](https://github.com/1lyqich/PalworldExtended/releases/latest/download/PWE_Setup.exe)
+[![Скачать лаунчер для Windows](assets/reborn-download.svg)](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.28/PWE_Setup.exe)
 
-**[Что нового в 2.3.28](https://github.com/1lyqich/PalworldExtended/releases/latest)**　 · 　[Офлайн-установка](#offline)　 · 　[Помощь](#help)
+**[Что нового в 2.3.29](https://github.com/1lyqich/PalworldExtended/releases/latest)**　 · 　[Офлайн-установка](#offline)　 · 　[Помощь](#help)
 
 <sub>Windows 10/11 x64　 · 　Steam　 · 　Palworld (Steam)</sub>
 
@@ -18,7 +18,7 @@
 2. Запусти [PWE_Setup.exe](https://raw.githubusercontent.com/1lyqich/PalworldExtended/main/dist/PWE_Setup.exe) и проверь путь к игре в Steam.
 3. Нажми **Установить** или **Обновить**. Запусти игру, войди в мир и нажми <kbd>F10</kbd>.
 
-> **Лаунчер 2.3.11 устанавливает сборку 2.3.28.** Если лаунчер уже установлен, достаточно проверить обновления у мельницы. Очищать папку игры не нужно.
+> **Лаунчер 2.3.11 устанавливает сборку 2.3.29.** Если лаунчер уже установлен, достаточно проверить обновления у мельницы. Очищать папку игры не нужно.
 
 ## Твой отряд
 
@@ -71,7 +71,7 @@
 
 <a id="offline"></a>
 
-Последний автономный комплект — 2.3.22. Для сборки 2.3.28 используй обновление в лаунчере. Для автономной 2.3.22 скачай все три архива — [часть 1](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.22/Reborn_6044_part1.zip), [часть 2](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.22/Reborn_6044_part2.zip), [часть 3](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.22/Reborn_6044_part3.zip). Распакуй их в одну папку без отдельных подпапок для каждой части и запусти PWE_Setup.exe рядом с папкой payload. В архивах Source code от GitHub игровых паков нет. Полного офлайн-архива 2.3.28 нет: для обновления после установки 2.3.22 нужен интернет.
+Последний автономный комплект — 2.3.22. Для сборки 2.3.29 используй обновление в лаунчере. Для автономной 2.3.22 скачай все три архива — [часть 1](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.22/Reborn_6044_part1.zip), [часть 2](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.22/Reborn_6044_part2.zip), [часть 3](https://github.com/1lyqich/PalworldExtended/releases/download/v2.3.22/Reborn_6044_part3.zip). Распакуй их в одну папку без отдельных подпапок для каждой части и запусти PWE_Setup.exe рядом с папкой payload. В архивах Source code от GitHub игровых паков нет. Полного офлайн-архива 2.3.29 нет: для обновления после установки 2.3.22 нужен интернет.
 
 </details>
 
