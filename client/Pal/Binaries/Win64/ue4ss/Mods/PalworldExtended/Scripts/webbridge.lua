@@ -595,7 +595,17 @@ local function questByToken(v)
 end
 B.acoes.questDeliverId = function(v)
     local Q, q = questByToken(v)
-    if Q and (q.item or q.tipo == "mercado") then pcall(Q.entregar, q) end
+    if not (Q and (q.item or q.tipo == "mercado")) then return end
+    local ok, result, _, status = pcall(Q.entregar, q)
+    if q.tipo ~= "coletor" or q.esp or not P.avisoAzul then return end
+    local ru = P.cfg and P.cfg.idioma == "ru"
+    if ok and result == false and status == "collector_not_queued" then
+        P.avisoAzul(ru and "Запрос на сдачу не удалось отправить. Проверьте соединение с сервером."
+            or "Could not send the collector turn-in request. Check the server connection.", 8)
+    elseif not ok and P.servcmd and P.servcmd.clienteRemoto and P.servcmd.clienteRemoto() == true then
+        P.avisoAzul(ru and "Отправка не подтверждена. Проверьте задание и инвентарь перед повторной сдачей."
+            or "Could not confirm dispatch. Check the quest and inventory before another turn-in.", 10)
+    end
 end
 B.acoes.questAbandonId = function(v)
     local Q, q = questByToken(v)

@@ -1213,7 +1213,7 @@ end
 function Q.entregar(q)
     if ehCliente() then
         if pedirServidor("deliver", q.n) then return true end
-        return false, "server not reachable"
+        return false, "server not reachable", q.tipo == "coletor" and not q.esp and "collector_not_queued" or nil
     end
     if q.tipo == "mercado" then
         if (q.prog or 0) < q.alvo then return false, string.format("capture %d more %s first", q.alvo - (q.prog or 0), q.nome) end
