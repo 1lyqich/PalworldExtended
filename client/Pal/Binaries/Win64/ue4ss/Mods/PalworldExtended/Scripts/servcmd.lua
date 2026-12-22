@@ -286,6 +286,143 @@ local function executar(cmd, resto, origem)
     return "comando desconhecido: " .. cmd
 end
 
+-- Collector route writes are deliberately excluded from the network servcmd dispatcher.
+-- Only this direct same-PC filesystem channel can change the world policy.
+local COL_LOCAL = BR and (BR .. "colroute_host.txt") or nil
+local colGrupos = { "food", "raw", "proc", "consume", "ammo", "equip", "key", "other" }
+local colPermitido = { nearest=true, guild=true, chest=true, feed=true, player=true, off=true }
+local colRemote, colPending, colReply
+local colSeq = 0
+local function colWorld()
+    local x = P.saveId and P.saveId()
+    if type(x) == "string" and x ~= "padrao" and #x <= 64 and x:match("^[%w_%-]+$") then return x end
+end
+local function colText(en, ru)
+    return P.cfg and P.cfg.idioma == "ru" and ru or en
+end
+local function colNotice(en, ru)
+    if P.aviso then pcall(P.aviso,colText(en,ru),4) end
+end
+local function colEncode(p)
+    local seq = {}
+    for i, g in ipairs(colGrupos) do seq[i] = p.routes[g] end
+    return table.concat({p.version,p.world,p.rev,table.concat(seq,",")},":")
+end
+local function colDecode(s)
+    if type(s) ~= "string" or #s > 220 then return nil end
+    local world, revStr, text = s:match("^1:([%w_%-]+):(%d+):([%w,]+)$")
+    local rev = tonumber(revStr)
+    if not world or #world > 64 or not rev or math.type(rev) ~= "integer" or rev > 2147483647 then return nil end
+    local p, n = {version=1,world=world,rev=rev,routes={}},0
+    for d in text:gmatch("[^,]+") do
+        n=n+1
+        if not colGrupos[n] or not colPermitido[d] then return nil end
+        p.routes[colGrupos[n]]=d
+    end
+    if n ~= #colGrupos or colEncode(p) ~= s then return nil end
+    return p
+end
+local function colFresh(t)
+    return math.type(t) == "integer" and math.abs(os.time()-t) <= 8
+end
+function SC.publicarRotas()
+    if not SC.dedicado then return nil end
+    local c = P.coletor
+    local p = c and c.perfilRotasServidor and c.perfilRotasServidor()
+    return p and colEncode(p) or nil
+end
+function SC.receberRotas(payload, t)
+    if SC.dedicado or SC.autoridade() ~= false or not colFresh(t) then return end
+    local p = colDecode(payload)
+    if not p or p.world ~= colWorld() then colRemote=nil;return end
+    if colRemote and colRemote.gen==P.geracao and (t<colRemote.t or p.rev<colRemote.p.rev) then return end
+    colRemote={p=p,t=t,gen=P.geracao}
+end
+function SC.rotasConfirmadas()
+    if SC.autoridade() ~= false then return nil end
+    local w=colWorld()
+    if not w then return nil end
+    if COL_LOCAL and SC.servidorVivo() then
+        local state=SC.estadoSrv()
+        local direct=state and colDecode(state.colroutes)
+        if direct and direct.world==w and colFresh(tonumber(state.t)) then return direct, true, state.colrouteack end
+    end
+    local c=colRemote
+    if c and c.gen==P.geracao and colFresh(c.t) and c.p.world==w then return c.p, false end
+    return nil
+end
+function SC.editarRotas(grupo)
+    local p, direct = SC.rotasConfirmadas()
+    if not p then
+        colNotice("Server has not confirmed support for collector routes.","Сервер не подтвердил поддержку маршрутов Коллекционера.")
+        return false
+    end
+    if not direct or not SC.souDono() or not COL_LOCAL then
+        colNotice("Read only: routes are set by the host on the server computer.","Только просмотр: маршруты меняет хозяин на компьютере сервера.")
+        return false
+    end
+    if colPending and colPending.gen==P.geracao and os.time()-colPending.t<=10 then return false end
+    if ler(COL_LOCAL) ~= nil then
+        colNotice("Waiting for the previous request.","Ждём ответ на предыдущий запрос.")
+        return false
+    end
+    local dest="-"
+    if grupo~="reset" then
+        local d={ "nearest","guild","chest","feed","off" }; local atual=p.routes[grupo]
+        if not atual then return false end
+        dest=d[1]
+        for i,k in ipairs(d) do if k==atual then dest=d[i%#d+1];break end end
+    end
+    local t=os.time()
+    colSeq=colSeq+1
+    local id=("%d-%d-%d"):format(t, math.floor(os.clock()*1000000),colSeq)
+    local content=table.concat({t,id,p.world,p.rev,grupo,dest}," ").."\n"
+    local tmp=COL_LOCAL..".tmp"
+    local f=io.open(tmp,"wb")
+    if not f then colNotice("Host route channel unavailable.","Канал хозяина для маршрутов недоступен.");return false end
+    local ok=f:write(content)
+    local closed=f:close()
+    if not ok or not closed or not os.rename(tmp,COL_LOCAL) then
+        colNotice("Host route request could not be sent.","Не удалось отправить запрос хозяина.")
+        return false
+    end
+    colPending={id=id,t=t,gen=P.geracao,world=p.world}
+    colNotice("Request sent; waiting for server confirmation.","Запрос отправлен; ждём подтверждения сервера.")
+    return true
+end
+local function colTickClient()
+    local q=colPending
+    if not q then return end
+    if q.gen~=P.geracao or q.world~=colWorld() then colPending=nil;return end
+    local p,direct,ack=SC.rotasConfirmadas()
+    local id,status
+    if type(ack)=="string" then id,status=ack:match("^([%d%-]+):(%a+)$") end
+    if p and direct and id==q.id then
+        colPending=nil
+        if status=="applied" or status=="unchanged" then
+            colNotice("Collector routes confirmed by server.","Сервер подтвердил маршруты Коллекционера.")
+        else colNotice("Server declined the change; no success confirmed.","Сервер не подтвердил изменение маршрута.") end
+    elseif os.time()-q.t>10 then
+        colPending=nil
+        colNotice("No server confirmation. Check the displayed routes before trying again.","Сервер не ответил. Сначала проверьте показанные маршруты.")
+    end
+end
+local function colTickServer()
+    if not SC.dedicado or not COL_LOCAL then return end
+    local f=io.open(COL_LOCAL,"rb")
+    if not f then return end
+    local raw=f:read(321)
+    f:close()
+    if not os.remove(COL_LOCAL) or type(raw)~="string" or #raw>320 then return end
+    local t,id,w,r,g,d=raw:match("^(%d+) ([%d%-]+) ([%w_%-]+) (%d+) ([%w_]+) ([%w%-]+)\n$")
+    t=tonumber(t)
+    if not id or not id:match("^%d+%-%d+%-%d+$") or #id>60 or not colFresh(t)
+        or not w or #w>64 or not P.coletor or not P.coletor.alterarRotasServidor then return end
+    local target=d; if target=="-" then target=nil end
+    local status=P.coletor.alterarRotasServidor(w,tonumber(r),g,target)
+    colReply={data=id..":"..tostring(status),t=os.time()}
+end
+
 local ultimoHb = 0
 local function publicarEstado()
     local C = P.cerco
@@ -321,6 +458,9 @@ local function publicarEstado()
             linhas[#linhas + 1] = "coloff=" .. ((cs.desligado and "1") or "0")
         end
     end
+    local rotas=SC.publicarRotas()
+    if rotas then linhas[#linhas+1]="colroutes="..rotas end
+    if colReply and os.time()-colReply.t<=12 then linhas[#linhas+1]="colrouteack="..colReply.data end
     local tmp = ESTADO .. ".tmp"
     if gravar(tmp, table.concat(linhas, "\n") .. "\n") then
         os.remove(ESTADO)
@@ -329,6 +469,7 @@ local function publicarEstado()
 end
 
 local function tickServidor()
+    colTickServer()
     local agora = os.time()
     if agora ~= ultimoHb then
         ultimoHb = agora
@@ -382,6 +523,7 @@ local function sincronizarCfg()
     end
 end
 local function tickCliente(b)
+    if b % 4 == 0 then colTickClient() end
     if not SC.uidLogado and P.uidJogador then
         local ok, u = pcall(P.uidJogador)
         if ok and u then SC.uidLogado = true; P.log("servcmd: uid do cliente = " .. tostring(u)) end

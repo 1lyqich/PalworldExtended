@@ -1550,6 +1550,7 @@ local function publicarEstadoJogador(uid)
         local okm, mae = pcall(P.maestria.estado, uid)
         if okm and type(mae) == "table" then payload.mae = mae end
     end
+    if sc.publicarRotas then payload.colroute = sc.publicarRotas() end
     local s = serialLinha(payload)
     local caminho = SCb .. "qstate_" .. uid .. ".txt"
     local tmp = caminho .. ".tmp"
@@ -1601,6 +1602,8 @@ local function tickCliente(b)
             if ok and type(p) == "table" and type(p.est) == "table" then
                 normalizar(p.est)
                 estadoRemoto = p.est
+                local sc = srvcmd()
+                if sc and sc.receberRotas then pcall(sc.receberRotas,p.colroute,p.t) end
                 if type(p.mae) == "table" and P.maestria and P.maestria.aplicarRemoto then pcall(P.maestria.aplicarRemoto, p.mae) end
                 local rt = rtAtual()
                 rt.prox = P.agora() + (tonumber(p.prox) or 0)

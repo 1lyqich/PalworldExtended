@@ -259,7 +259,7 @@ function B.ext()
             local prox = (nivel < #C.FAIXAS) and C.FAIXAS[nivel + 1][4] or 0
             local s = C.stats or {}
             local gs = jlist(C.GRUPOS, function(g)
-                local d = sg("nearest", function() return C.destino(g.id) end)
+                local d = sg("nearest", function() return (C.destinoExibicao or C.destino)(g.id) end)
                 local tot = s.grupos and s.grupos[g.id] or 0
                 return '{"id":' .. jstr(g.id) .. ',"nome":' .. jstr(tr(g.nome)) .. ',"desc":' .. jstr(tr(g.desc)) .. ',"dest":' .. jstr(tr(C.DESTINO_NOME[d] or d)) .. ',"padrao":' .. jstr(C.padrao(g.id)) .. ',"tot":' .. jnum(tot) .. '}'
             end)
@@ -461,8 +461,16 @@ B.acoes.colToggle = function()
     if P.servcmd and P.servcmd.enviar then pcall(P.servcmd.enviar, "cfg coletor " .. tostring(P.cfg.coletor ~= false)) end
 end
 B.acoes.colBuy = function() if not souDono() then return soHost() end; local C = P.coletor; if C then pcall(C.comprar) end end
-B.acoes.colDest = function(v) local C = P.coletor; if C and v then C.ciclarDestino(tostring(v)); if P.salvarCfg then pcall(P.salvarCfg) end end end
-B.acoes.colReset = function() local C = P.coletor; if C then C.restaurarDestinos(); if P.salvarCfg then pcall(P.salvarCfg) end end end
+B.acoes.colDest = function(v)
+    local C,sc=P.coletor,P.servcmd
+    if C and v then C.ciclarDestino(tostring(v)); if (not sc or sc.autoridade()==true) and P.salvarCfg then pcall(P.salvarCfg) end end
+    extT=-10
+end
+B.acoes.colReset = function()
+    local C,sc=P.coletor,P.servcmd
+    if C then C.restaurarDestinos(); if (not sc or sc.autoridade()==true) and P.salvarCfg then pcall(P.salvarCfg) end end
+    extT=-10
+end
 -- evolution
 B.acoes.evoSel = function(v)
     local pi, sl = tostring(v or ""):match("^(%d+)%s*(%d+)")

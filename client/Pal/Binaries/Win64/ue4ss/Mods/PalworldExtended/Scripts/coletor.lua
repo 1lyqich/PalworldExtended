@@ -90,13 +90,31 @@ function C.destino(grupo)
     local d = type(P.cfg.coletorDest) == "table" and P.cfg.coletorDest[grupo] or nil
     return d or C.padrao(grupo)
 end
+function C.destinoExibicao(grupo)
+    local sc=P.servcmd
+    if sc and sc.autoridade and sc.autoridade()~=true then
+        local p=sc.rotasConfirmadas and sc.rotasConfirmadas()
+        if p then return p.routes[grupo] end
+        return P.cfg.idioma=="ru" and "Сервер не подтвердил" or "Not confirmed by server"
+    end
+    return C.destino(grupo)
+end
+function C.editarRotaRemota(acao)
+    local sc=P.servcmd
+    if sc and sc.autoridade and sc.autoridade()~=true then
+        if sc.editarRotas then sc.editarRotas(acao) end
+        return true
+    end
+    return false
+end
 function C.ciclarDestino(grupo)
+    if C.editarRotaRemota(grupo) then return end
     if type(P.cfg.coletorDest) ~= "table" then P.cfg.coletorDest = {} end
     local atual, prox = C.destino(grupo), 1
     for i, d in ipairs(C.DESTINOS) do if d == atual then prox = i % #C.DESTINOS + 1 end end
     P.cfg.coletorDest[grupo] = C.DESTINOS[prox]
 end
-function C.restaurarDestinos() P.cfg.coletorDest = {} end
+function C.restaurarDestinos() if not C.editarRotaRemota("reset") then P.cfg.coletorDest = {} end end
 function C.ligado() return P.cfg.coletor ~= false end
 function C.alternar() P.cfg.coletor = not C.ligado() end
 function C.faixa(nivel)
@@ -1849,7 +1867,7 @@ function P.abaColetor(ui)
     ui.t("textoSuave", 40, y, 0.8, "Items with durability (weapons, armor) stay on the ground. Machines and production buildings are never touched.")
     y = y + 36
     for _, g in ipairs(C.GRUPOS) do
-        local dest = C.destino(g.id)
+        local dest = C.destinoExibicao(g.id)
         ui.caixa(30, y - 6, W - 60, 56, "celula", nil)
         ui.t("texto", 44, y, 0.9, g.nome)
         ui.t("textoSuave", 44, y + 26, 0.72, g.desc)
