@@ -1,10 +1,10 @@
 PWE-MANIFEST 1
-version=2.3.24
+version=2.3.25
 game_build=6044
 game_exe_size=158138952
 released=2026-12-22
-notes=Исправлена загрузка сетевого компонента костюмов F10 и моделей, которые наблюдатель раньше не открывал. Для сетевого режима нужны обновлённые сервер и клиенты. Правила владения костюмами не изменены.
-raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/5da69bd9cdee52d21c33af2429e3ea81b3b4b4bf/
+notes=Изменён поиск персонажей других игроков для отображения их костюмов F10. Установите обновление на клиенте наблюдателя; сервер может остаться на 2.3.24. Покупки не менялись.
+raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/6c577f111424cbc7adbec62a8678460456638074/
 paks_version=2
 launcher_version=2.3.11
 launcher_size=17470464
@@ -1093,7 +1093,7 @@ core=6e0c2228eea21338fc69d4aaaf3cc7a45163bcd34c5f6e4114c6c74409987042|5131|Pal/B
 core=24ef06b5523ca9842de55c93bf3a3763ff185be09c2e4d04c2ab0514b9e9a9c9|11323|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/f10_published_visual.lua
 core=6d07efa805b3acb05126533bdf581a7742e372a3c198beb793080216b4b36696|22179|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/f10_same_pawn_capture.lua
 core=e919d7eef74b7fab69ddaf549055c4f4aebf2358eb3afab811b68edad889d025|999|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/reborn_look_v2_catalog.lua
-core=a6be1fa146f60b444bc85efde8abe6312fd4d2801f75ca136f7dc55ba9f29d6c|4846|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/reborn_look_v2_client.lua
+core=1218e67eae20281abb3995bc7911a5efc32aadc6966c1389d7366d0d7ba9bd44|7249|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/reborn_look_v2_client.lua
 core=c464fb427317465c9aefc8f45bfbfe761e88e04a9fa9dcac5da1554a723cff55|4657|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/reborn_look_v2_common.lua
 pak=47450d68c601d6cedac23ad208fe44cf77f299e0244faf40759a2187e100b801|20985335|Pal/Content/Paks/~mods/PWE_VanWing_A01_P.pak|https://github.com/1lyqich/PalworldExtended/releases/download/paks-v1/PWE_VanWing_A01_P.pak
 cz=47450d68c601d6cedac23ad208fe44cf77f299e0244faf40759a2187e100b801|20985335|2670354|Pal/Content/Paks/~mods/PWE_VanWing_A01_P.pak|https://github.com/1lyqich/PalworldExtended/releases/download/paks-v1/PWE_VanWing_A01_P.pak.zz
