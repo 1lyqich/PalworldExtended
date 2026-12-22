@@ -504,11 +504,333 @@ local function precarregarArmas()
     ExecuteWithDelay(50, function() ExecuteInGameThread(passo) end)
 end
 
+-- Local F10 cosmetic. Does not change equipment, inventory or global item rows.
+-- Native full-body meshes, verified against both PalSchema body types and stock mesh sections.
+local baseFullskins={
+    GYM_Head_Grass={mesh="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassBoss001/SK_NPC_Outfit_GrassBoss001_ALL.SK_NPC_Outfit_GrassBoss001_ALL",slots={{i=6,slot="MI_NPC_GrassBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_GrassBossHead001/MI_NPC_GrassBossEye001.MI_NPC_GrassBossEye001"}}},
+    GYM_Head_Forest={mesh="/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestBoss001.SK_NPC_ForestBoss001",slots={{i=6,slot="MI_NPC_ForestBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestBossHead001/MI_NPC_ForestBossEye001.MI_NPC_ForestBossEye001"}}},
+    GYM_Head_Desert={mesh="/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertBoss001.SK_NPC_DesertBoss001",slots={{i=3,slot="MI_NPC_DesertBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertBossHead001/MI_NPC_DesertBossEye001.MI_NPC_DesertBossEye001"}}},
+    GYM_Head_Electric={mesh="/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricBoss001.SK_NPC_ElectricBoss001",slots={{i=7,slot="MI_NPC_ElectricBossHair001",original="/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricBossHead001/MI_NPC_ElectricBossEye001.MI_NPC_ElectricBossEye001"}}},
+    GYM_Head_Snow={mesh="/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowBoss001.SK_NPC_SnowBoss001",slots={{i=4,slot="T_NPC_SnowBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowBossHead001/MI_NPC_SnowBossEye001.MI_NPC_SnowBossEye001"}}},
+    GYM_Head_Sakurajima={mesh="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaBoss001.SK_NPC_SakurajimaBoss001",slots={{i=4,slot="MI_NPC_SakurajimaBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/MI_NPC_SakurajimaBossEye001.MI_NPC_SakurajimaBossEye001"}}},
+    HeadEquip048={mesh="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaBoss001.SK_NPC_SorajimaBoss001",slots={{i=1,slot="MI_NPC_SorajimaBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/MI_NPC_SorajimaBossEye001.MI_NPC_SorajimaBossEye001"}}},
+    HeadEquip049={mesh="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeBoss001.SK_NPC_WorldTreeBoss001",slots={{i=5,slot="MI_NPC_WorldTreeBossEye001",original="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/MI_NPC_WorldTreeBossEye001.MI_NPC_WorldTreeBossEye001"}}},
+}
+local wardrobeModels={
+    PWE_ZoeGold="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassGold001/SK_NPC_Outfit_GrassGold001_ALL.SK_NPC_Outfit_GrassGold001_ALL",
+    PWE_ZoePearlGold="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassVarA001/SK_NPC_Outfit_GrassVarA001_ALL.SK_NPC_Outfit_GrassVarA001_ALL",
+    PWE_ZoeObsidianGold="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassVarB001/SK_NPC_Outfit_GrassVarB001_ALL.SK_NPC_Outfit_GrassVarB001_ALL",
+    PWE_LilySilver="/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestSilv001.SK_NPC_ForestSilv001",
+    PWE_LilyGold="/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestGold001.SK_NPC_ForestGold001",
+    PWE_LilyPearlGold="/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestVarA001.SK_NPC_ForestVarA001",
+    PWE_LilyVioletSilver="/Game/Pal/Model/Character/NPC/Boss/ForestBoss/SK_NPC_ForestVarB001.SK_NPC_ForestVarB001",
+    PWE_MarcusSilver="/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertSilv001.SK_NPC_DesertSilv001",
+    PWE_MarcusGold="/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertGold001.SK_NPC_DesertGold001",
+    PWE_MarcusIvoryObsidian="/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertVarA001.SK_NPC_DesertVarA001",
+    PWE_MarcusCrimsonObsidian="/Game/Pal/Model/Character/NPC/Boss/DesertBoss/SK_NPC_DesertVarB001.SK_NPC_DesertVarB001",
+    PWE_AxelSilver="/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricSilv001.SK_NPC_ElectricSilv001",
+    PWE_AxelGold="/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricGold001.SK_NPC_ElectricGold001",
+    PWE_AxelPearlGold="/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricVarA001.SK_NPC_ElectricVarA001",
+    PWE_AxelObsidianGold="/Game/Pal/Model/Character/NPC/Boss/ElectricBoss/SK_NPC_ElectricVarB001.SK_NPC_ElectricVarB001",
+    PWE_VictorSilver="/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowSilv001.SK_NPC_SnowSilv001",
+    PWE_VictorGold="/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowGold001.SK_NPC_SnowGold001",
+    PWE_VictorPearlGold="/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowVarA001.SK_NPC_SnowVarA001",
+    PWE_VictorGlacier="/Game/Pal/Model/Character/NPC/Boss/SnowBoss/SK_NPC_SnowVarB001.SK_NPC_SnowVarB001",
+    PWE_SayaSilver="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaSilv001.SK_NPC_SakurajimaSilv001",
+    PWE_SayaGold="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaGold001.SK_NPC_SakurajimaGold001",
+    PWE_SayaPearlGold="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaVarA001.SK_NPC_SakurajimaVarA001",
+    PWE_SayaObsidianGold="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/SK_NPC_SakurajimaVarB001.SK_NPC_SakurajimaVarB001",
+    PWE_AuriSilver="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaSilv001.SK_NPC_SorajimaSilv001",
+    PWE_AuriGold="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaGold001.SK_NPC_SorajimaGold001",
+    PWE_AuriPearlGold="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaVarA001.SK_NPC_SorajimaVarA001",
+    PWE_AuriObsidianGold="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaVarB001.SK_NPC_SorajimaVarB001",
+    PWE_ZenaraSilver="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeSilv001.SK_NPC_WorldTreeSilv001",
+    PWE_ZenaraGold="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeGold001.SK_NPC_WorldTreeGold001",
+    PWE_ZenaraPearlGold="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeVarA001.SK_NPC_WorldTreeVarA001",
+    PWE_ZenaraObsidianGold="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeVarB001.SK_NPC_WorldTreeVarB001",
+    PWE_ZoeSilver="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassSilv001/SK_NPC_Outfit_GrassSilv001_ALL.SK_NPC_Outfit_GrassSilv001_ALL",
+
+}
+for id,spec in pairs(baseFullskins) do wardrobeModels[id]=spec.mesh end
+local worn
+local samePawnCapture, inventoryClone, inventoryBinding
+local function removeVisual()
+    if samePawnCapture then pcall(samePawnCapture.close) end
+    if inventoryClone then pcall(inventoryClone.close) end
+    local old=worn
+    worn=nil
+    if not old then return end
+    for _,c in pairs(old.hidden) do
+        if P.valid(c) then pcall(function() c:SetRenderInMainPass(true) end) end
+    end
+    if P.valid(old.c) then
+        pcall(function() old.c:SetVisibility(false,false) end)
+        pcall(function() old.c:K2_DestroyComponent(old.c) end)
+    end
+end
+local function address(o)
+    return P.valid(o) and P.safe(function() return o:GetAddress() end) or nil
+end
+-- Only the own, newly created overlay receives a compatible eye material.
+local hasExpandedEyeMap,expandedEyeMap=pcall(require,"f10_inventory_eye_map")
+if not hasExpandedEyeMap or type(expandedEyeMap)~="table" then expandedEyeMap={} end
+local function initNativeEyes(pw,base,overlay,cls,id)
+    local function get(f) return P.safe(f) end
+    local function eyeSlots(c)
+        local names=get(function() return c:GetMaterialSlotNames() end)
+        local n=get(function() return c:GetNumMaterials() end) or get(function() return #names end) or 0
+        local found={}
+        for i=1,math.min(n,128) do
+            local raw=get(function()return names[i] end)
+            local name=get(function()return raw:get():ToString()end) or get(function()return raw:ToString()end) or ""
+            local mat=get(function()return c:GetMaterial(i-1)end)
+            local parent=get(function()return mat.Parent end)
+            local label=(name.." "..(get(function()return mat:GetName()end) or "").." "..(get(function()return parent:GetName()end) or "")):lower()
+            local clean=label:gsub("eye[_ ]*brow",""):gsub("eye[_ ]*lash",""):gsub("eye[_ ]*line",""):gsub("eye[_ ]*shadow",""):gsub("eye[_ ]*white","")
+            if clean:find("eye") or clean:find("iris") or clean:find("pupil") then
+                found[#found+1]={index=i-1,name=name,mat=mat,shader=address(parent)}
+            end
+        end
+        return found
+    end
+    local spec=expandedEyeMap[id] or (baseFullskins and baseFullskins[id])
+    local dst
+    if spec then
+        local mesh=get(function()return overlay:GetSkeletalMeshAsset()end)
+        if not P.valid(mesh) or get(function()return mesh:GetFullName()end)~="SkeletalMesh "..spec.mesh then return false end
+        local count=get(function()return overlay:GetNumMaterials()end)
+        if type(count)~="number" or count<1 or count>128 then return false end
+        dst={}
+        for _,e in ipairs(spec.slots) do
+            local index=e.i
+            if type(index)~="number" or index<0 or index>=count
+             or get(function()return overlay:GetMaterialIndex(FName(e.slot))end)~=index then return false end
+            local mat=get(function()return overlay:GetMaterial(index)end)
+            if not P.valid(mat) or get(function()return mat:GetFullName()end)~="MaterialInstanceConstant "..e.original then return false end
+            local parent=get(function()return mat.Parent end)
+            dst[#dst+1]={index=index,name=e.slot,mat=mat,shader=address(parent)}
+        end
+    else
+        dst=eyeSlots(overlay)
+    end
+    if #dst==0 then return false end
+    local sources,seen={},{}
+    local function add(c)
+        local k=address(c)
+        if not k or k==0 or seen[k] or k==address(overlay) then return end
+        if address(get(function() return c:GetOwner() end))~=address(pw) then return end
+        seen[k]=true
+        for _,s in ipairs(eyeSlots(c)) do sources[#sources+1]=s end
+    end
+    add(base)
+    local list=get(function()return pw:K2_GetComponentsByClass(cls)end)
+    local n=list and get(function()return #list end) or 0
+    if type(n)~="number" or n>96 then return false end
+    for i=1,n do
+        local raw=list[i]
+        add(get(function()return raw:get()end) or raw)
+    end
+    local planned={}
+    for _,d in ipairs(dst) do
+        local src,ambiguous
+        for _,s in ipairs(sources) do
+            if P.valid(s.mat) and (#sources==1 or (s.name~="" and s.name==d.name) or (s.shader and s.shader==d.shader)) then
+                if src and address(src)~=address(s.mat) then ambiguous=true end
+                src=s.mat
+            end
+        end
+        if not ambiguous and P.valid(src) and address(src)~=address(d.mat) then
+            planned[#planned+1]={old=d.mat,new=src,index=d.index}
+        end
+    end
+    for _,s in ipairs(planned) do
+        local ok=pcall(function()
+            overlay:SetMaterial(s.index,s.new)
+            assert(address(overlay:GetMaterial(s.index))==address(s.new))
+        end)
+        if not ok then
+            for _,a in ipairs(planned) do
+                pcall(function()overlay:SetMaterial(a.index,a.old)end)
+                if a==s then break end
+            end
+            return false
+        end
+    end
+    return #planned>0
+end
+
+local function updatePieces(pw,base,cls)
+    local function hide(c)
+        local ad=address(c)
+        if not ad or ad==address(worn.c) or worn.hidden[ad] then return end
+        local path=P.safe(function()return c:GetSkeletalMeshAsset():GetFullName()end) or ""
+        if ad~=address(base) and not path:find("/Character/Player/",1,true) then return end
+        if P.safe(function()return c.bRenderInMainPass end)==false then return end
+        if pcall(function()c:SetRenderInMainPass(false)end) then worn.hidden[ad]=c end
+    end
+    hide(base)
+    local list=P.safe(function()return pw:K2_GetComponentsByClass(cls)end)
+    local count=list and P.safe(function()return #list end) or 0
+    for i=1,count do
+        local c=list[i]
+        hide(P.safe(function()return c:get()end) or c)
+    end
+end
+local function wearVisual(id)
+    local path=wardrobeModels[id]
+    if not path or not S.liberada(id) then return false end
+    local _,pw=P.jogadorIP()
+    local base=P.valid(pw) and P.safe(function()return pw.Mesh end)
+    local cls=P.safe(function()return StaticFindObject("/Script/Engine.SkeletalMeshComponent")end)
+    if not address(base) or not P.valid(cls) then P.log("F10 outfit: no mesh");return false end
+    if worn and worn.id==id and worn.base==address(base) and address(worn.c) then
+        updatePieces(pw,base,cls)
+        return true
+    end
+    local asset=P.safe(function()return StaticFindObject(path)end)
+    local nativeSpec=baseFullskins[id]
+    -- Do not resolve native full-body SKUs via legacy mutable equipment rows.
+    local step=nativeSpec and "native path" or "table"
+    if not P.valid(asset) and not nativeSpec then
+        local ok,err=pcall(function()
+            local k=StaticFindObject("/Script/Engine.Default__KismetSystemLibrary")
+            local dt=StaticFindObject(DT_EQ)
+            local ref
+            dt:ForEachRow(function(n,row)
+                if (type(n)=="string" and n or n:ToString())==id then
+                    step="row"
+                    local m=lerMapa(row.SkeletalMeshMap)
+                    ref=m[1] and m[1][2]
+                end
+            end)
+            if ref then
+                step="soft "..type(ref)
+                asset=k:LoadAsset_Blocking(ref)
+            end
+        end)
+        if not ok then P.log("F10 outfit "..step.." "..tostring(err):sub(1,180)) end
+    end
+    if not P.valid(asset) then
+        local ok,r=pcall(function()
+            local k=StaticFindObject("/Script/Engine.Default__KismetSystemLibrary")
+            return k:LoadAsset_Blocking(k:Conv_SoftObjectPathToSoftObjectReference(k:MakeSoftObjectPath(path)))
+        end)
+        if ok then asset=r else P.log("F10 outfit path "..tostring(r):sub(1,180)) end
+    end
+    if not P.valid(asset) and type(LoadAsset)=="function" then
+        local ok,r=pcall(LoadAsset,path)
+        if ok and P.valid(r) then asset=r end
+    end
+    if not P.valid(asset) then asset=P.safe(function()return StaticFindObject(path)end) end
+    if not P.valid(asset) then P.log("F10 outfit: asset unavailable "..id.." "..step);return false end
+    if nativeSpec and P.safe(function()return asset:GetFullName()end)~="SkeletalMesh "..path then
+        P.log("F10 outfit: native mesh mismatch "..id);return false
+    end
+    P.log("F10 outfit loaded "..id.." "..step)
+    removeVisual()
+    local c
+    local phase="component"
+    local ok,err=pcall(function()
+        c=pw:AddComponentByClass(cls,true,{Rotation={X=0,Y=0,Z=0,W=1},Translation={X=0,Y=0,Z=0},Scale3D={X=1,Y=1,Z=1}},false)
+        assert(address(c))
+        c:SetVisibility(false,false)
+        c:SetCollisionEnabled(0)
+        c:SetGenerateOverlapEvents(false)
+        phase="attach"
+        assert(c:K2_AttachToComponent(base,FName("None"),0,0,0,false)~=false)
+        phase="mesh"
+        c:SetSkeletalMeshAsset(asset)
+        assert(address(c:GetSkeletalMeshAsset())==address(asset))
+        phase="pose"
+        if not pcall(function() c:SetLeaderPoseComponent(base,true,false) end) then
+            c:SetMasterPoseComponent(base,true)
+        end
+        if id:match("^PWE_Zoe") or id:match("^PWE_Lily") or id:match("^PWE_Marcus") or id:match("^PWE_Axel") or id:match("^PWE_Victor") then
+            phase="material repair"
+            local modOK,mod=pcall(require,"f10_native_materials")
+            if modOK then
+                local result=mod.apply(P,id,pw,c,asset)
+                P.log("F10 outfit native materials "..id.." "..tostring(result))
+                assert(result~="discard_new_overlay")
+            end
+        end
+        local eyeOk,eyes=pcall(initNativeEyes,pw,base,c,cls,id)
+        P.log("F10 outfit eyes "..tostring(eyeOk and eyes or false))
+        phase="render"
+        c:SetVisibility(true,false)
+        assert(c:IsVisible())
+    end)
+    if not ok then
+        if P.valid(c) then pcall(function()c:K2_DestroyComponent(c)end) end
+        P.log("F10 outfit failed "..phase.." "..tostring(err):sub(1,150))
+        return false
+    end
+    worn={id=id,c=c,base=address(base),hidden={}}
+    updatePieces(pw,base,cls)
+    P.log("F10 outfit attached "..id)
+    return true
+end
+-- Network observer reads ONLY an already applied local appearance, never client purchase claims.
+function S.rebornCurrentConfirmedLookV2(p)
+ if not worn then return false end
+ if S.sel.fullskin~=worn.id or S.liberada(worn.id)~=true or not P.valid(worn.c) or address(p)~=address(worn.c:GetOwner()) then return nil end
+ return worn.id
+end
+function S.rebornRemoteLookMaterialsV2(p,b,c,cls,id,obj)
+ if not wardrobeModels[id] or address(p)~=address(c:GetOwner()) or address(p)~=address(b:GetOwner()) or address(obj)~=address(c:GetSkeletalMeshAsset()) or p:IsLocallyControlled()~=false or p:GetLocalRole()~=1 then return false end
+ -- Body/hair use the already cooked stock-parent package. Local-only MID fallback is never applied to a remote pawn.
+ -- Eye sources are bound to this same simulated pawn, never another player.
+ pcall(initNativeEyes,p,b,c,cls,id)
+ return true
+end
+local checkAt=0
+local previewAt=0
+local function syncInventoryPreview()
+    local t=P.agora()
+    if t<previewAt then return end
+    previewAt=t+0.5
+    local id=worn and worn.id
+    if not id or S.sel.fullskin~=id or S.liberada(id)~=true then
+        if samePawnCapture then samePawnCapture.close() end
+        if inventoryClone then inventoryClone.close() end
+        return
+    end
+    local _, realPawn=P.jogadorIP()
+    local base=P.valid(realPawn) and realPawn.Mesh
+    if not samePawnCapture then
+        samePawnCapture=require("f10_same_pawn_capture").make(P,function()
+            local current=worn
+            if current and S.sel.fullskin==current.id and S.liberada(current.id)==true and P.valid(current.c) then
+                return current.id,current.c
+            end
+        end)
+    end
+    samePawnCapture.update()
+end
+function S.tickLocalOutfit()
+    pcall(syncInventoryPreview)
+    if not worn then return false end
+    if S.sel.fullskin~=worn.id then removeVisual();return false end
+    if P.agora()>=checkAt then
+        checkAt=P.agora()+1
+        wearVisual(worn.id)
+    end
+    return worn~=nil
+end
+P.aoNovoMundo(function() if samePawnCapture then pcall(samePawnCapture.close) end; if inventoryClone then pcall(inventoryClone.close) end; worn=nil;checkAt=0;previewAt=0 end)
+
 local aplicar
 function aplicar(gn, sel)
     local g = S.grupos[gn]; if not g then return 0 end
     if gn:find("^arma_") then pcall(precarregarArmas) end
     if gn == "fullskin" then
+        if wardrobeModels[sel] then
+            if not wearVisual(sel) then return 0 end
+            S.sel.fullskin=sel
+            salvar()
+            return 1
+        end
+        removeVisual()
         S.sel.fullskin = sel
         pcall(aplicar, "traje", S.sel.traje)
         pcall(aplicar, "capacete", S.sel.capacete)
@@ -524,7 +846,7 @@ function aplicar(gn, sel)
         if gn == "capacete" or gn == "traje" then nenhum = true else escolhido = nil end
         sel = nil
     end
-    if (gn == "capacete" or gn == "traje") and S.sel.fullskin then
+    if (gn == "capacete" or gn == "traje") and S.sel.fullskin and not wardrobeModels[S.sel.fullskin] then
         nenhum = false
         sel = S.sel.fullskin
         if gn == "capacete" then   -- o elmo vira o cabelo do boss (com fisica) e boss_skin.lua esconde o cabelo estatico da malha (Zenara fica sem: o cabelo com fisica atravessa a roupa)
@@ -611,7 +933,7 @@ function aplicar(gn, sel)
     return n
 end
 
-function S.escolher(gn, sel) ExecuteInGameThread(function() pcall(aplicar, gn, sel) end) end
+function S.escolher(gn, sel) ExecuteInGameThread(function() local ok,e=pcall(aplicar, gn, sel);if not ok then P.log("F10 outfit error "..tostring(e):sub(1,160)) end end) end
 
 -- ao iniciar: reaplica as escolhas salvas (com tentativas)
 local function inicio(gn, sel, tent, esp)
@@ -858,6 +1180,20 @@ function S.ouro()
     if not P.itemContar then return nil end
     return P.safe(function() return P.itemContar({ Money = true }).Money end)
 end
+local function purchaseLocalRole()
+    local sc = P.servcmd
+    if not sc or sc.ehServidor or not sc.autoridade then return nil end
+    return P.safe(function() return sc.autoridade() end)
+end
+local function rememberConfirmedPurchase(world, id)
+    if P.saveId() ~= world then return false end
+    -- The native function already verified the canonical file; mirror it
+    -- in the same-world old cache, without performing another write.
+    local ids = LIB.ids
+    if type(ids) ~= "table" then return false end
+    ids[id] = true
+    return true
+end
 function S.comprar(c)
     local tem = S.ouro()
     if not tem then return false, "Could not read your gold." end
@@ -872,10 +1208,62 @@ function S.comprar(c)
         id = l[math.random(#l)][1]
     end
     if not id or S.liberada(id) then return false, "You already own this skin." end
-    if not (P.itemTirar and P.itemTirar("Money", c.preco)) then return false, "Could not take the gold from your backpack." end
-    S.desbloquear(id)
-    P.log("wardrobe: compra (" .. c.tipo .. ") " .. tostring(id) .. " por " .. c.preco .. " de ouro")
-    return true, "Unlocked: " .. S.rotuloSkin(id)
+    local role = purchaseLocalRole()
+    if role == true then
+        local prepare, finish = _G.PWE_WardrobeFilePrepare, _G.PWE_WardrobeFileFinish
+        if type(prepare) ~= "function" or type(finish) ~= "function" or not P.itemTirar then return false, nil, "unavailable" end
+        local world, generation = P.saveId(), P.geracao
+        if not world or P.carregando then return false, nil, "unavailable" end
+        -- LIB may still contain recovered rights while the canonical file
+        -- is missing. A nonempty or unreadable cache is never a clean world.
+        local cacheRead, cache = pcall(function()
+            local ids = LIB.ids
+            if type(ids) ~= "table" then return nil end
+            local owned = {}
+            for key, yes in pairs(ids) do
+                if yes == true then
+                    if type(key)~="string" or not key:match("^[%w_%-]+$") or #key>128 or #owned>=8192 then return nil end
+                    owned[#owned+1] = key
+                end
+            end
+            table.sort(owned)
+            return table.concat(owned,"\n")
+        end)
+        if not cacheRead or not cache then return false,nil,"recovery" end
+        local randomCategory = ""
+        if c.tipo == "random" then
+            randomCategory = c.gn
+            if type(randomCategory)~="string" or not randomCategory:match("^[%w_%-]+$") or #randomCategory>128 then
+                return false,nil,"unavailable"
+            end
+        end
+        local called, response = pcall(prepare, world, id, cache, randomCategory)
+        if response == "recovery" then return false, nil, "recovery" end
+        if not called or response == "pending" then return false, nil, "pending" end
+        if response == "owned" then
+            -- Do not attempt another debit even if a stale display offered it.
+            pcall(rememberConfirmedPurchase, world, id)
+            return false, nil, "owned"
+        end
+        local ticket = type(response) == "string" and response:match("^ready:(%d+)$")
+        if not ticket then return false, nil, "unavailable" end
+        if P.carregando or P.geracao ~= generation or P.saveId() ~= world or purchaseLocalRole() ~= true then
+            pcall(finish,ticket,"uncertain")
+            return false, nil, "pending"
+        end
+        local readOk, debited = pcall(P.itemTirar, "Money", c.preco)
+        local confirmedDebit = readOk and debited == true and not P.carregando
+            and P.geracao == generation and P.saveId() == world and purchaseLocalRole() == true
+        local closed, status = pcall(finish,ticket,confirmedDebit and "verified" or "uncertain")
+        if not confirmedDebit or not closed or status ~= "confirmed" then return false, nil, "pending" end
+        local cached, merged = pcall(rememberConfirmedPurchase,world,id)
+        if not cached or not merged then return false, nil, "reopen" end
+        pcall(S.avisarSkin,id)
+        return true, "Unlocked: " .. S.rotuloSkin(id)
+    end
+    -- An online purchase is accepted only through the dedicated authoritative shop adapter.
+    -- Never debit or unlock on the client when that route is unavailable.
+    return false, nil, "unavailable"
 end
 
 local METODOS_LIB = { "GetItemCountByStaticId", "CountItemNumByStaticId", "GetItemNum", "CountItemNum", "GetItemCount", "TryGetItemNum" }
@@ -1240,7 +1628,12 @@ local function painelCompra(D, y)
         end
     end
     botao(756, y + 214, 240, 44, "Confirm purchase", true, function()
-        local ok, msg = S.comprar(c)
+        local ok, msg, status = S.comprar(c)
+        if status=="pending" then msg="Р РµР·СѓР»СЊС‚Р°С‚ РЅРµ РїРѕРґС‚РІРµСЂР¶РґС‘РЅ. РќРµ РїРѕРІС‚РѕСЂСЏР№С‚Рµ РїРѕРєСѓРїРєСѓ." end
+        if status=="unavailable" then msg="РЎРѕС…СЂР°РЅРµРЅРёРµ РїРѕРєСѓРїРєРё РЅРµРґРѕСЃС‚СѓРїРЅРѕ." end
+        if status=="recovery" then msg="РќСѓР¶РЅР° РїСЂРѕРІРµСЂРєР° СЃРѕС…СЂР°РЅС‘РЅРЅС‹С… СЃРєРёРЅРѕРІ. Р—РѕР»РѕС‚Рѕ РЅРµ СЃРїРёСЃР°РЅРѕ." end
+        if status=="owned" then msg="Р­С‚РѕС‚ СЃРєРёРЅ СѓР¶Рµ РѕС‚РєСЂС‹С‚." end
+        if status=="reopen" then msg="РЎРєРёРЅ Р·Р°РїРёСЃР°РЅ. РЎРїРёСЃРѕРє РїРѕРєР° РЅРµ РѕР±РЅРѕРІРёР»СЃСЏ." end
         fim(ok, msg)
     end, "azul")
     botao(48, y + 214, 200, 44, "Cancel", false, function() S.compra = nil; fim(false, nil) end)

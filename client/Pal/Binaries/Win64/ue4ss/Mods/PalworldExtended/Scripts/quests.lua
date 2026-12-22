@@ -611,19 +611,29 @@ local idLogado = 0
 local function idDe(ip, h)
     local function guid(g)
         local a, b, c, d = P.num(g.A), P.num(g.B), P.num(g.C), P.num(g.D)
-        if a and b and c and d then return string.format("%x-%x-%x-%x", a, b, c, d) end
+        if a and b and c and d and (a~=0 or b~=0 or c~=0 or d~=0) then return string.format("%x-%x-%x-%x", a, b, c, d) end
     end
     local id = P.safe(function() return guid(h:GetIndividualID().InstanceId) end)
         or P.safe(function() return guid(ip.IndividualId.InstanceId) end)
         or P.safe(function() return guid(ip:GetIndividualID().InstanceId) end)
+        or P.safe(function() return guid(h.ID.InstanceId) end)
     if not id and idLogado < 3 then idLogado = idLogado + 1; P.log("quests: nao consegui ler o id de um pal da equipe") end
     return id
+end
+-- Keep elemental variants distinct. Only presentation prefixes are optional.
+local function marketSpecies(v)
+    if type(v) ~= "string" then return nil end
+    local key = v:upper():gsub("^BOSS_", ""):gsub("^LUCKY_", "")
+    if key ~= "" and key ~= "NONE" and key ~= "?" then return key end
 end
 local function palsDaEquipe()
     local pc = P.controle()
     local util = P.safe(function() return StaticFindObject("/Script/Pal.Default__PalUtility") end)
     local oh = P.valid(util) and P.safe(function() return util:GetOtomoHolderComponent(pc) end)
-    if not P.valid(oh) then oh = P.safe(function() return FindFirstOf("PalOtomoHolderComponentBase") end) end
+    if not P.valid(oh) and ehServidor() and P.ctx and P.valid(P.ctx.pawn) then
+        oh = P.safe(function() return util:GetOtomoHolderComponent(P.ctx.pawn) end)
+    end
+    if not P.valid(oh) and not ehServidor() then oh = P.safe(function() return FindFirstOf("PalOtomoHolderComponentBase") end) end
     if not P.valid(oh) then return nil end
     local max = P.num(P.safe(function() return oh:GetMaxOtomoNum() end)) or 5
     local out = {}
@@ -632,8 +642,9 @@ local function palsDaEquipe()
         local h = P.valid(sl) and P.safe(function() return sl:GetHandle() end)
         local ip = P.valid(h) and P.safe(function() return h:TryGetIndividualParameter() end)
         if P.valid(ip) then
-            local esp = P.safe(function() return ip.SaveParameter.CharacterID:ToString() end)
-            out[#out + 1] = { idx = i, id = idDe(ip, h), ip = ip, esp = esp and (esp:gsub("^%u+_", "")) or nil }
+            local esp = marketSpecies(P.safe(function() return ip:GetCharacterID():ToString() end))
+                or marketSpecies(P.safe(function() return ip.SaveParameter.CharacterID:ToString() end))
+            out[#out + 1] = { idx = i, id = idDe(ip, h), ip = ip, esp = esp }
         end
     end
     return out
@@ -651,6 +662,7 @@ local function npcDoJogador()
         local c = P.valid(cls) and P.safe(function() return pc:GetComponentByClass(cls) end) or nil
         if P.valid(c) then return c end
     end
+    if ehServidor() then return nil end
     return P.safe(function() return FindFirstOf("PalNetworkPlayerComponent") end)
 end
 -- remove da equipe os pals capturados NESTA quest (pelos ids guardados na captura; se nao der, os que nao estavam na
@@ -665,7 +677,7 @@ local function removerCapturados(q)
     local sel = {}
     for _, p in ipairs(lista) do if p.id and alvo[p.id] then sel[#sel + 1] = p end end
     for _, p in ipairs(lista) do                                -- pals novos da especie pedida que a contagem de ids nao pegou
-        if #sel < (q.alvo or 5) and p.id and not alvo[p.id] and not base[p.id] and p.esp == q.especie then sel[#sel + 1] = p end
+        if #sel < (q.alvo or 5) and p.id and not alvo[p.id] and not base[p.id] and p.esp and p.esp == marketSpecies(q.especie) then sel[#sel + 1] = p end
     end
     table.sort(sel, function(x, y) return x.idx > y.idx end)       -- do ultimo slot para o primeiro
     local npc = npcDoJogador()
@@ -1178,7 +1190,7 @@ function Q.verificarCapturas()
         for _, id in ipairs(q.ids) do vistos[id] = true end
         local novos = 0
         for _, p in ipairs(lista) do
-            if p.id and p.esp == q.especie and not base[p.id] and not vistos[p.id] and #q.ids < q.alvo then
+            if p.id and p.esp and p.esp == marketSpecies(q.especie) and not base[p.id] and not vistos[p.id] and #q.ids < q.alvo then
                 q.ids[#q.ids + 1] = p.id; vistos[p.id] = true; novos = novos + 1
             end
         end
@@ -1209,12 +1221,24 @@ function Q.entregar(q)
         if not lista then return false, "party not found" end
         local base = {}
         for _, id in ipairs(q.base or {}) do base[id] = true end
-        local sel = {}
+        local sel, seen, want = {}, {}, marketSpecies(q.especie)
+        local old, missing, other, repeated = 0, 0, 0, 0
         for _, p in ipairs(lista) do
-            if p.id and p.esp == q.especie and not base[p.id] and #sel < q.alvo then sel[#sel + 1] = p end
+            if not p.id or not p.esp then missing = missing + 1
+            elseif p.esp ~= want then other = other + 1
+            elseif base[p.id] then old = old + 1
+            elseif seen[p.id] then repeated = repeated + 1
+            else
+                seen[p.id] = true
+                if #sel < q.alvo then sel[#sel+1] = p end
+            end
         end
-        P.log(string.format("quests: Black Market entrega: equipe %d pals, %d %s novos", #lista, #sel, q.especie))
-        if #sel < q.alvo then return false, string.format("keep %d new %s in your party (found %d)", q.alvo, q.nome, #sel) end
+        P.log(string.format("quests: Black Market party=%d eligible=%d species=%s old=%d missing=%d other=%d duplicate=%d",
+            #lista, #sel, tostring(want), old, missing, other, repeated))
+        if #sel < q.alvo then
+            return false, string.format("В отряде подходят %d из %d %s. Уже в отряде при выдаче: %d. Другой вид: %d. Нет данных: %d. Дубликаты: %d.",
+                #sel, q.alvo, q.nome, old, other, missing, repeated)
+        end
         table.sort(sel, function(x, y) return x.idx > y.idx end)
         local npc = npcDoJogador()
         if not P.valid(npc) then return false, "could not remove the Pals" end

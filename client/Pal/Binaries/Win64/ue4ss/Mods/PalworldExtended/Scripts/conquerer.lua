@@ -1353,30 +1353,154 @@ function P.abaAwakeningMaster(ui)
         end)
     end
 end
--- Aba Rank (experimental): jogadores presentes no mesmo mundo. So o jogador local tem o ledger carregado; dos demais o jogo
--- expoe nome e nivel, entao World Conquerer / completude / Awakening aparecem como "no data".
-local rankCache, rankProx = {}, 0
+-- Experimental client roster: current world's replicated PlayerStates are
+-- independent of which PalPlayerCharacter pawns are streamed to this client.
+-- Never use another player's save/Conquerer ledger. Read name and, only when
+-- its matching current pawn already exposes it, the same level as before.
+local rankCache, rankProx, rankWorld, rankGen = {}, 0, nil, nil
+local function rankAddress(o)
+    if not P.valid(o) then return nil end
+    return P.safe(function() return o:GetAddress() end)
+end
+local function rankText(v)
+    local s = type(v) == "string" and v or P.safe(function() return v:ToString() end)
+    if type(s) == "string" and s ~= "" and s ~= "None" then return s end
+end
+local function rankState(a)
+    if not P.valid(a) then return nil end
+    local ps = P.safe(function() return a.PlayerState end)
+    if P.valid(ps) then return ps end
+    ps = P.safe(function() return a:GetPlayerState() end)
+    if P.valid(ps) then return ps end
+end
+local function rankActorWorld(a)
+    return P.valid(a) and P.safe(function() return a:GetWorld() end) or nil
+end
+local function rankPawnInfo(ip, isSelf)
+    if not P.valid(ip) or P.safe(function() return ip.SaveParameter.IsPlayer end) ~= true then return nil end
+    return {
+        nome = rankText(P.safe(function() return ip.SaveParameter.NickName end)),
+        nivel = P.num(P.safe(function() return ip.SaveParameter.Level end)),
+        eu = isSelf == true
+    }
+end
+local function rankSort(list)
+    table.sort(list, function(x,y)
+        if x.eu ~= y.eu then return x.eu end
+        if x.nome ~= y.nome then return x.nome < y.nome end
+        return x.order < y.order
+    end)
+    for _, row in ipairs(list) do row.order = nil end
+end
 function C.jogadoresMundo()
-    if P.agora() < rankProx then return rankCache end
-    rankProx = P.agora() + 2
-    local lista = {}
-    local _, meu = P.jogadorIP()
-    local meuEnd = P.valid(meu) and P.safe(function() return meu:GetAddress() end) or nil
+    local gen = P.geracao
+    local now = P.agora()
+    if P.carregando then
+        rankCache, rankProx, rankWorld, rankGen = {}, 0, nil, gen
+        return rankCache
+    end
+    local myIp, myPawn = P.jogadorIP()
+    local pc = P.controle()
+    local world = rankActorWorld(pc)
+    if not P.valid(world) then world = rankActorWorld(myPawn) end
+    local worldKey = rankAddress(world)
+    if not worldKey then
+        rankCache, rankProx, rankWorld, rankGen = {}, 0, nil, gen
+        return rankCache
+    end
+    if rankWorld == worldKey and rankGen == gen and now < rankProx then return rankCache end
+    rankCache, rankProx, rankWorld, rankGen = {}, now + 2, worldKey, gen
+    local selfState = rankAddress(rankState(pc)) or rankAddress(rankState(myPawn))
+    local selfActor = rankAddress(myPawn)
+    local byState, pawns, seenPawns = {}, {}, {}
+    local function addPawn(a, ip, isSelf)
+        local at = rankAddress(a)
+        if not at or seenPawns[at] or rankAddress(rankActorWorld(a)) ~= worldKey then return end
+        seenPawns[at] = true
+        local ps = rankState(a)
+        if P.valid(ps) and (P.safe(function() return ps.bIsInactive end) == true or P.safe(function() return ps.bOnlySpectator end) == true or P.safe(function() return ps.bIsABot end) == true or P.safe(function() return ps:IsABot() end) == true) then return end
+        local psWorld = rankActorWorld(ps)
+        if P.valid(psWorld) and rankAddress(psWorld) ~= worldKey then return end
+        local stateID = rankAddress(ps) or (isSelf and selfState or nil)
+        if stateID and byState[stateID] then return end
+        local row = rankPawnInfo(ip, isSelf or at == selfActor or (selfState ~= nil and stateID == selfState))
+        if not row then return end
+        if stateID then byState[stateID] = row end
+        row.nome = row.nome or "Игрок"
+        row.stateID = stateID
+        row.order = #pawns + 1
+        pawns[#pawns + 1] = row
+    end
+    addPawn(myPawn, myIp, true)
     for _, a in ipairs(P.safe(function() return FindAllOf("PalPlayerCharacter") end) or {}) do
         if P.valid(a) then
             local ip = P.safe(function() return a:GetCharacterParameterComponent().IndividualParameter end)
-            if P.valid(ip) and P.safe(function() return ip.SaveParameter.IsPlayer end) == true then
-                local nome = P.safe(function() return ip.SaveParameter.NickName:ToString() end)
-                if not nome or nome == "" or nome == "None" then nome = "Player" end
-                local nivel = P.num(P.safe(function() return ip.SaveParameter.Level end))
-                local local_ = meuEnd ~= nil and P.safe(function() return a:GetAddress() end) == meuEnd
-                lista[#lista + 1] = { nome = nome, nivel = nivel, eu = local_ }
+            addPawn(a, ip, false)
+        end
+    end
+    local roster, seenStates, excluded = {}, {}, {}
+    local function addState(ps)
+        local id = rankAddress(ps)
+        if not id or seenStates[id] or excluded[id] then return end
+        local sw = rankActorWorld(ps)
+        if (P.valid(sw) and rankAddress(sw) ~= worldKey)
+            or P.safe(function() return ps.bIsInactive end) == true
+            or P.safe(function() return ps.bOnlySpectator end) == true
+            or P.safe(function() return ps.bIsABot end) == true
+            or P.safe(function() return ps:IsABot() end) == true then
+            excluded[id] = true
+            return
+        end
+        local known = byState[id]
+        local own = selfState ~= nil and id == selfState
+        local nome = rankText(P.safe(function() return ps:GetPlayerName() end))
+            or (known and known.nome) or "Игрок"
+        local level = known and known.nivel or nil
+        if own and not level then
+            local ownInfo = rankPawnInfo(myIp, true)
+            level = ownInfo and ownInfo.nivel or nil
+        end
+        seenStates[id] = true
+        roster[#roster + 1] = { nome = nome, nivel = level, eu = own or (known and known.eu) or false, order = #roster + 1 }
+    end
+    local gs = P.safe(function() return world.GameState end)
+    if not P.valid(gs) then gs = P.safe(function() return world:GetGameState() end) end
+    local gsWorld = rankActorWorld(gs)
+    if P.valid(gs) and (not P.valid(gsWorld) or rankAddress(gsWorld) == worldKey) then
+        local arr = P.safe(function() return gs.PlayerArray end)
+        if arr then
+            local ok = pcall(function()
+                arr:ForEach(function(_, elem)
+                    addState(P.safe(function() return elem:get() end) or elem)
+                end)
+            end)
+            -- UE4SS TArray also exposes 1-based indexing. Preserve already
+            -- validated rows if reflection fails midway through iteration.
+            if not ok or #roster == 0 then
+                local n = P.safe(function() return arr:GetArrayNum() end)
+                if type(n) ~= "number" then n = P.safe(function() return #arr end) end
+                for i = 1, math.min(1024, math.max(0, tonumber(n) or 0)) do
+                    local elem = P.safe(function() return arr[i] end)
+                    addState(P.safe(function() return elem:get() end) or elem)
+                end
             end
         end
     end
-    table.sort(lista, function(x, y) if x.eu ~= y.eu then return x.eu end return x.nome < y.nome end)
-    rankCache = lista
-    return lista
+    -- A partial PlayerArray isn't proof that another same-world, currently
+    -- replicated pawn is absent. Merge using PlayerState, not display names.
+    for _, row in ipairs(pawns) do
+        local id = row.stateID
+        if (id or row.eu) and not (id and (seenStates[id] or excluded[id]))
+            and (not row.eu or not selfState or not seenStates[selfState]) then
+            row.order = #roster + 1
+            roster[#roster + 1] = row
+        end
+        row.stateID = nil
+    end
+    rankCache = roster
+
+    rankSort(rankCache)
+    return rankCache
 end
 function P.abaRank(ui)
     ui.t("tituloOuro", 40, 185, 1.1, "RANK  (experimental)")

@@ -382,7 +382,14 @@ function S.fatia()
 end
 
 local classeSK
+local remoteV2
 function S.tick()
+    if not remoteV2 then local ok,m=pcall(require,"reborn_look_v2_client");if ok then remoteV2=m(P) end end
+    if remoteV2 then pcall(remoteV2) end
+    if P.skinAsa and P.skinAsa.tickLocalOutfit and P.skinAsa.tickLocalOutfit() then
+        S.scan=nil
+        return
+    end
     if S.scan then S.fatia() end
     if P.agora() - ult < (S.semBoss and 4.0 or 1.0) then return end      -- sem malha de boss equipada: confere a cada 4 s (1 s com a Full Skin)
     ult = P.agora()

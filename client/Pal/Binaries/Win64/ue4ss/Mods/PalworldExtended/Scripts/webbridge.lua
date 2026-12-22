@@ -174,11 +174,20 @@ local function tr(s) if P.T and type(s) == "string" then local ok, r = pcall(P.T
 local function agora() return (P.agora and P.agora()) or os.time() end
 
 local shop = {seq=0, slots={capacete=true,traje=true,asas=true,fullskin=true}}
+local shopOK,ownerShop=pcall(require,"reborn_owner_shop")
 local function shopState(S,cat)
+    if shopOK and shop.remote then
+        local result=ownerShop.poll(S)
+        if result then shop.msg=result end
+    end
     local extra = ',"shop":true,"shopMsg":' .. jstr(shop.msg or "")
     if not B.menuAberto or not shop.open or shop.open~=cat then return extra end
     local offers = S.bloqueadas(cat)
     local balance = S.ouro()
+    if shop.remote then
+        balance=-1
+        if shopOK then offers,balance=ownerShop.view(S,cat,offers) end
+    end
     local items = jlist(offers,function(e)
         return '{"id":'..jstr(e[1])..',"n":'..jstr(tr(e[3] or e[1]))..'}'
     end)
@@ -356,7 +365,11 @@ function B.ext()
                 local prog = ""
                 if q.item then prog = string.format("%d / %d", sg(0, function() return Q.cont.m[q.item] or 0 end), q.alvo or 0)
                 else prog = string.format("%d / %d", q.prog or 0, q.alvo or 0) end
-                return '{"i":' .. i .. ',"rk":' .. jstr(rk or "?") .. ',"esp":' .. jb(q.esp) .. ',"t":' .. jstr(tr(sg("", function() return Q.titulo(q) end))) ..
+                local serial, generation = tonumber(q.n), tonumber(P.geracao)
+                local token = serial and generation and serial > 0 and serial % 1 == 0
+                    and generation >= 1 and generation % 1 == 0
+                    and string.format("%.0f:%.0f", generation, serial) or ""
+                return '{"i":' .. i .. ',"token":' .. jstr(token) .. ',"rk":' .. jstr(rk or "?") .. ',"esp":' .. jb(q.esp) .. ',"t":' .. jstr(tr(sg("", function() return Q.titulo(q) end))) ..
                     ',"d":' .. jstr(tr(sg("", function() return Q.descricao(q) end))) .. ',"r":' .. jstr(tr(sg("", function() return Q.textoRecompensa(q) end))) ..
                     ',"prog":' .. jstr(prog) .. ',"resta":' .. jnum(q.resta or 0) .. ',"pode":' .. jb(pode) .. ',"item":' .. jb(q.item ~= nil or q.tipo == "mercado") .. '}'
             end)
@@ -481,7 +494,22 @@ B.acoes.grupoDelete = function(v) local Bs = P.bases; local i = tonumber(v); if 
 B.acoes.shopOpen = function(cat)
     shop.seq=shop.seq+1
     shop.open=shop.slots[cat] and cat or nil
+    shop.remote=true
     shop.msg=nil
+    if shop.open then
+        local seq=shop.seq
+        noJogo(function()
+            if seq~=shop.seq or not B.menuAberto then return end
+            if P.servcmd and P.servcmd.autoridade()==true then shop.remote=false;return end
+            shop.msg=shopOK and "Связь с сервером…" or "Сетевая покупка недоступна на этом клиенте"
+            if shopOK then
+                local S=P.skinAsa
+                local first=S.bloqueadas(cat)[1]
+                local id=cat=="fullskin" and "PWE_SayaPearlGold" or (first and first[1])
+                shop.msg=ownerShop.start(cat,id or "*",id and S.PRECO_SKIN or S.PRECO_RANDOM,false,S)
+            end
+        end)
+    end
     extT=-10
 end
 B.acoes.shopBuy = function(args)
@@ -498,6 +526,11 @@ B.acoes.shopBuy = function(args)
             local random=id=="*"
             local cost=random and S.PRECO_RANDOM or S.PRECO_SKIN
             if not cost or cost<=0 or cost~=tonumber(price) then return "Цена изменилась" end
+            if shop.remote or not P.servcmd or P.servcmd.autoridade()~=true then
+                if not shopOK then return "Сетевая покупка недоступна на этом клиенте" end
+                if not shop.remote then return "Заново открой магазин" end
+                return ownerShop.start(cat,id,cost,true,S)
+            end
             local allowed=false
             for _,e in ipairs(S.bloqueadas(cat)) do
                 if (random or e[1]==id) and S.liberada(e[1])==false then allowed=true;break end
@@ -505,7 +538,12 @@ B.acoes.shopBuy = function(args)
             if not allowed then return "Скин недоступен" end
             local gold=S.ouro()
             if not gold or gold<cost then return "Недостаточно золота в рюкзаке" end
-            local ok,msg=S.comprar({tipo=random and "random" or "skin",gn=cat,id=id,preco=cost})
+            local ok,msg,status=S.comprar({tipo=random and "random" or "skin",gn=cat,id=id,preco=cost})
+            if status=="pending" then return "Результат не подтверждён. Не повторяйте покупку." end
+            if status=="unavailable" then return "Сохранение покупки недоступно." end
+            if status=="recovery" then return "Нужна проверка сохранённых скинов. Золото не списано." end
+            if status=="owned" then return "Этот скин уже открыт." end
+            if status=="reopen" then return "Скин записан. Список пока не обновился." end
             if not ok then return "Покупка не выполнена" end
             return "Открыто  "..tr((msg or ""):gsub("^Unlocked: ",""))
         end
@@ -527,6 +565,33 @@ B.acoes.asasOff = function(v) local S = P.skinAsa; if S and v then S.escolher(to
 B.acoes.preSave = function(v) local S = P.skinAsa; local n = tonumber(v); if S and n then pcall(S.salvarPreset, n) end end
 B.acoes.preLoad = function(v) local S = P.skinAsa; local n = tonumber(v); if S and n then pcall(S.carregarPreset, n) end end
 -- quests
+-- F10 actions use opaque generation:quest-sequence, never a current slot.
+-- Legacy index actions below remain for older paired UI binaries.
+local function questByToken(v)
+    if type(v) ~= "string" or #v > 32 or P.carregando then return nil end
+    local g, n = v:match("^(%d+):(%d+)$")
+    g, n = tonumber(g), tonumber(n)
+    if not g or g ~= P.geracao or not n or n < 1 then return nil end
+    local Q = P.quests
+    if not Q then return nil end
+    local at = sg({}, function() return Q.ativas() end) or {}
+    local found
+    for _, q in ipairs(at) do
+        if tonumber(q.n) == n then
+            if found then return nil end
+            found = q
+        end
+    end
+    if found and tonumber(found.resta) and tonumber(found.resta) > 0 then return Q, found end
+end
+B.acoes.questDeliverId = function(v)
+    local Q, q = questByToken(v)
+    if Q and (q.item or q.tipo == "mercado") then pcall(Q.entregar, q) end
+end
+B.acoes.questAbandonId = function(v)
+    local Q, q = questByToken(v)
+    if Q then pcall(Q.abandonar, q) end
+end
 B.acoes.questDeliver = function(v)
     local Q = P.quests; local i = tonumber(v); if not (Q and i) then return end
     local at = sg({}, function() return Q.ativas() end) or {}
