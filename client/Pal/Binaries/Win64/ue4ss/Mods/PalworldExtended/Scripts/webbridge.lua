@@ -333,11 +333,12 @@ function B.ext()
             local cat = sg("capacete", function() return S.cat or "capacete" end)
             if cat == "fullskin" then cat = "fullskin" end
             local g = S.grupos[cat]
+            local function shown() if cat=="fullskin" and S.rebornSelectedFullskin then return S.rebornSelectedFullskin() end;return S.sel and S.sel[cat] end
             local skins = "[]"
             if g and type(g.skins) == "table" then
                 skins = jlist(g.skins, function(e)
                     local lib = sg(false, function() return S.liberada(e[1]) end)
-                    local cur = sg(false, function() return S.sel and S.sel[cat] == e[1] end)
+                    local cur = sg(false, function() return shown() == e[1] end)
                     return '{"id":' .. jstr(e[1]) .. ',"n":' .. jstr(tr(e[2])) .. ',"lib":' .. jb(lib) .. ',"on":' .. jb(cur) .. '}'
                 end)
             end
@@ -347,7 +348,7 @@ function B.ext()
                 local c = 0; if pr then for _ in pairs(pr) do c = c + 1 end end
                 presets[n] = '{"n":' .. jstr(tr(sg("Пресет " .. n, function() return S.nomePreset(n) end))) .. ',"cnt":' .. c .. '}'
             end
-            out[#out + 1] = '"asas":{"cat":' .. jstr(cat) .. ',"cur":' .. jstr(sg("", function() return S.sel and S.sel[cat] or "" end)) .. ',"skins":' .. skins .. sg('',function() return shopState(S,cat) end) .. ',"presets":[' .. table.concat(presets, ",") .. ']}'
+            out[#out + 1] = '"asas":{"cat":' .. jstr(cat) .. ',"cur":' .. jstr(sg("", function() return shown() or "" end)) .. ',"skins":' .. skins .. sg('',function() return shopState(S,cat) end) .. ',"presets":[' .. table.concat(presets, ",") .. ']}'
         end
     end
     -- quests

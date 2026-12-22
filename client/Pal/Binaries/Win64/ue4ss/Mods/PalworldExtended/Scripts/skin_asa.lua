@@ -183,8 +183,33 @@ end
 local function salvar()
     if S.pausaSalvar then return end
     local arq = arqAtual(); if not arq then return end
+    local authority=P.servcmd and P.safe(function()return P.servcmd.autoridade()end)
+    local preserveFullskin=authority~=true
+    local savedFullskin
+    if preserveFullskin then
+        local old,_,code=io.open(arq,"r")
+        if not old and code==2 then
+            local legacy=arqLegado()
+            if legacy then old,_,code=io.open(legacy,"r") end
+        end
+        if not old and code~=2 then return end
+        if old then
+            local prior,err=old:read(16385);old:close()
+            if err or (prior and #prior>16384) then return end
+            for line in (prior or ""):gmatch("[^\r\n]+") do
+                local id=line:match("^fullskin%s+([A-Za-z0-9_]+)%s*$")
+                if line:match("^fullskin%s") then
+                    if not id or #id>96 or savedFullskin then return end
+                    savedFullskin=id
+                end
+            end
+        end
+    end
     local f = io.open(arq, "w"); if not f then return end
-    for g, id in pairs(S.sel) do f:write(g, " ", id, "\n") end
+    for g, id in pairs(S.sel) do
+        if not preserveFullskin or g~="fullskin" then f:write(g, " ", id, "\n") end
+    end
+    if preserveFullskin and savedFullskin then f:write("fullskin ",savedFullskin,"\n") end
     f:close()
 end
 
@@ -676,9 +701,28 @@ local function updatePieces(pw,base,cls)
         hide(P.safe(function()return c:get()end) or c)
     end
 end
+local remoteConfirmed, remoteIntent, remoteSerial = nil,nil,0
+local function authorityMode()
+    return P.servcmd and P.safe(function()return P.servcmd.autoridade()end)
+end
+local function selectedFullskin()
+    local mode=authorityMode()
+    if mode==false then return remoteConfirmed end
+    if mode==true then return S.sel.fullskin end
+end
+function S.rebornSelectedFullskin() return selectedFullskin() end
+function S.rebornRemoteGetIntent()
+    return remoteIntent,remoteSerial
+end
+function S.rebornRemoteConfirm(id)
+    if id~=nil and authorityMode()~=false then return end
+    if remoteConfirmed~=id then removeVisual();remoteConfirmed=id end
+end
 local function wearVisual(id)
     local path=wardrobeModels[id]
-    if not path or not S.liberada(id) then return false end
+    local mode=authorityMode()
+    if not path or (mode==false and remoteConfirmed~=id) or
+        (mode~=false and (mode~=true or not S.liberada(id))) then return false end
     local _,pw=P.jogadorIP()
     local base=P.valid(pw) and P.safe(function()return pw.Mesh end)
     local cls=P.safe(function()return StaticFindObject("/Script/Engine.SkeletalMeshComponent")end)
@@ -790,7 +834,7 @@ local function syncInventoryPreview()
     if t<previewAt then return end
     previewAt=t+0.5
     local id=worn and worn.id
-    if not id or S.sel.fullskin~=id or S.liberada(id)~=true then
+    if not id or selectedFullskin()~=id or (authorityMode()~=false and S.liberada(id)~=true) then
         if samePawnCapture then samePawnCapture.close() end
         if inventoryClone then inventoryClone.close() end
         return
@@ -800,7 +844,7 @@ local function syncInventoryPreview()
     if not samePawnCapture then
         samePawnCapture=require("f10_same_pawn_capture").make(P,function()
             local current=worn
-            if current and S.sel.fullskin==current.id and S.liberada(current.id)==true and P.valid(current.c) then
+            if current and selectedFullskin()==current.id and (authorityMode()==false or S.liberada(current.id)==true) and P.valid(current.c) then
                 return current.id,current.c
             end
         end)
@@ -808,22 +852,37 @@ local function syncInventoryPreview()
     samePawnCapture.update()
 end
 function S.tickLocalOutfit()
+    if authorityMode()==false then
+        if not remoteConfirmed then if worn then removeVisual() end
+        elseif not worn and P.agora()>=checkAt then
+            checkAt=P.agora()+1
+            wearVisual(remoteConfirmed)
+        end
+    end
     pcall(syncInventoryPreview)
     if not worn then return false end
-    if S.sel.fullskin~=worn.id then removeVisual();return false end
+    if selectedFullskin()~=worn.id then removeVisual();return false end
     if P.agora()>=checkAt then
         checkAt=P.agora()+1
         wearVisual(worn.id)
     end
     return worn~=nil
 end
-P.aoNovoMundo(function() if samePawnCapture then pcall(samePawnCapture.close) end; if inventoryClone then pcall(inventoryClone.close) end; worn=nil;checkAt=0;previewAt=0 end)
+P.aoNovoMundo(function() if samePawnCapture then pcall(samePawnCapture.close) end; if inventoryClone then pcall(inventoryClone.close) end; worn=nil;remoteConfirmed=nil;remoteIntent=nil;remoteSerial=remoteSerial+1;checkAt=0;previewAt=0 end)
 
 local aplicar
 function aplicar(gn, sel)
     local g = S.grupos[gn]; if not g then return 0 end
     if gn:find("^arma_") then pcall(precarregarArmas) end
     if gn == "fullskin" then
+        local mode=authorityMode()
+        if mode==false then
+            local choice=wardrobeModels[sel] and sel or false
+            if sel and not choice and sel~=NONE then return 0 end
+            remoteIntent=choice;remoteSerial=remoteSerial+1
+            if not choice then S.rebornRemoteConfirm(nil) end
+            return 1
+        elseif mode~=true then return 0 end
         if wardrobeModels[sel] then
             if not wearVisual(sel) then return 0 end
             S.sel.fullskin=sel
@@ -938,7 +997,7 @@ function S.escolher(gn, sel) ExecuteInGameThread(function() local ok,e=pcall(apl
 -- ao iniciar: reaplica as escolhas salvas (com tentativas)
 local function inicio(gn, sel, tent, esp)
     local g = S.grupos[gn]; if not g then return end
-    S.sel[gn] = sel
+    if gn~="fullskin" or authorityMode()==true then S.sel[gn] = sel end
     esp = esp or 0
     local t0 = S.tok
     -- esp: 0 = espera normal; 1..999 = ainda sem mundo carregado (tenta a cada 5 s); 1000 = mundo apareceu, espera 15 s e aplica
@@ -951,6 +1010,7 @@ local function inicio(gn, sel, tent, esp)
                 return
             end
             if esp > 0 and esp < 1000 then inicio(gn, sel, tent, 1000); return end
+            if gn=="fullskin" and authorityMode()==false then return end -- never restore a remote look from local files
             if MW then pcall(MW.escanear) end
             if sel and not S.liberada(sel) then S.sel[gn] = nil; return end   -- skin de outro save
             local ok, n = pcall(aplicar, gn, sel)
