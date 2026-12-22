@@ -43,7 +43,7 @@ allow["GYM_Head_Sakurajima"]="/Game/Pal/Model/Character/NPC/Boss/SakurajimaBoss/
 allow["HeadEquip048"]="/Game/Pal/Model/Character/NPC/Boss/Sorajimaboss/SK_NPC_SorajimaBoss001.SK_NPC_SorajimaBoss001"
 allow["HeadEquip049"]="/Game/Pal/Model/Character/NPC/Boss/WorldTreeBoss/SK_NPC_WorldTreeBoss001.SK_NPC_WorldTreeBoss001"
 local EQ='/Game/Pal/DataTable/CharacteCreation/DT_CharacterCreationMeshPresetTable_Equipments.DT_CharacterCreationMeshPresetTable_Equipments'
-return function(P)
+return function(P,h)
  local states,world={},nil
  local function addr(o)
   if not P.valid(o) then return nil end
@@ -97,7 +97,7 @@ return function(P)
    local _,me=P.jogadorIP();if not addr(me) or addr(P.safe(function()return me:GetWorld()end))~=world then return end
    queued[choose]=nil;attempted[choose]=true;nextAt=now+3
    -- A single established full object path, outside per-pawn render and no retry on failed cold load.
-   if type(LoadAsset)=="function" then pcall(LoadAsset,allow[choose]) end
+   if h and h.loadMesh then pcall(h.loadMesh,allow[choose]) end
   end)
   if not ok then pending=false end
  end

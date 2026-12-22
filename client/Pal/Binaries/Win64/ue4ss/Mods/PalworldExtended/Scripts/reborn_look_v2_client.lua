@@ -1,7 +1,8 @@
 -- Own-component request; no target, other player's ID, filename or path can be supplied.
 return function(P)
  local mod=require("reborn_look_v2_common");local h=mod.make(P);local catalog=mod.catalog
- local v=require("f10_published_visual")(P);local byId={};for i,id in ipairs(catalog)do byId[id]=i end
+ local mark=h.mark or function()end
+ local v=require("f10_published_visual")(P,h);local byId={};for i,id in ipairs(catalog)do byId[id]=i end
  local wish,track=nil,{}
  local lastAt,seen,fail,world=nil,{},{},nil
  local function reset()v.reset();wish=nil;track={};lastAt,seen,fail,world=nil,{},{},nil end
@@ -12,7 +13,7 @@ return function(P)
   local _,me=P.jogadorIP();local pc=P.controle()
   if not P.valid(me) or not P.valid(pc) or not h.eq(pc:K2_GetPawn(),me) or not me:IsLocallyControlled() then if world then reset()end;return end
   local w=me:GetWorld();local wa=h.a(w);if not wa then return end;if world and world~=wa then reset()end;world=wa
-  local c=h.find(me,false)
+  mark("client_owner_ready");local c=h.find(me,false)
   if c and h.live(me) and h.eq(pc.PlayerState,me.PlayerState) and h.eq(me.PlayerState:GetPawn(),me) and P.skinAsa and P.skinAsa.rebornCurrentConfirmedLookV2 then
    local id=P.skinAsa.rebornCurrentConfirmedLookV2(me);local key=(id==false and 0) or byId[id]
    local pv=P.safe(function()return c.PackedAppearance end)
@@ -30,7 +31,7 @@ return function(P)
       -- Reliable graph accepts the first pending intent; a later selection may have arrived while occupied.
       -- Use at most one retry of the SAME current selection; latch before the call even on native error.
       wish.ack=false;wish.n=wish.n+1;if wish.n==1 then wish.first=t end
-      if not pcall(function()c:Server_RequestLook(key)end) then wish.unknown=true end
+      mark("request_call");if not pcall(function()c:Server_RequestLook(key)end) then wish.unknown=true;mark("request_call_failed")end
      end
     elseif wish then wish.unknown=true end
    elseif wish then wish.unknown=true end
@@ -57,9 +58,10 @@ return function(P)
     if fence~=nil and (old.c~=ca or packed~=fence) then fence=nil end
     keep[a]={owner=owner,live=live,c=ca,packed=packed,fence=fence}
     if live and not fence and ix and catalog[ix] then
+     mark("observer_published_outfit")
      now[a]=p;local f=fail[a]
      if not f or f.packed~=packed or t<f.at or t-f.at>=5 then
-      if v.apply(p,catalog[ix]) then fail[a]=nil else v.remove(p);fail[a]={packed=packed,at=t} end
+      if v.apply(p,catalog[ix]) then mark("observer_applied");fail[a]=nil else mark("observer_not_ready");v.remove(p);fail[a]={packed=packed,at=t} end
      end
     else v.remove(p);fail[a]=nil end
    end
