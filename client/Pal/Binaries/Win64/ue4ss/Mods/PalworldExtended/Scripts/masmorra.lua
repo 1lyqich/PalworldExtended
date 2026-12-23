@@ -44,7 +44,7 @@ local function escreverLinha(row, item, mn, mx, peso)
     row.MaxNum = mx
     row.WeightInSlot = peso
 end
-local function aplicar(t, tipos, fonte)
+local function aplicarOriginal(t, tipos, fonte)
     local mm = mmMasm()
     local dt = P.safe(function() return StaticFindObject("/Game/Pal/DataTable/Item/DT_ItemLotteryDataTable.DT_ItemLotteryDataTable") end)
     if not P.valid(dt) then return false end
@@ -108,6 +108,55 @@ local function aplicar(t, tipos, fonte)
     end)
     Mz.linhas = n
     return okL and n > 0
+end
+
+-- Only the existing B/E tier transition is eligible. Oil rig and world
+-- phases are literally unchanged. UE4SS FindRow is read/weight-write scoped.
+local dgRegionalOk,dgRegional=pcall(require,"dungeon-regional-runtime")
+local dgRegionalLast
+local function dgRegionalName(v)
+    if type(v)=="string" then return v end
+    return P.safe(function()return v.Key:ToString()end) or P.safe(function()return v:ToString()end)
+end
+local function aplicar(t,tipos,fonte)
+    if fonte or not tipos.B or not dgRegionalOk or type(dgRegional)~="table" then return aplicarOriginal(t,tipos,fonte) end
+    local dt=P.safe(function()return StaticFindObject("/Game/Pal/DataTable/Item/DT_ItemLotteryDataTable.DT_ItemLotteryDataTable")end)
+    if not P.valid(dt) then return aplicarOriginal(t,tipos,fonte) end
+    local grades={}
+    local en=P.safe(function()return StaticFindObject("/Script/Pal.EPalMapObjectTreasureGradeType")end)
+    if P.valid(en) then pcall(function()en:ForEachName(function(n,v)
+        local g=n:ToString():match("Grade%d+$"); if g and type(v)=="number" then grades[v]=g end
+    end)end)end
+    local gates=P.safe(function()return StaticFindObject("/Game/Pal/DataTable/Common/DT_FieldLotteryNameDataTable.DT_FieldLotteryNameDataTable")end)
+    -- Native DataTables may be recreated on a world reload independently of the Lua module.
+    local address=P.safe(function()return dt:GetAddress() end)
+    local io={tableKey=type(address)=="number" and address>0 and address%1==0 and address or nil}
+    function io.gate(field)
+        if not P.valid(gates) then return false end
+        local row=P.safe(function()return gates:FindRow(field)end)
+        return row~=nil and P.safe(function()return P.num(row.ItemSlot1_ProbabilityPercent)==60 and P.num(row.ItemSlot2_ProbabilityPercent)==60 end)==true
+    end
+    function io.read(key)
+        local row=P.safe(function()return dt:FindRow(key)end)
+        if row==nil then return end
+        return P.safe(function()
+            local v=row.TreasureBoxGrade
+            local grade=grades[P.num(v)] or (dgRegionalName(v) or ""):match("Grade%d+$")
+            return {field=dgRegionalName(row.FieldName),grade=grade,slot=P.num(row.SlotNo),
+                item=dgRegionalName(row.StaticItemId),min=P.num(row.MinNum),max=P.num(row.MaxNum),weight=P.num(row.WeightInSlot)}
+        end)
+    end
+    function io.write(key,w)
+        local row=dt:FindRow(key)
+        if row==nil then error("regional_row_missing") end
+        row.WeightInSlot=w
+    end
+    local yes,status=dgRegional.run(io,D.tiers[t],t,function()return aplicarOriginal(t,tipos,fonte)end)
+    if status~=dgRegionalLast then
+        dgRegionalLast=status
+        P.log("masmorra: regional B "..tostring(status))
+    end
+    return yes
 end
 
 local function vetor(a)

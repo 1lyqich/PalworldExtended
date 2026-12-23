@@ -427,6 +427,15 @@ local function refazer(modelo, origem, ator)
         return
     end
     if P.cfg.bauTier == false then return end
+    -- Dungeon rewards have their own tier/economy. Ordinary items, even all of them,
+    -- do not establish that this is a world chest. Use native names, not coordinates.
+    local function namedDungeon(v) return type(v)=="string" and v:find("Dungeon",1,true)~=nil end
+    if namedDungeon(lot) then return end
+    for _,obj in ipairs({modelo,ator}) do
+        if P.valid(obj) and (namedDungeon(txtBau(P.safe(function()return obj.CachedFieldLotteryName end)))
+            or namedDungeon(txtBau(P.safe(function()return obj.FieldLotteryName end)))
+            or namedDungeon(txtBau(P.safe(function()return obj:GetMapObjectId()end)))) then return end
+    end
     local t = P.bauTier or 1
     local G = gruposDo(t)
     if not G then return end
