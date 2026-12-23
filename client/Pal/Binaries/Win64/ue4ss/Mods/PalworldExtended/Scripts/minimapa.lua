@@ -640,7 +640,21 @@ local function refazerLista()
 end
 
 -- chamado pelo relogio (2x por segundo)
+local atlasPath="/Game/Mods/RebornAtlasHUD/T_RebornAtlasHUD.T_RebornAtlasHUD"
+local atlasBusy=false
+function M.atlasAsset()
+    local t=tex[atlasPath]
+    if t and P.valid(t) then return t end
+    if t then tex[atlasPath]=nil end
+end
 function M.tick()
+    if not P.carregando and not tex[atlasPath] and not falhou[atlasPath] and not atlasBusy then
+        atlasBusy=true
+        P.noJogo(function()
+            local ok=pcall(carregarNoJogo,atlasPath)
+            atlasBusy=false;if not ok then falhou[atlasPath]=true end
+        end)
+    end
     if not cfg().mapa then return end
     carregarUma()
     lerJogador(true)
@@ -791,33 +805,88 @@ local function triFill(hud, ax, ay, bx, by, cx, cy, col, step)
     end
 end
 
--- radar: caixa externa = aro escuro (BEZ) em volta do circulo + legenda (CAP) abaixo
-local BEZ, CAP = 8, 26
-local function caixa(c, VW, VH)
-    local s = (VH and VH > 0) and (VH / 1080) or 1.0
-    local L = c.mapaTam * s
-    local bez, cap = BEZ * s, CAP * s
-    local PW, PH = L + 2 * bez, L + 2 * bez + cap
-    local X0 = c.mapaLado == "direita" and ((VW or 1920) - PW - 16 * s) or (16 * s)
-    local Y0 = 16 * s + (c.mapaAltura or 0) * math.max(0, (VH or 1080) - PH - 32 * s)
-    -- nunca deixa o radar sair da tela (janela redimensionada / resolucao diferente da esperada)
-    local mg = 6 * s
-    if VW then
-        if X0 + PW > VW - mg then X0 = VW - mg - PW end
-        if X0 < mg then X0 = mg end
+-- Approved Atlas proportions measured from reference: live terrain is 1.35:1, NW cut 12.6% width, 10% footrail.
+-- The old L x L projection (2*zoom metres) remains in the middle; the two unscanned side margins are terrain only.
+local ag={}
+local function atlasGeom(c,VW,VH)
+    local n=(not (P.menu and P.menu.aberto)) and P.reviveHudLinhas and #P.reviveHudLinhas or 0
+    local es=c.escala or 1
+    if ag.vw==VW and ag.vh==VH and ag.dim==c.mapaTam and ag.side==c.mapaLado and ag.alt==c.mapaAltura and ag.n==n and ag.es==es then return ag end
+    ag.vw,ag.vh,ag.dim,ag.side,ag.alt,ag.n,ag.es=VW,VH,c.mapaTam,c.mapaLado,c.mapaAltura,n,es
+    local s=(VH and VH>0) and VH/1080 or 1;local L=c.mapaTam*s
+    local vw,vh=VW or 1920,VH or 1080;local w=math.min(1.35*L,vw-36*s)
+    local b=8*s;local row=math.max(27*s,math.min(44*s,w*.103),30*s*es)
+    local dedicated=n>0 and (w<315*s or es>1.17);local cap=row*(math.max(1,n)+(dedicated and 1 or 0))
+    local pw,ph=w+b*2,L+b*2+cap
+    local bx=c.mapaLado=="direita" and vw-pw-16*s or 16*s
+    local by=16*s+(c.mapaAltura or 0)*math.max(0,vh-ph-32*s)
+    bx=math.max(6*s,math.min(bx,vw-pw-6*s));by=math.max(6*s,math.min(by,vh-ph-6*s))
+    ag.s,ag.l,ag.b,ag.cap,ag.bx,ag.by,ag.row,ag.ded,ag.w=s,L,b,cap,bx,by,row,dedicated,w
+    ag.x,ag.y,ag.cut=bx+b,by+b,math.min(.127*w,.18*L);ag.endcut=w*.039
+    ag.delta=(w-L)/2;ag.bands={}
+    local bands=12 -- fixed cap, versus 90–206 map strips prior to Atlas
+    for i=0,bands-1 do
+        ag.bands[#ag.bands+1]={ag.cut-(i+.5)*ag.cut/bands,i*ag.cut/bands,ag.cut/bands}
     end
-    if VH then
-        if Y0 + PH > VH - mg then Y0 = VH - mg - PH end
-        if Y0 < mg then Y0 = mg end
+    ag.bands[#ag.bands+1]={0,ag.cut,L-ag.cut}
+    return ag
+end
+local function caixa(c,VW,VH)
+    local g=atlasGeom(c,VW,VH)
+    return g.bx+g.delta,g.by,g.l,g.s,g.b,g.cap
+end
+function M.retangulo(VW,VH)
+    local g=atlasGeom(cfg(),VW,VH)
+    return g.bx,g.by,g.w+2*g.b,g.l+2*g.b+g.cap,g.s
+end
+function M.atlasRail(VW,VH)
+    local g=atlasGeom(cfg(),VW,VH);if not g.drawn then return nil end
+    return g.x,g.y+g.l,g.w,g.row,g.s,g.ded and 0 or math.max(76*g.s,g.w*.267)
+end
+-- Narrow filled triangle: one span per level; used only on the four compass facets.
+local function aTriangle(hud,c,x1,y1,x2,y2,x3,y3,n)
+    local lo=math.min(y1,y2,y3);local hi=math.max(y1,y2,y3);if hi-lo<.15 then return end
+    local h=(hi-lo)/n
+    local function hit(xa,ya,xb,yb,y)
+        if (ya<=y and y<yb) or (yb<=y and y<ya) then return xa+(xb-xa)*(y-ya)/(yb-ya) end
     end
-    return X0, Y0, L, s, bez, cap
+    for i=0,n-1 do
+        local y=lo+(i+.5)*h;local a=hit(x1,y1,x2,y2,y);local b=hit(x2,y2,x3,y3,y);local d=hit(x3,y3,x1,y1,y)
+        if not a then a=d elseif not b then b=d end
+        if a and b then hud:DrawRect(c,math.min(a,b),lo+i*h,math.max(.55,math.abs(a-b)),h+.22) end
+    end
 end
--- placa inteira (para o HUD de Revive se ancorar logo abaixo dela): x, y, largura, altura, escala
-function M.retangulo(VW, VH)
-    local X0, Y0, L, s, bez, cap = caixa(cfg(), VW, VH)
-    return X0, Y0, L + 2 * bez, L + 2 * bez + cap, s
+-- Cached positions; axes use DrawRect as well as (optional) diagonal DrawLine for reliable thin screen edges.
+local function aOutline(hud,g,off,c,th,dy)
+    local x,y=g.x+off,g.y+off+(dy or 0);local w,h=g.w-2*off,g.l+g.cap-2*off
+    local cut=g.cut-off*.58;local e=g.endcut-off*.58
+    hud:DrawRect(c,x+cut,y,w-cut,th);hud:DrawRect(c,x,y+cut,th,h-cut)
+    hud:DrawRect(c,x+w-th,y,th,h-e);hud:DrawRect(c,x,y+h-th,w-e,th)
+    if podeLinha(hud) then
+        linha(hud,x,y+cut,x+cut,y,c,th);linha(hud,x+w-e,y+h,x+w,y+h-e,c,th)
+    else
+        local step=cut/18
+        for i=0,17 do hud:DrawRect(c,x+i*step,y+cut-(i+1)*step,step+.1,th+step) end
+        step=e/6;for i=0,5 do hud:DrawRect(c,x+w-e+i*step,y+h-(i+1)*step,step+.1,th+step) end
+    end
 end
+local function aCompass(hud,ax,ay,r,s)
+    local brass=srgb(239,208,147,1);local hi=srgb(255,230,174,1);local shadow=srgb(128,87,42,1)
+    local d=r*.21
+    aTriangle(hud,hi,ax,ay-r,ax,ay,ax-d,ay-d,6)
+    aTriangle(hud,shadow,ax,ay-r,ax+d,ay-d,ax,ay,6)
+    aTriangle(hud,brass,ax+r,ay,ax,ay,ax+d,ay-d,3)
+    aTriangle(hud,shadow,ax+r,ay,ax+d,ay+d,ax,ay,3)
+    aTriangle(hud,shadow,ax,ay+r,ax,ay,ax-d,ay+d,6)
+    aTriangle(hud,hi,ax,ay+r,ax+d,ay+d,ax,ay,6)
+    aTriangle(hud,hi,ax-r,ay,ax-d,ay-d,ax,ay,3)
+    aTriangle(hud,shadow,ax-r,ay,ax,ay,ax-d,ay+d,3)
+    linha(hud,ax,ay-r,ax+d,ay-d,brass,math.max(.8,s))
+    linha(hud,ax-r,ay,ax-d,ay-d,brass,math.max(.8,s))
+end
+
 function M.desenhar(hud, VW, VH, cor, fonte)
+    ag.drawn=false
     local c = cfg()
     quadro = quadro + 1
     if quadro % 2 == 0 or not jog.ok then lerJogador() end      -- posicao/yaw: 2 chamadas de reflexao, a cada 2 frames basta (o relogio ja atualiza 4x/s)
@@ -840,88 +909,50 @@ function M.desenhar(hud, VW, VH, cor, fonte)
     local tm = tex[m.tex]
     if tm and not P.valid(tm) then tex[m.tex] = nil; tm = nil end
 
-    -- recorte circular: faixas horizontais adaptativas; a largura de cada faixa e a do circulo na borda mais perto do
-    -- centro -> as faixas SEMPRE cobrem o disco (sem frestas escuras na borda) e a sobra (<= tol) some sob o aro dourado.
-    local RC = R - 0.62 * s
-    local faixas = {}
-    do
-        local tol, maxStep, minStep = 1.35 * s, 9.0 * s, 1.2 * s
-        local y = -RC
-        while y < RC - 0.001 do
-            local ay = math.abs(y)
-            local hw0 = math.sqrt(math.max(0, RC * RC - y * y))
-            local h = (tol * hw0) / math.max(ay, 1e-3)
-            if h > maxStep then h = maxStep elseif h < minStep then h = minStep end
-            local y1 = math.min(RC, y + h)
-            local yin = (math.abs(y) < math.abs(y1)) and math.abs(y) or math.abs(y1)
-            local hwRow = math.sqrt(math.max(0, RC * RC - yin * yin))
-            if hwRow > 0.3 then faixas[#faixas + 1] = { y, y1, (y + y1) * 0.5, hwRow } end
-            y = y1
-        end
-    end
-
-    -- 1) fundo do radar (noite esmeralda): so quando a textura do mapa ainda nao chegou (ou falhou)
-    if not tm then
-        for i = 1, #faixas do
-            local f = faixas[i]
-            local y, y1, ym, hwRow = f[1], f[2], f[3], f[4]
-            local k = math.min(1, math.abs((ym + RC) / (2 * RC) - 0.42) * 1.7)
-            hud:DrawRect(srgb(26 + (10 - 26) * k, 78 + (38 - 78) * k, 66 + (34 - 66) * k, 0.98), CX - hwRow, CY + y, hwRow * 2, (y1 - y) + 0.5)
-        end
-    end
-
-    -- 2) mapa do jogo recortado no circulo (faixas com UV recortado) + tinta esmeralda escura (radar discreto)
-    if tm then
-        local tinta = rgba(0.17, 0.34, 0.31, 1.0)
-        for i = 1, #faixas do
-            local f = faixas[i]
-            local y, y1, hwRow = f[1], f[2], f[4]
-            local xl = (CX - hwRow) - X0
-            local uu = u0 + (xl / L) * 2 * hw
-            local vv = v0 + ((CY + y - Y0) / L) * 2 * hh
-            local ok, e = pcall(hud.DrawTexture, hud, tm, CX - hwRow, CY + y, hwRow * 2, (y1 - y) + 0.5, uu, vv, (hwRow * 2 / L) * 2 * hw, ((y1 - y) / L) * 2 * hh, tinta, 2, 1.0, false, 0.0, PIVO)
-            if not ok then
-                if not primeiroErro then primeiroErro = true; P.log("mapa: DrawTexture falhou: " .. tostring(e)) end
-                break
-            end
-        end
-    end
-
-    -- 3) aro dourado fino e redondo: anel de verdade, montado com faixas horizontais (DrawRect), nao com seguimentos de reta
-    do
-        local th = 1.5 * s
-        local Ro, Ri = R + th * 0.5, R - th * 0.5
-        local cor = srgb(247, 186, 40, 0.86)
-        local tol, maxStep, minStep = 1.6 * s, 14.0 * s, 1.1 * s
-        local y = -Ro
-        while y < Ro - 0.001 do
-            local ay = math.abs(y)
-            local hw0 = math.sqrt(math.max(0, Ro * Ro - y * y))
-            local h = (tol * hw0) / math.max(ay, 1e-3)
-            if h > maxStep then h = maxStep elseif h < minStep then h = minStep end
-            local y1 = math.min(Ro, y + h)
-            local ym = (y + y1) * 0.5
-            local hwO = math.sqrt(math.max(0, Ro * Ro - ym * ym))
-            local hwI = math.abs(ym) < Ri and math.sqrt(math.max(0, Ri * Ri - ym * ym)) or 0
-            local hh = (y1 - y) + 0.5
-            if hwO - hwI > 0.05 then
-                if hwI <= 0 then
-                    hud:DrawRect(cor, CX - hwO, CY + y, hwO * 2, hh)
-                else
-                    hud:DrawRect(cor, CX - hwO, CY + y, hwO - hwI, hh)
-                    hud:DrawRect(cor, CX + hwI, CY + y, hwO - hwI, hh)
+    local g=atlasGeom(c,VW,VH);local fx,fy,fw=g.x,g.y,g.w
+    local ink=srgb(13,25,38,1);local brass=srgb(224,187,120,1);local tint=rgba(.48,.57,.53,1)
+    local du=2*hw/L;local dv=2*hh/L
+    for i=1,#g.bands do
+        local z=g.bands[i];local dx,dy,ht=z[1],z[2],z[3]
+        local xx,ww=fx+dx,fw-dx;local ua=u0+(xx-X0)*du;local ub=ua+ww*du
+        if not tm or ua<0 or ub>1 then hud:DrawRect(ink,xx,fy+dy,ww,ht+.35*s) end
+        -- At an atlas-world border, we do not wrap UVs or move the player/POIs. Missing side land stays navy.
+        if tm then
+            local uA,uB=math.max(ua,0),math.min(ub,1)
+            if uB>uA then
+                local ok,e=pcall(hud.DrawTexture,hud,tm,xx+(uA-ua)/du,fy+dy,(uB-uA)/du,ht+(i<#g.bands and .22*s or 0),
+                    uA,v0+dy*dv,uB-uA,ht*dv,tint,2,1.0,false,0,PIVO)
+                if not ok then
+                    if not primeiroErro then primeiroErro=true;P.log("mapa: DrawTexture falhou: "..tostring(e)) end
+                    tm=nil;hud:DrawRect(ink,xx,fy+dy,ww,ht+.35*s)
                 end
             end
-            y = y1
         end
     end
-
-    -- 4) marcas do aro (a cada 15 graus)
-    for i = 0, 23 do
-        local ang = i * math.pi / 12
-        local ca, sa = math.cos(ang), math.sin(ang)
-        linha(hud, CX + ca * R * 0.94, CY + sa * R * 0.94, CX + ca * R * 0.985, CY + sa * R * 0.985, srgb(253, 230, 138, 0.42), 1.0 * s)
+    -- Faceted trestle/footrail. Stack flat navy bands, not an animated gradient.
+    local yb=fy+L+g.cap;local e=g.endcut
+    hud:DrawRect(srgb(18,34,48,1),fx,fy+L,fw,g.cap-e)
+    for i=0,5 do hud:DrawRect(srgb(13+i*.5,25+i*.5,39+i*.6,1),fx,yb-e+i*e/6,fw-(i+.5)*e/6,e/6+.2*s) end
+    hud:DrawRect(srgb(39,53,65,.93),fx+2*s,fy+L+2*s,fw-4*s,math.max(1,s*1.6))
+    hud:DrawRect(srgb(124,139,145,1),fx+3*s,fy+L,fw-6*s,math.max(1,s))
+    local A=P.atlasHudArt
+    if A and A.tex then A.frame(hud,fx,fy,fw,L+g.cap)
+    else
+    aOutline(hud,g,-2.1*s,srgb(9,15,20,.75),math.max(1.7,3.8*s),1.3*s)
+    aOutline(hud,g,-.7*s,srgb(70,49,32,1),math.max(1.8,3.0*s))
+    aOutline(hud,g,.3*s,srgb(245,207,140,1),math.max(1.45,2.1*s))
+    aOutline(hud,g,2.15*s,srgb(130,100,65,1),math.max(.8,1.1*s))
+    aOutline(hud,g,3.35*s,srgb(19,31,42,.94),math.max(.8,1.25*s))
     end
+    -- Four small brass spurs. They mark the silhouette; they are not interactable markers.
+    local tick=math.max(5*s,fw*.023)
+    local function spur(x,y,dx,dy)
+        hud:DrawRect(brass,dx>0 and x or x-tick,y,tick,1.3*s)
+        hud:DrawRect(brass,x,dy>0 and y or y-tick,1.3*s,tick)
+        linha(hud,x+dx*tick*.17,y+dy*tick*.16,x+dx*tick*.54,y+dy*tick*.51,brass,1.4*s)
+    end
+    spur(fx+7*s,fy+g.cut+4*s,1,1);spur(fx+fw-8*s,fy+7*s,-1,1)
+    spur(fx+8*s,fy+L-7*s,1,-1);spur(fx+fw-8*s,fy+L-7*s,-1,-1)
 
     -- metros -> pixels
     local function tela(x, y)
@@ -984,32 +1015,65 @@ function M.desenhar(hud, VW, VH, cor, fonte)
         end
     end
 
-    -- 7) bussola (N/E/S/W) + legenda abaixo do radar
-    do
-        local fc = 0.74 * s
-        local function letra(txt, x, y)
-            local w, h = medirTxt(hud, txt, fonte, fc)
-            if not w then w = larguraTxt(txt, fc); h = 22 * fc end
-            hud:DrawText(txt, srgb(253, 230, 138, 0.95), x - w * 0.5, y - h * 0.5 + h * 0.16, fonte, fc, false)
+    -- Gold four-point navigation rose at NW; N is drawn with actual serif strokes (no custom texture/font required).
+    local cx=fx+fw*.124;local cy=fy+fw*.096;local rr=math.max(10*s,fw*.043)
+    if A and A.tex then
+        local scale=fw/500
+        A.image(hud,"compass",cx-30*.82*scale,cy-40*.82*scale,94*.82*scale,71*.82*scale)
+    else
+    aCompass(hud,cx,cy,rr,s)
+    local nx,ny=cx+rr*.98,cy-rr*1.18
+    local ns=rr*.68;local sw=math.max(.8,ns*.105);local nr=srgb(255,230,182,1)
+    if podeLinha(hud) then
+        local xx=nx+ns*.78
+        hud:DrawRect(nr,nx,ny,sw,ns);hud:DrawRect(nr,xx,ny,sw,ns)
+        linha(hud,nx+sw*.5,ny,xx+sw*.5,ny+ns,nr,sw*1.35)
+        for _,ex in ipairs({nx,xx}) do
+            hud:DrawRect(nr,ex-2*sw,ny,4.7*sw,sw*.82)
+            hud:DrawRect(nr,ex-2*sw,ny+ns-sw*.65,4.7*sw,sw*.82)
         end
-        letra("N", CX, CY - R + 18 * s)
-        letra("S", CX, CY + R - 17 * s)
-        letra("W", CX - R + 18 * s, CY)
-        letra("E", CX + R - 18 * s, CY)
+    else hud:DrawText("N",nr,nx,ny,fonte,1.01*s,false) end
     end
-    do
-        local cy0 = CY + R + bez + 5 * s
-        local tit = maiusculo(TT("Миникарта"))
-        local ft = 0.82 * s
-        local tw1, th1 = medirTxt(hud, tit, fonte, ft)
-        if not tw1 then tw1 = larguraTxt(tit, ft); th1 = 22 * ft end
-        hud:DrawText(tit, srgb(253, 230, 138, 0.96), CX - R + 4 * s, cy0, fonte, ft, false)
-        local etxt = string.format("%d m", c.mapaZoom)
-        local ft2 = 0.72 * s
-        local tw2, th2 = medirTxt(hud, etxt, fonte, ft2)
-        if not tw2 then tw2 = larguraTxt(etxt, ft2); th2 = 22 * ft2 end
-        hud:DrawText(etxt, srgb(184, 198, 214, 0.95), CX + R - 4 * s - tw2, cy0 + ((th1 or 18) - (th2 or 15)) * 0.5, fonte, ft2, false)
+    -- Subdued cardinal labels with a one-pixel shadow, never black boxes over the field.
+    local fc=.68*s
+    local function card(t,x,y)
+        local ww,hh=medirTxt(hud,t,fonte,fc);if not ww then ww=larguraTxt(t,fc);hh=20*fc end
+        local tx,ty=x-ww*.5,y-hh*.5
+        hud:DrawText(t,srgb(12,21,28,.98),tx+s,ty+s,fonte,fc,false)
+        hud:DrawText(t,srgb(223,206,171,.95),tx,ty,fonte,fc,false)
     end
+    card("E",fx+fw-11*s,CY);card("W",fx+11*s,CY);card("S",CX,fy+L-12*s)
+    local ru=P.i18n and P.i18n.carregado=="ru"
+    -- Current radius (not a line of arbitrary physical length). A compact compass-divider glyph denotes radius.
+    local zoom=string.format(ru and "%d м" or "%d m",c.mapaZoom)
+    local fs=math.min(1.15*s,g.row/27);local zw,zh=medirTxt(hud,zoom,fonte,fs)
+    if not zw then zw=larguraTxt(zoom,fs)*1.31;zh=22*fs end
+    local zy=fy+L+(g.ded and g.n*g.row or 0);local right=fx+fw-9*s
+    local zx=right-zw;local zcol=srgb(244,230,201,1)
+    if A and A.tex then
+        local nf=math.min(16*s,g.row*.34,fw*.032)/29
+        local nw=A.number(hud,zoom,0,0,nf,zcol,true)
+        zx=right-nw;A.number(hud,zoom,zx,zy+g.row*.5,nf,zcol)
+    else hud:DrawText(zoom,zcol,zx,zy+(g.row-zh)*.5,fonte,fs,false) end
+    -- Same right-hand "scale" silhouette as the artwork, but with a radial arrow instead of a misleading linear ruler.
+    local gx=zx-7*s;local gy=zy+g.row*.56
+    local measure=math.min(38*s,fw*.075)
+    linha(hud,gx-measure,gy,gx,gy,zcol,1.1*s)
+    hud:DrawRect(zcol,gx-1*s,gy-3*s,1.05*s,3.8*s)
+    hud:DrawRect(zcol,gx-measure,gy-3*s,1.05*s,3.8*s)
+    if g.ded and g.n==2 then
+        local title=ru and "Радиус" or TT("Radius")
+        local measured=medirTxt(hud,title,fonte,fs) or larguraTxt(title,fs)*1.32
+        local fac=math.min(1,(fw-zw-measure-28*s)/math.max(1,measured))
+        local tiny=math.min(fs*.8,g.row/34)
+        hud:DrawText(title,srgb(215,218,206,1),fx+12*s,zy+g.row*.5-10*tiny,fonte,tiny*fac,false)
+    end
+    if g.n>0 and not g.ded then
+        local res=math.max(76*s,fw*.267)
+        hud:DrawRect(srgb(131,144,149,.94),fx+fw-res,zy+g.row*.18,math.max(1,s),g.row*.64)
+    end
+
+    ag.drawn=true
     if P.perfAdd then P.perfAdd("mapa.icones", nIcones) end      -- (no PERF: 'med' = media de icones desenhados por frame; o 'ms' e so a unidade do contador)
 end
 
