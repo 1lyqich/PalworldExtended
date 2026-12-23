@@ -195,6 +195,40 @@ local function shopState(S,cat)
         ..',"randomPrice":'..jnum(S.PRECO_RANDOM)..',"pickPrice":'..jnum(S.PRECO_SKIN)..',"offers":'..items
 end
 
+-- Presentation only: one new short label; honor active language without shipping nine dictionaries.
+local stackLabel = { en = "stackables", ru = "выход в стопку", ["pt-BR"] = "produção empilhável",
+    es = "producción apilable", fr = "production empilable", de = "stapelbare Ausgabe",
+    ja = "スタック品の生産数", ko = "중첩 아이템 생산량", ["zh-Hans"] = "可堆叠产量", ["zh-Hant"] = "可堆疊產量" }
+local function masteryText(M, id, d)
+    local effect = tr(d.efeito or "")
+    local field = id == "fazenda" or id == "rancho"
+    local craft = id == "cozinha" or id == "criacao"
+    local lang = P.i18n and P.i18n.codigo or "en"
+    if type(lang) ~= "string" then lang = "en" end
+    local locale = stackLabel[lang] and lang or lang:match("^[^-]+")
+    local q
+    if field or craft then
+        local v = sg(nil, function() return M.qtd(id) end)
+        q = type(v) == "number" and math.tointeger(v) or nil
+        if q and q < 0 then q = nil end
+    end
+    if field then
+        if not q then return "—", effect end
+        local mult = "×" .. tostring(1 + q)
+        if q == 0 then return mult, effect end
+        if id == "rancho" then effect = effect .. " · " .. (locale == "ru" and "золото" or tr("Gold")) .. ": " .. mult .. " +" .. tostring(200 * q) end
+        return mult .. " +" .. tostring(2 * q), effect
+    end
+    local bonus = sg("", function() return d.reducaoMax and ("-" .. tostring(math.floor((M.reducao(id) or 0) * 10) / 10) .. "%") or ("+" .. tostring(math.floor((M.bonus(id) or 0) * 10) / 10) .. "%") end)
+    if craft and q then
+        -- Both values fit the legacy Russian 40-character effect field as well as native Atlas.
+        if locale == "ru" then effect = id == "cozinha" and "длительность эффекта" or "скорость крафта" end
+        local label = stackLabel[locale] or stackLabel.en
+        effect = effect .. " · " .. label .. " " .. (id == "cozinha" and ("+" .. tostring(q)) or ("×" .. tostring(1 + q)))
+    end
+    return bonus, effect
+end
+
 function B.ext()
     local now = agora()
     local ttl = B.menuAberto and 0.45 or 1.6     -- menu fechado: recalcula o estado completo com menos frequencia (custo na thread do jogo)
@@ -291,10 +325,11 @@ function B.ext()
                 local x = sg(0, function() return M.xpAtual(id) end)
                 local prox = sg(nil, function() return M.proximo(id) end)
                 local curT = sg(0, function() return cur[niv] or 0 end)   -- XP total do inicio do nivel atual (barra: (xp-cur)/(prox-cur))
+                local bonus, effect = masteryText(M, id, dd)
                 return '{"id":' .. jstr(id) .. ',"n":' .. jstr(P.T and P.T(dd.nome or id) or (dd.nome or id)) .. ',"lv":' .. jnum(niv) .. ',"max":' .. jnum(#cur) ..
                     ',"xp":' .. jnum(x) .. ',"cur":' .. jnum(curT) .. ',"prox":' .. jnum(prox or 0) .. ',"total":' .. jnum(cur[#cur] or 0) ..
-                    ',"bonus":' .. jstr(sg("", function() return dd.reducaoMax and ("-" .. tostring(math.floor((M.reducao(id) or 0) * 10) / 10) .. "%") or ("+" .. tostring(math.floor((M.bonus(id) or 0) * 10) / 10) .. "%") end)) ..
-                    ',"ef":' .. jstr(tr(sg("", function() return dd.efeito or "" end))) .. '}'
+                    ',"bonus":' .. jstr(bonus) ..
+                    ',"ef":' .. jstr(effect) .. '}'
             end)
             out[#out + 1] = '"maest":{"lista":' .. arr .. '}'
         end
