@@ -127,6 +127,19 @@ return function(P,h)
    if addr(s.p)~=a or P.safe(function()return addr(s.p:GetWorld())end)~=world then states[a]=nil end
   end
  end
+local function createOutfitBody(pawn,generic,transform)
+    -- Same component class as the working inventory display. Use the
+    -- generic class for enumeration so ordinary attachments are still hidden.
+    local native=P.safe(function()return StaticFindObject("/Script/Pal.PalSkeletalMeshComponent")end)
+    local pal=P.valid(native)
+    local body=pawn:AddComponentByClass(pal and native or generic,true,transform,false)
+    if pal and not P.valid(body) then
+        pal=false
+        body=pawn:AddComponentByClass(generic,true,transform,false)
+    end
+    if P.valid(body) then pcall(P.log,"F10 EyesV3 component "..(pal and "Pal" or "Engine")) end
+    return body
+end
  function M.apply(p,id)
   -- No local entitlement gate on a spectator: only the authority validates the wearer's purchase.
   -- Each call rechecks actor and actual local pawn; labels, nicknames and untrusted actor refs are insufficient.
@@ -153,14 +166,31 @@ return function(P,h)
   local obj=asset(id);if not addr(obj) then return false end
   local s={p=p,pa=a,ba=ba,id=id,hidden={}}
   local ok=pcall(function()
-   local c=p:AddComponentByClass(cls,true,{Rotation={X=0,Y=0,Z=0,W=1},Translation={X=0,Y=0,Z=0},Scale3D={X=1,Y=1,Z=1}},false)
-   s.c=c;assert(addr(c) and owner(c)==a)
-   c:SetVisibility(false,false);c:SetCollisionEnabled(0);c:SetGenerateOverlapEvents(false)
-   assert(c:K2_AttachToComponent(b,FName('None'),0,0,0,false)~=false)
-   c:SetSkeletalMeshAsset(obj);assert(addr(c:GetSkeletalMeshAsset())==addr(obj))
-   if not pcall(function()c:SetLeaderPoseComponent(b,true,false)end) then c:SetMasterPoseComponent(b,true) end
+   local c
+   local function makeHiddenBody()
+    c=createOutfitBody(p,cls,{Rotation={X=0,Y=0,Z=0,W=1},Translation={X=0,Y=0,Z=0},Scale3D={X=1,Y=1,Z=1}})
+    s.c=c;assert(addr(c) and owner(c)==a)
+    c:SetVisibility(false,false);c:SetCollisionEnabled(0);c:SetGenerateOverlapEvents(false)
+    assert(c:K2_AttachToComponent(b,FName('None'),0,0,0,false)~=false)
+    c:SetSkeletalMeshAsset(obj);assert(addr(c:GetSkeletalMeshAsset())==addr(obj))
+   end
+   makeHiddenBody()
+   local use,dirty,why=false,false,"helper-unavailable"
+   local loaded,pose=pcall(require,"f10_world_eye_pose")
+   if loaded and type(pose)=="table" and type(pose.try)=="function" then use,dirty,why=pose.try(P,p,b,c,obj) end
+   if not use then
+    if dirty then
+     -- Only this new hidden presentation body; never destroy the original source or owner.
+     assert(addr(c) and addr(c)~=ba and owner(c)==a)
+     c:K2_DestroyComponent(p);assert(not P.valid(c) or c:IsBeingDestroyed());c=nil
+     s.c=nil
+     makeHiddenBody()
+    end
+    if not pcall(function()c:SetLeaderPoseComponent(b,true,false)end) then c:SetMasterPoseComponent(b,true) end
+   end
    if P.skinAsa and P.skinAsa.rebornRemoteLookMaterialsV2 then assert(P.skinAsa.rebornRemoteLookMaterialsV2(p,b,c,cls,id,obj)) end
    c:SetVisibility(true,false);assert(c:IsVisible())
+   pcall(P.log,"F10 EyePoseV4 observer "..id.." "..(use and "active" or ("leader:"..tostring(why))))
   end)
   if not ok then free(s);return false end
   states[a]=s;hide(s,p,b,cls);return true

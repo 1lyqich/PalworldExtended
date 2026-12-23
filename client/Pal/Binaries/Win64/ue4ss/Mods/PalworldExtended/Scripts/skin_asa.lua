@@ -585,6 +585,7 @@ local function removeVisual()
     local old=worn
     worn=nil
     if not old then return end
+    if old.eyeLease then pcall(old.eyeLease.release,"remove") end
     for _,c in pairs(old.hidden) do
         if P.valid(c) then pcall(function() c:SetRenderInMainPass(true) end) end
     end
@@ -599,6 +600,110 @@ end
 -- Only the own, newly created overlay receives a compatible eye material.
 local hasExpandedEyeMap,expandedEyeMap=pcall(require,"f10_inventory_eye_map")
 if not hasExpandedEyeMap or type(expandedEyeMap)~="table" then expandedEyeMap={} end
+-- Instantiate on the actual rendering component, including BP_Player_ForUI.
+-- Never share a transient material or keep a reference to another actor.
+local eyeNotes={}
+local function applyCostumeEyes(actor,body,mesh,id,kind)
+    local spec=expandedEyeMap[id] or baseFullskins[id]
+    local e=spec and spec.slots[1]
+    if not e then return false end
+    local function same(a,b)
+        local k=address(a)
+        return k and k~=0 and k==address(b)
+    end
+    local ownWorld=kind=="world"
+    local function exact(a,cls,path)
+        if not P.valid(a) then return false end
+        local got=a:GetFullName();local want=cls.." "..path
+        if got==want then return true end
+        -- FName is case-insensitive; do not extend preview/observer matching.
+        return ownWorld and type(got)=="string" and got:lower()==want:lower()
+    end
+    local function scoped()
+        return same(body:GetOwner(),actor) and same(body:GetSkeletalMeshAsset(),mesh)
+            and exact(mesh,"SkeletalMesh",spec.mesh)
+            and body:GetMaterialIndex(FName(e.slot))==e.i and e.i<body:GetNumMaterials()
+    end
+    local old,started,mid
+    local cold=false
+    local cache={} -- only for this apply call; never retain a UE object across frames.
+    local function resolve(cls,path)
+        if cache[path] then return cache[path] end
+        local found=StaticFindObject(path)
+        if P.valid(found) or not ownWorld then return found end
+        -- Only paths from the verified recipe. Never a path coming from a save, player or UI.
+        if type(path)~="string" or not path:match("^/Game/Pal/Model/Character/NPC/Boss/") then return nil end
+        local permitted=cls=="MaterialInstanceConstant" and path==(e.parent or e.original)
+        if cls=="Texture2D" then
+            for _,p in pairs(e.textures or {}) do if path==p then permitted=true;break end end
+        end
+        if not permitted or not scoped() or not same(body:GetMaterial(e.i),old) then return nil end
+        cold=true
+        local k=StaticFindObject("/Script/Engine.Default__KismetSystemLibrary")
+        if not P.valid(k) then return nil end
+        local soft=k:MakeSoftObjectPath(path)
+        if not soft then return nil end
+        local ref=k:Conv_SoftObjPathToSoftObjRef(soft)
+        if not ref then return nil end
+        found=k:LoadAsset_Blocking(ref)
+        if not exact(found,cls,path) then return nil end
+        cache[path]=found;return found
+    end
+    local phase="scope"
+    local ok=pcall(function()
+        assert(scoped())
+        old=body:GetMaterial(e.i)
+        -- Reject foreign/missing world material before any synchronous asset load.
+        if ownWorld then
+            phase="original-slot"
+            assert(exact(old,"MaterialInstanceConstant",e.original))
+        end
+        phase="parent"
+        local parent=resolve("MaterialInstanceConstant",e.parent or e.original)
+        assert(exact(parent,"MaterialInstanceConstant",e.parent or e.original))
+        if not ownWorld and kind~="preview" then
+            assert(exact(old,"MaterialInstanceConstant",e.original))
+        end
+        local params={}
+        phase="textures"
+        for name,path in pairs(e.textures or {}) do
+            local tex=resolve("Texture2D",path)
+            assert(exact(tex,"Texture2D",path))
+            params[#params+1]={FName(name),tex}
+        end
+        phase="create"
+        assert(scoped() and (not ownWorld or same(body:GetMaterial(e.i),old)))
+        started=true
+        mid=body:CreateDynamicMaterialInstance(e.i,parent,FName("None"))
+        assert(P.valid(mid) and same(mid:GetOuter(),body) and same(mid.Parent,parent))
+        phase="palette"
+        for _,pair in ipairs(params) do
+            if cold then assert(P.valid(mid:K2_GetTextureParameterValue(pair[1]))) end
+            mid:SetTextureParameterValue(pair[1],pair[2])
+            assert(same(mid:K2_GetTextureParameterValue(pair[1]),pair[2]))
+        end
+        phase="binding"
+        assert(scoped() and same(body:GetMaterial(e.i),mid))
+        phase="bound"
+    end)
+    if not ok and started then
+        local restored=pcall(function()
+            assert(scoped())
+            body:SetMaterial(e.i,old)
+            assert(same(body:GetMaterial(e.i),old))
+        end)
+        if not restored then return false,"discard_new_overlay" end
+    end
+    if ownWorld and cold then
+        local mark="cold "..id.." "..phase
+        if not eyeNotes[mark] then eyeNotes[mark]=true;pcall(P.log,"F10 EyesV45 world "..mark) end
+    end
+    local msg=kind.." "..id.." "..phase
+    if not eyeNotes[msg] then eyeNotes[msg]=true;pcall(P.log,"F10 EyesV2 "..msg) end
+    return ok,ok and address(mid) or nil,e.i
+end
+
+
 local function initNativeEyes(pw,base,overlay,cls,id)
     local function get(f) return P.safe(f) end
     local function eyeSlots(c)
@@ -718,6 +823,19 @@ function S.rebornRemoteConfirm(id)
     if id~=nil and authorityMode()~=false then return end
     if remoteConfirmed~=id then removeVisual();remoteConfirmed=id end
 end
+local function createOutfitBody(pawn,generic,transform)
+    -- Same component class as the working inventory display. Use the
+    -- generic class for enumeration so ordinary attachments are still hidden.
+    local native=P.safe(function()return StaticFindObject("/Script/Pal.PalSkeletalMeshComponent")end)
+    local pal=P.valid(native)
+    local body=pawn:AddComponentByClass(pal and native or generic,true,transform,false)
+    if pal and not P.valid(body) then
+        pal=false
+        body=pawn:AddComponentByClass(generic,true,transform,false)
+    end
+    if P.valid(body) then pcall(P.log,"F10 EyesV3 component "..(pal and "Pal" or "Engine")) end
+    return body
+end
 local function wearVisual(id)
     local path=wardrobeModels[id]
     local mode=authorityMode()
@@ -728,6 +846,18 @@ local function wearVisual(id)
     local cls=P.safe(function()return StaticFindObject("/Script/Engine.SkeletalMeshComponent")end)
     if not address(base) or not P.valid(cls) then P.log("F10 outfit: no mesh");return false end
     if worn and worn.id==id and worn.base==address(base) and address(worn.c) then
+        if worn.eyeLease and not worn.eyeLease.live() then removeVisual();return wearVisual(id) end
+        if worn.eyeIndex and worn.checks<3 then
+            worn.checks=worn.checks+1
+            local body=worn.c
+            local current=P.safe(function()return body:GetMaterial(worn.eyeIndex)end)
+            if address(current)~=worn.eyeMID then
+                local mesh=P.safe(function()return body:GetSkeletalMeshAsset()end)
+                local ok,new=applyCostumeEyes(pw,body,mesh,id,"world")
+                if ok then worn.eyeMID=new
+                elseif new=="discard_new_overlay" then removeVisual();return false end
+            elseif worn.checks==1 then pcall(P.log,"F10 EyesV3 world retained "..id) end
+        end
         updatePieces(pw,base,cls)
         return true
     end
@@ -773,21 +903,36 @@ local function wearVisual(id)
     P.log("F10 outfit loaded "..id.." "..step)
     removeVisual()
     local c
+    local eyeMID,eyeIndex,eyeLease
     local phase="component"
     local ok,err=pcall(function()
-        c=pw:AddComponentByClass(cls,true,{Rotation={X=0,Y=0,Z=0,W=1},Translation={X=0,Y=0,Z=0},Scale3D={X=1,Y=1,Z=1}},false)
-        assert(address(c))
-        c:SetVisibility(false,false)
-        c:SetCollisionEnabled(0)
-        c:SetGenerateOverlapEvents(false)
-        phase="attach"
-        assert(c:K2_AttachToComponent(base,FName("None"),0,0,0,false)~=false)
-        phase="mesh"
-        c:SetSkeletalMeshAsset(asset)
-        assert(address(c:GetSkeletalMeshAsset())==address(asset))
-        phase="pose"
-        if not pcall(function() c:SetLeaderPoseComponent(base,true,false) end) then
-            c:SetMasterPoseComponent(base,true)
+        local function makeHiddenBody()
+         c=createOutfitBody(pw,cls,{Rotation={X=0,Y=0,Z=0,W=1},Translation={X=0,Y=0,Z=0},Scale3D={X=1,Y=1,Z=1}})
+         assert(address(c))
+         c:SetVisibility(false,false)
+         c:SetCollisionEnabled(0)
+         c:SetGenerateOverlapEvents(false)
+         phase="attach"
+         assert(c:K2_AttachToComponent(base,FName("None"),0,0,0,false)~=false)
+         phase="mesh"
+         c:SetSkeletalMeshAsset(asset)
+         assert(address(c:GetSkeletalMeshAsset())==address(asset))
+         phase="pose"
+        end
+        makeHiddenBody()
+        local use,dirty,why=false,false,"helper-unavailable"
+        local loaded,pose=pcall(require,"f10_world_eye_pose")
+        if loaded and type(pose)=="table" and type(pose.try)=="function" then use,dirty,why,eyeLease=pose.try(P,pw,base,c,asset,true) end
+        if not use then
+         if dirty then
+          -- Only this new hidden presentation body; never destroy the original source or owner.
+          assert(address(c) and address(c)~=address(base) and address(c:GetOwner())==address(pw))
+          c:K2_DestroyComponent(pw);assert(not P.valid(c) or c:IsBeingDestroyed());c=nil
+          makeHiddenBody()
+         end
+         if not pcall(function() c:SetLeaderPoseComponent(base,true,false) end) then
+             c:SetMasterPoseComponent(base,true)
+         end
         end
         if id:match("^PWE_Zoe") or id:match("^PWE_Lily") or id:match("^PWE_Marcus") or id:match("^PWE_Axel") or id:match("^PWE_Victor") then
             phase="material repair"
@@ -798,18 +943,25 @@ local function wearVisual(id)
                 assert(result~="discard_new_overlay")
             end
         end
-        local eyeOk,eyes=pcall(initNativeEyes,pw,base,c,cls,id)
-        P.log("F10 outfit eyes "..tostring(eyeOk and eyes or false))
+        phase="eyes"
+        local eyes,status,slot=applyCostumeEyes(pw,c,asset,id,"world")
+        if eyes then eyeMID,eyeIndex=status,slot end
+        assert(status~="discard_new_overlay")
+        -- On a known full-costume recipe keep its authored material on failure.
+        -- Never borrow eyes from a different face and claim that as a repair.
+        if not eyes and not expandedEyeMap[id] and not baseFullskins[id] then pcall(initNativeEyes,pw,base,c,cls,id) end
         phase="render"
         c:SetVisibility(true,false)
         assert(c:IsVisible())
+        pcall(P.log,"F10 EyePoseV41 world "..id.." "..(use and why or ("leader:"..tostring(why))))
     end)
     if not ok then
+        if eyeLease then pcall(eyeLease.release,"render-failed") end
         if P.valid(c) then pcall(function()c:K2_DestroyComponent(c)end) end
         P.log("F10 outfit failed "..phase.." "..tostring(err):sub(1,150))
         return false
     end
-    worn={id=id,c=c,base=address(base),hidden={}}
+    worn={id=id,c=c,base=address(base),hidden={},eyeMID=eyeMID,eyeIndex=eyeIndex,checks=0,eyeLease=eyeLease}
     updatePieces(pw,base,cls)
     P.log("F10 outfit attached "..id)
     return true
@@ -822,9 +974,9 @@ function S.rebornCurrentConfirmedLookV2(p)
 end
 function S.rebornRemoteLookMaterialsV2(p,b,c,cls,id,obj)
  if not wardrobeModels[id] or address(p)~=address(c:GetOwner()) or address(p)~=address(b:GetOwner()) or address(obj)~=address(c:GetSkeletalMeshAsset()) or p:IsLocallyControlled()~=false or p:GetLocalRole()~=1 then return false end
- -- Body/hair use the already cooked stock-parent package. Local-only MID fallback is never applied to a remote pawn.
- -- Eye sources are bound to this same simulated pawn, never another player.
- pcall(initNativeEyes,p,b,c,cls,id)
+ local eyes,status=applyCostumeEyes(p,c,obj,id,"peer")
+ if status=="discard_new_overlay" then return false end
+ if not eyes then pcall(initNativeEyes,p,b,c,cls,id) end
  return true
 end
 local checkAt=0
@@ -847,7 +999,7 @@ local function syncInventoryPreview()
             if current and selectedFullskin()==current.id and (authorityMode()==false or S.liberada(current.id)==true) and P.valid(current.c) then
                 return current.id,current.c
             end
-        end)
+        end,applyCostumeEyes)
     end
     samePawnCapture.update()
 end
@@ -868,7 +1020,7 @@ function S.tickLocalOutfit()
     end
     return worn~=nil
 end
-P.aoNovoMundo(function() if samePawnCapture then pcall(samePawnCapture.close) end; if inventoryClone then pcall(inventoryClone.close) end; worn=nil;remoteConfirmed=nil;remoteIntent=nil;remoteSerial=remoteSerial+1;checkAt=0;previewAt=0 end)
+P.aoNovoMundo(function() if worn and worn.eyeLease then pcall(worn.eyeLease.release,"world-change") end; if samePawnCapture then pcall(samePawnCapture.close) end; if inventoryClone then pcall(inventoryClone.close) end; worn=nil;remoteConfirmed=nil;remoteIntent=nil;remoteSerial=remoteSerial+1;checkAt=0;previewAt=0 end)
 
 local aplicar
 function aplicar(gn, sel)

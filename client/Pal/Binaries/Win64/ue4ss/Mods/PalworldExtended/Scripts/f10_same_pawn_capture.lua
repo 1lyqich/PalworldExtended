@@ -49,7 +49,7 @@ local HAIR_BY_SKU={
   ["PWE_ZoeSilver"]={mesh="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_Outfit_GrassSilv001/SK_NPC_Outfit_GrassSilv001_ALL.SK_NPC_Outfit_GrassSilv001_ALL",hair="/Game/Pal/Model/Character/NPC/Boss/GrassBoss/SK_NPC_GrassSilvHair001/MI_NPC_GrassSilvHair001.MI_NPC_GrassSilvHair001"},
 }
 local function safe(f,...)local ok,v=pcall(f,...);if ok then return v end end
-function M.make(P,source)
+function M.make(P,source,applyEyes)
  assert(type(source)=="function","live owned F10 source required")
  local enabled=false
  local registry,attemptAt={},0
@@ -203,6 +203,15 @@ function M.make(P,source)
   local scheduled=pcall(ExecuteWithDelay,1,function()pcall(ExecuteInGameThread,runRefresh)end)
   if not scheduled then s.requested=true end -- scheduler failure is not safe to retry
  end
+ local function bindEyes(s,a,b,goal)
+  if not applyEyes or s.eyeFailed or ptr(b:GetSkeletalMeshAsset())~=s.introduced then return end
+  if s.eyeSlot and ptr(b:GetMaterial(s.eyeSlot))==s.eyeMID then return end
+  if (s.eyeAttempts or 0)>=3 then return end
+  s.eyeAttempts=(s.eyeAttempts or 0)+1
+  local ok,mid,slot=applyEyes(a,b,goal,s.sku,"preview")
+  if ok then s.eyeMID,s.eyeSlot=mid,slot
+  elseif mid=="discard_new_overlay" then s.eyeFailed=true;error("preview eyes rollback") end
+ end
  local function post(w)
   local v,a,b,pw=scope(w);if not v then return end
   local t=token(v,a,b)
@@ -216,6 +225,7 @@ function M.make(P,source)
   if not valid(goal) or not valid(old) or type(ExecuteWithDelay)~="function" or type(ExecuteInGameThread)~="function" or not fullpath(v) then return end
   if state then
    if same(old,goal) and state.sku==sku then
+    if not pcall(bindEyes,state,a,b,goal) then restore(v,a,b,t);return end
     if not state.hairAttempted and (state.hairChecks or 0)<#hairOffsets then pcall(checkReadyHair,state,a,b,goal) end
     return
    end
@@ -242,6 +252,7 @@ function M.make(P,source)
    for i=0,n-1 do if mats[i] and not same(b:GetMaterial(i),mats[i]) then
     b:SetMaterial(i,mats[i]);assert(same(b:GetMaterial(i),mats[i]))
    end end
+   bindEyes(s,a,b,goal)
   end)
   if ok then pcall(checkReadyHair,s,a,b,goal) else restore(v,a,b,t) end
  end
