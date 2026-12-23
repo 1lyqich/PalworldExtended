@@ -155,7 +155,7 @@ end
 local CHAVES = { "elixir", "escala", "luz", "luzTam", "olho", "almaPasso", "almaLiga", "cursor", "controle", "mundo", "cerco", "qol_viagem", "qol_base", "mercy", "mimog", "drops_chefe", "luzGod", "luzDivine", "reviveHud", "reviveHudPos", "coletor", "idioma", "mapa", "mapaEsconder", "mapaZoom", "mapaTam", "mapaLado", "mapaAltura", "mapaIntervalo" }
 
 -- ------------------------------------------------------------------ overlay ImGui: rich state (info.ext) + acoes
-local extCache, extT = "", -10
+local extCache, extT, extGer = "", -10, nil
 local function jb(v) return v and "true" or "false" end
 local function jnum(v)
     v = tonumber(v) or 0
@@ -232,7 +232,7 @@ end
 function B.ext()
     local now = agora()
     local ttl = B.menuAberto and 0.45 or 1.6     -- menu fechado: recalcula o estado completo com menos frequencia (custo na thread do jogo)
-    if extCache ~= "" and now - extT < ttl then return extCache end
+    if extCache ~= "" and extGer == P.geracao and now - extT < ttl then return extCache end
     local out = {}
     -- world & sieges
     do
@@ -292,12 +292,15 @@ function B.ext()
             local tem = sg(0, function() return (P.itemContar({ Money = true }) or {}).Money or 0 end)
             local prox = (nivel < #C.FAIXAS) and C.FAIXAS[nivel + 1][4] or 0
             local s = C.stats or {}
+            local routeUI=sg({},function() return P.servcmd.estadoRotasUI() end)
             local gs = jlist(C.GRUPOS, function(g)
-                local d = sg("nearest", function() return (C.destinoExibicao or C.destino)(g.id) end)
+                local d=routeUI.routes and routeUI.routes[g.id]
+                if routeUI.mode=="local" then d=sg(nil,function() return C.destino(g.id) end) end
+                d=d or (P.cfg.idioma=="ru" and "Сервер не подтвердил" or "Not confirmed by server")
                 local tot = s.grupos and s.grupos[g.id] or 0
                 return '{"id":' .. jstr(g.id) .. ',"nome":' .. jstr(tr(g.nome)) .. ',"desc":' .. jstr(tr(g.desc)) .. ',"dest":' .. jstr(tr(C.DESTINO_NOME[d] or d)) .. ',"padrao":' .. jstr(C.padrao(g.id)) .. ',"tot":' .. jnum(tot) .. '}'
             end)
-            out[#out + 1] = '"col":{"on":' .. jb(C.ligado()) .. ',"nivel":' .. jnum(nivel) .. ',"max":' .. jnum(#C.FAIXAS) .. ',"lim":' .. jstr(limTxt) .. ',"mult":' .. jstr(string.format("%.2f", mult or 1)) ..
+            out[#out + 1] = '"col":{"routeMode":' .. jstr(routeUI.mode or "waiting") .. ',"routeStamp":' .. jnum(routeUI.stamp or 0) .. ',"on":' .. jb(C.ligado()) .. ',"nivel":' .. jnum(nivel) .. ',"max":' .. jnum(#C.FAIXAS) .. ',"lim":' .. jstr(limTxt) .. ',"mult":' .. jstr(string.format("%.2f", mult or 1)) ..
                 ',"ouro":' .. jstr(tostring(tem)) .. ',"preco":' .. jstr(tostring(prox)) .. ',"bases":' .. jnum(s.bases or 0) .. ',"baus":' .. jnum(s.baus or 0) .. ',"cand":' .. jnum(s.candidatos or 0) ..
                 ',"itens":' .. jnum(s.itens or 0) .. ',"uItens":' .. jnum(s.ultimoItens or 0) .. ',"ms":' .. jnum(s.ultimoMs or 0) .. ',"grupos":' .. gs .. '}'
         end
@@ -442,7 +445,7 @@ function B.ext()
                 ',"hab":[' .. table.concat(habs, ",") .. '],"cat":' .. cat .. ',"players":' .. players .. '}'
         end
     end
-    extCache, extT = "{" .. table.concat(out, ",") .. "}", now
+    extCache, extT, extGer = "{" .. table.concat(out, ",") .. "}", now, P.geracao
     return extCache
 end
 

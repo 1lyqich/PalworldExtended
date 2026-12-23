@@ -345,11 +345,30 @@ function SC.rotasConfirmadas()
     if COL_LOCAL and SC.servidorVivo() then
         local state=SC.estadoSrv()
         local direct=state and colDecode(state.colroutes)
-        if direct and direct.world==w and colFresh(tonumber(state.t)) then return direct, true, state.colrouteack end
+        if direct and direct.world==w and colFresh(tonumber(state.t)) then return direct, true, state.colrouteack, tonumber(state.t) end
     end
     local c=colRemote
-    if c and c.gen==P.geracao and colFresh(c.t) and c.p.world==w then return c.p, false end
+    if c and c.gen==P.geracao and colFresh(c.t) and c.p.world==w then return c.p, false, nil, c.t end
     return nil
+end
+-- UI snapshot only; never authorizes or sends a command. No extra reads per group.
+local colUiSeen
+function SC.estadoRotasUI()
+    local authority=SC.autoridade()
+    if authority==true then colUiSeen=nil;return {mode="local",stamp=os.time()} end
+    if authority~=false then colUiSeen=nil;return {mode="waiting"} end
+    local w=colWorld()
+    if not w then colUiSeen=nil;return {mode="waiting"} end
+    if colUiSeen and (colUiSeen.w~=w or colUiSeen.gen~=P.geracao) then colUiSeen=nil end
+    local p, direct, _, t=SC.rotasConfirmadas()
+    if not p or not colFresh(t) then return {mode=colUiSeen and "stale" or "waiting"} end
+    colUiSeen={w=w,gen=P.geracao}
+    local mode="guest"
+    if direct and COL_LOCAL and SC.souDono() then
+        local q=colPending
+        mode=q and q.world==w and q.gen==P.geracao and os.time()-q.t<=10 and "pending" or "host"
+    end
+    return {mode=mode,stamp=t,routes=p.routes}
 end
 function SC.editarRotas(grupo)
     local p, direct = SC.rotasConfirmadas()
