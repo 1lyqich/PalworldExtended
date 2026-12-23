@@ -44,18 +44,78 @@ local function escreverLinha(row, item, mn, mx, peso)
     row.MaxNum = mx
     row.WeightInSlot = peso
 end
+-- Only plain keys survive callbacks. Never retain UE row pointers.
+-- Keep only immutable names and a numeric identity, never UE objects or tier values.
+local catalog
+local lottery = {}
+P.aoTrocar(lottery)
+function P.startupRanchKeys(address)
+    if address and address~=0 and lottery.address==address and lottery.world==P.geracao
+       and lottery.keys and #lottery.keys.R>0 then return lottery.keys.R end
+end
+local function scanLottery(dt,tipos,write)
+    local keys={W={},S={},B={},E={},O={},R={}}
+    local okL=pcall(function()
+        dt:ForEachRow(function(nome,row)
+            local key=nome
+            if type(key)~="string" then
+                local okN,r=pcall(nome.ToString,nome)
+                if not okN or type(r)~="string" then return end
+                key=r
+            end
+            local prefix=key:sub(1,7)
+            if prefix=="PWE_RS_" then keys.R[#keys.R+1]=key
+            elseif prefix=="PWE_DG_" then
+                local tipo,idx=key:match("^PWE_DG_.-_([BEOWS])_(%d+)$")
+                if tipo then
+                    local group=keys[tipo]
+                    group[#group+1]=key
+                    if tipos[tipo] then write(key,row,tipo,idx) end
+                end
+            end
+        end)
+    end)
+    return okL,keys
+end
+-- Prepare names only, while waiting for the save identity. Never postpone tier writes.
+local function reuseCatalog(dt,address)
+    if not catalog or catalog.address~=address then return false end
+    for _,group in pairs(catalog.keys) do
+        if #group>0 then
+            if not dt:FindRow(group[1]) or not dt:FindRow(group[#group]) then return false end
+        end
+    end
+    lottery.keys,lottery.address,lottery.world=catalog.keys,address,P.geracao
+    P.log("StartupV4 lottery reused "..#lottery.keys.R)
+    return true
+end
+local function warmLottery()
+    if lottery.tried or lottery.keys or P.carregando or not P.mundoDesde then return end
+    local age=P.t-P.mundoDesde
+    if age<1.5 or age>4 then return end
+    lottery.tried=true
+    local dt=StaticFindObject("/Game/Pal/DataTable/Item/DT_ItemLotteryDataTable.DT_ItemLotteryDataTable")
+    if not P.valid(dt) then return end
+    local address=dt:GetAddress()
+    if not address or address==0 then return end
+    local okReuse,reused=pcall(reuseCatalog,dt,address)
+    if okReuse and reused then return end
+    catalog=nil
+    local start=os.clock()
+    local ok,keys=scanLottery(dt,{})
+    if ok and #keys.W>0 and #keys.B>0 and #keys.O>0 and #keys.R>0 then
+        lottery.keys,lottery.address,lottery.world=keys,address,P.geracao
+        catalog={keys=keys,address=address}
+        P.log(string.format("StartupV4 lottery ready %.1f ms",1000*(os.clock()-start)))
+    end
+end
 local function aplicarOriginal(t, tipos, fonte)
     local mm = mmMasm()
     local dt = P.safe(function() return StaticFindObject("/Game/Pal/DataTable/Item/DT_ItemLotteryDataTable.DT_ItemLotteryDataTable") end)
     if not P.valid(dt) then return false end
     local T = (fonte or D).tiers[t]
     local n = 0
-    local okL = pcall(function()
-        dt:ForEachRow(function(nome, row)
-            local s = nome
-            if type(s) ~= "string" then local okN, r = pcall(nome.ToString, nome); s = okN and r or nil end
-            if type(s) ~= "string" or s:sub(1, 7) ~= "PWE_DG_" then return end
-            local tipo, idx = s:match("^PWE_DG_.-_([BEOWS])_(%d+)$")
+    local function write(s,row,tipo,idx)
             local v = tipo and tipos[tipo] and T[tipo] and T[tipo][tonumber(idx)]
             if v then
                 local item, mn, mx, peso = v[1], v[2], v[3], v[4]
@@ -104,8 +164,40 @@ local function aplicarOriginal(t, tipos, fonte)
                 pcall(escreverLinha, row, item, mn, mx, peso)
                 n = n + 1
             end
+    end
+    local address=P.safe(function()return dt:GetAddress()end)
+    if not lottery.keys and address and address~=0 then pcall(reuseCatalog,dt,address) end
+    local keys=lottery.keys
+    if address and address~=0 and keys and lottery.address==address and lottery.world==P.geracao then
+        local ok=pcall(function()
+            for tipo,on in pairs(tipos) do
+                if on and #keys[tipo]==0 then error("missing group") end
+                if on then
+                    for _,key in ipairs(keys[tipo]) do
+                        local row=dt:FindRow(key)
+                        if not row then error("missing row") end
+                        write(key,row,tipo,key:match("_(%d+)$"))
+                    end
+                end
+            end
         end)
-    end)
+        if ok and n>0 then
+            Mz.linhas=n
+            P.log("StartupV2 dungeon indexed "..n)
+            return true
+        end
+        -- A full replay is safe: writes derive from tier data, not current values.
+        catalog=nil
+        lottery.keys=nil
+        n=0
+    end
+    local okL
+    okL,keys=scanLottery(dt,tipos,write)
+    if okL and n>0 then
+        lottery.keys,lottery.address,lottery.world=keys,address,P.geracao
+        if address and address~=0 and #keys.R>0 then catalog={keys=keys,address=address} end
+        P.log("StartupV2 lottery scan ranch="..#keys.R)
+    end
     Mz.linhas = n
     return okL and n > 0
 end
@@ -184,7 +276,8 @@ local function carregarSalvo()
 end
 function P.masmorraTick()
     batidas = batidas + 1
-    pcall(carregarSalvo)
+    local okSave,hasSave=pcall(carregarSalvo)
+    if okSave and not hasSave and not lottery.keys and not lottery.tried then pcall(warmLottery) end
     if not cedoFeito and DB and salvoId and tonumber(salvo.tier) then
         cedoFeito = true
         if aplicar(tonumber(salvo.tier), { W = true, S = true }, DB) then

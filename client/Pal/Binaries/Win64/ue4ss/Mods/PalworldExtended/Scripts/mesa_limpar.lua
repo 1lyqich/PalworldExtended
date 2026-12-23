@@ -27,9 +27,7 @@ local function iniciarLimpar()
             if not P.valid(s.mesa) or not P.valid(s.main) then P.log("mesa: tabela nao encontrada"); return "erro" end
             s.existe, s.linhas, s.porPassiva = {}, {}, {}
         end
-        if not P.varrerFatia(s, "est_main", s.main, orcMs, function(n)
-            local k = nomeDe(n); if k then s.existe[k] = true end
-        end) then return false end
+        if not P.valid(s.main) or not P.valid(s.mesa) then return "erro" end
         if not P.varrerFatia(s, "est_mesa", s.mesa, orcMs, function(n, row)
             local k = nomeDe(n)
             if not k then return end
@@ -39,6 +37,39 @@ local function iniciarLimpar()
             s.linhas[#s.linhas + 1] = { k = k, pid = pid, preco = preco, item = item }
             if pid then s.porPassiva[pid] = s.porPassiva[pid] or {}; table.insert(s.porPassiva[pid], k) end
         end) then return false end
+        -- Most builds contain no broken references. Check only the IDs in
+        -- use. Never delete on a failed lookup: verify against a full pass.
+        if not s.checked then
+            local start=os.clock()
+            for i=s.verifyAt or 1,#s.linhas do
+                local id=s.linhas[i].pid
+                if id and id~="None" and not s.existe[id] then
+                    if not P.safe(function() return s.main:FindRow(id) end) then
+                        s.fallback=true
+                        break
+                    end
+                    s.existe[id]=true
+                end
+                s.verifyAt=i+1
+                if (os.clock()-start)*1000>=orcMs then return false end
+            end
+            s.checked=true
+            return false
+        end
+        if s.fallback then
+            local all={}
+            local ok=pcall(function()
+                s.main:ForEachRow(function(n)
+                    local id=nomeDe(n)
+                    assert(type(id)=="string")
+                    all[id]=true
+                end)
+            end)
+            if not ok or not next(all) then return "erro" end
+            s.existe,s.fallback=all,false
+            P.log("StartupV4 mesa full verification")
+            return false
+        end
         if not s.sair then
             s.sair, s.motivo = {}, {}
             for _, l in ipairs(s.linhas) do
@@ -78,7 +109,7 @@ local function iniciarLimpar()
         end
         P.log(string.format("mesa: %d linhas, %d repetidas/invalidas, %d removidas (detalhes em mesa_dump.txt)", #s.linhas, #s.sair, s.rok))
         return true
-    end, { orcMs = 6, gapMs = 150 })
+    end, { orcMs = 4, gapMs = 75 })
 end
 
 ExecuteWithDelay(45000, function() pcall(iniciarLimpar) end)

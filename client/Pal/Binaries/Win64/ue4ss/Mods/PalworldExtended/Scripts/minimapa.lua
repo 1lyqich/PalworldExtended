@@ -210,17 +210,27 @@ P.log("mapa: " .. nCap .. " pontos de spawn por especie")
 
 -- ------------------------------------------------------------------ texturas (carregadas aos poucos, 1 por vez)
 local tex, falhou, filaTex = {}, {}, {}
-P.aoTrocar(tex, filaTex)
-local function pedirTex(caminho)
-    if not caminho or tex[caminho] or falhou[caminho] then return tex[caminho] end
-    filaTex[caminho] = true
+P.aoTrocar(tex, filaTex, falhou)
+local TP = tx(UI, "T_icon_map_player")
+local serial, active, proximaCarga = 0, nil, 0
+local function pedirTex(caminho, priority)
+    if not caminho then return end
+    local t=tex[caminho]
+    if t and (not M.semGuarda or P.valid(t)) then return t end
+    if t then tex[caminho]=nil end
+    if falhou[caminho] then return end
+    if not filaTex[caminho] then
+        serial=serial+1
+        filaTex[caminho]={priority=priority or 2,order=serial}
+    end
+    filaTex[caminho].seen=true
     return nil
 end
-local carregando = false
-local preCarregado = false
-local proximaCarga = 0
--- textura carregada pelo mod nao tem dono: o coletor de lixo do jogo a apaga e desenhar com ela derruba o jogo.
--- Guarda cada uma na lista ExtraReferencedObjects do mundo (o jogo nao apaga o que esta la).
+local function slow(label,started)
+    local ms=(os.clock()-started)*1000
+    if ms>=8 then P.log(string.format("StartupV5 map %s %.1f ms",label,ms)) end
+    return ms
+end
 local guardadas = false
 local function guardar(t)
     local _, a = P.jogadorIP()
@@ -238,31 +248,41 @@ local function guardar(t)
     return certo
 end
 local function carregarNoJogo(caminho)
-    local t = nil
-    if type(LoadAsset) == "function" then                       -- ja carregada: volta na hora; senao carrega (1-2 ms)
-        local ok, r = pcall(LoadAsset, caminho)
-        if ok and P.valid(r) then t = r end
+    local t=P.safe(function()return StaticFindObject(caminho)end)
+    if not P.valid(t) and type(LoadAsset)=="function" then
+        local ok,r=pcall(LoadAsset,caminho)
+        if ok and P.valid(r) then t=r
+        else t=P.safe(function()return StaticFindObject(caminho)end) end
     end
-    if not P.valid(t) then t = P.safe(function() return StaticFindObject(caminho) end) end
     if P.valid(t) then
-        if guardar(t) then tex[caminho] = t else tex[caminho] = t; M.semGuarda = true end
-    else falhou[caminho] = true; P.log("mapa: textura nao carregou: " .. caminho) end
-end
--- carregar textura so pode no thread do jogo (o relogio do mod roda fora dele): 1 por vez, com folga
-local function carregarUma()
-    if carregando or P.agora() < proximaCarga then return end
-    local lote = {}
-    for caminho in pairs(filaTex) do
-        lote[#lote + 1] = caminho
-        if #lote >= (preCarregado and 1 or 999) then break end
+        if not guardar(t) then M.semGuarda=true end
+        tex[caminho]=t
+    else
+        falhou[caminho]=true
+        P.log("mapa: textura nao carregou: "..caminho)
     end
-    if #lote == 0 then return end
-    for _, c in ipairs(lote) do filaTex[c] = nil end
-    carregando = true
-    proximaCarga = P.agora() + 0.5
+end
+-- Stable priority queue. Only the current region and visible categories request art.
+local function carregarUma()
+    if active or P.carregando or P.agora()<proximaCarga then return end
+    local path,head
+    for name,q in pairs(filaTex) do
+        if not head or q.priority<head.priority or
+           (q.priority==head.priority and q.order<head.order) then path,head=name,q end
+    end
+    if not head then return end
+    local gen=P.geracao
+    active=head
     P.noJogo(function()
-        for _, c in ipairs(lote) do pcall(carregarNoJogo, c) end
-        carregando = false
+        if active~=head then return end
+        active=nil
+        if gen~=P.geracao or P.carregando or not cfg().mapa or filaTex[path]~=head then return end
+        filaTex[path]=nil
+        local started=os.clock()
+        local ok=pcall(carregarNoJogo,path)
+        local ms=slow("texture "..(path:match("([^/]+)$") or "?"),started)
+        if not ok then P.log("StartupV5 texture error "..path) end
+        proximaCarga=P.agora()+(ms>=16 and 1 or 0.5)
     end)
 end
 local function iconeDe(c, extra)
@@ -272,39 +292,18 @@ local function iconeDe(c, extra)
     end
     return c[3]
 end
--- retrato do alfa: so se o jogo ja tiver a textura na memoria (ex.: depois de abrir o Paldex). Carregar 250 retratos
--- do disco travaria o jogo; enquanto nao acha, fica o icone de chefe. Procura barata, no maximo a cada 20 s por pal.
 local GENERICO_CHEFE = tx(UI, "T_icon_compass_KeyBoss")      -- alfa sem especie conhecida (o Boss_Unknown e a interrogacao)
-local retrato, retratoTenta = {}, {}
-P.aoTrocar(retrato, retratoTenta)
+local portraitPaths={}
+P.aoTrocar(portraitPaths)
 local function retratoDe(pal)
-    local t = retrato[pal]
-    if t then
-        if P.valid(t) then return t end
-        retrato[pal] = nil
+    local path=portraitPaths[pal]
+    if not path then
+        path=pal:sub(1,1)=="/" and pal or ("/Game/Pal/Texture/PalIcon/Normal/T_"..pal.."_icon_normal.T_"..pal.."_icon_normal")
+        portraitPaths[pal]=path
     end
-    if (retratoTenta[pal] or 0) > P.agora() then return nil end
-    retratoTenta[pal] = P.agora() + 3
-    -- o launcher manda o caminho do icone (da tabela de icones do jogo); dado antigo manda so o nome do pal
-    local caminho = pal:sub(1, 1) == "/" and pal or ("/Game/Pal/Texture/PalIcon/Normal/T_" .. pal .. "_icon_normal.T_" .. pal .. "_icon_normal")
-    local t2 = pedirTex(caminho)                -- fila de carga (LoadAsset na thread do jogo, 1 por vez)
-    if t2 then retrato[pal] = t2; retratoTenta[pal] = nil end
-    return t2
+    return pedirTex(path,3)
 end
 
--- todos os icones sao pedidos logo ao entrar no mundo (carregar no meio do jogo engasga)
-local function preCarregar()
-    if preCarregado then return end
-    preCarregado = true
-    for _, cel in pairs(grade) do
-        for _, p in ipairs(cel) do
-            local id = M.CATS[p[3]][1]
-            if id == "alpha" or id == "alpha_extended" then pedirTex(GENERICO_CHEFE) else pedirTex(iconeDe(M.CATS[p[3]], p[4])) end
-        end
-    end
-end
-
--- ------------------------------------------------------------------ estado
 local perto = {}          -- pontos perto do jogador: { x, y, textura|nil, corReserva, tamanho }
 P.aoTrocar(perto)
 local nPerto = 0
@@ -542,6 +541,8 @@ end)
 
 local FECHADO = { R = 0.16, G = 0.16, B = 0.19, A = 1 }
 local function refazerLista()
+    -- Expire requests which have left the local marker list, retaining FIFO order.
+    for _,q in pairs(filaTex) do q.seen=false end
     local c = cfg()
     local esconder = c.mapaEsconder ~= false
     local raio = c.mapaZoom * 1.15
@@ -622,9 +623,9 @@ local function refazerLista()
         local usados, nc = {}, 0
         for _, c in ipairs(cand) do
             local p = c[2]
-            local t = retratoDe(p[3])
             local kk = p[1] * 100000 + p[2]
             local j = usados[kk] or 0
+            local t = j<3 and retratoDe(p[3])
             if t and j < 3 then                           -- ate 3 especies por ponto, lado a lado (as menos capturadas)
                 usados[kk] = j + 1
                 n = n + 1; nc = nc + 1
@@ -636,6 +637,9 @@ local function refazerLista()
             end
         end
     end
+    for path,q in pairs(filaTex) do
+        if q.priority>=2 and not q.seen then filaTex[path]=nil end
+    end
     nPerto = n
 end
 
@@ -645,6 +649,10 @@ local atlasPNG,atlasBusy,atlasTry,atlasNext=nil,false,0,0
 local atlasToken,atlasPackTry=0,0
 local delays={1,2,4,8,16,30}
 P.aoNovoMundo(function()
+    active,serial,proximaCarga=nil,0,0
+    guardadas,M.semGuarda=false,false
+    ator,pcCache,jog.ok,nPerto=nil,nil,false,0
+    proximoEstado,proximoColetados,fatiaPend=0,0,nil
     atlasToken=atlasToken+1;atlasPNG=nil;atlasBusy=false;atlasTry=0;atlasNext=0
     tex[atlasPath]=nil;falhou[atlasPath]=nil;atlasPackTry=0
 end)
@@ -677,29 +685,44 @@ local function tryHUDArt()
         if token==atlasToken then atlasBusy=false end
     end)
 end
+local function measured(label,fn)
+    local t=os.clock()
+    local ok,err=pcall(fn)
+    slow(label,t)
+    if not ok then P.log("StartupV5 map "..label.." error "..tostring(err)) end
+end
 function M.tick()
+    if P.carregando then return end
+    local t=os.clock()
+    local started=t
     tryHUDArt()
-
-
+    slow("atlas",t)
     if not cfg().mapa then return end
-    carregarUma()
+    t=os.clock()
     lerJogador(true)
+    slow("player",t)
     if not jog.ok then return end
-    pedirTex(MAPAS.main.tex); pedirTex(MAPAS.tree.tex); pedirTex(tx(UI, "T_icon_map_player"))
-    preCarregar()
-    if M.aplicarFix then M.aplicarFix() end              -- definida mais abaixo no arquivo
+    local region=mapaAtual()
+    filaTex[region==MAPAS.main and MAPAS.tree.tex or MAPAS.main.tex]=nil
+    pedirTex(region.tex,0)
+    pedirTex(TP,1)
+    if M.aplicarFix then M.aplicarFix() end
     if P.agora() >= proximoColetados then
-        proximoColetados = P.agora() + 10
-        P.noJogo(function() pcall(lerColetados) end)
+        proximoColetados=P.agora()+10
+        P.noJogo(function() measured("collected",lerColetados) end)
     end
     if P.agora() >= proximoEstado then
-        proximoEstado = P.agora() + 5
-        P.noJogo(function() pcall(lerEstado); if fatiaPend then proximoEstado = P.agora() + 1 end end)      -- lista em fatias: continua em 1 s
+        proximoEstado=P.agora()+5
+        P.noJogo(function()
+            measured("records",lerEstado)
+            if fatiaPend then proximoEstado=P.agora()+1 end
+        end)
     end
     if P.agora() >= proximaLista then
-        proximaLista = P.agora() + math.max(0.5, cfg().mapaIntervalo)
-        refazerLista()
+        proximaLista=P.agora()+math.max(0.5,cfg().mapaIntervalo)
+        measured("markers",refazerLista)
     end
+    if (os.clock()-started)*1000<5 then carregarUma() end
 end
 
 function M.ativo() return cfg().mapa and jog.ok and not P.menu.aberto end
@@ -710,7 +733,7 @@ local VERDE = { R = 0.15, G = 0.7, B = 0.25, A = 1 }
 local FUNDO = { R = 0.05, G = 0.07, B = 0.1, A = 0.6 }
 local NOITE = { R = 0.05, G = 0.07, B = 0.25, A = 0.95 }
 local AMARELO = { R = 1, G = 0.88, B = 0.35, A = 1 }
-local TP = tx(UI, "T_icon_map_player")
+
 local PIVO = { X = 0.5, Y = 0.5 }
 local primeiroErro = false
 local quadro = 0

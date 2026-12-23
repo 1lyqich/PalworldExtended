@@ -227,10 +227,58 @@ end)
 -- quase 1 s quando rodava de uma vez. Agora roda em fatias (P.fatiar + P.varrerFatia): ~5 ms por fatia, uma a cada 150 ms.
 local empilhaPronto = false
 local prodPend = false
+-- One name scan per job. Never keep UE row pointers between callbacks.
+local function ranchSlice(s, tag, dt, ms, fn)
+    local address = P.safe(function() return dt:GetAddress() end)
+    if not address or address==0 or s.legacy then
+        return P.varrerFatia(s, tag, dt, ms, fn)
+    end
+    if not s.keys or s.address~=address then
+        local shared = P.startupRanchKeys and P.startupRanchKeys(address)
+        if shared then
+            s.keys,s.nextKey,s.address,s.nr=shared,1,address,0
+            P.log("StartupV2 ranch reuse "..#shared)
+            return false
+        end
+        local keys = {}
+        local ok = pcall(function()
+            dt:ForEachRow(function(name)
+                local k = chaveDe(name)
+                if k and k:find("^PWE_RS_") then keys[#keys+1]=k end
+            end)
+        end)
+        if not ok then s.legacy=true; return false end
+        s.keys,s.nextKey,s.address=keys,1,address
+        s.nr=0
+        return false
+    end
+    local start = os.clock()
+    for i=s.nextKey,#s.keys do
+        local k=s.keys[i]
+        local row=P.safe(function() return dt:FindRow(k) end)
+        if not row or (i==1 and not P.safe(function() return P.num(row.NumUnit) end)) then
+            -- Existing formula always uses origRancho, so replay is idempotent.
+            s.keys,s.nr,s.legacy=nil,0,true
+            P.log("StartupV1 ranch: legacy scan")
+            return false
+        end
+        fn(k,row)
+        s.nextKey=i+1
+        if i%128==0 or (os.clock()-start)*1000>=ms then return false end
+    end
+    P.log("StartupV1 ranch indexed "..#s.keys)
+    s.keys=nil
+    return true
+end
 local function aplicar()
     if P._fatiasAtivas and P._fatiasAtivas["maestrias_prod"] then prodPend = true; return end
     prodPend = false
     P.fatiar("maestrias_prod", function(s, orcMs)
+        if P.carregando then return false end
+        if s.world~=P.geracao then
+            for key in pairs(s) do s[key]=nil end
+            s.world=P.geracao
+        end
         if not s.fase then
             s.fase = "fazenda"
             s.chFR = M.nivel("fazenda") .. "/" .. M.nivel("rancho")
@@ -250,13 +298,14 @@ local function aplicar()
                 end
             end
             s.fase = "rancho"
+            return false
         end
         if s.fase == "rancho" then
             if chaveFR ~= s.chFR then
                 local dt = tabela("DT_ItemLotteryDataTable", "/Game/Pal/DataTable/Item/DT_ItemLotteryDataTable.DT_ItemLotteryDataTable")
                 local q = M.qtd("rancho")
                 if dt then
-                    if not P.varrerFatia(s, "rancho", dt, orcMs, function(nome, row)
+                    if not ranchSlice(s, "rancho", dt, orcMs, function(nome, row)
                         local k = chaveDe(nome)
                         if not k or not k:find("^PWE_RS_") then return end
                         local o = origRancho[k]
@@ -277,6 +326,7 @@ local function aplicar()
             s.ch = ch
             if ch == chave then return true end
             s.fase = "comida"
+            return false
         end
         if s.fase == "comida" then
             local dt = tabela("DT_StatusEffectFood", "/Game/Pal/DataTable/Item/DT_StatusEffectFood.DT_StatusEffectFood")
@@ -291,6 +341,7 @@ local function aplicar()
                 end) then return false end
             end
             s.fase = "empilha"
+            return false
         end
         if s.fase == "empilha" then
             if not s.empPronto then
@@ -317,6 +368,7 @@ local function aplicar()
                 s.empPronto = true
             end
             s.fase = "rec1"
+            return false
         end
         if s.fase == "rec1" or s.fase == "rec2" then
             local qc, qa, vel = M.qtd("cozinha"), M.qtd("criacao"), M.mult("criacao")
@@ -352,6 +404,7 @@ local function aplicar()
                         end) then return false end
                     end
                     s.fase = (par[1] == "rec1") and "rec2" or "fim"
+                    return false
                 end
             end
         end
@@ -364,7 +417,7 @@ local function aplicar()
             return true
         end
         return true
-    end, { orcMs = 5, gapMs = 150, quiet = true, fim = function()
+    end, { orcMs = 4, gapMs = 45, quiet = true, fim = function()
         if prodPend then prodPend = false; pcall(aplicar) end
     end })
 end

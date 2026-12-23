@@ -836,7 +836,8 @@ local function createOutfitBody(pawn,generic,transform)
     if P.valid(body) then pcall(P.log,"F10 EyesV3 component "..(pal and "Pal" or "Engine")) end
     return body
 end
-local function wearVisual(id)
+local stagedWorld
+local function wearVisual(id,stage)
     local path=wardrobeModels[id]
     local mode=authorityMode()
     if not path or (mode==false and remoteConfirmed~=id) or
@@ -862,6 +863,7 @@ local function wearVisual(id)
         return true
     end
     local asset=P.safe(function()return StaticFindObject(path)end)
+    local cold=not P.valid(asset)
     local nativeSpec=baseFullskins[id]
     -- Do not resolve native full-body SKUs via legacy mutable equipment rows.
     local step=nativeSpec and "native path" or "table"
@@ -869,16 +871,25 @@ local function wearVisual(id)
         local ok,err=pcall(function()
             local k=StaticFindObject("/Script/Engine.Default__KismetSystemLibrary")
             local dt=StaticFindObject(DT_EQ)
-            local ref
-            dt:ForEachRow(function(n,row)
-                if (type(n)=="string" and n or n:ToString())==id then
-                    step="row"
-                    local m=lerMapa(row.SkeletalMeshMap)
-                    ref=m[1] and m[1][2]
-                end
+            local ref=P.safe(function()
+                local row=dt:FindRow(id)
+                if not row then return end
+                local m=lerMapa(row.SkeletalMeshMap)
+                return m[1] and m[1][2]
             end)
             if ref then
-                step="soft "..type(ref)
+                step="direct"
+            else
+                dt:ForEachRow(function(n,row)
+                    if (type(n)=="string" and n or n:ToString())==id then
+                        step="row"
+                        local m=lerMapa(row.SkeletalMeshMap)
+                        ref=m[1] and m[1][2]
+                    end
+                end)
+            end
+            if ref then
+                step=(step=="direct" and "direct " or "soft ")..type(ref)
                 asset=k:LoadAsset_Blocking(ref)
             end
         end)
@@ -899,6 +910,13 @@ local function wearVisual(id)
     if not P.valid(asset) then P.log("F10 outfit: asset unavailable "..id.." "..step);return false end
     if nativeSpec and P.safe(function()return asset:GetFullName()end)~="SkeletalMesh "..path then
         P.log("F10 outfit: native mesh mismatch "..id);return false
+    end
+    -- Only separate a cold initial restore. Next tick repeats all owner,
+    -- selection and mesh checks. Do not retain native objects here.
+    if stage and cold and not worn and stagedWorld~=P.geracao then
+        stagedWorld=P.geracao
+        P.log("StartupV3 outfit staged "..id)
+        return "staged"
     end
     P.log("F10 outfit loaded "..id.." "..step)
     removeVisual()
@@ -1008,7 +1026,10 @@ function S.tickLocalOutfit()
         if not remoteConfirmed then if worn then removeVisual() end
         elseif not worn and P.agora()>=checkAt then
             checkAt=P.agora()+1
-            wearVisual(remoteConfirmed)
+            if wearVisual(remoteConfirmed,true)=="staged" then
+                checkAt=P.agora()
+                return true
+            end
         end
     end
     pcall(syncInventoryPreview)

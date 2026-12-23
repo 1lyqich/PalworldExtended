@@ -90,6 +90,11 @@ local function soHost()
     if P.aviso then pcall(P.aviso, P.T("Only the host can change server settings"), 4) end
     return false
 end
+local function overlayReady()
+    if not P.ui or not P.ui.pronto then return false end
+    local ok, ready = pcall(P.ui.pronto, true)
+    return ok and ready==true
+end
 local function aplicar(linha)
     linha = tostring(linha):gsub("\r", "")
     local verb, k, v = linha:match("^(%S+)%s*(%S*)%s*(.-)%s*$")
@@ -100,9 +105,7 @@ local function aplicar(linha)
         B.menuAberto = (k == "1")
         if P.ui and P.ui.modoEntrada then
             if k == "1" then
-                local pronto = true
-                if P.ui.pronto then local ok, r = pcall(P.ui.pronto); if ok then pronto = r end end
-                if pronto then pcall(P.ui.modoEntrada, true, true) end
+                if overlayReady() then pcall(P.ui.modoEntrada, true, true) end
             else
                 pcall(P.ui.modoEntrada, false, true)
             end
@@ -713,11 +716,12 @@ local function escrever()
     end
     local nivel = nil
     if P.nivelJogador then local ok, r = pcall(P.nivelJogador); if ok then nivel = r end end
+    local pronto = overlayReady()
     local pals = nil
-    if P.palbox and P.palbox.total then local ok, r = pcall(P.palbox.total); if ok then pals = r end end
-    if pals == nil then pals = contarPals() end
-    local pronto = true
-    if P.ui and P.ui.pronto then local ok, r = pcall(P.ui.pronto); if ok then pronto = r end end
+    if pronto and nivel then
+        if P.palbox and P.palbox.total then local ok, r = pcall(P.palbox.total); if ok then pals = r end end
+        if pals == nil then pals = contarPals() end
+    end
     local cont = { 0, 0, 0 }
     local totLuz = 0
     local lg = (P.cfg and type(P.cfg.luzGrupos) == "table") and P.cfg.luzGrupos or {}
@@ -738,7 +742,7 @@ local function escrever()
     if P.mapa and P.mapa.contagens then local ok, a, b, cc = pcall(P.mapa.contagens); if ok then mPts, mPer, mOcu = tonumber(a) or 0, tonumber(b) or 0, tonumber(cc) or 0 end end
     local mapa = '{"pts":' .. mPts .. ',"perto":' .. mPer .. ',"ocultos":' .. mOcu .. ',"cats":' .. cats .. '}'
     local ext = "{}"
-    if B.ext then local ok, r = pcall(B.ext); if ok and type(r) == "string" then ext = r end end
+    if pronto and nivel and B.ext then local ok, r = pcall(B.ext); if ok and type(r) == "string" then ext = r end end
     local s = '{"cfg":{' .. table.concat(parts, ",") .. '},"info":{"t":' .. tostring(os.time()) .. ',"ver":' .. esc(P.VERSAO) .. ',"level":' .. esc(nivel) .. ',"pals":' .. esc(pals) .. ',"ready":' .. esc(pronto) .. ',"host":' .. (souDono() and "true" or "false") .. ',"luz":' .. luz .. ',"mapa":' .. mapa .. ',"ext":' .. ext .. '}}'
     writeFile(TMP, s)
     os.remove(STATE)

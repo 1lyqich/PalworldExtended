@@ -32,6 +32,11 @@ local function ler(row)
 end
 
 local function aplicarFatia(st, orcMs)
+    if P.carregando then return false end
+    if st.gen~=P.geracao then
+        for key in pairs(st) do st[key]=nil end
+        st.gen=P.geracao
+    end
     if not st.fase then
         local dt = achar()
         if not dt then P.log("ranch_texto: DT_PalFirstActivatedInfoText nao encontrada"); return "erro" end
@@ -57,25 +62,33 @@ local function aplicarFatia(st, orcMs)
         -- monta a lista de gravacoes (God primeiro: precisa do original do pal ANTES de ele receber o trecho comum)
         st.work = {}
         st.nNormal, st.nGod, st.falhas, st.amostra = 0, 0, 0, nil
-        for pid, extra in pairs(D.god or {}) do
-            local base = st.originais["PAL_FIRST_SPAWN_DESC_" .. pid]
-            local chave = "PAL_FIRST_SPAWN_DESC_" .. pid .. "_God"
-            if base and st.linhas[chave] then
-                local novo = limpar(base) .. P.T(extra)
-                if st.originais[chave] == novo then st.nGod = st.nGod + 1
-                else st.work[#st.work + 1] = { chave = chave, novo = novo, god = true } end
+        st.fase = "god"
+        return false
+    end
+    if st.fase=="god" or st.fase=="normal" then
+        local god=st.fase=="god"
+        local entries=D[st.fase] or {}
+        local start=os.clock()
+        for n=1,16 do
+            local pid,extra=next(entries,st.prev)
+            st.prev=pid
+            if pid==nil then
+                st.fase,st.wi=god and "normal" or "write",0
+                return false
             end
-        end
-        for pid, extra in pairs(D.normal or {}) do
-            local chave = "PAL_FIRST_SPAWN_DESC_" .. pid
-            local base = st.originais[chave]
-            if base then
-                local novo = limpar(base) .. P.T(extra)
-                if base == novo then st.nNormal = st.nNormal + 1
-                else st.work[#st.work + 1] = { chave = chave, novo = novo } end
+            local key="PAL_FIRST_SPAWN_DESC_"..pid
+            local base=st.originais[key]
+            if god then key=key.."_God" end
+            if base and st.linhas[key] then
+                local novo=limpar(base)..P.T(extra)
+                if st.originais[key]~=novo then
+                    st.work[#st.work+1]={chave=key,novo=novo,god=god}
+                elseif god then st.nGod=st.nGod+1
+                else st.nNormal=st.nNormal+1 end
             end
+            if (os.clock()-start)*1000>=orcMs then return false end
         end
-        st.fase, st.wi = "write", 0
+        return false
     end
     -- gravacao fatiada: a releitura de conferencia (ToString caro) e feita so nas primeiras e de amostra em amostra
     local t0 = os.clock()
@@ -103,7 +116,7 @@ end
 local tentativas, esperas, aplicado, rodando = 0, 0, false, false
 local ciclo
 local function disparar(fim)
-    return P.fatiar("ranch_texto", aplicarFatia, { orcMs = 6, gapMs = 140, delayMs = 400,
+    return P.fatiar("ranch_texto", aplicarFatia, { orcMs = 4, gapMs = 65, delayMs = 400,
         fim = fim,
         erro = function() rodando = false; if tentativas < 4 then ExecuteWithDelay(30000, function() ciclo() end) end end })
 end

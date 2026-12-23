@@ -1004,6 +1004,7 @@ local function relogio()
     batida = batida + 1
     P.t = P.t + TICK / 1000
     P.noLaco = true
+    if P.ui and P.ui.sampleOverlay then pcall(P.ui.sampleOverlay) end
     local gastoBatida = 0
     local function chama(f, ...)
         if not f then return end
@@ -1089,6 +1090,7 @@ if type(RegisterLoadMapPreHook) == "function" then pcall(RegisterLoadMapPreHook,
 if type(RegisterLoadMapPostHook) == "function" then pcall(RegisterLoadMapPostHook, function() trocaMapa("depois") end) end
 local modo = "?"
 if type(LoopInGameThreadWithDelay) == "function" and pcall(LoopInGameThreadWithDelay, TICK, relogio) then
+    P.overlayGameClock = true
     modo = "thread do jogo"
 else
     LoopAsync(TICK, function() pcall(relogio); return false end)

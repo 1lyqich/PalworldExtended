@@ -21,19 +21,22 @@ local function aplicar()
     local dt = P.safe(function() return StaticFindObject(CAMINHO) end)
     if not P.valid(dt) then return end
     pendente = false
+    local gen=P.geracao
     P.fatiar("maestria_lab", function(s, orcMs)
-        if not s.ini then s.ini = true; s.pos, s.n, s.ch = 0, 0, ch end
-        local idx, parou, t0 = 0, false, nil
-        pcall(function()
-            dt:ForEachRow(function(nome, row)
-                idx = idx + 1
-                if idx <= s.pos then return end
-                if parou then return end
-                if t0 and (os.clock() - t0) * 1000 > orcMs then parou = true; return end   -- pular linhas ja vistas nao conta no orcamento
-                if not t0 then t0 = os.clock() end
-                s.pos = idx
-                local k = type(nome) == "string" and nome or P.safe(function() return nome:ToString() end)
-                if type(k) ~= "string" then return end
+        if P.carregando or gen~=P.geracao or not P.valid(dt) then return "erro" end
+        if not s.ini then
+            s.ini,s.pos,s.n,s.ch=true,0,0,ch
+            local names={}
+            local ok=pcall(function()
+                dt:ForEachRow(function(name)
+                    local k=type(name)=="string" and name or name:ToString()
+                    assert(type(k)=="string")
+                    names[#names+1]=k
+                end)
+            end)
+            if ok and #names>0 then s.names=names; return false end
+        end
+        local function update(k,row)
                 local o = orig[k]
                 if not o then
                     o = P.num(P.safe(function() return row.RequiredWorkAmount end))
@@ -49,13 +52,32 @@ local function aplicar()
                     if c0 and c0 > 0 then pcall(function() row[campo] = math.max(1, math.floor(c0 * (1 - red / 100) + 0.5)) end) end
                 end
                 s.n = s.n + 1
-            end)
-        end)
-        if parou then return false end
+        end
+        if s.names then
+            local t0=os.clock()
+            for i=s.pos+1,#s.names do
+                local k=s.names[i]
+                local row=P.safe(function()return dt:FindRow(k)end)
+                if not row or (i==1 and not P.safe(function()return row.RequiredWorkAmount end)) then
+                    s.names,s.n,s.pos=nil,0,0
+                    P.log("StartupV3 lab fallback")
+                    return false
+                end
+                update(k,row)
+                s.pos=i
+                if (os.clock()-t0)*1000>=orcMs then return false end
+            end
+            P.log("StartupV3 lab indexed "..s.n)
+        else
+            if not P.varrerFatia(s,"legacy",dt,orcMs,function(name,row)
+                local k=type(name)=="string" and name or P.safe(function()return name:ToString()end)
+                if k then update(k,row) end
+            end) then return false end
+        end
         if s.n > 0 then chave = s.ch end
         P.log(string.format("maestria lab: trabalho e materiais -%.1f%% (%d pesquisas)", red, s.n))
         return true
-    end, { orcMs = 5, gapMs = 130, fim = function()
+    end, { orcMs = 4, gapMs = 75, fim = function()
         if pendente then pendente = false; pcall(aplicar) end
     end })
 end

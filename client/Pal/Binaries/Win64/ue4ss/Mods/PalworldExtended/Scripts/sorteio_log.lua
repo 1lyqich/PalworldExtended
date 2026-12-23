@@ -8,7 +8,7 @@ local fila, vistos, nVistos = {}, {}, 0
 local cont = { comum = {}, alfa = {} }
 local tot = { comum = 0, alfa = 0 }
 local cobertos = { comum = 0, alfa = 0 }
-local pool = nil                      -- { rankDe = {id=rank}, px = {[rank]={ids,pesos,soma}}, chance = {[rank]=0..1} }
+local pool = nil
 local nTrocas, nFalhas = 0, 0
 local msTot, msMax, nMs = 0, 0, 0
 
@@ -16,7 +16,6 @@ P.ouvintesNPC[#P.ouvintesNPC + 1] = function(ator)
     fila[#fila + 1] = { ator = ator, ate = P.agora() + 2.5 }
 end
 
-local function ehPX(id) return id:find("^PX_") ~= nil end
 local function protegida(id)
     return id == "Rare" or id:find("^MutationPal") ~= nil or id:find("^God") ~= nil or id:find("^PX_Div") ~= nil or id:find("_G%d$") ~= nil
 end
@@ -132,39 +131,30 @@ local fotoFeita, fotoEm = false, nil
 local function foto()
     local dt = P.safe(function() return StaticFindObject("/Game/Pal/DataTable/PassiveSkill/DT_PassiveSkill_Main.DT_PassiveSkill_Main") end)
     if not P.valid(dt) then P.log("sorteio_log: DT_PassiveSkill_Main nao achada"); return end
-    local g, rankDe, cand, divinas = {}, {}, { {}, {}, {}, {}, {} }, {}
-    pcall(function()
-        dt:ForEachRow(function(nome, row)
-            local k = type(nome) == "string" and nome or P.safe(function() return nome:ToString() end)
-            if not k then return end
-            local rk = P.num(P.safe(function() return row.Rank end)) or 99
-            local w = P.num(P.safe(function() return row.LotteryWeight end)) or 0
-            local ap = P.safe(function() return row.AddPal end) == true
-            local aw = P.safe(function() return row.AddWorldTreePal end) == true
-            local grau = k:find("_G%d$") ~= nil
-            local grupo = (ehPX(k) and "Extended" or "Jogo") .. (grau and "(grau)" or "")
-            rankDe[k] = rk
-            for _, flag in ipairs({ { "AddPal", ap }, { "AddWorldTreePal", aw } }) do
-                if flag[2] and w > 0 then
-                    local c = flag[1] .. " rank " .. rk .. " " .. grupo
-                    g[c] = g[c] or { n = 0, w = 0 }
-                    g[c].n, g[c].w = g[c].n + 1, g[c].w + w
-                end
-            end
-            if (k:find("^PX_Div_") or k == "PX_Divine_1") and not grau then divinas[#divinas + 1] = k end
-            if (ap or aw) and not grau and rk >= 1 and rk <= 5 and not protegida(k) and not k:find("^Test") then
-                local c = cand[rk]; c[#c + 1] = k
-            end
+    -- Only the ordered candidate lists are consumed by sortear. Filter
+    -- protected and graded names before accessing native fields.
+    local cand,divinas={{},{},{},{},{}},{}
+    local ok=pcall(function()
+        dt:ForEachRow(function(nome,row)
+            local k=type(nome)=="string" and nome or P.safe(function()return nome:ToString()end)
+            if not k or k:find("_G%d$") then return end
+            if k:find("^PX_Div_") or k=="PX_Divine_1" then divinas[#divinas+1]=k end
+            if protegida(k) or k:find("^Test") then return end
+            if P.safe(function()return row.AddPal end)~=true and
+               P.safe(function()return row.AddWorldTreePal end)~=true then return end
+            local rk=P.num(P.safe(function()return row.Rank end))
+            local c=rk and cand[rk]
+            if c then c[#c+1]=k end
         end)
     end)
-    pool = { rankDe = rankDe, cand = cand, divinas = divinas }
-    local arr = {}
-    for c, v in pairs(g) do arr[#arr + 1] = string.format("%-44s %4d passivas, peso total %d", c, v.n, v.w) end
-    table.sort(arr)
-    local ch = {}
-    for rk = 1, 5 do ch[#ch + 1] = string.format("rank %d: %d candidatas", rk, #cand[rk]) end
+    if not ok then
+        P.log("StartupV4 passive scan incomplete")
+        return
+    end
+    pool={cand=cand,divinas=divinas}
+    P.log(string.format("StartupV4 passive pool %d/%d/%d/%d/%d divine=%d",
+        #cand[1],#cand[2],#cand[3],#cand[4],#cand[5],#divinas))
 end
-
 
 local ovoVisto, ovoProx = {}, 0
 local limparIp                                           -- definido abaixo

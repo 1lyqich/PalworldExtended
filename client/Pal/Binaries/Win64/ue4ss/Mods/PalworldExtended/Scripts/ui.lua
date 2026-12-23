@@ -1118,6 +1118,35 @@ end
 -- continua sendo lido pelo mod. Vale para teclado, mouse e controle, nao importa como o menu foi aberto.
 -- A trava vale SO enquanto a janela esta aberta: liberarEntrada() desfaz tudo, uma vez, e e chamada ao fechar E pelo vigia
 -- do controle.lua a cada ciclo (~33 ms) se por qualquer motivo sobrar trava com a janela fechada.
+-- Early access is only for the native overlay. Never call DisableInput early.
+local WAIT_INPUT = 25
+local probe = {}
+local function identity()
+    local pc = P.controle()
+    if not P.valid(pc) then return end
+    local ip, pawn = P.jogadorIP()
+    if not P.valid(ip) or not P.valid(pawn) or not P.valid(pc.Pawn) then return end
+    local a,b = pc:GetAddress(), pawn:GetAddress()
+    if not a or a==0 or not b or b==0 or pc.Pawn:GetAddress()~=b then return end
+    if not P.valid(pawn.InputComponent) then return end
+    return tostring(a).."/"..tostring(b)
+end
+function U.sampleOverlay()
+    if not P.overlayGameClock or P.carregando or not P.mundoDesde then probe={}; return end
+    local age = P.t-P.mundoDesde
+    if age>=WAIT_INPUT then return end
+    if age<2 then probe={}; return end
+    local key = P.safe(identity)
+    if not key then probe={}; return end
+    if probe.gen~=P.geracao or probe.key~=key then
+        probe={gen=P.geracao,key=key,since=P.t}
+    end
+    probe.last=P.t
+    if not probe.ready and P.t-probe.since>=2 then
+        probe.ready=true
+        P.log(string.format("StartupV1 F10 stable at %.2fs after warmup",age))
+    end
+end
 local function aplicarEntrada()
     if not (P.menu.aberto or E.overlay) then return end         -- fechou antes de a chamada atrasada rodar: nada a travar
     local pc = controle()
@@ -1134,7 +1163,9 @@ local function aplicarEntrada()
     if P.valid(wbl) and not pcall(function() wbl:SetInputMode_GameAndUIEx(pc, nil, 0, false) end) then
         pcall(function() wbl:SetInputMode_GameAndUIEx(pc, nil, 0) end)
     end
-    if P.cfg and P.cfg.semDisableInput then
+    if E.overlay and (not P.mundoDesde or P.t-P.mundoDesde<WAIT_INPUT) then
+        P.log("StartupV1 early overlay: skip DisableInput")
+    elseif P.cfg and P.cfg.semDisableInput then
         if not U._logSemDI then U._logSemDI = true; P.log("entrada: DisableInput desligado (o jogo caiu nele antes); ficam as travas de movimento, camera e interacao") end
     else
         marcaEntrada(true)
@@ -1283,8 +1314,14 @@ end
 U.modoEntrada = modoEntrada
 -- O jogo caiu (ACCESS_VIOLATION no DisableInput do personagem) duas vezes ao abrir o menu poucos segundos depois de carregar o mundo:
 -- o personagem ainda esta sendo criado/possuido. O menu so abre depois de 25 s de jogo no mundo.
-local ESPERA_MENU = 25
-function U.pronto()
+local ESPERA_MENU = WAIT_INPUT
+function U.pronto(overlay)
+    if P.carregando then return false end
+    if overlay then
+        if not P.mundoDesde then return false end
+        if P.t-P.mundoDesde>=WAIT_INPUT then return true end
+        return probe.gen==P.geracao and probe.ready==true and P.t-probe.last<=0.5
+    end
     local desde = P.mundoDesde
     if desde and (P.t - desde) < ESPERA_MENU then
         pcall(P.aviso, P.TF("Loading the world... menu opens in %d s", math.ceil(ESPERA_MENU - (P.t - desde))), 3, true)
