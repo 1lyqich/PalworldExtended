@@ -1,10 +1,10 @@
 PWE-MANIFEST 1
-version=2.3.30
+version=2.3.31
 game_build=6044
 game_exe_size=158138952
 released=2026-12-23
-notes=Финальные сундуки подземелий: в подтверждённых регионах на тирах 1–5 часть повторяющейся награды второго слота заменяется местными материалами. Мировой обработчик больше не заменяет награду опознанного сундука подземелья. Валюты и прогрессия Extended сохранены.
-raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/41b07358bb9f555fa6e90006290a399db815a771/
+notes=F10: ферма и ранчо показывают множитель базы и прибавку вместо +0%; для золота ранчо указана отдельная прибавка. У повара и ремесленника теперь виден второй бонус к выпуску складываемых предметов. Изменены только подписи, не баланс, награды или сервер.
+raw_base=https://raw.githubusercontent.com/1lyqich/PalworldExtended/a01c48db6ffcfbdb7bd480496e4f30881458d6ad/
 paks_version=2
 launcher_version=2.3.11
 launcher_size=17470464
@@ -858,7 +858,7 @@ core=c92e60e5bf1c4def3651979094a2a54e154b632e8be842cf993b6df44390afb1|24285|Pal/
 core=54c724ddbb98ee617886991d168ec4b7939ef03c3795650da38309d21be89408|72569|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/ui.lua
 core=6612a49f9451b5848c31e0836e2af7d9f15cb2fd6288d366314ddfa16de4b995|12171|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/velocidades.lua
 core=e2d2c9eda6cf5dc44794957705f078e516c75ec044b8fa93e8fa861cb2243aab|2451|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/visual_armaduras.lua
-core=b3f8a64125f3f3cf2dfb75f803664c093e48d8be9bf9ebf6bc59d5cb787a4153|41986|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/webbridge.lua
+core=c6a19952b238e43dbf8c265bc5ed6ea4bec30793d105a6f282529a46ef105734|43891|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/Scripts/webbridge.lua
 core=08ee381ffc425efa3b9f6c76762de0c28e50db31a236f3e736182a7fc43805cf|11927752|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/bridge/portraits.bin
 core=bb5509e892afef19e51ca13bdb3ea1fe92fae5f055cda3ecef631e1a2f495570|1566042|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/dificuldades/dificil/PalSchema/mods/PalworldExtended_Content/blueprints/PWE_Ranching.json
 core=bc5dfe6da8e26bef478e444f9d5ede9039b22c5ea89f42e1059099142d155765|5762|Pal/Binaries/Win64/ue4ss/Mods/PalworldExtended/dificuldades/dificil/PalSchema/mods/PalworldExtended_Content/blueprints/PWE_Tweaks.json
