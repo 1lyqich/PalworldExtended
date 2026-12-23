@@ -51,7 +51,11 @@ return function(P,h)
   return (a and a~=0) and a or nil
  end
  local function owner(c) return P.safe(function()return addr(c:GetOwner())end) end
+ local function dropPose(s)
+  if s.eyeLease then pcall(s.eyeLease.release,"observer-remove");s.eyeLease=nil end
+ end
  local function free(s)
+  dropPose(s)
   -- Never touch a stale/recycled or now reparented component.
   for _,c in pairs(s.hidden) do
    if addr(c) and owner(c)==s.pa then pcall(function()c:SetRenderInMainPass(true)end) end
@@ -97,14 +101,17 @@ return function(P,h)
    local _,me=P.jogadorIP();if not addr(me) or addr(P.safe(function()return me:GetWorld()end))~=world then return end
    queued[choose]=nil;attempted[choose]=true;nextAt=now+3
    -- A single established full object path, outside per-pawn render and no retry on failed cold load.
-   if h and h.loadMesh then pcall(h.loadMesh,allow[choose]) end
+   local mesh=P.safe(function()return StaticFindObject(allow[choose])end)
+   if not addr(mesh) and h and h.loadMesh then pcall(h.loadMesh,allow[choose]) end
+   local prep=P.skinAsa and P.skinAsa.rebornRemotePreloadEyesV46
+   if prep then pcall(prep,choose) end
   end)
   if not ok then pending=false end
  end
  local function asset(id)
   local path=allow[id];if not path then return end
   local obj=P.safe(function()return StaticFindObject(path)end)
-  if addr(obj) and P.safe(function()return obj:GetFullName()end)=="SkeletalMesh "..path then return obj end
+  if addr(obj) and P.safe(function()return obj:GetFullName():lower()end)==("SkeletalMesh "..path):lower() then return obj end
   queueCold(id)
  end
  local M={}
@@ -112,19 +119,19 @@ return function(P,h)
  function M.reset()
   gen=gen+1;queued={};attempted={};pending=false;nextAt=0
   for a,s in pairs(states) do
-   if addr(s.p)==a and P.safe(function()return addr(s.p:GetWorld())end)==world then free(s) end
+   if addr(s.p)==a and P.safe(function()return addr(s.p:GetWorld())end)==world then free(s) else dropPose(s) end
   end
   states={};world=nil
  end
  function M.remove(p)
   local a=addr(p);local s=a and states[a]
   if not s then return end
-  if addr(s.p)==a and P.safe(function()return addr(p:GetWorld())end)==world then free(s) end
+  if addr(s.p)==a and P.safe(function()return addr(p:GetWorld())end)==world then free(s) else dropPose(s) end
   states[a]=nil
  end
  function M.prune()
   for a,s in pairs(states) do
-   if addr(s.p)~=a or P.safe(function()return addr(s.p:GetWorld())end)~=world then states[a]=nil end
+   if addr(s.p)~=a or P.safe(function()return addr(s.p:GetWorld())end)~=world then dropPose(s);states[a]=nil end
   end
  end
 local function createOutfitBody(pawn,generic,transform)
@@ -159,12 +166,33 @@ end
   local cls=StaticFindObject('/Script/Engine.SkeletalMeshComponent')
   if not addr(cls) then return false end
   local old=states[a]
-  if old and addr(old.p)==a and old.id==id and old.ba==ba and addr(old.c) and owner(old.c)==a then
+  local rebuild=false
+  if old and old.eyeLease then
+   local ok,ret=pcall(old.eyeLease.live);rebuild=not ok or not ret
+  elseif old and old.retryPeer then
+   rebuild=P.safe(function()return require("f10_world_eye_pose").canRetryPeer(P,p,b)end)==true
+  end
+  if not rebuild and old and addr(old.p)==a and old.id==id and old.ba==ba and addr(old.c) and owner(old.c)==a then
+   if old.eyePending then
+    if not attempted[id] then queueCold(id)
+    else
+     -- A fresh, server-confirmed selection for this exact actor/mesh has reached
+     -- M.apply again. No stale UObject from the delayed load is ever used.
+     old.eyePending=false
+     local mesh=P.safe(function()return old.c:GetSkeletalMeshAsset()end)
+     if addr(mesh)~=old.ma then M.remove(p);return false end
+     local fn=P.skinAsa and P.skinAsa.rebornRemoteLookMaterialsV2
+     if fn then
+      local ran,ok=pcall(fn,p,b,old.c,cls,id,mesh)
+      if not ran or not ok then M.remove(p);return false end
+     end
+    end
+   end
    hide(old,p,b,cls);return true
   end
   M.remove(p)
   local obj=asset(id);if not addr(obj) then return false end
-  local s={p=p,pa=a,ba=ba,id=id,hidden={}}
+  local s={p=p,pa=a,ba=ba,ma=addr(obj),id=id,hidden={}}
   local ok=pcall(function()
    local c
    local function makeHiddenBody()
@@ -177,7 +205,10 @@ end
    makeHiddenBody()
    local use,dirty,why=false,false,"helper-unavailable"
    local loaded,pose=pcall(require,"f10_world_eye_pose")
-   if loaded and type(pose)=="table" and type(pose.try)=="function" then use,dirty,why=pose.try(P,p,b,c,obj) end
+   if loaded and type(pose)=="table" and type(pose.try)=="function" then
+    use,dirty,why,s.eyeLease=pose.try(P,p,b,c,obj,"observer-confirmed")
+    s.retryPeer=(not use and why=="peer-deferred")
+   end
    if not use then
     if dirty then
      -- Only this new hidden presentation body; never destroy the original source or owner.
@@ -188,9 +219,12 @@ end
     end
     if not pcall(function()c:SetLeaderPoseComponent(b,true,false)end) then c:SetMasterPoseComponent(b,true) end
    end
-   if P.skinAsa and P.skinAsa.rebornRemoteLookMaterialsV2 then assert(P.skinAsa.rebornRemoteLookMaterialsV2(p,b,c,cls,id,obj)) end
+   if P.skinAsa and P.skinAsa.rebornRemoteLookMaterialsV2 then
+    local ready,miss=P.skinAsa.rebornRemoteLookMaterialsV2(p,b,c,cls,id,obj);assert(ready)
+    if miss and not attempted[id] then s.eyePending=true;queueCold(id) end
+   end
    c:SetVisibility(true,false);assert(c:IsVisible())
-   pcall(P.log,"F10 EyePoseV4 observer "..id.." "..(use and "active" or ("leader:"..tostring(why))))
+   pcall(P.log,"F10 EyePoseV4 observer "..id.." "..(use and ("active:"..tostring(why)) or ("leader:"..tostring(why))))
   end)
   if not ok then free(s);return false end
   states[a]=s;hide(s,p,b,cls);return true

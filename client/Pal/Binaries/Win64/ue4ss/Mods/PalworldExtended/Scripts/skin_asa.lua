@@ -612,12 +612,14 @@ local function applyCostumeEyes(actor,body,mesh,id,kind)
         return k and k~=0 and k==address(b)
     end
     local ownWorld=kind=="world"
+    local observer=kind=="peer"
+    local missingPeerAsset=false
     local function exact(a,cls,path)
         if not P.valid(a) then return false end
         local got=a:GetFullName();local want=cls.." "..path
         if got==want then return true end
-        -- FName is case-insensitive; do not extend preview/observer matching.
-        return ownWorld and type(got)=="string" and got:lower()==want:lower()
+        -- UE FNames on the exact mesh/material paths ignore case. Keep preview unchanged.
+        return (ownWorld or observer) and type(got)=="string" and got:lower()==want:lower()
     end
     local function scoped()
         return same(body:GetOwner(),actor) and same(body:GetSkeletalMeshAsset(),mesh)
@@ -630,6 +632,7 @@ local function applyCostumeEyes(actor,body,mesh,id,kind)
     local function resolve(cls,path)
         if cache[path] then return cache[path] end
         local found=StaticFindObject(path)
+        if not P.valid(found) and observer then missingPeerAsset=true end
         if P.valid(found) or not ownWorld then return found end
         -- Only paths from the verified recipe. Never a path coming from a save, player or UI.
         if type(path)~="string" or not path:match("^/Game/Pal/Model/Character/NPC/Boss/") then return nil end
@@ -654,7 +657,7 @@ local function applyCostumeEyes(actor,body,mesh,id,kind)
         assert(scoped())
         old=body:GetMaterial(e.i)
         -- Reject foreign/missing world material before any synchronous asset load.
-        if ownWorld then
+        if ownWorld or observer then
             phase="original-slot"
             assert(exact(old,"MaterialInstanceConstant",e.original))
         end
@@ -700,7 +703,7 @@ local function applyCostumeEyes(actor,body,mesh,id,kind)
     end
     local msg=kind.." "..id.." "..phase
     if not eyeNotes[msg] then eyeNotes[msg]=true;pcall(P.log,"F10 EyesV2 "..msg) end
-    return ok,ok and address(mid) or nil,e.i
+    return ok,ok and address(mid) or nil,e.i,not ok and missingPeerAsset
 end
 
 
@@ -990,12 +993,43 @@ function S.rebornCurrentConfirmedLookV2(p)
  if S.sel.fullskin~=worn.id or S.liberada(worn.id)~=true or not P.valid(worn.c) or address(p)~=address(worn.c:GetOwner()) then return nil end
  return worn.id
 end
+-- Observer setup never blocks on package I/O. Called by the existing throttled SKU
+-- loader, with canonical paths taken only from our shipped eye recipe, never a packet.
+function S.rebornRemotePreloadEyesV46(id)
+ local spec=expandedEyeMap[id] or baseFullskins[id]
+ local e=spec and spec.slots[1]
+ if not e or not wardrobeModels[id] or P.carregando or not P.servcmd or P.servcmd.autoridade()~=false then return false end
+ local function exact(a,cls,path)
+  if not P.valid(a) then return false end
+  local n=a:GetFullName();return type(n)=="string" and n:lower()==(cls.." "..path):lower()
+ end
+ local mesh=StaticFindObject(spec.mesh)
+ if not exact(mesh,"SkeletalMesh",spec.mesh) then return false end
+ local k,visited=nil,{}
+ local function resolve(cls,path)
+  if type(path)~="string" or not path:match("^/Game/Pal/Model/Character/NPC/Boss/") then return false end
+  if visited[path] then return true end
+  local a=StaticFindObject(path)
+  if not P.valid(a) then
+   k=k or StaticFindObject("/Script/Engine.Default__KismetSystemLibrary")
+   if not P.valid(k) then return false end
+   local q=k:MakeSoftObjectPath(path);if not q then return false end
+   local r=k:Conv_SoftObjPathToSoftObjRef(q);if not r then return false end
+   a=k:LoadAsset_Blocking(r)
+  end
+  if not exact(a,cls,path) then return false end
+  visited[path]=true;return true
+ end
+ if not resolve("MaterialInstanceConstant",e.parent or e.original) then return false end
+ for _,path in pairs(e.textures or {})do if not resolve("Texture2D",path) then return false end end
+ return true
+end
 function S.rebornRemoteLookMaterialsV2(p,b,c,cls,id,obj)
  if not wardrobeModels[id] or address(p)~=address(c:GetOwner()) or address(p)~=address(b:GetOwner()) or address(obj)~=address(c:GetSkeletalMeshAsset()) or p:IsLocallyControlled()~=false or p:GetLocalRole()~=1 then return false end
- local eyes,status=applyCostumeEyes(p,c,obj,id,"peer")
+ local eyes,status,slot,missing=applyCostumeEyes(p,c,obj,id,"peer")
  if status=="discard_new_overlay" then return false end
- if not eyes then pcall(initNativeEyes,p,b,c,cls,id) end
- return true
+ if not eyes and not expandedEyeMap[id] and not baseFullskins[id] then pcall(initNativeEyes,p,b,c,cls,id) end
+ return true,missing==true
 end
 local checkAt=0
 local previewAt=0

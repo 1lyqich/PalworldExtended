@@ -63,9 +63,8 @@ local function addr(P,o)
  if not P.valid(o) then return nil end
  local a=o:GetAddress(); return type(a)=="number" and a~=0 and a or nil
 end
--- One local source component only. No timer for animation, no observer leases, no CDO/config edit.
+-- The original local channel remains exclusive. Observer channels below are separate and bounded.
 -- Weak lifetime is determined by the live source's owner + full names + world; never use an address alone.
-local held,block
 local hotSafe
 local function coldUpdatesOnly()
  if hotSafe~=nil then return hotSafe end
@@ -121,6 +120,36 @@ local function weakSource(P,b)
  if not ref or addr(P,ref:Get())~=addr(P,b) then return nil end
  return ref
 end
+-- Only on the observer client, for the exact replicated player's source component.
+-- Distances are Unreal centimetres. Acquisition at 25m, release at 32m avoids edge churn.
+local function nearbyPeer(P,p,b,r)
+ local ok,yes=pcall(function()
+  if P.carregando or not P.servcmd or P.servcmd.autoridade()~=false then return false end
+  local _,me=P.jogadorIP()
+  if not addr(P,me) or addr(P,me)==addr(P,p) or me:IsLocallyControlled()~=true or
+   p:IsLocallyControlled()~=false or p:GetLocalRole()~=1 or addr(P,p.Mesh)~=addr(P,b) or
+   addr(P,b:GetOwner())~=addr(P,p) or not addr(P,p:GetWorld()) or addr(P,me:GetWorld())~=addr(P,p:GetWorld()) then return false end
+  local x,y=me:K2_GetActorLocation(),p:K2_GetActorLocation()
+  local dx,dy,dz=x.X-y.X,x.Y-y.Y,x.Z-y.Z;local d=dx*dx+dy*dy+dz*dz
+  return d>=0 and d<=r*r
+ end)
+ return ok and yes==true
+end
+local travelHook,travelSlots,nextChannel=nil,{},0
+local function hookTravel(close,id)
+ if travelHook==nil then travelHook=type(RegisterLoadMapPreHook)=="function" and pcall(RegisterLoadMapPreHook,function()
+  for i=1,nextChannel do local f=travelSlots[i];if f then pcall(f) end end
+ end) end
+ if travelHook then travelSlots[id]=close end
+ return travelHook
+end
+local function newLeaseChannel(peer)
+ nextChannel=nextChannel+1;local channelId=nextChannel
+ local held,block
+ local function permitted(P,p,b,r)
+  if peer then return nearbyPeer(P,p,b,r) end
+  return own(P,p,b)
+ end
 local function finish(h,reason,mayRetry)
  if not h or held~=h then return true end
  local ok,result=pcall(function()
@@ -149,21 +178,14 @@ local function finish(h,reason,mayRetry)
  end
  held=nil;note(h.P,"source-release "..reason.." "..result);return true
 end
-local travelHook
-local function ensureTravel()
- if travelHook~=nil then return travelHook end
- travelHook=type(RegisterLoadMapPreHook)=="function" and pcall(RegisterLoadMapPreHook,function()
-  if held then finish(held,"map-pre",true) end -- no return override for engine travel
- end)
- return travelHook
-end
+local function ensureTravel()return hookTravel(function()if held then finish(held,'map-pre',true) end end,channelId)end
 local function take(P,p,b,old)
  if old==0 then return nil,"native" end
  if held then return nil,"source-lease-busy" end
  local key=sig(P,p,b)
  if not key then return nil,"source-identity" end
  if key==block then return nil,"source-policy-controlled-externally" end
- if not own(P,p,b) or not coldUpdatesOnly() then return nil,"source-lease-not-permitted" end
+ if not permitted(P,p,b,2500) or not coldUpdatesOnly() then return nil,"source-lease-not-permitted" end
  if b:IsComponentTickEnabled()~=true or policy(b)~=old then return nil,"source-changed" end
  if not ensureTravel() then return nil,"source-travel-hook-unavailable" end
  local made,weak=pcall(weakSource,P,b);if not made or not weak then return nil,"source-weak-unavailable" end
@@ -174,12 +196,35 @@ local function take(P,p,b,old)
  function h.release(reason)return finish(h,reason,true)end
  function h.live()
   local ok,good=pcall(function()
-   return held==h and addr(P,h.weak:Get())==h.ba and sig(P,p,b)==key and own(P,p,b) and b:IsComponentTickEnabled()==true and policy(b)==0
+   return held==h and addr(P,h.weak:Get())==h.ba and sig(P,p,b)==key and permitted(P,p,b,3200) and b:IsComponentTickEnabled()==true and policy(b)==0
   end)
-  if not ok or not good then block=key;return false end
+  if not ok or not good then
+   -- Distance/visibility can change normally. Never reacquire over an external policy change.
+   if not peer or policy(b)~=0 then block=key end
+   return false
+  end
   return true
  end
- return h,"leased:"..old.."->0"
+ return h,(peer and "peer-leased:" or "leased:")..old.."->0"
+end
+
+return {take=take,free=function()return held==nil end,blocked=function(k)return k==block end}
+end
+local localChannel=newLeaseChannel(false)
+local peerChannels={newLeaseChannel(true),newLeaseChannel(true),newLeaseChannel(true),newLeaseChannel(true)}
+local function peerChannel(P,p,b)
+ if not nearbyPeer(P,p,b,2500) then return nil end
+ local k=sig(P,p,b);if not k then return nil end
+ local free
+ for _,ch in ipairs(peerChannels)do
+  if ch.blocked(k) then return nil end
+  if not free and ch.free() then free=ch end
+ end
+ return free
+end
+-- Consulted on normal existing observer reconciliation only for a deferred target.
+function M.canRetryPeer(P,p,b)
+ return b:IsComponentTickEnabled()==true and (policy(b)==0 or peerChannel(P,p,b)~=nil)
 end
 
 -- Only this packaged generated anim class may be loaded. No SKU or per-user path.
@@ -314,7 +359,8 @@ function M.try(P,p,b,c,mesh,localPermit)
  local touched=false
  local h
  local status="native"
- local refStatus
+ local refStatus,classStatus
+ local channel=localChannel
  local why="identity/hidden"
  local ok,ready=pcall(function()
   local bp,cp,pa,ma=addr(P,b),addr(P,c),addr(P,p),addr(P,mesh)
@@ -328,7 +374,12 @@ function M.try(P,p,b,c,mesh,localPermit)
   if not readEnabled or type(enabled)~="boolean" then why="source-enabled-unknown:"..type(enabled)..";policy="..tostring(source or err);return false end
   if not enabled then why="source-disabled;policy="..tostring(source or err);return false end
   if source==nil then why=err..";enabled=true";return false end
-  if source~=0 and (localPermit~=true or not own(P,p,b)) then why="source-policy="..source..";read-only";return false end
+  if source~=0 then
+   if localPermit=="observer-confirmed" then
+    channel=peerChannel(P,p,b)
+    if not channel then why="peer-deferred";return false end
+   elseif localPermit~=true or not own(P,p,b) then why="source-policy="..source..";read-only";return false end
+  end
   if source~=0 and not coldUpdatesOnly() then why="source-policy="..source..";cold-only-unconfirmed";return false end
   why="skeleton/sourceAnim"
   local t=mesh:GetSkeleton();local parentMesh=b:GetSkeletalMeshAsset()
@@ -353,7 +404,7 @@ function M.try(P,p,b,c,mesh,localPermit)
   if not eq(ai.RebornLeftEyeRef,l) or not eq(ai.RebornRightEyeRef,r) then return false end
   if b:IsComponentTickEnabled()~=true or policy(b)~=source then why="source-changed-before-commit";return false end
   if source~=0 then
-   why="source-acquire";h,status=take(P,p,b,source)
+   why="source-acquire";h,status=channel.take(P,p,b,source)
    if not h then why=status..";policy="..source;return false end
   end
   why="param-enable";ai.RebornEyeWeight=1
