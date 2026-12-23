@@ -739,7 +739,7 @@ local function escrever()
     local mapa = '{"pts":' .. mPts .. ',"perto":' .. mPer .. ',"ocultos":' .. mOcu .. ',"cats":' .. cats .. '}'
     local ext = "{}"
     if B.ext then local ok, r = pcall(B.ext); if ok and type(r) == "string" then ext = r end end
-    local s = '{"cfg":{' .. table.concat(parts, ",") .. '},"info":{"ver":' .. esc(P.VERSAO) .. ',"level":' .. esc(nivel) .. ',"pals":' .. esc(pals) .. ',"ready":' .. esc(pronto) .. ',"host":' .. (souDono() and "true" or "false") .. ',"luz":' .. luz .. ',"mapa":' .. mapa .. ',"ext":' .. ext .. ',"t":' .. tostring(os.time()) .. '}}'
+    local s = '{"cfg":{' .. table.concat(parts, ",") .. '},"info":{"t":' .. tostring(os.time()) .. ',"ver":' .. esc(P.VERSAO) .. ',"level":' .. esc(nivel) .. ',"pals":' .. esc(pals) .. ',"ready":' .. esc(pronto) .. ',"host":' .. (souDono() and "true" or "false") .. ',"luz":' .. luz .. ',"mapa":' .. mapa .. ',"ext":' .. ext .. '}}'
     writeFile(TMP, s)
     os.remove(STATE)
     os.rename(TMP, STATE)

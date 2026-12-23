@@ -641,20 +641,46 @@ end
 
 -- chamado pelo relogio (2x por segundo)
 local atlasPath="/Game/Mods/RebornAtlasHUD/T_RebornAtlasHUD.T_RebornAtlasHUD"
-local atlasBusy=false
+local atlasPNG,atlasBusy,atlasTry,atlasNext=nil,false,0,0
+local atlasToken,atlasPackTry=0,0
+local delays={1,2,4,8,16,30}
+P.aoNovoMundo(function()
+    atlasToken=atlasToken+1;atlasPNG=nil;atlasBusy=false;atlasTry=0;atlasNext=0
+    tex[atlasPath]=nil;falhou[atlasPath]=nil;atlasPackTry=0
+end)
 function M.atlasAsset()
+    if atlasPNG and P.valid(atlasPNG) then return atlasPNG,1024 end
     local t=tex[atlasPath]
-    if t and P.valid(t) then return t end
+    if t and P.valid(t) then return t,512 end
     if t then tex[atlasPath]=nil end
 end
-function M.tick()
-    if not P.carregando and not tex[atlasPath] and not falhou[atlasPath] and not atlasBusy then
-        atlasBusy=true
-        P.noJogo(function()
-            local ok=pcall(carregarNoJogo,atlasPath)
-            atlasBusy=false;if not ok then falhou[atlasPath]=true end
+local function tryHUDArt()
+    if P.carregando or atlasBusy or atlasTry>=#delays or (atlasPNG and P.valid(atlasPNG)) or P.agora()<atlasNext then return end
+    atlasBusy=true;local token=atlasToken
+    P.noJogo(function()
+        if token~=atlasToken then return end
+        local ok=pcall(function()
+            local _,actor=P.jogadorIP()
+            if not P.valid(actor) then atlasNext=P.agora()+1;return end
+            atlasTry=atlasTry+1;atlasNext=P.agora()+delays[atlasTry]
+            -- Only our own local bundled image; never user/network-supplied paths. Once per world, off the draw callback.
+            local lib=P.safe(function()return StaticFindObject("/Script/Engine.Default__KismetRenderingLibrary")end)
+            local file=(P.ROOT or ".").."/Scripts/assets/AtlasHudUI.png"
+            local t=P.valid(lib) and P.safe(function()return lib:ImportFileAsTexture2D(actor,file)end)
+            if P.valid(t) and guardar(t) then atlasPNG=t;P.log("hud: Atlas UI PNG ready");return end
+            if (atlasPackTry==0 or atlasTry==#delays) and not tex[atlasPath] then
+                atlasPackTry=atlasPackTry+1;falhou[atlasPath]=nil;pcall(carregarNoJogo,atlasPath)
+            end
+            if atlasTry==#delays then P.log("hud: Atlas UI PNG unavailable; using packaged art or native fallback") end
         end)
-    end
+        if not ok then atlasNext=P.agora()+4 end
+        if token==atlasToken then atlasBusy=false end
+    end)
+end
+function M.tick()
+    tryHUDArt()
+
+
     if not cfg().mapa then return end
     carregarUma()
     lerJogador(true)
@@ -815,15 +841,17 @@ local function atlasGeom(c,VW,VH)
     ag.vw,ag.vh,ag.dim,ag.side,ag.alt,ag.n,ag.es=VW,VH,c.mapaTam,c.mapaLado,c.mapaAltura,n,es
     local s=(VH and VH>0) and VH/1080 or 1;local L=c.mapaTam*s
     local vw,vh=VW or 1920,VH or 1080;local w=math.min(1.35*L,vw-36*s)
-    local b=8*s;local row=math.max(27*s,math.min(44*s,w*.103),30*s*es)
-    local dedicated=n>0 and (w<315*s or es>1.17);local cap=row*(math.max(1,n)+(dedicated and 1 or 0))
+    local b=8*s;local row=math.max(22*s,math.min(34*s,w*.08,30*s*math.max(.84,math.min(1.2,es))))
+    local dedicated=false;local cap=row*math.max(1,n) -- one row per actual skill; scale shares row one
     local pw,ph=w+b*2,L+b*2+cap
     local bx=c.mapaLado=="direita" and vw-pw-16*s or 16*s
-    local by=16*s+(c.mapaAltura or 0)*math.max(0,vh-ph-32*s)
+    local oldRow=math.max(27*s,math.min(44*s,w*.103),30*s*es)
+    local oldCap=oldRow*(math.max(1,n)+(n>0 and (w<315*s or es>1.17) and 1 or 0))
+    local by=16*s+(c.mapaAltura or 0)*math.max(0,vh-(L+b*2+oldCap)-32*s) -- retain installed map anchor, not unused footer space
     bx=math.max(6*s,math.min(bx,vw-pw-6*s));by=math.max(6*s,math.min(by,vh-ph-6*s))
     ag.s,ag.l,ag.b,ag.cap,ag.bx,ag.by,ag.row,ag.ded,ag.w=s,L,b,cap,bx,by,row,dedicated,w
     ag.x,ag.y,ag.cut=bx+b,by+b,math.min(.127*w,.18*L);ag.endcut=w*.039
-    ag.delta=(w-L)/2;ag.bands={}
+    ag.drawn=false;ag.delta=(w-L)/2;ag.bands={}
     local bands=12 -- fixed cap, versus 90–206 map strips prior to Atlas
     for i=0,bands-1 do
         ag.bands[#ag.bands+1]={ag.cut-(i+.5)*ag.cut/bands,i*ag.cut/bands,ag.cut/bands}
@@ -841,7 +869,7 @@ function M.retangulo(VW,VH)
 end
 function M.atlasRail(VW,VH)
     local g=atlasGeom(cfg(),VW,VH);if not g.drawn then return nil end
-    return g.x,g.y+g.l,g.w,g.row,g.s,g.ded and 0 or math.max(76*g.s,g.w*.267)
+    return g.x,g.y+g.l,g.w,g.row,g.s,g.ded and 0 or math.min(g.w*.255,math.max(55*g.s,g.w*.205))
 end
 -- Narrow filled triangle: one span per level; used only on the four compass facets.
 local function aTriangle(hud,c,x1,y1,x2,y2,x3,y3,n)
@@ -1046,30 +1074,28 @@ function M.desenhar(hud, VW, VH, cor, fonte)
     local ru=P.i18n and P.i18n.carregado=="ru"
     -- Current radius (not a line of arbitrary physical length). A compact compass-divider glyph denotes radius.
     local zoom=string.format(ru and "%d м" or "%d m",c.mapaZoom)
-    local fs=math.min(1.15*s,g.row/27);local zw,zh=medirTxt(hud,zoom,fonte,fs)
+    local fs=math.max(.6*s,math.min(1.03*s,g.row/26));local zw,zh=medirTxt(hud,zoom,fonte,fs)
     if not zw then zw=larguraTxt(zoom,fs)*1.31;zh=22*fs end
     local zy=fy+L+(g.ded and g.n*g.row or 0);local right=fx+fw-9*s
     local zx=right-zw;local zcol=srgb(244,230,201,1)
-    if A and A.tex then
-        local nf=math.min(16*s,g.row*.34,fw*.032)/29
+    if A and A.tex and A.height==1024 and A.radius3 then
+        local px=math.min(16*s,g.row*.49);local nw=A.radius3(hud,zoom,nil,0,px,fonte,zcol);zx=right-nw;A.radius3(hud,zoom,zx,zy+g.row*.5,px,fonte,zcol)
+    elseif A and A.tex then
+        local nf=math.min(16*s,g.row*.48,fw*.040)/29
         local nw=A.number(hud,zoom,0,0,nf,zcol,true)
         zx=right-nw;A.number(hud,zoom,zx,zy+g.row*.5,nf,zcol)
     else hud:DrawText(zoom,zcol,zx,zy+(g.row-zh)*.5,fonte,fs,false) end
     -- Same right-hand "scale" silhouette as the artwork, but with a radial arrow instead of a misleading linear ruler.
     local gx=zx-7*s;local gy=zy+g.row*.56
-    local measure=math.min(38*s,fw*.075)
+    local rsv=math.min(fw*.255,math.max(55*s,fw*.205));local measure=math.max(0,math.min(16*s,fw*.036,gx-(fx+fw-rsv+4*s)))
+    if measure>3*s then
     linha(hud,gx-measure,gy,gx,gy,zcol,1.1*s)
     hud:DrawRect(zcol,gx-1*s,gy-3*s,1.05*s,3.8*s)
     hud:DrawRect(zcol,gx-measure,gy-3*s,1.05*s,3.8*s)
-    if g.ded and g.n==2 then
-        local title=ru and "Радиус" or TT("Radius")
-        local measured=medirTxt(hud,title,fonte,fs) or larguraTxt(title,fs)*1.32
-        local fac=math.min(1,(fw-zw-measure-28*s)/math.max(1,measured))
-        local tiny=math.min(fs*.8,g.row/34)
-        hud:DrawText(title,srgb(215,218,206,1),fx+12*s,zy+g.row*.5-10*tiny,fonte,tiny*fac,false)
+
     end
     if g.n>0 and not g.ded then
-        local res=math.max(76*s,fw*.267)
+        local res=math.min(fw*.255,math.max(55*s,fw*.205))
         hud:DrawRect(srgb(131,144,149,.94),fx+fw-res,zy+g.row*.18,math.max(1,s),g.row*.64)
     end
 

@@ -634,13 +634,14 @@ local atlasSprites={
 local AA={tex=nil};P.atlasHudArt=AA
 local white={R=1,G=1,B=1,A=1};local pivot={X=0,Y=0}
 function AA.begin()
-    AA.tex=(P.mapa and P.mapa.atlasAsset and P.mapa.atlasAsset()) or nil
+    AA.tex,AA.height=nil,512
+    if P.mapa and P.mapa.atlasAsset then AA.tex,AA.height=P.mapa.atlasAsset();AA.height=AA.height or 512 end
 end
 function AA.slice(hud,k,x,y,w,h,ax,ay,aw,ah,c)
     local r=atlasSprites[k];if not AA.tex or not r or w<=0 or h<=0 then return false end
     -- Half-texel inset on exterior edges keeps adjacent sprites out under bilinear filtering.
-    local u,v=(r[1]+ax+.22)/1024,(r[2]+ay+.22)/512
-    local ok=pcall(hud.DrawTexture,hud,AA.tex,x,y,w,h,u,v,(aw-.44)/1024,(ah-.44)/512,c or white,2,1.0,false,0,pivot)
+    local u,v=(r[1]+ax+.22)/1024,(r[2]+ay+.22)/AA.height
+    local ok=pcall(hud.DrawTexture,hud,AA.tex,x,y,w,h,u,v,(aw-.44)/1024,(ah-.44)/AA.height,c or white,2,1.0,false,0,pivot)
     if not ok then AA.tex=nil end
     return ok
 end
@@ -716,63 +717,154 @@ local function atlasFlag(hud,x,y,s,c,warning)
         hud:DrawRect(c,x-s,y-s,2*s,2*s)
     end
 end
+local arts3={loading={2,515,280,41,137.875,3.5,20},opens={287,515,329,31,162.664,2.5,15},incoming={2,562,405,42,200.5,3.0,20},quest={412,562,387,39,191.609,3.5,20},reward={2,610,262,31,128.953,2.5,15},start={269,610,367,32,181.445,2.0,15},radius={641,610,106,31,51.039,2.5,15},rev={752,610,209,34,102.68,2.5,16},revpal={2,650,293,34,144.562,2.5,16},plr={300,650,94,34,44.992,2.5,16},pals={399,650,88,27,42.109,2.5,16},dig0={492,650,22,27,9.094,2.5,16},dig1={519,650,22,27,9.094,2.5,16},dig2={546,650,22,27,9.094,2.5,16},dig3={573,650,22,27,9.094,2.5,16},dig4={600,650,22,27,9.094,2.5,16},dig5={627,650,22,27,9.094,2.5,16},dig6={654,650,22,27,9.094,2.5,16},dig7={681,650,22,27,9.094,2.5,16},dig8={708,650,22,27,9.094,2.5,16},dig9={735,650,22,27,9.094,2.5,16},dig10={762,650,12,22,4.242,5.0,16},dig11={779,650,21,21,8.375,5.5,16},dig12={805,650,17,29,6.328,2.5,16},dig13={827,650,28,21,12.023,5.5,16},dig14={860,650,32,21,13.922,5.5,16}}
+local adv3={["0"]=0.563,["1"]=0.563,["2"]=0.563,["3"]=0.563,["4"]=0.563,["5"]=0.563,["6"]=0.563,["7"]=0.563,["8"]=0.563,["9"]=0.563,["a"]=0.5498,["b"]=0.5684,["c"]=0.5234,["d"]=0.5684,["e"]=0.5234,["f"]=0.3291,["g"]=0.5684,["h"]=0.5684,["i"]=0.252,["j"]=0.2588,["k"]=0.5127,["l"]=0.252,["m"]=0.874,["n"]=0.5684,["o"]=0.5684,["p"]=0.5684,["q"]=0.5684,["r"]=0.3501,["s"]=0.5229,["t"]=0.3369,["u"]=0.5684,["v"]=0.5029,["w"]=0.7568,["x"]=0.5029,["y"]=0.5029,["z"]=0.5029,["A"]=0.6323,["B"]=0.6357,["C"]=0.6333,["D"]=0.6772,["E"]=0.5518,["F"]=0.5518,["G"]=0.6772,["H"]=0.7036,["I"]=0.2827,["J"]=0.5483,["K"]=0.6357,["L"]=0.5498,["M"]=0.8687,["N"]=0.7041,["O"]=0.6816,["P"]=0.6357,["Q"]=0.6968,["R"]=0.6362,["S"]=0.6113,["T"]=0.5981,["U"]=0.6768,["V"]=0.6323,["W"]=0.8608,["X"]=0.6323,["Y"]=0.6323,["Z"]=0.5981,["!"]=0.2632,["\""]=0.3579,["#"]=0.623,["$"]=0.5825,["%"]=0.7314,["&"]=0.623,["'"]=0.2173,["("]=0.3315,[")"]=0.3354,["*"]=0.4316,["+"]=0.5674,[","]=0.1973,["-"]=0.4507,["."]=0.2676,["/"]=0.415,[":"]=0.2524,[";"]=0.2563,["<"]=0.5078,["="]=0.563,[">"]=0.5234,["?"]=0.4756,["@"]=0.895,["["]=0.2695,["\\"]=0.4131,["]"]=0.2695,["^"]=0.418,["_"]=0.4546,["`"]=0.313,["{"]=0.3398,["|"]=0.2476,["}"]=0.3398,["~"]=0.6792,[" "]=0.2485,["А"]=0.6323,["Б"]=0.6309,["В"]=0.6357,["Г"]=0.5483,["Д"]=0.769,["Е"]=0.5518,["Ё"]=0.5518,["Ж"]=0.8237,["З"]=0.6763,["И"]=0.7031,["Й"]=0.7031,["К"]=0.6357,["Л"]=0.7026,["М"]=0.8687,["Н"]=0.7036,["О"]=0.6816,["П"]=0.7026,["Р"]=0.6357,["С"]=0.6333,["Т"]=0.5981,["У"]=0.6333,["Ф"]=0.7026,["Х"]=0.6323,["Ц"]=0.7485,["Ч"]=0.6821,["Ш"]=1.0151,["Щ"]=1.0488,["Ъ"]=0.7119,["Ы"]=0.854,["Ь"]=0.6299,["Э"]=0.6763,["Ю"]=0.8911,["Я"]=0.5913,["а"]=0.5498,["б"]=0.5532,["в"]=0.5684,["г"]=0.4146,["д"]=0.6333,["е"]=0.5234,["ё"]=0.5234,["ж"]=0.7192,["з"]=0.5386,["и"]=0.5684,["й"]=0.5684,["к"]=0.5469,["л"]=0.5532,["м"]=0.7461,["н"]=0.5684,["о"]=0.5684,["п"]=0.5684,["р"]=0.5684,["с"]=0.5234,["т"]=0.5117,["у"]=0.5029,["ф"]=0.8916,["х"]=0.5029,["ц"]=0.5947,["ч"]=0.5522,["ш"]=0.8032,["щ"]=0.8457,["ъ"]=0.6221,["ы"]=0.7896,["ь"]=0.5435,["э"]=0.5381,["ю"]=0.8159,["я"]=0.5679,["—"]=0.8105,["–"]=0.6914,["«"]=0.4717,["»"]=0.4717,["…"]=0.6738,["·"]=0.2637,["×"]=0.5352}
+
+-- Actual glyph advances for the Roboto fallback. Avoid the broken scalar Out params of GetTextSize here.
+local function normWidth3(str,px)
+    local n=0
+    for ch in str:gmatch("[%z\1-\127\194-\244][\128-\191]*") do n=n+(adv3[ch] or 1.0) end
+    return n*px
+end
+local known3={["Загрузка мира"]="loading",["Меню откроется через"]="opens",["Приближается осада"]="incoming",["Задание выполнено"]="quest",["Награда получена"]="reward",["F10 > Мир: Начать сейчас"]="start"}
+known3["Воскрешение"]="rev";known3["Воскрешение Пала"]="revpal";known3["Игрок"]="plr";known3["Палы"]="pals"
+local clock3={["0"]=0,["1"]=1,["2"]=2,["3"]=3,["4"]=4,["5"]=5,["6"]=6,["7"]=7,["8"]=8,["9"]=9,[":"]=10,["с"]=11,["/"]=12}
+clock3["м"]=13;clock3.m=14
+local function runW3(str,px)
+    local rec=arts3[known3[str]];if rec then return rec[5]*px/rec[7] end
+    return normWidth3(str,px)
+end
+local function run3(hud,str,x,y,px,f,col)
+    local rec=arts3[known3[str]]
+    if rec and AA.height==1024 and AA.tex then
+        local k=px/rec[7];local h=rec[4]*k*.5;local w=rec[3]*k*.5
+        local ok=pcall(hud.DrawTexture,hud,AA.tex,x-k,y+rec[6]*k,w,h,(rec[1]+.25)/1024,(rec[2]+.25)/1024,(rec[3]-.5)/1024,(rec[4]-.5)/1024,col,2,1.0,false,0,pivot)
+        if ok then return end
+    end
+    -- Snap the baseline in screen space; don't squeeze or horizontally stretch individual native letters.
+    hud:DrawText(str,col,math.floor(x+.5),math.floor(y+.5),f,px/14.0,false)
+end
+local function clockRun3(hud,str,x,y,px,f,col)
+    if AA.height~=1024 or not AA.tex then run3(hud,str,x,y,px,f,col);return end
+    local xx=x
+    for ch in str:gmatch("[%z\1-\127\194-\244][\128-\191]*") do
+        if ch==" " then xx=xx+px*.26 else
+            local ind=clock3[ch];local r=ind and arts3["dig"..ind]
+            if not r then run3(hud,str,x,y,px,f,col);return end
+            local k=px/r[7]
+            local ok=pcall(hud.DrawTexture,hud,AA.tex,xx-k,y+r[6]*k,r[3]*k*.5,r[4]*k*.5,(r[1]+.25)/1024,(r[2]+.25)/1024,(r[3]-.5)/1024,(r[4]-.5)/1024,col,2,1.0,false,0,pivot)
+            if not ok then run3(hud,str,xx,y,px,f,col);return end
+            xx=xx+r[5]*k
+        end
+    end
+end
+local function wrap3(str,px,lim)
+    local lines={};local current=""
+    for word in str:gmatch("%S+") do
+        if current~="" and runW3(current.." "..word,px)>lim then lines[#lines+1]=current;current="" end
+        if runW3(word,px)>lim then
+            for ch in word:gmatch("[%z\1-\127\194-\244][\128-\191]*") do
+                if current~="" and runW3(current..ch,px)>lim then lines[#lines+1]=current;current="" end
+                current=current..ch
+            end
+        else current=current=="" and word or current.." "..word end
+    end
+    if current~="" then lines[#lines+1]=current end
+    return lines
+end
+local function noticeLayout3(kind,t,b,e,timer,s,VW)
+    local mx=math.max(100,math.min((VW or 1280)-38*s,(kind=="siege" and 400 or 365)*s))
+    local top=math.max(11,17*s);local body=math.max(10,14*s)
+    local pad=12*s;local icon=18*s;local left=pad+icon+9*s;local gap=12*s
+    local badge=timer and (runW3(timer,body)+17*s) or 0
+    local avail=math.max(60,mx-left-pad-(timer and (badge+gap) or 0))
+    local rows={};local width=0;local yy=8*s
+    for i,elem in ipairs({t or "",b or "",e or ""}) do
+        if elem~="" then local sz=i==1 and top or body
+            if #rows>0 then yy=yy+2*s end
+            for _,line in ipairs(wrap3(elem,sz,avail)) do
+                rows[#rows+1]={line,sz,yy,i==1};width=math.max(width,runW3(line,sz));yy=yy+sz*1.15
+            end
+        end
+    end
+    return {w=math.ceil(left+width+pad+(timer and (badge+gap) or 0)),h=math.ceil(yy+7*s),rows=rows,left=left,badge=badge,body=body}
+end
+-- Per-channel cache; a countdown tick may rebuild once a second, not every rendered frame.
+local noticeCaches3={}
+local function showNotice3(hud,f,kind,t,b,e,timer,a)
+    local ui=((VH and VH>0) and VH/1080 or 1)
+    local s=ui*math.max(.86,math.min(1.48,(P.cfg.escala or 1)^.64))
+    local key=table.concat({kind,t or "",b or "",e or "",timer or "",tostring(s),tostring(VW)},"\31")
+    local cache=noticeCaches3[kind]
+    if not cache or cache.key~=key then cache=noticeLayout3(kind,t,b,e,timer,s,VW);cache.key=key;noticeCaches3[kind]=cache end
+    local w,h=cache.w,cache.h
+    local native=ui*(P.cfg.escala or 1);local x,y
+    if kind=="siege" then x,y=24*native,64*native else x,y=((VW or 1280)-w)/2,(VH or 1080)*.105 end
+    local warn=kind=="siege";local accent=warn and hRgb(237,188,109,a) or hRgb(115,210,198,a)
+    local pad=12*s
+    -- Matte card on the gameplay, not a huge outlined frame. Side key and a small state emblem distinguish event type.
+    if kind~="notice" then hud:DrawRect(hRgb(3,10,17,.24*a),x+1*s,y+2*s,w,h) end
+    hud:DrawRect(hRgb(14,28,40,.965*a),x,y,w,h)
+    hud:DrawRect(accent,x,y+5*s,math.max(1,2*s),h-10*s)
+    local cx=x+pad+8*s;local cy=y+h*.5
+    if kind=="siege" then
+        if AA.tex then AA.image(hud,"siege",cx-9*s,cy-10*s,20*s,20*s,accent)
+        else atlasFlag(hud,cx,cy,s*.95,accent,true) end
+    elseif kind=="quest" and hPodeLinha(hud) then
+        hLinha(hud,cx-6*s,cy,cx-2*s,cy+4*s,accent,2*s);hLinha(hud,cx-2*s,cy+4*s,cx+6*s,cy-5*s,accent,2*s)
+    elseif kind=="load" and hPodeLinha(hud) then
+        hLinha(hud,cx-5*s,cy-7*s,cx+5*s,cy+7*s,accent,1.4*s);hLinha(hud,cx+5*s,cy-7*s,cx-5*s,cy+7*s,accent,1.4*s)
+        hLinha(hud,cx-5*s,cy-7*s,cx+5*s,cy-7*s,accent,1.2*s)
+        hLinha(hud,cx-5*s,cy+7*s,cx+5*s,cy+7*s,accent,1.2*s)
+    else
+        hud:DrawRect(accent,cx-s,cy-6*s,2*s,2*s);hud:DrawRect(accent,cx-s,cy-2*s,2*s,8*s)
+    end
+    for _,r in ipairs(cache.rows) do run3(hud,r[1],x+cache.left,y+r[3],r[2],f,r[4] and hRgb(248,245,232,a) or hRgb(198,213,218,a)) end
+    if timer then
+        local bx=x+w-pad-cache.badge;local bh=cache.body+8*s
+        hud:DrawRect(warn and hRgb(61,46,29,.97*a) or hRgb(25,57,60,.97*a),bx,cy-bh*.5,cache.badge,bh)
+        clockRun3(hud,timer,bx+8*s,cy-cache.body*.58,cache.body,f,accent)
+    end
+    return x,y,w,h,s
+end
 local function desenharAviso(hud,f)
-    local s=((VH and VH>0) and VH/1080 or 1)*(P.cfg.escala or 1)
-    local text=TT(P.toast.t);local sep=" · ";local j=text:find(sep,1,true)
-    local title=j and text:sub(1,j-1) or text;local sub=j and text:sub(j+#sep) or nil
-    local now=P.agora();local left=P.toast.ate-now;local age=now-(P.toast.ini or P.toast.ate-4.6)
-    local dur=P.toast.dur or 4.6;local a=math.min(1,math.max(0,left/.45))*math.min(1,math.max(0,age/.16))
-    if a<.01 then return end
-    local ft,fs=1.07*s,.87*s
-    local need=math.max(aWidth(hud,title,f,ft),sub and aWidth(hud,sub,f,fs) or 0)
-    local w=math.min(math.max(210*s,need+58*s),490*s,(VW or 1280)-32*s)
-    local k=math.min(1,(w-54*s)/math.max(1,need))
-    local h=(sub and 52 or 35)*s
-    local x=((VW or 1280)-w)/2;local y=(VH or 1080)*.105
-    atlasBanner(hud,x,y,w,h,s,a,false);atlasFlag(hud,x+20*s,y+h*.5,s,hRgb(122,213,201,a),false)
-    hud:DrawText(title,hRgb(249,241,222,a),x+39*s,y+(sub and 4 or 5)*s,f,ft*k,false)
-    if sub then hud:DrawText(sub,hRgb(202,211,213,a),x+39*s,y+28*s,f,fs*k,false) end
-    -- Preserve the existing lifetime cue, without the moving gradient.
-    local remain=math.max(0,math.min(1,left/math.max(.01,dur)))
-    if remain>0 then hud:DrawRect(hRgb(122,197,187,a*.8),x+9*s,y+h-2*s,(w-18*s)*remain,s) end
+    local txt=TT(P.toast.t);local now=P.agora();local left=P.toast.ate-now;local age=now-(P.toast.ini or P.toast.ate-4.6)
+    local a=math.min(1,math.max(0,left/.45))*math.min(1,math.max(0,age/.16));if a<.01 then return end
+    local sec=txt:match("^Загрузка мира%.%.%.%s*меню откроется через%s+(%d+)%s+с$")
+    local kind,t,b,timer
+    if sec then kind,t,b,timer="load","Загрузка мира","Меню откроется через",sec.." с"
+    else local j=txt:find(" · ",1,true);t=j and txt:sub(1,j-1) or txt;b=j and txt:sub(j+#" · ") or nil
+        kind=(t=="Задание выполнено") and "quest" or "notice" end
+    local x,y,w,h,s=showNotice3(hud,f,kind,t,b,nil,timer,a)
+    local portion=math.min(1,math.max(0,left/math.max(.01,P.toast.dur or 4.6)))
+    if portion>0 then hud:DrawRect(hRgb(123,181,173,.58*a),x+2*s,y+h-s,(w-2*s)*portion,math.max(.7,s)) end
 end
 local function desenharPainel(hud,f,painel)
-    local s=((VH and VH>0) and VH/1080 or 1)*(P.cfg.escala or 1)
-    local t=painel[1] and TT(tostring(painel[1])) or ""
-    local b=painel[2] and TT(tostring(painel[2])) or nil
-    local e=painel[3] and TT(tostring(painel[3])) or nil
-    if t=="" and not b and not e then return end
-    local ft,fs=1.02*s,.82*s
-    local titleWidth=aWidth(hud,t,f,ft)
-    local detailWidth=math.max(b and aWidth(hud,b,f,fs) or 0,e and aWidth(hud,e,f,fs) or 0)
-    local x,y=24*s,64*s;local h=41*s
-    local w=math.min(math.max(304*s,titleWidth+98*s,detailWidth+46*s),560*s,(VW or 1280)-48*s)
-    local tone=hRgb(247,195,104,1)
-    if b or e then
-        local iy=y+h+3*s;local dh=(4+17*((b and 1 or 0)+(e and 1 or 0)))*s
-        hud:DrawRect(hRgb(12,21,30,.88),x+14*s,iy,w-28*s,dh)
-        hud:DrawRect(hRgb(139,113,77,.83),x+14*s,iy,1.1*s,dh)
-        local tx=x+23*s;local k=math.min(1,(w-46*s)/math.max(1,detailWidth))
-        if b then hud:DrawText(b,hRgb(241,235,217,1),tx,iy+2*s,f,fs*k,false);iy=iy+17*s end
-        if e then hud:DrawText(e,hRgb(206,216,218,1),tx,iy+2*s,f,fs*k,false) end
+    local function tr(k)local z=painel[k];return z and TT(tostring(z)) or nil end
+    local t,b,e=tr(1),tr(2),tr(3);if not t and not b and not e then return end
+    local timer=t and t:match("^Приближается осада%s+%-%s+(%d+:%d%d)$")
+    if timer then t="Приближается осада" end
+    showNotice3(hud,f,"siege",t,b,e,timer,1)
+end
+
+
+local function nativeRail3(hud,txt,val,time,left,right,cy,rh,s,f,fg,amber)
+    local p=math.min(18*s,rh*.52);local pw=runW3(txt,p);local nv=p*1.03
+    local nw=normWidth3(val,nv);local nw2=time and normWidth3(time,p) or 0
+    local gap=math.max(3.5*s,rh*.21)
+    local available=math.max(1,right-left)
+    local k=math.min(1,available/(pw+gap+nw+(time and nw2+gap*1.9 or 0)))
+    local th=p*k;local nx=left+pw*k+gap*k
+    run3(hud,txt,left,cy-th*.58,th,f,fg)
+    clockRun3(hud,val,nx,cy-nv*k*.58,nv*k,f,fg)
+    if time then
+        local sep=nx+nw*k+gap*.8*k
+        hud:DrawRect(hRgb(102,128,134,.8),sep,cy-rh*.22,math.max(.65,s*.85),rh*.44)
+        clockRun3(hud,time,sep+gap*k,cy-th*.58,th,f,amber)
     end
-    atlasBanner(hud,x,y,w,h,s,1,true)
-    local ih=33*s;local ix=x+26*s
-    if AA.tex then AA.image(hud,"siege",ix,y+(h-ih)*.5,AA.w("siege",ih),ih)
-    else atlasFlag(hud,ix+ih*.5,y+h*.5,s,tone,true) end
-    local tx=x+69*s;local rem=w-89*s;local remaining=t:match("^Приближается осада%s+%-%s+(%d+:%d%d)$")
-    if AA.tex and remaining and P.i18n and P.i18n.carregado=="ru" then
-        local hh=math.min(22*s,rem/(AA.w("raidruntime",1)+AA.number(hud,remaining,0,0,.70/29,nil,true)+.52))
-        local tail=AA.w("raidruntime",hh)
-        AA.image(hud,"raidruntime",tx,y+(h-hh)*.5,tail,hh,hRgb(255,244,225,1))
-        AA.number(hud,remaining,tx+tail+hh*.44,y+h*.5,hh*.70/29,hRgb(249,202,130,1))
-    elseif AA.tex and t=="Осада приближается" and P.i18n and P.i18n.carregado=="ru" then
-        local hh=math.min(22*s,rem/AA.w("raidtitle",1))
-        AA.image(hud,"raidtitle",tx,y+(h-hh)*.5,AA.w("raidtitle",hh),hh,hRgb(255,244,225,1))
-    else
-        local k=math.min(1,rem/math.max(1,titleWidth))
-        hud:DrawText(t,hRgb(249,241,222,1),tx,y+h*.5-10.5*ft*k,f,ft*k,false)
-    end
+end
+function AA.radius3(hud,txt,x,cy,px,f,gold)
+    local w=normWidth3(txt,px);if x then clockRun3(hud,txt,x,cy-px*.58,px,f,gold) end;return w
 end
 
 
@@ -801,19 +893,23 @@ local function desenharReviveHud(hud,f,linhas,mapa)
         if i>1 then hud:DrawRect(hRgb(108,124,134,.86),x+5*s,yy,w-10*s,math.max(.9,s)) end
         local full=count>=cap and cap>0;local fg=hRgb(251,241,222,1);local amber=hRgb(255,194,88,1)
         local txt=TT(row[1]);local key=row[1]=="Revive" and "revive" or (row[1]=="Pal Revive" and "palrev" or nil)
+        if integrated and n>1 and w<335*s and AA.tex then
+            if row[1]=="Revive" then txt,key=TT("Player"),"player" elseif row[1]=="Pal Revive" then txt,key=TT("Pals"),"pals" end
+        end
         local val=string.format("%d/%d",count,cap);local time
         if row[4]~=nil then local t=math.max(0,math.ceil(row[4]));time=string.format("%d:%02d",math.floor(t/60),t%60) end
         local cy=yy+rh*.5;local ix=x+math.max(8*s,w*.021);local ih=rh*.69
         if AA.tex then AA.image(hud,"wing",ix,cy-ih*.5,AA.w("wing",ih),ih,full and hRgb(207,239,222,1) or fg)
         else atlasWing(hud,ix+ih*.49,cy,ih/20,fg,full) end
         local left=ix+ih*1.16+4*s;local right=x+w-8*s-(i==1 and res or 0)
+        if AA.tex and AA.height==1024 then nativeRail3(hud,txt,val,time,left,right,cy,rh,s,f,fg,amber) else
         local lh=math.min(23*ui,rh*.45,w*.044);local num=math.min(rh*.42,18*ui,w*.037)/29
         if res==0 then lh=math.min(23*ui,rh*.53);num=math.min(18*ui,rh*.55)/29 end
-        local nativeFont=math.min(1.14*ui,rh/26)
+        local nativeFont=math.min(1.14*ui,rh/23)
         local art=AA.tex and key and P.i18n and P.i18n.carregado=="ru"
-        local wt=art and AA.w(key,lh) or aWidth(hud,txt,f,nativeFont)
-        local wn=AA.tex and AA.number(hud,val,0,0,num,fg,true) or aWidth(hud,val,f,nativeFont)
-        local wm=time and (AA.tex and AA.number(hud,time,0,0,num,amber,true) or aWidth(hud,time,f,nativeFont)) or 0
+        local wt=art and AA.w(key,lh) or normWidth3(txt,nativeFont*14)
+        local wn=AA.tex and AA.number(hud,val,0,0,num,fg,true) or normWidth3(val,nativeFont*14)
+        local wm=time and (AA.tex and AA.number(hud,time,0,0,num,amber,true) or normWidth3(time,nativeFont*14)) or 0
         local gap=math.max(6*s,rh*.18);local gaps=time and 3.2*gap or gap
         local k=math.min(1,math.max(.01,(right-left-gaps)/math.max(1,wt+wn+wm)))
         if art then AA.image(hud,key,left,cy-lh*k*.5,wt*k,lh*k,fg)
@@ -826,6 +922,7 @@ local function desenharReviveHud(hud,f,linhas,mapa)
         if not time and integrated and res>0 then right=math.min(right,left+wt*k+math.max(gap,14*s)+wn*k) end
         if AA.tex then AA.number(hud,val,right-wn*k,cy,num*k,fg)
         else hud:DrawText(val,fg,right-wn*k,cy-11*nativeFont*k,f,nativeFont*k,false) end
+        end
     end
 end
 
