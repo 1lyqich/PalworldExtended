@@ -58,7 +58,7 @@ local ALIVE = BR and (BR .. "srv_alive.txt") or nil
 local ESTADO = BR and (BR .. "srv_state.txt") or nil
 
 -- chaves de configuracao que tambem valem no servidor (as demais sao so do cliente: tela, mapa, idioma...)
-SC.cfgServidor = { mundo = true, cerco = true, coletor = true, mercy = true, qol_viagem = true, qol_base = true, mimog = true,
+SC.cfgServidor = { mundo = true, cerco = true, coletor = true, mercy = true, qol_viagem = true, mimog = true,
     olho = true, drops_chefe = true, almaPasso = true, almaLiga = true, elixir = true, evolucao = true, evoVel = true, repetir = true }
 
 -- quem pode mudar o servidor (cfg, mercy, tempo, cerco): escrita direta no srvcmd.txt (mesma maquina -> origem nil) ou
@@ -75,7 +75,7 @@ function SC.ehDono(origem)
 end
 -- Parametros do MUNDO/SERVIDOR: so o dono (host) muda. Os demais jogadores (amigos no servidor dedicado) nao podem
 -- alterar (a UI mostra "so o host" e o servidor tambem recusa cfg/mercy/tempo/cerco de uid remoto).
-SC.soDonoChaves = { cerco = true, qol_base = true, coletor = true, mundo = true, mercy = true, drops_chefe = true }
+SC.soDonoChaves = { cerco = true, coletor = true, mundo = true, mercy = true, drops_chefe = true }
 -- Este cliente pode mudar o servidor? Sim em single-player/host local, para o cliente na MESMA maquina do servidor
 -- (canal direto srvcmd.txt) e para uid autorizado em cfg.donoUid/cfg.donos. Cliente remoto sem permissao -> false.
 function SC.souDono()
@@ -205,7 +205,6 @@ local function executar(cmd, resto, origem)
         if not (k and SC.cfgServidor[k]) then return "cfg invalido: " .. resto end
         P.cfg[k] = conv(v)
         if k == "mercy" and P.estatuas then P.estatuas.forcar = true end
-        if k == "qol_base" and P.qolBaseDefinir then pcall(P.qolBaseDefinir, P.cfg[k] == true) end   -- renomeia o json do PalSchema e ajusta as bases vivas no servidor
         if P.salvarCfg then pcall(P.salvarCfg) end
         P.log("servcmd: cfg " .. k .. " = " .. tostring(P.cfg[k]))
         return "ok"
@@ -532,7 +531,7 @@ local function sincronizarCfg()
     if not cfgSrvVisto then cfgSrvVisto = true; cfgEnviado = {} end
     for k in pairs(SC.cfgServidor) do
         local v = P.cfg and P.cfg[k]
-        if k == "qol_viagem" or k == "qol_base" then v = (v ~= false) end
+        if k == "qol_viagem" then v = (v ~= false) end
         if v ~= nil then
             local sv = tostring(v)
             if cfgEnviado[k] ~= sv then

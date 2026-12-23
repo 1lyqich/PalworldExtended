@@ -1,6 +1,5 @@
 -- gerado pelo launcher (conforto)
 return {
-  areaBase = 2,
   viagemMs = 2000,
   pesca = { intervalo = 0.15, espera = 0.15, area = 3.0, velocidade = 4.0, raio = 2.5, atraso = 300, limite = 2500 },
   opcoes = {

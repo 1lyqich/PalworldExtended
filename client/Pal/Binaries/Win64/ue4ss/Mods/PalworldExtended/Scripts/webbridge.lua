@@ -111,8 +111,9 @@ local function aplicar(linha)
             end
         end
     elseif verb == "set" and k and k ~= "" then
+        if k == "qol_base" then return end -- ignore obsolete F10 commands before cfg, persistence or forwarding
         if P.cfg then
-            -- parametros do mundo/servidor (cerco, qol_base/area da base, coletor, mundo, mercy, drops_chefe): so o host muda
+            -- parametros do mundo/servidor (cerco, coletor, mundo, mercy, drops_chefe): so o host muda
             local SC = P.servcmd
             if SC and SC.soDonoChaves and SC.soDonoChaves[k] and not souDono() then
                 soHost()
@@ -122,9 +123,6 @@ local function aplicar(linha)
             -- keys that need an immediate side effect on the client (not only a config write)
             if (k == "luzTam" or k == "luz" or k == "luzGod" or k == "luzDivine" or k == "mimog") and P.luzMudou then pcall(P.luzMudou) end
             if k == "mercy" and P.estatuas then P.estatuas.forcar = true end   -- reapply NonKilling on player/pal right away (same as F8 / call mercy)
-            if k == "qol_base" then
-                if P.qolBaseDefinir then pcall(P.qolBaseDefinir, P.cfg[k] == true) end   -- rename PalSchema json + apply to live bases
-            end
             if k:sub(1, 4) == "mapa" and P.mapa and P.mapa.refazer then pcall(P.mapa.refazer) end
             if k == "cursor" and P.ui and P.ui.cursorAplicar then pcall(P.ui.cursorAplicar) end
             if P.salvarCfg then pcall(P.salvarCfg) end
@@ -155,7 +153,7 @@ local function esc(v)
     return "null"
 end
 
-local CHAVES = { "elixir", "escala", "luz", "luzTam", "olho", "almaPasso", "almaLiga", "cursor", "controle", "mundo", "cerco", "qol_viagem", "qol_base", "mercy", "mimog", "drops_chefe", "luzGod", "luzDivine", "reviveHud", "reviveHudPos", "coletor", "idioma", "mapa", "mapaEsconder", "mapaZoom", "mapaTam", "mapaLado", "mapaAltura", "mapaIntervalo" }
+local CHAVES = { "elixir", "escala", "luz", "luzTam", "olho", "almaPasso", "almaLiga", "cursor", "controle", "mundo", "cerco", "qol_viagem", "mercy", "mimog", "drops_chefe", "luzGod", "luzDivine", "reviveHud", "reviveHudPos", "coletor", "idioma", "mapa", "mapaEsconder", "mapaZoom", "mapaTam", "mapaLado", "mapaAltura", "mapaIntervalo" }
 
 -- ------------------------------------------------------------------ overlay ImGui: rich state (info.ext) + acoes
 local extCache, extT, extGer = "", -10, nil
@@ -711,7 +709,7 @@ local function escrever()
         local k = CHAVES[i]
         local v = c[k]
         -- qol.lua treats nil as ON (ligado() = P.cfg["qol_"..k] ~= false); publish the effective value so the overlay switch matches reality
-        if k == "qol_viagem" or k == "qol_base" then v = (v ~= false) end
+        if k == "qol_viagem" then v = (v ~= false) end
         parts[#parts + 1] = '"' .. k .. '":' .. esc(v)
     end
     local nivel = nil

@@ -1,4 +1,4 @@
--- Conforto (substitui QuickCatch, InstantAutoLockpick, SkipArenaCutscenes, FastTravel2s, PureWinter_BaseAreaX2 e
+-- Conforto (substitui QuickCatch, InstantAutoLockpick, SkipArenaCutscenes, FastTravel2s e
 -- ExpandedWorldSettings). Cada parte e independente e liga/desliga por P.cfg.qol_<parte>; os numeros vem de
 -- dados_qol.lua (gerado pelo launcher). Mapa aberto, criacao so de alfas, chocadeira instantanea, reciclador,
 -- construcao livre e pilhas grandes ficam no PalSchema (sem Lua).
@@ -6,7 +6,7 @@ local P = PWE
 local okQ, Q = pcall(require, "dados_qol")
 if not okQ or type(Q) ~= "table" then Q = {} end
 
-P.qol = { pesca = 0, cadeado = 0, arena = 0, viagem = 0, base = 0 }
+P.qol = { pesca = 0, cadeado = 0, arena = 0, viagem = 0 }
 local S = P.qol
 local function ligado(k) return P.cfg["qol_" .. k] ~= false end
 
@@ -272,26 +272,7 @@ do
     else P.log("qol: viagem: 6 ganchos instalados") end
 end
 
--- ===================================================================== 5. area da base maior
-local AREA = 3500.0 * (Q.areaBase or 1.0)
-local function areaNaBase(o)
-    if not ligado("base") or (Q.areaBase or 1.0) <= 1.0 or not P.valid(o) then return end
-    local atual = P.num(P.safe(function() return o.AreaRange end))
-    if atual and atual < AREA - 1 then
-        pcall(function() o.AreaRange = AREA end)
-        S.base = S.base + 1
-    end
-end
-local function todasAsBases()
-    for _, c in ipairs({ "PalBaseCampModel", "PalBuildObjectBaseCampPoint" }) do
-        for _, o in ipairs(P.safe(function() return FindAllOf(c) end) or {}) do areaNaBase(o) end
-    end
-end
-pcall(NotifyOnNewObject, "/Script/Pal.PalBaseCampModel", function(o) depois(8000, function() areaNaBase(o) end) end)
-pcall(NotifyOnNewObject, "/Script/Pal.PalBuildObjectBaseCampPoint", function(o) depois(8000, function() areaNaBase(o) end) end)
-for _, ms in ipairs({ 12000, 30000, 70000 }) do depois(ms, todasAsBases) end
-
--- ===================================================================== 6. opcoes do mundo com limites maiores
+-- ===================================================================== 5. opcoes do mundo com limites maiores
 local LIM = Q.opcoes or {}
 pcall(NotifyOnNewObject, "/Script/Pal.PalOptionSubsystem", function(sub)
     if not ligado("opcoes") then return end
@@ -311,61 +292,4 @@ pcall(NotifyOnNewObject, "/Script/Pal.PalOptionSubsystem", function(sub)
     end)
 end)
 
--- ===================================================================== 7. base x2 e viagem sem loading: liga/desliga no menu F10 (aba World & Siege)
--- viagem: P.cfg.qol_viagem (vale na hora). base x2: os valores do jogo ficam em PalSchema/.../blueprints/PWE_BaseX2.json;
--- ligar/desligar renomeia o arquivo (.json <-> .json.off): com enableAutoReload=true no PalSchema/config/config.json o
--- PalSchema recarrega o blueprint na hora (sem reiniciar); alem disso aplicamos na hora GameSetting, bases e PalBox.
-local ARQ_BASE = P.MODS .. "/PalSchema/mods/PalworldExtended_Content/blueprints/PWE_BaseX2.json"
-local function existeArq(c) local f = io.open(c, "r"); if f then f:close(); return true end return false end
-local function baseAtiva() return ligado("base") and (Q.areaBase or 1.0) > 1.0 end
-local function sincronizarArquivoBase()
-    local on, off = ARQ_BASE, ARQ_BASE .. ".off"
-    if baseAtiva() then
-        if not existeArq(on) and existeArq(off) then pcall(os.rename, off, on) end
-    elseif existeArq(on) then
-        if existeArq(off) then pcall(os.remove, off) end          -- o launcher regravou o .json: Windows nao renomeia por cima
-        pcall(os.rename, on, off)
-    end
-end
-sincronizarArquivoBase()
-local function aplicarBaseVivo(ligar)
-    local m = ligar and (Q.areaBase or 1.0) or 1.0
-    local v = { BaseCampAreaRange = 3500.0 * m, BaseCampExtraWorkAreaRange = 7000.0 * m, BaseCampPalCombatRange_AddCampRange = 2000.0 * m,
-                BaseCampFoliageWorkableRange = 50.0 * m, SpawnerDisableDistanceCM_FromBaseCamp = 5000.0 + 3500.0 * (m - 1) }
-    for _, cls in ipairs({ "BP_PalGameSetting_C", "PalGameSetting" }) do
-        for _, gs in ipairs(P.safe(function() return FindAllOf(cls) end) or {}) do
-            if P.valid(gs) then for k, val in pairs(v) do pcall(function() gs[k] = val end) end end
-        end
-    end
-    for _, c in ipairs({ "PalBaseCampModel", "PalBuildObjectBaseCampPoint" }) do
-        for _, o in ipairs(P.safe(function() return FindAllOf(c) end) or {}) do
-            if P.valid(o) and P.num(P.safe(function() return o.AreaRange end)) then pcall(function() o.AreaRange = 3500.0 * m end) end
-        end
-    end
-    -- PalBox construida: AreaRange/AreaRange1 sao os componentes que definem a area de construcao (o json do PalSchema
-    -- muda a escala deles: 70/70/100 no x1, 140/140/200 no x2). Sem o reload do blueprint isso so valia no reinicio.
-    local esc = { X = 70.0 * m, Y = 70.0 * m, Z = 100.0 * m }
-    for _, cls in ipairs({ "BP_BuildObject_PalBoxV2_C", "BP_BuildObject_PalBoxV2" }) do
-        for _, o in ipairs(P.safe(function() return FindAllOf(cls) end) or {}) do
-            if P.valid(o) then
-                for _, campo in ipairs({ "AreaRange", "AreaRange1" }) do
-                    local comp = P.safe(function() return o[campo] end)
-                    if P.valid(comp) then pcall(function() comp:SetRelativeScale3D(esc) end) end
-                end
-            end
-        end
-    end
-end
-function P.qolBaseDefinir(ligar)                             -- liga/desliga com valor explicito (menu F10 envia "set qol_base true|false")
-    P.cfg.qol_base = ligar and true or false
-    sincronizarArquivoBase()
-    aplicarBaseVivo(baseAtiva())
-    if P.salvarCfg then pcall(P.salvarCfg) end
-    P.log("qol: base x2 " .. (baseAtiva() and "ON" or "OFF") .. " (PalSchema " .. (existeArq(ARQ_BASE) and "ativo" or ".off") .. "; auto-reload recarrega o blueprint)")
-    if P.aviso then P.aviso(baseAtiva() and "Base area x2: ON (applied live; PalSchema reloads the patch)" or "Base area x2: OFF (applied live; PalSchema reloads the patch)", 6) end
-end
-function P.qolBaseAlternar()
-    P.qolBaseDefinir(not ligado("base"))
-end
-
-P.log(string.format("qol: pesca, cadeado, arena, viagem, base x%.1f, opcoes", Q.areaBase or 1.0))
+P.log("qol: pesca, cadeado, arena, viagem, opcoes")

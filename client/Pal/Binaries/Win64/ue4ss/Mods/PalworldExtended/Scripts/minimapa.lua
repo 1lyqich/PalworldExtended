@@ -212,12 +212,20 @@ P.log("mapa: " .. nCap .. " pontos de spawn por especie")
 local tex, falhou, filaTex = {}, {}, {}
 P.aoTrocar(tex, filaTex, falhou)
 local TP = tx(UI, "T_icon_map_player")
+-- Optional, client-only. Old clients/installations without this module retain V5.
+local okV6, V6 = pcall(require, "minimap_icon_stream")
+local stream = okV6 and V6.new(P) or nil
+local function display(t) if stream then return V6.unwrap(t) end; return t end
 local serial, active, proximaCarga = 0, nil, 0
 local function pedirTex(caminho, priority)
     if not caminho then return end
     local t=tex[caminho]
     if t and (not M.semGuarda or P.valid(t)) then return t end
     if t then tex[caminho]=nil end
+    if stream and V6.target(caminho) then
+        local art,known=stream.lookup(caminho)
+        if known then return art end
+    end
     if falhou[caminho] then return end
     if not filaTex[caminho] then
         serial=serial+1
@@ -266,9 +274,13 @@ end
 local function carregarUma()
     if active or P.carregando or P.agora()<proximaCarga then return end
     local path,head
+    local native=stream and stream.supported()
+    local canIcon=native and stream.canStart()
     for name,q in pairs(filaTex) do
-        if not head or q.priority<head.priority or
-           (q.priority==head.priority and q.order<head.order) then path,head=name,q end
+        if not native or canIcon or not V6.target(name) then
+            if not head or q.priority<head.priority or
+               (q.priority==head.priority and q.order<head.order) then path,head=name,q end
+        end
     end
     if not head then return end
     local gen=P.geracao
@@ -278,6 +290,10 @@ local function carregarUma()
         active=nil
         if gen~=P.geracao or P.carregando or not cfg().mapa or filaTex[path]~=head then return end
         filaTex[path]=nil
+        if stream and stream.supported() and V6.target(path) then
+            stream.start(path)
+            return
+        end
         local started=os.clock()
         local ok=pcall(carregarNoJogo,path)
         local ms=slow("texture "..(path:match("([^/]+)$") or "?"),started)
@@ -295,13 +311,16 @@ end
 local GENERICO_CHEFE = tx(UI, "T_icon_compass_KeyBoss")      -- alfa sem especie conhecida (o Boss_Unknown e a interrogacao)
 local portraitPaths={}
 P.aoTrocar(portraitPaths)
-local function retratoDe(pal)
+local function caminhoRetrato(pal)
     local path=portraitPaths[pal]
     if not path then
         path=pal:sub(1,1)=="/" and pal or ("/Game/Pal/Texture/PalIcon/Normal/T_"..pal.."_icon_normal.T_"..pal.."_icon_normal")
         portraitPaths[pal]=path
     end
-    return pedirTex(path,3)
+    return path
+end
+local function retratoDe(pal)
+    return pedirTex(caminhoRetrato(pal),3)
 end
 
 local perto = {}          -- pontos perto do jogador: { x, y, textura|nil, corReserva, tamanho }
@@ -621,11 +640,24 @@ local function refazerLista()
             return a[2][4] < b[2][4]
         end)
         local usados, nc = {}, 0
+        -- Reserve display positions even while their art streams; V5 only
+        -- counted loaded images and could submit the whole cold spawn list.
+        local reserved,nReserved=stream and stream.supported() and {} or nil,0
         for _, c in ipairs(cand) do
             local p = c[2]
             local kk = p[1] * 100000 + p[2]
             local j = usados[kk] or 0
-            local t = j<3 and retratoDe(p[3])
+            local t
+            if j<3 then
+                if not reserved then t=retratoDe(p[3])
+                elseif nReserved<60 and (reserved[kk] or 0)<3 then
+                    local path=caminhoRetrato(p[3])
+                    if not falhou[path] and not stream.rejected(path) then
+                        reserved[kk]=(reserved[kk] or 0)+1;nReserved=nReserved+1
+                        t=pedirTex(path,3)
+                    end
+                end
+            end
             if t and j < 3 then                           -- ate 3 especies por ponto, lado a lado (as menos capturadas)
                 usados[kk] = j + 1
                 n = n + 1; nc = nc + 1
@@ -649,6 +681,7 @@ local atlasPNG,atlasBusy,atlasTry,atlasNext=nil,false,0,0
 local atlasToken,atlasPackTry=0,0
 local delays={1,2,4,8,16,30}
 P.aoNovoMundo(function()
+    if stream then stream.reset() end
     active,serial,proximaCarga=nil,0,0
     guardadas,M.semGuarda=false,false
     ator,pcCache,jog.ok,nPerto=nil,nil,false,0
@@ -722,6 +755,7 @@ function M.tick()
         proximaLista=P.agora()+math.max(0.5,cfg().mapaIntervalo)
         measured("markers",refazerLista)
     end
+    if stream then stream.poll() end
     if (os.clock()-started)*1000<5 then carregarUma() end
 end
 
@@ -1022,7 +1056,7 @@ function M.desenhar(hud, VW, VH, cor, fonte)
         if e[10] then sx = sx + e[10] * w * 1.1 end
         local dx, dy = sx - CX, sy - CY
         if dx * dx + dy * dy <= (lim - w * 0.5) * (lim - w * 0.5) then
-            local t = e[3]
+            local t = display(e[3])
             if t and M.semGuarda and not P.valid(t) then t = nil; e[3] = nil end
             nIcones = nIcones + 1
             if t then
@@ -1268,9 +1302,9 @@ end
 function M.coletado(id) return id ~= nil and coletados[id] == true end
 function M.textura(cat, extra)
     if cat[1] == "alpha" or cat[1] == "alpha_extended" then
-        return (extra and extra ~= "" and retratoDe(extra)) or pedirTex(GENERICO_CHEFE)
+        return display((extra and extra ~= "" and retratoDe(extra)) or pedirTex(GENERICO_CHEFE))
     end
-    return pedirTex(iconeDe(cat, extra))
+    return display(pedirTex(iconeDe(cat, extra)))
 end
 function M.versaoColetados() return nColetados end
 

@@ -406,10 +406,8 @@ local function abaMundo()
     pilula(540, y, 180, 38, P.cfg.mercy == true, function() if P.mercyAlternar then P.mercyAlternar() end end)
     y = linha(6, "Fast travel without the long loading screen")
     pilula(540, y, 180, 38, P.cfg.qol_viagem ~= false, function() P.cfg.qol_viagem = not (P.cfg.qol_viagem ~= false) end)
-    y = linha(7, "Base area x2 (restart for the full effect)")
-    pilula(540, y, 180, 38, P.cfg.qol_base ~= false, function() if P.qolBaseAlternar then P.qolBaseAlternar() else P.cfg.qol_base = not (P.cfg.qol_base ~= false) end end)
     -- cartao de estado
-    local cy = y0 + 7 * passo + 6
+    local cy = y0 + 6 * passo + 6
     caixa(24, cy, U.W - 48, 300, "cartao", "borda")
     t("titulo", 40, cy + 10, 1.05, "Status")
     local linhas = {}
