@@ -67,7 +67,7 @@ end
 function P.torreDesbloquearTudo()
     prog.liberado = ANDARES
     salvar()
-    P.aviso("Endless Gauntlet: all stages unlocked (test)", 3)
+    P.aviso("Endless Gauntlet: all stages unlocked (test)", 3,false,{kind="arena",phase="progress"})
 end
 local NOME_ALMA = { BattleTicket = "Arena Tokens", Money = "Gold", PWE_PassiveEnhancer = "Passive Enhancer" }
 function P.torreNomeItem(id) return NOME_ALMA[id] or id end
@@ -284,13 +284,13 @@ local function chamarOnda()
             S.esperados = S.esperados + 1
             janela = P.agora() + 20
             P.log("torre: chefe raid " .. raid .. " (nivel " .. S.nivel .. ")")
-            P.aviso("RAID BOSS incoming!", 4)
+            P.aviso("RAID BOSS incoming!", 4,false,{kind="arena",phase="warning"})
         end
     end
     S.ondaEm = P.agora()
     S.reforco = P.agora() + 5                                   -- se nada aparecer em 5 s, tenta o sorteio do spawner
     P.log(string.format("torre: andar %d onda %d/%d - %d pals em %d grupos (nivel %d)", S.andar, S.onda, ONDAS, S.esperados, #grupos, S.nivel))
-    P.aviso(string.format("Stage %d - Wave %d/%d", S.andar, S.onda, ONDAS), 4)
+    P.aviso(string.format("Stage %d - Wave %d/%d", S.andar, S.onda, ONDAS), 4,false,{kind="arena",phase="progress"})
     return true
 end
 local function reforcar()
@@ -402,12 +402,12 @@ local function terminar(venceu, motivo)
         if S.andar >= prog.liberado and S.andar < ANDARES then prog.liberado = S.andar + 1 end
         salvar()
         S.msg = P.TF("Stage %d cleared! %s", S.andar, table.concat(txt, ", "))
-        P.aviso(S.msg, 8)
+        P.aviso(S.msg, 8,false,{kind="arena",phase="progress"})
         P.log("torre: vitoria no andar " .. S.andar .. " (" .. table.concat(txt, ", ") .. ")")
         voltar()
     else
         S.msg = P.TF("Stage %d failed (%s)", S.andar, P.T(motivo))
-        P.aviso(S.msg, 6)
+        P.aviso(S.msg, 6,false,{kind="arena",phase="progress"})
         P.log("torre: derrota no andar " .. S.andar .. " - " .. motivo)
         if motivo ~= "you died" then voltar() end
     end
@@ -450,7 +450,7 @@ function P.torreTick()
             local a = eu()
             local p = a and pos(a)
             S.pertoNPC = p and dist2(p, { X = T.npc.x, Y = T.npc.y, Z = T.npc.z }) < (T.raioNPC or 400) ^ 2 or false
-            if S.pertoNPC and not P.menu.aberto then P.toast = { t = "[Y / 2x L3] Endless Gauntlet", ate = P.agora() + 1.2 } end
+            if S.pertoNPC and not P.menu.aberto then if P.alerts then P.alerts.setStatus("[Y / 2x L3] Endless Gauntlet",1.2,{kind="arena",phase="progress",key="torre"}) else P.toast = { t = "[Y / 2x L3] Endless Gauntlet", ate = P.agora() + 1.2 } end end
         end
         return
     end
@@ -506,10 +506,10 @@ function P.torreTick()
             apagarSpawners()
             S.ondaEm = nil
             S.chamarEm = P.agora() + (T.pausa or 4)
-            P.aviso(string.format("Wave %d cleared!", S.onda), 3)
+            P.aviso(string.format("Wave %d cleared!", S.onda), 3,false,{kind="arena",phase="progress"})
         end
         local resta = math.max(0, math.floor(S.fim - P.agora()))
-        P.toast = { t = string.format("Stage %d  |  Wave %d/%d  |  %d left  |  %d:%02d", S.andar, S.onda, ONDAS, n, resta // 60, resta % 60), ate = P.agora() + 1.2 }
+        if P.alerts then P.alerts.setStatus(string.format("Stage %d  |  Wave %d/%d  |  %d left  |  %d:%02d", S.andar, S.onda, ONDAS, n, resta // 60, resta % 60),1.2,{kind="arena",phase="progress",key="torre"}) else P.toast = { t = string.format("Stage %d  |  Wave %d/%d  |  %d left  |  %d:%02d", S.andar, S.onda, ONDAS, n, resta // 60, resta % 60), ate = P.agora() + 1.2 } end
     end
 end
 

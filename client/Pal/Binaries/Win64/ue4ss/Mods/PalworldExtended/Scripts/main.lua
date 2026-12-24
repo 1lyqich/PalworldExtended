@@ -176,7 +176,12 @@ function P.agora() return P.t end
 
 -- aviso na tela (canto superior esquerdo)
 P.toast = nil
-function P.aviso(texto, segundos, mesmo)
+do
+    local ok, bind = pcall(require, "reborn_alerts")
+    if ok and type(bind)=="function" then P.alerts=bind(P) end
+end
+function P.aviso(texto, segundos, mesmo, meta)
+    if P.alerts then P.alerts.push(texto,segundos,mesmo,meta);P.log(texto);return end
     local dur = segundos or 6
     local agora = P.agora()
     local t = tostring(texto)
@@ -857,12 +862,12 @@ end)
 -- atalhos antigos do PalUsoRapido continuam valendo
 RegisterKeyBind(Key.U, { ModifierKey.CONTROL, ModifierKey.SHIFT }, function()
     P.cfg.elixir = (P.cfg.elixir == 10) and 0 or 10; P.salvarCfg()
-    P.aviso(P.TF("Quick use: %s", P.cfg.elixir == 0 and P.T("off") or "x10"), 3)
+    P.aviso(P.TF("Quick use: %s", P.cfg.elixir == 0 and P.T("off") or "x10"), 3,false,{kind="settings",phase="result"})
     if P.menu.aberto then P.ui.montar() end
 end)
 RegisterKeyBind(Key.I, { ModifierKey.CONTROL, ModifierKey.SHIFT }, function()
     P.cfg.elixir = (P.cfg.elixir == 100) and 0 or 100; P.salvarCfg()
-    P.aviso(P.TF("Quick use: %s", P.cfg.elixir == 0 and P.T("off") or "x100"), 3)
+    P.aviso(P.TF("Quick use: %s", P.cfg.elixir == 0 and P.T("off") or "x100"), 3,false,{kind="settings",phase="result"})
     if P.menu.aberto then P.ui.montar() end
 end)
 

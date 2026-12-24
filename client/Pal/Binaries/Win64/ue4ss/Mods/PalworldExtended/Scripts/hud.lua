@@ -772,81 +772,278 @@ local function wrap3(str,px,lim)
     if current~="" then lines[#lines+1]=current end
     return lines
 end
-local function noticeLayout3(kind,t,b,e,timer,s,VW)
-    local mx=math.max(100,math.min((VW or 1280)-38*s,(kind=="siege" and 400 or 365)*s))
-    local top=math.max(11,17*s);local body=math.max(10,14*s)
-    local pad=12*s;local icon=18*s;local left=pad+icon+9*s;local gap=12*s
-    local badge=timer and (runW3(timer,body)+17*s) or 0
-    local avail=math.max(60,mx-left-pad-(timer and (badge+gap) or 0))
-    local rows={};local width=0;local yy=8*s
-    for i,elem in ipairs({t or "",b or "",e or ""}) do
-        if elem~="" then local sz=i==1 and top or body
-            if #rows>0 then yy=yy+2*s end
-            for _,line in ipairs(wrap3(elem,sz,avail)) do
-                rows[#rows+1]={line,sz,yy,i==1};width=math.max(width,runW3(line,sz));yy=yy+sz*1.15
+-- Atlas event treatments; semantic phase comes exclusively from source metadata.
+-- No title-string classifier. Art is optional and its absence does not alter text.
+local alertArt4
+do
+    local ok,mod=pcall(require,"reborn_alert_art")
+    if ok and type(mod)=="table" and mod.new then alertArt4=mod.new(P) end
+end
+local shades4={
+ siege={226,150,95},quest={236,195,112},mastery={104,218,206},
+ revive={111,229,211},loot={250,199,112},collector={224,196,131},
+ wardrobe={202,164,218},awakening={165,196,248},arena={229,157,126},
+ base={144,199,173},lab={133,191,213},effigy={185,179,156},
+ settings={151,181,190},system={123,197,205},notice={141,171,184}
+}
+local illustrations4={siege={8,8},quest={216,8},mastery={424,8},
+                      revive={8,152},loot={216,152},collector={424,152}}
+local function alertGlyph4(hud,k,phase,cx,cy,s,c)
+    -- Symbol silhouettes use the same underlying primitives as existing Atlas.
+    local function l(x,y,u,v,t) hLinha(hud,cx+x*s,cy+y*s,cx+u*s,cy+v*s,c,t or 1.55*s) end
+    local function r(x,y,w,h) hud:DrawRect(c,cx+x*s,cy+y*s,w*s,h*s) end
+    if not hPodeLinha(hud) then r(-2,-6,4,12);return end
+    if phase=="error" then l(-7,-6,7,6);l(7,-6,-7,6);l(-9,-9,9,-9,s);return end
+    if k=="siege" then atlasFlag(hud,cx,cy,s,c,true)
+    elseif k=="quest" then
+        l(-7,-8,6,-8);l(-7,-8,-7,8);l(-7,8,7,8);l(7,8,7,-4)
+        l(-3,-1,4,-1,s);l(-3,3,2,3,s)
+        if phase=="success" or phase=="ready" then l(-2,-4,1,-1);l(1,-1,8,-8) end
+    elseif k=="mastery" then
+        l(-9,6,6,-7,2.1*s);l(-9,-3,-5,-9);l(-5,-9,5,-10);l(5,-10,10,-4)
+        l(-9,-3,1,-6);l(1,-6,10,-4)
+    elseif k=="revive" then
+        l(-9,9,7,-7);l(-5,5,-8,-2);l(-8,-2,2,-9);l(2,-9,8,-7)
+        l(7,-7,5,3);l(5,3,-4,7)
+    elseif k=="loot" then
+        l(0,-10,8,-1);l(8,-1,0,9);l(0,9,-8,-1);l(-8,-1,0,-10)
+        l(-8,-1,8,-1);l(0,-10,0,9,s)
+    elseif k=="collector" then
+        l(-8,-4,8,-4);l(-8,-4,-8,7);l(8,-4,8,7);l(-8,7,8,7)
+        l(-8,-4,-4,-8);l(-4,-8,4,-8);l(4,-8,8,-4);r(-2,-1,4,3)
+    elseif k=="wardrobe" then
+        l(0,-9,3,-7);l(3,-7,0,-4);l(0,-4,0,-2);l(0,-2,-9,5)
+        l(-9,5,9,5);l(9,5,0,-2)
+    elseif k=="awakening" then
+        l(0,-10,3,-2);l(3,-2,10,0);l(10,0,3,3);l(3,3,0,10)
+        l(0,10,-3,3);l(-3,3,-10,0);l(-10,0,-3,-2);l(-3,-2,0,-10)
+    elseif k=="arena" then
+        l(-8,8,-8,-7);l(8,8,8,-7);l(-8,-7,0,-10);l(0,-10,8,-7)
+        l(-4,8,-4,-2);l(4,8,4,-2);l(-4,-2,4,-2)
+    elseif k=="base" then
+        l(-9,-2,0,-9);l(0,-9,9,-2);l(-7,-3,-7,8);l(7,-3,7,8)
+        l(-7,8,7,8);l(-2,8,-2,2);l(-2,2,2,2);l(2,2,2,8)
+    elseif k=="lab" then
+        l(-3,-9,3,-9);l(-2,-9,-2,-1);l(2,-9,2,-1)
+        l(-2,-1,-8,8);l(2,-1,8,8);l(-8,8,8,8);l(-5,3,5,3)
+    elseif k=="effigy" then
+        l(-7,8,7,8);l(-5,8,-5,2);l(5,8,5,2);l(-5,2,5,2)
+        l(0,-8,-5,-3);l(-5,-3,0,2);l(0,2,5,-3);l(5,-3,0,-8)
+    elseif k=="settings" then
+        l(-8,-6,8,-6,s);l(-8,0,8,0,s);l(-8,6,8,6,s)
+        r(-3,-8,3,4);r(3,-2,3,4);r(-5,4,3,4)
+    elseif phase=="load" then
+        l(-5,-8,5,-8);l(-5,8,5,8);l(-5,-8,5,8);l(5,-8,-5,8)
+    else r(-1,-7,2,2);r(-1,-2,2,9) end
+end
+local function alertCaption4(toast)
+    local text=TT(tostring(toast.t or ""))
+    local m=toast.meta
+    if type(m)=="table" and m.title then return TT(m.title),m.body and TT(m.body) or nil,m.timer end
+    -- Layout delimiter only; a colon or localized word is never a type.
+    local j=text:find(" · ",1,true)
+    if j then return text:sub(1,j-1),text:sub(j+#" · ") end
+    return text
+end
+-- Bounded 6 edge strips, not the old per-pixel gradient loop.
+local function cardFill4(hud,x,y,w,h,cut,col)
+    if not hPodeLinha(hud) then hud:DrawRect(col,x,y,w,h);return end
+    hud:DrawRect(col,x,y+cut,w,h-2*cut)
+    for i=0,2 do
+       local yy=i*cut/3;local dh=cut/3+.15;local pad=cut-(yy+cut/6)
+       hud:DrawRect(col,x+pad,y+yy,w-2*pad,dh)
+       hud:DrawRect(col,x+pad,y+h-yy-dh,w-2*pad,dh)
+    end
+end
+local function cardRim4(hud,x,y,w,h,cut,s,col)
+    if not hPodeLinha(hud) then
+       hud:DrawRect(col,x,y,w,math.max(1,s));hud:DrawRect(col,x,y+h-s,w,math.max(1,s));return
+    end
+    local points={{x+cut,y},{x+w-cut,y},{x+w,y+cut},{x+w,y+h-cut},{x+w-cut,y+h},{x+cut,y+h},{x,y+h-cut},{x,y+cut}}
+    for i=1,8 do local a,b=points[i],points[i%8+1]
+       hLinha(hud,a[1],a[2],b[1],b[2],col,math.max(1.0,1.75*s))
+    end
+end
+local function crest4(hud,k,x,y,s,c,brass)
+    local function l(x1,y1,x2,y2,t)hLinha(hud,x+x1*s,y+y1*s,x+x2*s,y+y2*s,c,t or 2.2*s)end
+    local function r(x1,y1,w,h)hud:DrawRect(c,x+x1*s,y+y1*s,w*s,h*s)end
+    if not hPodeLinha(hud) then return end
+    if k=="siege" then
+       r(0,0,66,2.1);for i=0,4 do r(3+i*12,2,7,3.8) end
+    elseif k=="quest" then
+       l(0,8,2,3);l(2,3,7,0);l(7,0,21,0);l(21,0,28,2);l(28,2,65,2,1.3*s)
+       l(7,0,3,5,1.25*s);l(3,5,9,6,1.25*s)
+    elseif k=="mastery" then
+       l(0,12,12,0,3*s);l(8,12,20,0,3*s);l(16,12,28,0,3*s);l(28,0,64,0,1.5*s)
+    elseif k=="revive" then
+       l(0,14,12,6);l(12,6,35,0);l(35,0,13,1,1.5*s);l(13,1,5,8,1.5*s)
+       l(10,8,20,8,1.5*s);l(17,4,26,4,1.5*s)
+    elseif k=="loot" then
+       l(10,0,10,16);l(0,8,22,8);l(4,2,16,14,1.4*s);l(16,2,4,14,1.4*s);l(22,8,65,1,1*s)
+    elseif k=="collector" then
+       l(0,9,10,0,3*s);l(10,0,20,9,3*s);l(6,14,16,5,2.5*s);l(16,5,26,14,2.5*s);l(26,0,62,0,1.5*s)
+    else l(0,0,25,0,2.2*s);l(25,0,33,3,1.3*s);l(33,3,54,3,1.3*s) end
+end
+local function artBleed4(hud,tex,asset,x,y,w,h,cut,a)
+    -- Baked alpha fade + 7 right-edge slices. Draw within the chamfer contour
+    -- itself; no thumbnail border, no gradient made of per-pixel rectangles.
+    -- Crop the texture vertically to preserve its proportions at the card edge.
+    local u0,v0=asset[1]+.5,asset[2]+.5
+    local us,vs=191,127
+    local ratio=w/h
+    if ratio>us/vs then local nv=us/ratio;v0=v0+(vs-nv)*.5;vs=nv
+    else local nu=vs*ratio;u0=u0+(us-nu)*.5;us=nu end
+    local function draw(dx,dy,dw,dh,opacity)
+       if dw<=.2 or dh<=.2 then return true end
+       return pcall(hud.DrawTexture,hud,tex,x+dx,y+dy,dw,dh,(u0+us*dx/w)/1024,(v0+vs*dy/h)/512,us*dw/w/1024,vs*dh/h/512,hRgb(255,255,255,a*opacity),2,1.0,false,0,pivot)
+    end
+    local ok=draw(0,cut,w,h-2*cut,1)
+    for i=0,2 do
+        local dy=i*cut/3;local dh=cut/3;local inset=cut-(dy+cut/6)
+        ok=draw(0,dy,w-inset,dh,1) and ok
+        ok=draw(0,h-dy-dh,w-inset,dh,1) and ok
+    end
+    return ok
+end
+local function noticeLayout4(m,t,b,e,timer,s,artReady)
+    local wide=(m and m.kind=="siege") or artReady
+    local maxw=math.max(100,math.min((VW or 1280)-38*s,(wide and 430 or 365)*s))
+    local top=math.max(12,18*s);local body=math.max(10,14*s)
+    local pad=13*s;local left=58*s
+    local badge=timer and math.min(runW3(timer,body)+17*s,maxw*.29) or 0
+    local gap=8*s
+    local artW=artReady and 166*s or 0
+    local function pack(aw)
+        local avail=math.max(60,maxw-left-pad-(timer and (badge+gap) or 0)-(aw>0 and aw+gap or 0))
+        local rows,width,yy={},0,11*s
+        local pieces={t,b,e}
+        for i=1,3 do local elem=pieces[i]
+            if elem and elem~="" then
+                local sz=i==1 and top or body
+                if #rows>0 then yy=yy+2*s end
+                for _,line in ipairs(wrap3(elem,sz,avail)) do
+                    rows[#rows+1]={line,sz,yy,i==1};width=math.max(width,runW3(line,sz));yy=yy+sz*1.14
+                end
             end
         end
+        return rows,width,yy
     end
-    return {w=math.ceil(left+width+pad+(timer and (badge+gap) or 0)),h=math.ceil(yy+7*s),rows=rows,left=left,badge=badge,body=body}
+    local rows,width,yy=pack(artW)
+    if artW>0 and #rows>6 then artW=0;rows,width,yy=pack(0) end
+    local h=math.ceil(yy+8*s)
+    -- Preserve all ordinary title/body text; pathological payloads are bounded to
+    -- 6 lines with an explicit ellipsis and full original text remains in P.log.
+    local maxRows=m and m.priority==1 and 8 or ((VH or 1080)<900 and 5 or 6)
+    if #rows>maxRows then
+       local tail=rows[#rows][1];while #rows>maxRows do table.remove(rows) end
+       rows[maxRows-1][1]="…";local last=rows[#rows];last[1]=tail;h=math.ceil(last[3]+last[2]*1.14+8*s)
+    end
+    if artW>0 then h=math.max(h,math.ceil(89*s)) end
+    local ww=left+width+pad+(timer and (badge+gap) or 0)+(artW>0 and artW+gap or 0)
+    if artW>0 then ww=maxw end
+    return {w=math.ceil(math.min(maxw,math.max(ww,205*s))),h=h,rows=rows,left=left,badge=badge,body=body,pad=pad,artW=artW,gap=gap}
 end
--- Per-channel cache; a countdown tick may rebuild once a second, not every rendered frame.
-local noticeCaches3={}
-local function showNotice3(hud,f,kind,t,b,e,timer,a)
+-- Per slot cache keyed by actual text, scale, viewport, semantic state and asset availability.
+local caches4={}
+local function nativeNotice4(hud,f,m,t,b,e,timer,a,channel,yOverride,allowArt,portion)
+    local k=m and m.kind or "notice";local phase=m and m.phase
     local ui=((VH and VH>0) and VH/1080 or 1)
     local s=ui*math.max(.86,math.min(1.48,(P.cfg.escala or 1)^.64))
-    local key=table.concat({kind,t or "",b or "",e or "",timer or "",tostring(s),tostring(VW)},"\31")
-    local cache=noticeCaches3[kind]
-    if not cache or cache.key~=key then cache=noticeLayout3(kind,t,b,e,timer,s,VW);cache.key=key;noticeCaches3[kind]=cache end
+    local asset=allowArt and (VH or 1080)>=900 and m and m.art and illustrations4[m.art]
+    local tex=asset and alertArt4 and alertArt4.texture()
+    local key=table.concat({k,phase or "",t or "",b or "",e or "",timer or "",tostring(s),tostring(VW),tostring(VH),tex and "1" or "0"},"\31")
+    local cache=caches4[channel]
+    if not cache or cache.key~=key then
+       cache=noticeLayout4(m,t,b,e,timer,s,tex~=nil and tex~=false)
+       cache.key=key;caches4[channel]=cache
+    end
     local w,h=cache.w,cache.h
-    local native=ui*(P.cfg.escala or 1);local x,y
-    if kind=="siege" then x,y=24*native,64*native else x,y=((VW or 1280)-w)/2,(VH or 1080)*.105 end
-    local warn=kind=="siege";local accent=warn and hRgb(237,188,109,a) or hRgb(115,210,198,a)
-    local pad=12*s
-    -- Matte card on the gameplay, not a huge outlined frame. Side key and a small state emblem distinguish event type.
-    if kind~="notice" then hud:DrawRect(hRgb(3,10,17,.24*a),x+1*s,y+2*s,w,h) end
-    hud:DrawRect(hRgb(14,28,40,.965*a),x,y,w,h)
-    hud:DrawRect(accent,x,y+5*s,math.max(1,2*s),h-10*s)
-    local cx=x+pad+8*s;local cy=y+h*.5
-    if kind=="siege" then
-        if AA.tex then AA.image(hud,"siege",cx-9*s,cy-10*s,20*s,20*s,accent)
-        else atlasFlag(hud,cx,cy,s*.95,accent,true) end
-    elseif kind=="quest" and hPodeLinha(hud) then
-        hLinha(hud,cx-6*s,cy,cx-2*s,cy+4*s,accent,2*s);hLinha(hud,cx-2*s,cy+4*s,cx+6*s,cy-5*s,accent,2*s)
-    elseif kind=="load" and hPodeLinha(hud) then
-        hLinha(hud,cx-5*s,cy-7*s,cx+5*s,cy+7*s,accent,1.4*s);hLinha(hud,cx+5*s,cy-7*s,cx-5*s,cy+7*s,accent,1.4*s)
-        hLinha(hud,cx-5*s,cy-7*s,cx+5*s,cy-7*s,accent,1.2*s)
-        hLinha(hud,cx-5*s,cy+7*s,cx+5*s,cy+7*s,accent,1.2*s)
-    else
-        hud:DrawRect(accent,cx-s,cy-6*s,2*s,2*s);hud:DrawRect(accent,cx-s,cy-2*s,2*s,8*s)
+    local native=ui*(P.cfg.escala or 1)
+    local x,y
+    if channel=="siege" then x,y=24*native,64*native
+    else x,y=((VW or 1280)-w)/2,yOverride or (VH or 1080)*.105 end
+    local pad=cache.pad
+    local rgb=phase=="error" and {237,139,112} or phase=="warning" and {235,174,104} or shades4[k] or shades4.notice
+    local accent=hRgb(rgb[1],rgb[2],rgb[3],a)
+    local rim=(k=="siege" or phase=="error") and accent or hRgb(226,192,132,.95*a)
+    local ink=hRgb(14,28,40,.965*a)
+    local cut=10*s
+    cardFill4(hud,x+1*s,y+2*s,w,h,cut,hRgb(3,10,17,.34*a))
+    cardFill4(hud,x,y,w,h,cut,ink)
+    local artW=cache.artW
+    if artW>0 and tex and asset then
+       -- Art bleeds all the way to the brass outline on the right, with a
+       -- dark fade toward the readable text column on the left.
+       local ok=artBleed4(hud,tex,asset,x+w-artW-.6*s,y+.6*s,artW,h-1.2*s,cut,a)
+       if not ok and alertArt4 then alertArt4.disable() end
     end
-    for _,r in ipairs(cache.rows) do run3(hud,r[1],x+cache.left,y+r[3],r[2],f,r[4] and hRgb(248,245,232,a) or hRgb(198,213,218,a)) end
+    cardRim4(hud,x,y,w,h,cut,s,rim)
+    crest4(hud,k,x+cut,y+.4*s,s,accent,rim)
+    local cx=x+27*s;local cy=y+h*.5
+    alertGlyph4(hud,k,phase,cx,cy,1.35*s,accent)
+    hLinha(hud,x+48*s,y+h*.24,x+48*s,y+h*.76,hRgb(204,173,116,.7*a),math.max(.8,s))
+    local centerShift=math.max(0,(h-(cache.rows[#cache.rows] and cache.rows[#cache.rows][3]+cache.rows[#cache.rows][2]*1.14+8*s or h))*.5)
+    for _,r in ipairs(cache.rows) do
+        local color=r[4] and hRgb(248,245,232,a) or hRgb(198,213,218,a)
+        run3(hud,r[1],x+cache.left,y+r[3]+centerShift,r[2],f,color)
+    end
     if timer then
-        local bx=x+w-pad-cache.badge;local bh=cache.body+8*s
-        hud:DrawRect(warn and hRgb(61,46,29,.97*a) or hRgb(25,57,60,.97*a),bx,cy-bh*.5,cache.badge,bh)
-        clockRun3(hud,timer,bx+8*s,cy-cache.body*.58,cache.body,f,accent)
+       local bx=x+w-pad-cache.badge-(artW>0 and artW+cache.gap or 0)
+       local bh=cache.body+8*s
+       hud:DrawRect(hRgb(k=="siege" and 61 or 25,k=="siege" and 46 or 57,k=="siege" and 29 or 60,.97*a),bx,cy-bh*.5,cache.badge,bh)
+       local fs=cache.body*math.min(1,math.max(.35,(cache.badge-12*s)/math.max(1,runW3(timer,cache.body))))
+       clockRun3(hud,timer,bx+6*s,cy-fs*.58,fs,f,accent)
     end
+    if portion and portion>0 then hud:DrawRect(hRgb(rgb[1],rgb[2],rgb[3],.58*a),x+cut,y+h-2*s,(w-2*cut)*portion,math.max(.7,s)) end
     return x,y,w,h,s
 end
-local function desenharAviso(hud,f)
-    local txt=TT(P.toast.t);local now=P.agora();local left=P.toast.ate-now;local age=now-(P.toast.ini or P.toast.ate-4.6)
-    local a=math.min(1,math.max(0,left/.45))*math.min(1,math.max(0,age/.16));if a<.01 then return end
-    local sec=txt:match("^Загрузка мира%.%.%.%s*меню откроется через%s+(%d+)%s+с$")
-    local kind,t,b,timer
-    if sec then kind,t,b,timer="load","Загрузка мира","Меню откроется через",sec.." с"
-    else local j=txt:find(" · ",1,true);t=j and txt:sub(1,j-1) or txt;b=j and txt:sub(j+#" · ") or nil
-        kind=(t=="Задание выполнено") and "quest" or "notice" end
-    local x,y,w,h,s=showNotice3(hud,f,kind,t,b,nil,timer,a)
-    local portion=math.min(1,math.max(0,left/math.max(.01,P.toast.dur or 4.6)))
-    if portion>0 then hud:DrawRect(hRgb(123,181,173,.58*a),x+2*s,y+h-s,(w-2*s)*portion,math.max(.7,s)) end
-end
-local function desenharPainel(hud,f,painel)
-    local function tr(k)local z=painel[k];return z and TT(tostring(z)) or nil end
-    local t,b,e=tr(1),tr(2),tr(3);if not t and not b and not e then return end
-    local timer=t and t:match("^Приближается осада%s+%-%s+(%d+:%d%d)$")
-    if timer then t="Приближается осада" end
-    showNotice3(hud,f,"siege",t,b,e,timer,1)
-end
 
+-- Palette and screen position are supplied by the actual game HUD, with no new hooks.
+local plateV3, siegeBottomV3
+do
+ local ok,v=pcall(require,"reborn_alert_plate")
+ if ok and type(v)=="function" then plateV3=v({art=alertArt4,P=P,view=function() return VW,VH end,wrap=wrap3,rgb=hRgb,pivot=pivot}) end
+end
+local function showNotice4(hud,f,m,t,b,e,timer,a,channel,yOverride,allowArt,portion)
+ if plateV3 then
+   local ok,x,y,w,h,s=pcall(plateV3,hud,f,m,t,b,e,timer,a,channel,yOverride,allowArt,portion)
+   if ok and x then
+     if channel=="siege" then siegeBottomV3=y+h+5*s end
+     return x,y,w,h,s
+   end
+ end
+ -- If V3 fails, use native dynamic text, never sample V2 UVs from a V3 atlas.
+ if channel=="siege" then siegeBottomV3=nil end
+ return nativeNotice4(hud,f,m,t,b,e,timer,a,channel,yOverride,false,portion)
+end
+local function desenharAvisos4(hud,f,events,painel,status)
+    local now=P.agora();local y=painel and siegeBottomV3 or nil
+    if status then
+       local t,b,timer=alertCaption4(status)
+       local _,yy,_,h,s=showNotice4(hud,f,status.meta,t,b,nil,timer,1,"arena_status",y,false,nil)
+       y=yy+h+5*s
+    end
+    for i,toast in ipairs(events) do
+       local left=toast.ate-now
+       local age=now-(toast.ini or toast.ate-4.6)
+       local a=math.min(1,math.max(0,left/.45))*math.min(1,math.max(0,age/.16))
+       if a>=.01 then
+          local t,b,timer=alertCaption4(toast)
+          local portion=math.min(1,math.max(0,left/math.max(.01,toast.dur or 4.6)))
+          local _,yy,_,h,s=showNotice4(hud,f,toast.meta,t,b,nil,timer,a,"event"..i,y,i==1 and not painel,portion)
+          y=yy+h+5*s
+       end
+    end
+end
+local function desenharPainel(hud,f,painel,meta)
+    local function tr(k)local z=painel[k];return z and TT(tostring(z)) or nil end
+    local t,b,e=tr(1),tr(2),tr(3)
+    if not t and not b and not e then return end
+    local m=(P.alerts and P.alerts.clean(meta)) or {kind="siege",phase="active",priority=1}
+    -- Do not infer phases from translated panel text. The original title/time
+    -- remains intact for old servers; typed producers can supply separate title.
+    showNotice4(hud,f,m,m.title or t,b,e,m.timer,1,"siege",nil,m.art~=nil,nil)
+end
 
 local function nativeRail3(hud,txt,val,time,left,right,cy,rh,s,f,fg,amber)
     local p=math.min(18*s,rh*.52);local pw=runW3(txt,p);local nv=p*1.03
@@ -929,10 +1126,13 @@ end
 
 local function desenhar(self, sx, sy)
     ultimaBatida = relogioHud
-    local temAviso = P.toast ~= nil and P.agora() < P.toast.ate
+    local events=P.alerts and P.alerts.snapshot() or ((P.toast and P.agora()<P.toast.ate) and {P.toast} or {})
+    local arenaStatus=P.alerts and P.alerts.getStatus() or nil
+    local temAviso=#events>0 or arenaStatus~=nil
     local alvo = P.olho and P.olho.alvo
     local mapa = P.mapa and P.mapa.ativo and P.mapa.ativo()
-    local painel = P.cercoPainel and P.cercoPainel()
+    local painel,panelMeta
+    if P.cercoPainel then painel,panelMeta=P.cercoPainel() end
     local rvHud = (not P.menu.aberto) and P.reviveHudLinhas or nil
     if not P.menu.aberto and not temAviso and not alvo and not mapa and not painel and not rvHud then return end
     local hud = self:get()
@@ -959,9 +1159,9 @@ local function desenhar(self, sx, sy)
     end
     if alvo and not P.menu.aberto then desenharOlho(hud, f, alvo) end
     if P.menu.aberto and P.ui then desenharJanela(hud, f) end
-    if painel then desenharPainel(hud, f, painel) end
+    if painel then desenharPainel(hud, f, painel, panelMeta) end
     if rvHud and #rvHud > 0 then desenharReviveHud(hud, f, rvHud, mapa) end
-    if temAviso then desenharAviso(hud, f) end
+    if temAviso then desenharAvisos4(hud, f, events, painel, arenaStatus) end
 end
 
 local function armar()
@@ -984,10 +1184,11 @@ end
 -- chamado 2x por segundo pelo relogio do main.lua
 function P.hudTick()
     relogioHud = relogioHud + 1
+    if alertArt4 then alertArt4.tick() end
     if not preId then
         -- a classe do HUD so existe depois que o mundo carrega: tenta a cada 5 s ate conseguir
         if relogioHud - tentativa >= 10 then armar() end
-    elseif (P.menu.aberto or P.toast or P.reviveHudLinhas or (P.mapa and P.mapa.ativo and P.mapa.ativo())) and relogioHud - ultimaBatida > 6 and relogioHud - tentativa >= 20 then
+    elseif (P.menu.aberto or P.toast or (P.alerts and P.alerts.has()) or P.reviveHudLinhas or (P.mapa and P.mapa.ativo and P.mapa.ativo())) and relogioHud - ultimaBatida > 6 and relogioHud - tentativa >= 20 then
         -- o HUD foi recriado (troca de mapa / volta do menu principal): rearma
         armar()
     end

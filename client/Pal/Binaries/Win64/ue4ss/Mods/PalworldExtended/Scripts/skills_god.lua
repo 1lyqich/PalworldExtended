@@ -63,7 +63,7 @@ pcall(RegisterHook, "/Script/Pal.PalItemSlot:RequestUseToCharacter", function(se
         pcall(function() usenum:set(0) end)
         if P.agora() - avisado > 2 then
             avisado = P.agora()
-            P.aviso(P.TF("[PWE] Only %s can learn this God skill", tostring(regra.nomes)), 4)
+            P.aviso(P.TF("[PWE] Only %s can learn this God skill", tostring(regra.nomes)), 4,false,{kind="lab",phase="error"})
         end
         P.log("skills god: bloqueado " .. tostring(cid))
     end

@@ -55,6 +55,6 @@ RegisterKeyBind(Key.P, { ModifierKey.CONTROL, ModifierKey.SHIFT }, function()
     local atual = tonumber(P.cfg.pontosLote) or 0
     P.cfg.pontosLote = (atual == 0) and 10 or ((atual == 10) and 100 or 0)
     P.salvarCfg()
-    P.aviso(P.TF("Status points: %s", P.cfg.pontosLote == 0 and P.T("off") or ("x" .. P.cfg.pontosLote)), 3)
+    P.aviso(P.TF("Status points: %s", P.cfg.pontosLote == 0 and P.T("off") or ("x" .. P.cfg.pontosLote)), 3,false,{kind="settings",phase="result"})
     if P.menu and P.menu.aberto and P.ui then P.ui.montar() end
 end)

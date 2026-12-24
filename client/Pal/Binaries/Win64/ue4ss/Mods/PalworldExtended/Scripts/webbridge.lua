@@ -640,10 +640,10 @@ B.acoes.questDeliverId = function(v)
     local ru = P.cfg and P.cfg.idioma == "ru"
     if ok and result == false and status == "collector_not_queued" then
         P.avisoAzul(ru and "Запрос на сдачу не удалось отправить. Проверьте соединение с сервером."
-            or "Could not send the collector turn-in request. Check the server connection.", 8)
+            or "Could not send the collector turn-in request. Check the server connection.", 8,{kind="quest",phase="error"})
     elseif not ok and P.servcmd and P.servcmd.clienteRemoto and P.servcmd.clienteRemoto() == true then
         P.avisoAzul(ru and "Отправка не подтверждена. Проверьте задание и инвентарь перед повторной сдачей."
-            or "Could not confirm dispatch. Check the quest and inventory before another turn-in.", 10)
+            or "Could not confirm dispatch. Check the quest and inventory before another turn-in.", 10,{kind="quest",phase="error"})
     end
 end
 B.acoes.questAbandonId = function(v)

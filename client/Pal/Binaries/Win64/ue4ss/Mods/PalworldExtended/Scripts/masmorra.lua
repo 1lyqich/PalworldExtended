@@ -353,7 +353,7 @@ function P.masmorraTick()
         Mz.mmBoss = mmMasm()
         Mz.tier = t
         P.log(string.format("masmorra: jogador nivel %d -> recompensas tier %d (%d linhas)", nivel, t, Mz.linhas))
-        P.aviso(string.format("Boss reward tier %d (player level %d)", t, nivel), 4)
+        P.aviso(string.format("Boss reward tier %d (player level %d)", t, nivel), 4,false,{kind="loot",phase="result"})
     else
         P.log("masmorra: nao consegui reescrever a tabela de loteria (tier " .. t .. ")")
         Mz.tier = t                                                    -- nao insiste a cada 2 s

@@ -22,7 +22,7 @@ local function recalcularElmo()
         if m and m > melhor then melhor = m end
     end
     if (melhor > 0) ~= (O.alcance > 0) then
-        P.aviso(melhor > 0 and string.format("Seer's Eye: active (range %d m)", melhor) or "Seer's Eye: off", 4)
+        P.aviso(melhor > 0 and string.format("Seer's Eye: active (range %d m)", melhor) or "Seer's Eye: off", 4,false,{kind="settings",phase="result"})
     end
     O.alcance = melhor
     if melhor == 0 then O.alvo = nil end

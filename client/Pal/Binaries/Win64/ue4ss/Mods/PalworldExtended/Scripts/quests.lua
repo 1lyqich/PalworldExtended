@@ -139,13 +139,13 @@ Q.cont = setmetatable({}, {
 local EVENTO_VALIDADE = 20     -- segundos que um aviso fica na fila esperando o cliente buscar
 local eventosPorUid, evSeq = {}, 0
 local INSTANCIA = tostring(os.time()) .. "-" .. tostring(math.random(100000, 999999))   -- muda a cada carga do servidor
-local function qEvento(uid, texto, seg)
+local function qEvento(uid, texto, seg, meta)
     if not uid then return end
     local agora = os.time()
     evSeq = math.max(evSeq + 1, agora * 1000)
     local l = eventosPorUid[uid]
     if not l then l = {}; eventosPorUid[uid] = l end
-    l[#l + 1] = { id = evSeq, t = tostring(texto), s = tonumber(seg) or 6, ts = agora }
+    l[#l + 1] = { id = evSeq, t = tostring(texto), s = tonumber(seg) or 6, ts = agora, meta = P.alerts and P.alerts.clean(meta) or nil }
     while #l > 12 do table.remove(l, 1) end
 end
 -- tira da fila os avisos que ja venceram (cliente que entra depois nao recebe aviso antigo de presente)
@@ -174,10 +174,12 @@ end
 local function clamp(v, a, b) return math.max(a, math.min(b, v)) end
 
 -- aviso azul (mesma faixa do aviso do mod, com a cor azul)
-function P.avisoAzul(texto, segundos)
-    P.toast = { t = tostring(texto), ate = P.agora() + (segundos or 8), cor = "azul" }
+function P.avisoAzul(texto, segundos, meta)
+    if P.alerts then
+        local event=P.alerts.push(texto,segundos or 8,false,meta);if event then event.cor="azul" end
+    else P.toast = { t = tostring(texto), ate = P.agora() + (segundos or 8), cor = "azul" } end
     P.log(texto)
-    if ehServidor() and uidAtual then qEvento(uidAtual, texto, segundos or 8) end
+    if ehServidor() and uidAtual then qEvento(uidAtual, texto, segundos or 8, meta) end
 end
 
 -- ------------------------------------------------------------------ reputacao
@@ -897,7 +899,7 @@ function Q.adicionar(opts, avisar)
     prog.ativas[#prog.ativas + 1] = q
     salvar()
     if avisar ~= false then
-        P.avisoAzul(P.TF("[Quest] Rank %s%s  %s: %s  (F10 > Quests)", D.RANKS[q.rank].id, q.esp and (" " .. P.T("SPECIAL")) or "", Q.titulo(q), Q.descricao(q)), 10)
+        P.avisoAzul(P.TF("[Quest] Rank %s%s  %s: %s  (F10 > Quests)", D.RANKS[q.rank].id, q.esp and (" " .. P.T("SPECIAL")) or "", Q.titulo(q), Q.descricao(q)), 10,{kind="quest",phase="issued",key=tostring(q.n)})
     end
     return q
 end
@@ -1113,7 +1115,7 @@ function Q.concluir(q)
     if not q.esp then prog.serie = math.min(30, (prog.serie or 0) + 1) end       -- a chance de Special dobra a cada quest normal
     salvar()
     local nvDepois = Q.nivel()
-    P.avisoAzul(string.format("[Quest complete] Rank %s %s: %s", D.RANKS[q.rank].id, Q.titulo(q), table.concat(linhas, ", ")), 10)
+    P.avisoAzul(string.format("[Quest complete] Rank %s %s: %s", D.RANKS[q.rank].id, Q.titulo(q), table.concat(linhas, ", ")), 10,{kind="quest",phase="result",key=tostring(q.n)})
     if nvDepois > nvAntes then P.log("quests: reputacao subiu para o nivel " .. nvDepois) end
     return true
 end
@@ -1143,7 +1145,7 @@ function Q.evento(tipo, dado)
                 Q.concluir(q)
             else
                 salvar()
-                P.avisoAzul(string.format("[Quest] %s: %d/%d", Q.titulo(q), q.prog, q.alvo), 5)
+                P.avisoAzul(string.format("[Quest] %s: %d/%d", Q.titulo(q), q.prog, q.alvo), 5,{kind="quest",phase="progress",key=tostring(q.n)})
             end
             if tipo == "raid" or tipo == "cacador" then break end   -- um evento conta para uma quest do tipo
         end
@@ -1167,9 +1169,9 @@ function Q.pollDex()
             P.log(string.format("quests: Black Market %d/%d (%s, Paldex %d -> %d)", q.prog, q.alvo, q.especie, q.dex, agora))
             salvar()
             if q.prog >= q.alvo then
-                P.avisoAzul(string.format("[Quest] Black Market: %d/%d %s captured. Keep them in your party and press Deliver (F10 > Quests)", q.prog, q.alvo, q.nome), 9)
+                P.avisoAzul(string.format("[Quest] Black Market: %d/%d %s captured. Keep them in your party and press Deliver (F10 > Quests)", q.prog, q.alvo, q.nome), 9,{kind="quest",phase="ready",key=tostring(q.n)})
             else
-                P.avisoAzul(string.format("[Quest] Black Market: %d/%d %s", q.prog, q.alvo, q.nome), 5)
+                P.avisoAzul(string.format("[Quest] Black Market: %d/%d %s", q.prog, q.alvo, q.nome), 5,{kind="quest",phase="progress",key=tostring(q.n)})
             end
         end
     end
@@ -1518,7 +1520,7 @@ local function verificarProntas()
     for _, q in ipairs(prog.ativas) do
         if itemQuest(q) and not q.avisado and (Q.cont.m[q.item] or 0) >= q.alvo then
             q.avisado = true
-            P.avisoAzul(string.format("[Quest] Ready to deliver: %s  (F10 > Quests > Deliver)", Q.descricao(q)), 8)
+            P.avisoAzul(string.format("[Quest] Ready to deliver: %s  (F10 > Quests > Deliver)", Q.descricao(q)), 8,{kind="quest",phase="ready",key=tostring(q.n)})
         end
     end
 end
@@ -1626,7 +1628,9 @@ local function tickCliente(b)
                         if id > ultimoEv then
                             ultimoEv = id
                             local seg = tonumber(ev.s) or 6
-                            P.toast = { t = tostring(ev.t), ate = P.agora() + seg, cor = "azul" }
+                            if P.alerts then
+                                local item=P.alerts.push(ev.t,seg,false,ev.meta);if item then item.cor="azul" end
+                            else P.toast = { t = tostring(ev.t), ate = P.agora() + seg, cor = "azul" } end
                             P.log("quests: aviso do servidor: " .. tostring(ev.t))
                         end
                     end
@@ -1672,10 +1676,10 @@ local function tickJogador(b)
             if q.resta <= 0 then
                 table.remove(prog.ativas, i)
                 venceu = true
-                P.avisoAzul(string.format("[Quest failed] Time ran out: Rank %s %s", D.RANKS[q.rank].id, Q.titulo(q)), 10)
+                P.avisoAzul(string.format("[Quest failed] Time ran out: Rank %s %s", D.RANKS[q.rank].id, Q.titulo(q)), 10,{kind="quest",phase="error",key=tostring(q.n)})
             elseif q.resta <= 60 and not q.avisoTempo then
                 q.avisoTempo = true
-                P.avisoAzul(string.format("[Quest] 1 minute left: Rank %s %s", D.RANKS[q.rank].id, Q.titulo(q)), 6)
+                P.avisoAzul(string.format("[Quest] 1 minute left: Rank %s %s", D.RANKS[q.rank].id, Q.titulo(q)), 6,{kind="quest",phase="warning",key=tostring(q.n)})
             end
         end
         if venceu then acelerarProxima(); salvar(); Q.rt.ultSalvo = agora

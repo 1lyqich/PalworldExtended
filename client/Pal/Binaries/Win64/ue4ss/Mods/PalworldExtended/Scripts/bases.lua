@@ -163,24 +163,24 @@ local function capturar()
 end
 function B.salvarNovo(nome)
     local pals, base, fixos, bid = capturar()
-    if not pals then P.aviso(P.TF("[Base Profiles] %s", P.T(base)), 4); return end
+    if not pals then P.aviso(P.TF("[Base Profiles] %s", P.T(base)), 4,false,{kind="base",phase="error"}); return end
     local lista = prog.perfis
     nome = (nome and nome ~= "") and nome or ("Profile " .. (#lista + 1))
     lista[#lista + 1] = { nome = nome, base = base, baseId = bid, pals = pals }
     salvar()
-    P.aviso(string.format("[Base Profiles] '%s' saved (%d Pals, %d fixed jobs)", nome, #pals, fixos), 4)
+    P.aviso(string.format("[Base Profiles] '%s' saved (%d Pals, %d fixed jobs)", nome, #pals, fixos), 4,false,{kind="base",phase="result"})
     B.sincronizarExpedicao(true)
 end
 function B.atualizar(i)
     local p = prog.perfis[i]; if not p then return end
     local pals, base, fixos, bid = capturar()
-    if not pals then P.aviso(P.TF("[Base Profiles] %s", P.T(base)), 4); return end
+    if not pals then P.aviso(P.TF("[Base Profiles] %s", P.T(base)), 4,false,{kind="base",phase="error"}); return end
     if p.baseId and p.baseId ~= bid then
-        P.aviso(string.format("[Base Profiles] '%s' belongs to %s - go to that base to update it", p.nome, B.nomeDeId(p.baseId, p.base)), 5); return
+        P.aviso(string.format("[Base Profiles] '%s' belongs to %s - go to that base to update it", p.nome, B.nomeDeId(p.baseId, p.base)), 5,false,{kind="base",phase="error"}); return
     end
     p.pals, p.base, p.baseId = pals, base, bid
     salvar()
-    P.aviso(string.format("[Base Profiles] '%s' updated (%d Pals, %d fixed jobs)", p.nome, #pals, fixos), 4)
+    P.aviso(string.format("[Base Profiles] '%s' updated (%d Pals, %d fixed jobs)", p.nome, #pals, fixos), 4,false,{kind="base",phase="result"})
     B.sincronizarExpedicao(true)
 end
 function B.renomear(i, nome)
@@ -195,27 +195,27 @@ function B.renomearBase(id, nome)
     salvar()
     cacheAtual.t = -100
     contextoMemo = nil
-    P.aviso(P.TF("[Bases] %s", (nome ~= "") and P.TF("renamed to '%s'", nome) or P.T("name reset")), 3)
+    P.aviso(P.TF("[Bases] %s", (nome ~= "") and P.TF("renamed to '%s'", nome) or P.T("name reset")), 3,false,{kind="base",phase="result"})
     if P.busca and P.busca.nomes then P.busca.nomes() end
 end
 function B.apagar(i)
     local p = table.remove(prog.perfis, i)
     salvar()
-    if p then P.aviso(P.TF("[Base Profiles] '%s' deleted", p.nome), 3) end
+    if p then P.aviso(P.TF("[Base Profiles] '%s' deleted", p.nome), 3,false,{kind="base",phase="result"}) end
     B.sincronizarExpedicao(true)
 end
 
 -- ------------------------------------------------------------------ carregar (aos poucos, no relogio)
 function B.carregar(i)
     local p = prog.perfis[i]; if not p then return end
-    if B.job then P.aviso("[Base Profiles] a profile is already loading", 3); return end
+    if B.job then P.aviso("[Base Profiles] a profile is already loading", 3,false,{kind="base",phase="error"}); return end
     local c, erro = contexto()
-    if not c then P.aviso(P.TF("[Base Profiles] %s", P.T(erro)), 4); return end
+    if not c then P.aviso(P.TF("[Base Profiles] %s", P.T(erro)), 4,false,{kind="base",phase="error"}); return end
     if not p.baseId then
         p.baseId = c.campS; salvar()                 -- perfil antigo: passa a pertencer a esta base
         P.log("bases: perfil '" .. p.nome .. "' ligado a base " .. c.nome)
     elseif p.baseId ~= c.campS then
-        P.aviso(string.format("[Base Profiles] '%s' belongs to %s - go to that base to load it", p.nome, B.nomeDeId(p.baseId, p.base)), 5)
+        P.aviso(string.format("[Base Profiles] '%s' belongs to %s - go to that base to load it", p.nome, B.nomeDeId(p.baseId, p.base)), 5,false,{kind="base",phase="error"})
         return
     end
     local quer = {}
@@ -228,10 +228,10 @@ end
 -- Clone Formation: copia a formacao de outra base para a base mais proxima e carrega, se nenhum pal estiver em uso em outra base
 function B.clonar(i)
     local p = prog.perfis[i]; if not p then return end
-    if B.job then P.aviso("[Clone Formation] a profile is already loading", 3); return end
+    if B.job then P.aviso("[Clone Formation] a profile is already loading", 3,false,{kind="base",phase="error"}); return end
     local c, erro = contexto()
-    if not c then P.aviso(P.TF("[Clone Formation] %s", P.T(erro)), 4); return end
-    if p.baseId == c.campS then P.aviso("[Clone Formation] this formation already belongs to this base - use Load", 4); return end
+    if not c then P.aviso(P.TF("[Clone Formation] %s", P.T(erro)), 4,false,{kind="base",phase="error"}); return end
+    if p.baseId == c.campS then P.aviso("[Clone Formation] this formation already belongs to this base - use Load", 4,false,{kind="base",phase="error"}); return end
     local quer = {}
     for _, x in ipairs(p.pals) do quer[x.id] = true end
     local bases = P.safe(function() return FindAllOf("PalBaseCampModel") end) or {}
@@ -249,7 +249,7 @@ function B.clonar(i)
         end
     end
     if nUso > 0 then
-        P.aviso(string.format("[Clone Formation] cannot clone: %d Pal(s) are in use at %s", nUso, table.concat(onde, ", ")), 6)
+        P.aviso(string.format("[Clone Formation] cannot clone: %d Pal(s) are in use at %s", nUso, table.concat(onde, ", ")), 6,false,{kind="base",phase="error"})
         P.log("bases: clonar bloqueado, " .. nUso .. " pals em uso")
         return
     end
@@ -257,7 +257,7 @@ function B.clonar(i)
     for _, x in ipairs(p.pals) do copia.pals[#copia.pals + 1] = { id = x.id, g = x.g, uid = x.uid, nome = x.nome, nivel = x.nivel } end
     prog.perfis[#prog.perfis + 1] = copia
     salvar()
-    P.aviso(P.TF("[Clone Formation] cloned to %s (fixed jobs are not copied) - loading...", c.nome), 5)
+    P.aviso(P.TF("[Clone Formation] cloned to %s (fixed jobs are not copied) - loading...", c.nome), 5,false,{kind="base",phase="request"})
     B.carregar(#prog.perfis)
 end
 
@@ -301,7 +301,7 @@ local function terminar(c)
     local txt = string.format("'%s' loaded: %d out, %d in", J.perfil.nome, J.saiu, J.entrou) .. txtFix
     if faltam > 0 then txt = txt .. string.format(", %d not found%s", faltam, J.cheia and " (base full)" or " (party, other base or dead)") end
     B.msg = txt
-    P.aviso(P.TF("[Base Profiles] %s", P.T(txt)), 6)
+    P.aviso(P.TF("[Base Profiles] %s", P.T(txt)), 6,false,{kind="base",phase="result"})
     P.log("bases: " .. txt)
     B.job = nil
 end
@@ -410,20 +410,20 @@ local function capturarGrupo()
 end
 function B.grupoSalvar(nome)
     local pals, erro = capturarGrupo()
-    if not pals then B.gmsg = erro; P.aviso(P.TF("[Party Formations] %s", P.T(erro)), 4); return end
+    if not pals then B.gmsg = erro; P.aviso(P.TF("[Party Formations] %s", P.T(erro)), 4,false,{kind="base",phase="error"}); return end
     nome = (nome and nome ~= "") and nome or ("Party " .. (#prog.grupos + 1))
     prog.grupos[#prog.grupos + 1] = { nome = nome, pals = pals }
     salvar(); B.sincronizarExpedicao(true)
     B.gmsg = string.format("'%s' saved (%d Pals)", nome, #pals)
-    P.aviso(P.TF("[Party Formations] %s", P.T(B.gmsg)), 4)
+    P.aviso(P.TF("[Party Formations] %s", P.T(B.gmsg)), 4,false,{kind="base",phase="result"})
 end
 function B.grupoAtualizar(i)
     local g = prog.grupos[i]; if not g then return end
     local pals, erro = capturarGrupo()
-    if not pals then B.gmsg = erro; P.aviso(P.TF("[Party Formations] %s", P.T(erro)), 4); return end
+    if not pals then B.gmsg = erro; P.aviso(P.TF("[Party Formations] %s", P.T(erro)), 4,false,{kind="base",phase="error"}); return end
     g.pals = pals; salvar(); B.sincronizarExpedicao(true)
     B.gmsg = string.format("'%s' updated (%d Pals)", g.nome, #pals)
-    P.aviso(P.TF("[Party Formations] %s", P.T(B.gmsg)), 4)
+    P.aviso(P.TF("[Party Formations] %s", P.T(B.gmsg)), 4,false,{kind="base",phase="result"})
 end
 function B.grupoRenomear(i, nome)
     local g = prog.grupos[i]; if not g or not nome or nome == "" then return end
@@ -432,12 +432,12 @@ end
 function B.grupoApagar(i)
     local g = table.remove(prog.grupos, i)
     salvar(); B.sincronizarExpedicao(true)
-    if g then B.gmsg = P.TF("'%s' deleted", g.nome); P.aviso(P.TF("[Party Formations] %s", B.gmsg), 3) end
+    if g then B.gmsg = P.TF("'%s' deleted", g.nome); P.aviso(P.TF("[Party Formations] %s", B.gmsg), 3,false,{kind="base",phase="result"}) end
 end
 function B.grupoCarregar(i)
     local g = prog.grupos[i]; if not g then return end
-    if not ENTRAR_NO_GRUPO then B.gmsg = "Load is disabled for now (being fixed)"; P.aviso(P.TF("[Party Formations] %s", P.T(B.gmsg)), 4); return end
-    if B.gjob then P.aviso("[Party Formations] a formation is already loading", 3); return end
+    if not ENTRAR_NO_GRUPO then B.gmsg = "Load is disabled for now (being fixed)"; P.aviso(P.TF("[Party Formations] %s", P.T(B.gmsg)), 4,false,{kind="base",phase="error"}); return end
+    if B.gjob then P.aviso("[Party Formations] a formation is already loading", 3,false,{kind="base",phase="error"}); return end
     local quer = {}
     for _, x in ipairs(g.pals) do quer[x.id] = x end
     B.gjob = { g = g, quer = quer, fase = "sair", saiu = 0, entrou = 0, esperando = {}, falha = {}, t = 0 }
@@ -499,7 +499,7 @@ local function grupoTick()
         for id in pairs(J.quer) do if not naEq[id] then faltam = faltam + 1 end end
         local txt = string.format("'%s' loaded: %d out, %d in", J.g.nome, J.saiu, J.entrou)
         if faltam > 0 then txt = txt .. string.format(", %d not found (in a base, dead or full party)", faltam) end
-        B.gmsg = txt; P.aviso(P.TF("[Party Formations] %s", P.T(txt)), 6); P.log("grupo: " .. txt)
+        B.gmsg = txt; P.aviso(P.TF("[Party Formations] %s", P.T(txt)), 6,false,{kind="base",phase="result"}); P.log("grupo: " .. txt)
         if P.busca and P.busca.escanear then P.busca.escanear() end
         B.gjob = nil
     end
@@ -539,7 +539,7 @@ function B.enviarParaGrupo(slot)
                 local aindaNoBox = false
                 for _, e in ipairs(ler(box)) do if e.info and e.info.iid == iid then aindaNoBox = true end end
                 B.modoGrupo = (m[1] == "swap-base") and 2 or 1
-                P.log("grupo: metodo " .. m[1] .. " FUNCIONOU (ainda no Palbox: " .. tostring(aindaNoBox) .. ")"); P.aviso("[Party] Pal moved to your party", 4)
+                P.log("grupo: metodo " .. m[1] .. " FUNCIONOU (ainda no Palbox: " .. tostring(aindaNoBox) .. ")"); P.aviso("[Party] Pal moved to your party", 4,false,{kind="base",phase="result"})
                 B.gmsg = "Pal moved to your party"
                 if P.busca and P.busca.escanear then P.busca.escanear() end
             else tentar(k + 1) end
@@ -618,7 +618,7 @@ function P.basesTick()
     local J = B.job
     if not J then return end
     local c = contexto()
-    if not c or c.campS ~= J.baseId then B.msg = "load stopped: left the base"; P.aviso("[Base Profiles] load stopped: stay inside your base", 4); B.job = nil; return end
+    if not c or c.campS ~= J.baseId then B.msg = "load stopped: left the base"; P.aviso("[Base Profiles] load stopped: stay inside your base", 4,false,{kind="base",phase="error"}); B.job = nil; return end
     local naBase = ler(c.base)
     J.dentro = {}
     local livres = 0

@@ -136,7 +136,7 @@ function P.grausTick()
             EV.falta and P.T(" - not enough items, stopped") or "", EV.semGasto and P.T(" (item could not be spent: see log)") or "") .. (EV.solto and P.TF("  WARNING: %s", P.T(EV.avisoSolto or "")) or "")
         EV.msg = m
         if aviso then aviso(m) end
-        P.aviso(m, 6)
+        P.aviso(m, 6,false,{kind="lab",phase="result"})
     else
         EV.msg = string.format("Working... %d left", #fila)
         if aviso then aviso(EV.msg) end
@@ -155,7 +155,7 @@ local function novaFila(ops, cb)
     EV.solto = false
     for _, op in ipairs(ops) do if palSolto(op.p) then EV.solto = true; break end end
     EV.avisoSolto = AVISO_SOLTO
-    if EV.solto then P.aviso(AVISO_SOLTO, 8) end
+    if EV.solto then P.aviso(AVISO_SOLTO, 8,false,{kind="lab",phase="warning"}) end
     EV.feitos, EV.falhas, EV.falta, EV.semGasto, EV.resultado = 0, 0, false, false, nil
     if #fila == 0 then EV.msg = "Nothing to do"; if cb then cb(EV.msg) end end
 end

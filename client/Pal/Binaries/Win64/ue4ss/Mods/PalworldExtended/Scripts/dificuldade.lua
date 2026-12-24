@@ -47,14 +47,14 @@ function P.difAplicar(nv)
     end
     if falhas > 0 then
         P.log(string.format("dificuldade: %s - %d arquivos copiados, %d falharam", nv, feitos, falhas))
-        P.aviso("Failed to change the difficulty (see the log)", 6)
+        P.aviso("Failed to change the difficulty (see the log)", 6,false,{kind="settings",phase="error"})
         return
     end
     P.dif.atual = nv
     P.dif.pendente = true
     P.gravarArquivoLua(ARQ, { atual = nv, geracao = D.geracao })
     P.log(string.format("dificuldade: %s aplicada (%d arquivos) - reinicie o jogo", nv, feitos))
-    P.aviso(P.TF("Difficulty %s applied: restart the game", P.difNome(nv)), 8)
+    P.aviso(P.TF("Difficulty %s applied: restart the game", P.difNome(nv)), 8,false,{kind="settings",phase="result"})
 end
 
 P.log("dificuldade: atual " .. P.difNome(P.dif.atual) .. " (" .. #D.arquivos .. " arquivos por variante)")

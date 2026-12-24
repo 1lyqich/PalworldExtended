@@ -192,7 +192,7 @@ local function milhar(n)
 end
 -- Compra o proximo nivel: grava o nivel novo (conferido), cobra o ouro e, se a cobranca falhar, devolve o nivel antigo.
 function C.comprar()
-    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return end
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4,false,{kind="collector",phase="error"}); return end
     -- marcas passo a passo no log (cada linha e gravada na hora): se o jogo cair no meio da compra, a ultima "compra:" mostra onde
     local function cp(msg)
         P.log(string.format("compra: %s | lua %.0f MB | desde save %s s | menu %s", msg, collectgarbage("count") / 1024,
@@ -202,16 +202,16 @@ function C.comprar()
     P.noJogo(function()
         cp("na thread do jogo")
         local n = C.nivel()
-        if nivelBloqueado or not nivelId then P.aviso("The Collector level cannot be saved right now", 5); cp("recusada: nivel bloqueado/sem mundo"); return end
-        if n >= #FAIXAS then P.aviso("The Collector is already at the top level", 4); return end
+        if nivelBloqueado or not nivelId then P.aviso("The Collector level cannot be saved right now", 5,false,{kind="collector",phase="error"}); cp("recusada: nivel bloqueado/sem mundo"); return end
+        if n >= #FAIXAS then P.aviso("The Collector is already at the top level", 4,false,{kind="collector",phase="result"}); return end
         local preco = FAIXAS[n + 1][4]
-        if not (P.itemContar and P.itemTirar) then P.aviso("Buying is not available right now", 5); cp("recusada: sem funcoes de item"); return end
+        if not (P.itemContar and P.itemTirar) then P.aviso("Buying is not available right now", 5,false,{kind="collector",phase="error"}); cp("recusada: sem funcoes de item"); return end
         cp(string.format("nivel %d -> %d, preco %d: contando ouro", n, n + 1, preco))
         local tem = (P.itemContar({ Money = true }) or {}).Money or 0
         cp(string.format("ouro no inventario %d", tem))
-        if tem < preco then P.aviso(P.TF("Not enough gold: level %d costs %s", n + 1, milhar(preco)), 6); cp("recusada: ouro insuficiente"); return end
+        if tem < preco then P.aviso(P.TF("Not enough gold: level %d costs %s", n + 1, milhar(preco)), 6,false,{kind="collector",phase="error"}); cp("recusada: ouro insuficiente"); return end
         cp("gravando o nivel novo")
-        if not gravarNivel(n + 1) then P.aviso("The Collector level could not be saved", 5); P.log("coletor: ERRO ao gravar o nivel " .. (n + 1)); return end
+        if not gravarNivel(n + 1) then P.aviso("The Collector level could not be saved", 5,false,{kind="collector",phase="error"}); P.log("coletor: ERRO ao gravar o nivel " .. (n + 1)); return end
         cp("nivel gravado; cobrando o ouro")
         P.diagCompra = true
         local okT, pago = pcall(P.itemTirar, "Money", preco)
@@ -219,11 +219,11 @@ function C.comprar()
         cp("cobranca terminou: " .. tostring(okT) .. " " .. tostring(pago))
         if not (okT and pago) then
             gravarNivel(n)
-            P.aviso("The payment failed", 5)
+            P.aviso("The payment failed", 5,false,{kind="collector",phase="error"})
             P.log("coletor: pagamento falhou, nivel mantido em " .. n)
             return
         end
-        P.aviso(P.TF("Collector level %d unlocked", n + 1), 6)
+        P.aviso(P.TF("Level %d", n + 1), 6,false,{kind="collector",phase="result"})
         P.log(string.format("coletor: nivel %d comprado por %d de ouro (mundo %s)", n + 1, preco, tostring(nivelId)))
         cp("fim")
     end)

@@ -9,6 +9,10 @@ local BPG = { "Blueprint_AncientArmor_God", "Blueprint_AncientHelmet_God", "Blue
 local BPG_CHANCE = 0.15
 local BPS, salvarBP = P.progSave("PWE_blueprints_god", function(t) t.ids = t.ids or {} end)
 math.randomseed(os.time() + 13); math.random()
+local function atlasCount(inv,id)
+    local n=P.safe(function() return inv:CountItemNum64(FName(id)) end)
+    return type(n)=="number" and n>=0 and n%1==0 and n or nil
+end
 local function blueprintGod()
     if math.random() >= BPG_CHANCE then return end
     local inv = P.safe(function() return P.controle().PlayerState.InventoryData end)
@@ -18,10 +22,11 @@ local function blueprintGod()
     for _, id in ipairs(BPG) do if not ids[id] then livres[#livres + 1] = id end end
     if #livres == 0 then return end
     local item = livres[math.random(#livres)]
+    local atlasBefore=atlasCount(inv,item)
     if pcall(function() inv:AddItem_ServerInternal(FName(item), 1, false, 0.0, true) end) then
         ids[item] = true; BPS.ids = ids; salvarBP()
         P.log("blueprints god: raid ultra -> " .. item .. " (" .. (#livres - 1) .. " restantes)")
-        pcall(function() P.aviso("God Blueprint drop!", 5) end)
+        pcall(function() P.aviso("God Blueprint drop!", 5,false,{kind="loot",phase=atlasBefore and atlasCount(inv,item)==atlasBefore+1 and "success" or "result"}) end)
     end
 end
 -- Skins NAO entram mais na mochila: o drop (masmorra / raid) so LIBERA a skin no Wardrobe e mostra o aviso
@@ -81,9 +86,10 @@ local function estrelaAwakening()
     if math.random() >= ESTRELA_CHANCE then return end
     local inv = P.safe(function() return P.controle().PlayerState.InventoryData end)
     if not P.valid(inv) then return end
+    local atlasBefore=atlasCount(inv,"PWE_AwakeningStar")
     if pcall(function() inv:AddItem_ServerInternal(FName("PWE_AwakeningStar"), 1, false, 0.0, true) end) then
         P.log("awakening star: raid ultra -> PWE_AwakeningStar")
-        pcall(function() P.aviso("Awakening Star drop!", 6) end)
+        pcall(function() P.aviso("Awakening Star drop!", 6,false,{kind="loot",phase=atlasBefore and atlasCount(inv,"PWE_AwakeningStar")==atlasBefore+1 and "success" or "result"}) end)
     end
 end
 local function fim(ultra, id)

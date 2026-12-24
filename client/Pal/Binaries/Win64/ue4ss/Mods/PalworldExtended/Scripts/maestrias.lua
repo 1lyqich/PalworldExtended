@@ -500,7 +500,7 @@ xpInterno = function(id, n, motivo)
     end
     if depois > antes then
         local bonusPct = depois * M.porNivel(id)
-        P.aviso(string.format("[Mastery] %s reached level %d! (+%s%% %s)", P.T(d.nome), depois, fmt(bonusPct), P.T(d.efeito)), 8)
+        P.aviso(string.format("[Mastery] %s reached level %d! (+%s%% %s)", P.T(d.nome), depois, fmt(bonusPct), P.T(d.efeito)), 8,false,{kind="mastery",phase="success",key=tostring(id)})
         if ehServidor() then
             verificarGlobal()          -- as tabelas do servidor seguem o melhor nivel online; so refaz se o global mudou
         elseif P.maestriaNivelMudou then pcall(P.maestriaNivelMudou, id) end
@@ -696,7 +696,7 @@ function M.aplicarRemoto(est)
         if dep > antes[id] then
             mudou = true
             local d = D.maestrias[id]
-            P.aviso(string.format("[Mastery] %s reached level %d! (+%s%% %s)", P.T(d.nome), dep, fmt(M.bonus(id)), P.T(d.efeito)), 8)
+            P.aviso(string.format("[Mastery] %s reached level %d! (+%s%% %s)", P.T(d.nome), dep, fmt(M.bonus(id)), P.T(d.efeito)), 8,false,{kind="mastery",phase="success",key=tostring(id)})
             if P.maestriaNivelMudou then pcall(P.maestriaNivelMudou, id) end
         end
     end

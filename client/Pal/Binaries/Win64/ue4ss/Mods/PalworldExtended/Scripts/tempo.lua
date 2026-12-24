@@ -48,7 +48,7 @@ end
 
 local function mudar(h)
     local tm = gerente()
-    if not tm then P.aviso("[Time] time system not found", 3); return false end
+    if not tm then P.aviso("[Time] time system not found", 3,false,{kind="settings",phase="error"}); return false end
     local tentativas = {
         function() tm:SetGameTime_FixDay(h) end,
         function() tm:SetGameTime_NextDay_FixHour(h) end,
@@ -65,24 +65,24 @@ local function mudar(h)
     local cm = P.safe(function() return FindFirstOf("PalCheatManager") end)
     if P.valid(cm) and pcall(function() cm:SetTime(h) end) then P.log("tempo: hora -> " .. h .. " (cheat)"); return true end
     P.log("tempo: nenhum metodo de mudar a hora funcionou (veja a lista de funcoes acima)")
-    P.aviso("[Time] could not change the time (see log)", 4)
+    P.aviso("[Time] could not change the time (see log)", 4,false,{kind="settings",phase="error"})
     return false
 end
 
 -- no cliente com servidor dedicado na mesma maquina a hora quem muda e o servidor (servcmd.lua); sem servidor, muda aqui mesmo
 local function aoServidor(cmd)
-    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return true end
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4,false,{kind="settings",phase="error"}); return true end
     if P.servcmd and P.servcmd.enviar(cmd) then return true end
-    if P.servcmd and P.servcmd.clienteRemoto() then P.aviso(P.T("Only the server can do that"), 4); return true end
+    if P.servcmd and P.servcmd.clienteRemoto() then P.aviso(P.T("Only the server can do that"), 4,false,{kind="settings",phase="error"}); return true end
     return false
 end
 function T.dia()
-    if aoServidor("tempo dia") then T.msg = "day (08:00)"; P.aviso("[Time] Day - 08:00", 3); return end
-    P.noJogo(function() if mudar(T.DIA) then T.msg = "day (08:00)"; P.aviso("[Time] Day - 08:00", 3) end end)
+    if aoServidor("tempo dia") then T.msg = "day (08:00)"; P.aviso("[Time] Day - 08:00", 3,false,{kind="settings",phase="request"}); return end
+    P.noJogo(function() if mudar(T.DIA) then T.msg = "day (08:00)"; P.aviso("[Time] Day - 08:00", 3,false,{kind="settings",phase="result"}) end end)
 end
 function T.noite()
-    if aoServidor("tempo noite") then T.msg = "night (22:00)"; P.aviso("[Time] Night - 22:00", 3); return end
-    P.noJogo(function() if mudar(T.NOITE) then T.msg = "night (22:00)"; P.aviso("[Time] Night - 22:00", 3) end end)
+    if aoServidor("tempo noite") then T.msg = "night (22:00)"; P.aviso("[Time] Night - 22:00", 3,false,{kind="settings",phase="request"}); return end
+    P.noJogo(function() if mudar(T.NOITE) then T.msg = "night (22:00)"; P.aviso("[Time] Night - 22:00", 3,false,{kind="settings",phase="result"}) end end)
 end
 function T.trocar()
     P.noJogo(function()

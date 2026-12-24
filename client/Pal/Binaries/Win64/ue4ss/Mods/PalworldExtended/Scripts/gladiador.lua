@@ -332,12 +332,12 @@ local function terminar(venceu, motivo)
         if S.n >= prog.liberado and S.n < #NIVEIS then prog.liberado = S.n + 1 end
         salvar()
         S.msg = P.TF("%s defeated! %s", nv.nome, table.concat(txt, ", "))
-        P.aviso(S.msg, 10)
+        P.aviso(S.msg, 10,false,{kind="arena",phase="progress"})
         P.log("gladiador: vitoria contra " .. nv.id .. " (" .. table.concat(txt, ", ") .. ")")
         voltar()
     else
         S.msg = P.TF("%s: you lost (%s)", nv.nome, P.T(motivo))
-        P.aviso(S.msg, 6)
+        P.aviso(S.msg, 6,false,{kind="arena",phase="progress"})
         P.log("gladiador: derrota contra " .. nv.id .. " - " .. motivo)
         if motivo ~= "you died" then voltar() end
     end
@@ -380,7 +380,7 @@ function P.gladTick()
             local a = eu()
             local p = a and pos(a)
             S.pertoNPC = p and dist2(p, { X = G.npc.x, Y = G.npc.y, Z = G.npc.z }) < (G.raioNPC or 400) ^ 2 or false
-            if S.pertoNPC and not P.menu.aberto then P.toast = { t = "[Y / 2x L3] The Last Gladiator", ate = P.agora() + 1.2 } end
+            if S.pertoNPC and not P.menu.aberto then if P.alerts then P.alerts.setStatus("[Y / 2x L3] The Last Gladiator",1.2,{kind="arena",phase="progress",key="gladiador"}) else P.toast = { t = "[Y / 2x L3] The Last Gladiator", ate = P.agora() + 1.2 } end end
         end
         return
     end
@@ -427,7 +427,7 @@ function P.gladTick()
     local n = vivos()
     if n == 0 then terminar(true) return end
     local resta = math.max(0, math.floor(S.fim - P.agora()))
-    P.toast = { t = string.format("%s  |  Lv %d  |  %d:%02d", NIVEIS[S.n].nome, S.nivel, resta // 60, resta % 60), ate = P.agora() + 1.2 }
+    if P.alerts then P.alerts.setStatus(string.format("%s  |  Lv %d  |  %d:%02d", NIVEIS[S.n].nome, S.nivel, resta // 60, resta % 60),1.2,{kind="arena",phase="progress",key="gladiador"}) else P.toast = { t = string.format("%s  |  Lv %d  |  %d:%02d", NIVEIS[S.n].nome, S.nivel, resta // 60, resta % 60), ate = P.agora() + 1.2 } end
 end
 
 RegisterKeyBind(Key.Y, function()

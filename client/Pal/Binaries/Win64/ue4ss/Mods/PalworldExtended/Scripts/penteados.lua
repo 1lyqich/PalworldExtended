@@ -27,7 +27,7 @@ local function liberarTodos(motivo)
     ST.feito = true
     salvar()
     P.log("penteados: " .. motivo .. " -> " .. tostring(n) .. " penteado(s) liberado(s), " .. dados .. "/" .. tot .. " item(ns) entregue(s)")
-    pcall(function() P.aviso("Boss hairstyles unlocked! (Wardrobe > Helmet)", 8) end)
+    pcall(function() P.aviso("Boss hairstyles unlocked! (Wardrobe > Helmet)", 8,false,{kind="wardrobe",phase="result"}) end)
     return true
 end
 K.liberarTodos = liberarTodos

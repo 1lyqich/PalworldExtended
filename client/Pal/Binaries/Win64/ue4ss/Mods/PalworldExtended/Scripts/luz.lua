@@ -345,13 +345,13 @@ end
 function P.luzAdicionarDoInvocado(grupo)
     grupo = grupo or 1
     local cur = P.invocado()
-    if not cur then P.aviso("Summon a Pal to take its passives", 4); return end
+    if not cur then P.aviso("Summon a Pal to take its passives", 4,false,{kind="lab",phase="error"}); return end
     local novos = 0
     for _, p in ipairs(P.passivasDe(cur.ip)) do
         local id = normal(p.id)
         if P.cfg.luzGrupos[id] ~= grupo then P.cfg.luzGrupos[id] = grupo; novos = novos + 1 end
     end
     P.salvarCfg()
-    P.aviso(string.format("Light: %d passives from the summoned Pal added to priority %d", novos, grupo), 4)
+    P.aviso(string.format("Light: %d passives from the summoned Pal added to priority %d", novos, grupo), 4,false,{kind="lab",phase="result"})
     P.luzMudou()
 end

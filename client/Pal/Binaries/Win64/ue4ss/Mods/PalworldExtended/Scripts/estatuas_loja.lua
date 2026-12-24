@@ -342,8 +342,8 @@ function P.estatuasLojaTick()
     if mudou then
         prog.convertidos = conv; salvar()
         local r = pendentes(itens)
-        if r > 0 then P.aviso(string.format("[Effigies] %d bought Effigies left to collect", r), 2)
-        else P.aviso("[Effigies] all bought Effigies collected", 3) end
+        if r > 0 then P.aviso(string.format("[Effigies] %d bought Effigies left to collect", r), 2,false,{kind="effigy",phase="result"})
+        else P.aviso("[Effigies] all bought Effigies collected", 3,false,{kind="effigy",phase="result"}) end
     end
     -- longe ou sumiu sem contar: recria perto
     local _, euA = P.jogadorIP()
@@ -361,7 +361,7 @@ function P.estatuasLojaTick()
     if falhas >= 3 then
         for _, a in ipairs(ativas) do destruir(a) end
         ativas = {}
-        proximo = P.agora() + 1e9; P.aviso("[Effigies] conversion failed, see log", 5); return
+        proximo = P.agora() + 1e9; P.aviso("[Effigies] conversion failed, see log", 5,false,{kind="effigy",phase="error"}); return
     end
     for _, a in ipairs(ativas) do if (a.tentou or 0) < 20 then pcall(autoPegar, a) end end
     -- completa ate MAX_ATIVAS
@@ -387,6 +387,6 @@ function P.estatuasLojaTick()
         end
     end
     if novas > 0 then
-        P.aviso(string.format("[Effigies] Bought Effigies in front of you - collecting (%d left)", pendentes(itens)), 3)
+        P.aviso(string.format("[Effigies] Bought Effigies in front of you - collecting (%d left)", pendentes(itens)), 3,false,{kind="effigy",phase="result"})
     end
 end

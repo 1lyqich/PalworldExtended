@@ -368,7 +368,7 @@ function C.entregarPontos()
     end
     salvar()
     P.log(string.format("conquerer: +%d pontos de status entregues (livres %d; entregues %d/%d)", dado, novo, estado.entregues, estado.pontos))
-    pcall(function() P.aviso(P.TF("World Conquerer: +%s status point(s)", dado), 4) end)
+    pcall(function() P.aviso(P.TF("World Conquerer: +%s status point(s)", dado), 4,false,{kind="awakening",phase="progress"}) end)
     -- Conferencia: se o jogo sobrescrever o valor (load ainda terminando / o servidor manda o dele), o ponto nao valeu.
     -- Nao pode ficar contado como entregue: desfaz no ledger e tenta de novo no proximo ciclo (nunca cria ponto fantasma).
     if antes and antes > 0 then
@@ -632,7 +632,7 @@ function C.ativarAwakening()
         if e then e.awakeningPending = nil end
         if not consumiu or not e then
             P.log("conquerer: Awakening nao ativado, a Awakening Star nao foi consumida")
-            pcall(function() P.aviso("Awakening failed: could not use the Awakening Star", 4) end)
+            pcall(function() P.aviso("Awakening failed: could not use the Awakening Star", 4,false,{kind="awakening",phase="error"}) end)
             return
         end
         e.awakened = true
@@ -640,7 +640,7 @@ function C.ativarAwakening()
         P.log("conquerer: personagem despertado; Awakening Star consumida")
         if P.nivelConquerAplicar then pcall(P.nivelConquerAplicar) end
         pcall(C.aplicarAura)
-        pcall(function() P.aviso("Awakening complete!", 5) end)
+        pcall(function() P.aviso("Awakening complete!", 5,false,{kind="awakening",phase="result"}) end)
     end)
     return true
 end
@@ -661,7 +661,7 @@ end
 function C.recarregarMercy()
     mercyFila.mercy_player, mercyFila.mercy_pal = {}, {}
     P.log("conquerer TESTE: cargas do Revive/Pal Revive recarregadas")
-    pcall(function() P.aviso("Revive charges recharged", 3) end)
+    pcall(function() P.aviso("Revive charges recharged", 3,false,{kind="revive",phase="recharge"}) end)
 end
 function C.mercyCargas(id)
     local n = C.nivelHabilidade(id)
@@ -718,7 +718,7 @@ local function mercyPals()
                 mercyGasta("mercy_pal")
                 pcall(function() ip:FullRecoveryHP() end)
                 P.log(string.format("conquerer: Pal Mercy (recarga %.0f s)", C.mercyRecarga()))
-                pcall(function() P.aviso("Pal Revive! Your Pal was healed", 4) end)
+                pcall(function() P.aviso("Pal Revive! Your Pal was healed", 4,false,{kind="revive",phase="result"}) end)
             end
         end)
     end)
@@ -881,7 +881,7 @@ pcall(RegisterHook, "/Script/Pal.PalCharacter:OnDeadCharacter", function(self)
                     if P.geracao ~= g0 then return end
                     if encher("encheu a vida") then
                         mercyGasta("mercy_player")
-                        pcall(function() P.aviso("Revive! You came back", 4) end)
+                        pcall(function() P.aviso("Revive! You came back", 4,false,{kind="revive",phase="success"}) end)
                         hudVoltar("vida cheia")
                         for _, ms in ipairs({ 2500, 7500 }) do ExecuteInGameThreadWithDelay(ms, function() if P.geracao == g0 then encher("reforco " .. ms); hudVoltar("reforco " .. ms) end end) end
                     else
@@ -1013,7 +1013,7 @@ local function palReviverCaido(pal, ip, comp, g0, chave)
         P.log("conquerer: Pal Revive grupo +700 ms: " .. palNoGrupo(ip) .. " | ator: " .. palAtorDiag(pal))
         if P.safe(function() return ip:IsDead() end) ~= true then
             mercyGasta("mercy_pal")
-            pcall(function() P.aviso("Pal Revive! Your Pal got back up", 4) end)
+            pcall(function() P.aviso("Pal Revive! Your Pal got back up", 4,false,{kind="revive",phase="result"}) end)
             -- O Pal reviveu preso no lugar (parado): recolhe para a esfera; basta invocar de novo.
             ExecuteInGameThreadWithDelay(1200, function()
                 if P.geracao ~= g0 or not P.valid(pal) then return end
@@ -1247,7 +1247,7 @@ end
 pcall(RegisterKeyBind, Key.R, { ModifierKey.CONTROL, ModifierKey.SHIFT }, function()
     ExecuteInGameThread(function()
         if P.cfg.conquererTeste then pcall(C.recarregarMercy)
-        else pcall(function() P.aviso("Recharge works only in World Conquerer Test mode", 3) end) end
+        else pcall(function() P.aviso("Recharge works only in World Conquerer Test mode", 3,false,{kind="revive",phase="error"}) end) end
     end)
 end)
 function P.conquererTick()

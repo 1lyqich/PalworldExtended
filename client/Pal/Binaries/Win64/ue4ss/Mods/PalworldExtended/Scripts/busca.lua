@@ -804,7 +804,7 @@ corpoBusca = function(D)
                     local ok, err = false, "party service not loaded"
                     if P.bases and P.bases.enviarParaGrupo then ok, err = P.bases.enviarParaGrupo(p.sl) end
                     Q.msg = ok and P.TF("Sending %s to your party...", p.nome) or P.TF("Could not send: %s", P.T(tostring(err)))
-                    P.aviso(P.TF("[PalBoxSearch] %s", P.T(Q.msg)), 4)
+                    P.aviso(P.TF("[PalBoxSearch] %s", P.T(Q.msg)), 4,false,{kind="lab",phase="result"})
                     Q.det = nil
                     redesenhar()
                 end)
@@ -822,7 +822,7 @@ corpoBusca = function(D)
                         local ok, err = false, "base service not loaded"
                         if P.bases and P.bases.enviarParaBase then ok, err = P.bases.enviarParaBase(p.sl, b.camp) end
                         Q.msg = ok and P.TF("Sent %s to %s. Updating the lists...", p.nome, b.nome) or P.TF("Could not send: %s", P.T(tostring(err)))
-                        P.aviso(P.TF("[PalBoxSearch] %s", P.T(Q.msg)), 4)
+                        P.aviso(P.TF("[PalBoxSearch] %s", P.T(Q.msg)), 4,false,{kind="lab",phase="result"})
                         Q.det = nil
                         redesenhar()
                     end)

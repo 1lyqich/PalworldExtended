@@ -33,9 +33,9 @@ local S = P.cerco
 local function remoto() return P.servcmd ~= nil and P.servcmd.clienteRemoto() end
 local function aoServidor(cmd)
     -- so o dono do servidor: amigo remoto nao inicia/cancela osada nem paga clemencia
-    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return true end
-    if P.servcmd and P.servcmd.enviar(cmd) then P.aviso(P.T("Sent to the server"), 4); return true end
-    if remoto() then P.aviso(P.T("Only the server can do that"), 4); return true end
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4,false,{kind="siege",phase="error"}); return true end
+    if P.servcmd and P.servcmd.enviar(cmd) then P.aviso(P.T("Sent to the server"), 4,false,{kind="siege",phase="request"}); return true end
+    if remoto() then P.aviso(P.T("Only the server can do that"), 4,false,{kind="siege",phase="error"}); return true end
     return false
 end
 local logouSemBase = false
@@ -50,7 +50,7 @@ local AVISO_MIN = 5
 local function limiteEtapa() return (CF.limiteEtapaMin or 5) * 60 end        -- tempo maximo de cada onda
 
 local function chat(msg)
-    P.aviso(msg, 8)
+    P.aviso(msg, 8,false,{kind="siege",phase="active"})
     local u = P.safe(function() return StaticFindObject("/Script/Pal.Default__PalUtility") end)
     local pc = P.controle()
     local w = pc and P.safe(function() return pc:GetWorld() end)
@@ -355,13 +355,16 @@ function P.cercoPainel()
         if e and type(e.painel) == "string" and e.painel ~= "" then
             local t = {}
             for p in e.painel:gmatch("[^|]+") do t[#t + 1] = p end
-            if #t > 0 then return t end
+            if #t > 0 then
+                if e.aviso=="1" then return t,{kind="siege",phase="warning"} end
+                return t,{kind="siege",phase="active"}
+            end
         end
         return nil
     end
     local av = P.cercoAviso and P.cercoAviso()
     if av then
-        return { P.TF("Siege incoming  -  %s", mmss(av.falta)), P.T("F10 > World: Start now"), P.TF("or Pay for clemency (%s gold)", milhar(av.custo)) }
+        return { P.TF("Siege incoming  -  %s", mmss(av.falta)), P.T("F10 > World: Start now"), P.TF("or Pay for clemency (%s gold)", milhar(av.custo)) }, {kind="siege",phase="warning"}
     end
     if not (S.ativo and S.forcado) then return nil end
     local total = S.etapas and #S.etapas or 1
@@ -463,7 +466,7 @@ end
 function P.cercoJa()
     if aoServidor("cerco ja") then return end
     P.noJogo(function()
-        if not P.cercoAviso() then P.aviso("No siege is approaching", 4); return end
+        if not P.cercoAviso() then P.aviso("No siege is approaching", 4,false,{kind="siege",phase="error"}); return end
         S.seg = S.prox                                    -- o proximo batimento do cerco comeca a invasao
         chat("[SIEGE] You called them: the attackers are coming now!")
     end)
@@ -472,11 +475,11 @@ function P.cercoClemencia()
     if aoServidor("cerco clemencia") then return end
     P.noJogo(function()
         local av = P.cercoAviso()
-        if not av then P.aviso("No siege is approaching", 4); return end
-        if not (P.itemContar and P.itemTirar) then P.aviso("Clemency is not available right now", 5); return end
+        if not av then P.aviso("No siege is approaching", 4,false,{kind="siege",phase="error"}); return end
+        if not (P.itemContar and P.itemTirar) then P.aviso("Clemency is not available right now", 5,false,{kind="siege",phase="error"}); return end
         local tem = (P.itemContar({ Money = true }) or {}).Money or 0
-        if tem < av.custo then P.aviso(string.format("Not enough gold: clemency costs %s", milhar(av.custo)), 6); return end
-        if not P.itemTirar("Money", av.custo) then P.aviso("The payment failed", 5); return end
+        if tem < av.custo then P.aviso(string.format("Not enough gold: clemency costs %s", milhar(av.custo)), 6,false,{kind="siege",phase="error"}); return end
+        if not P.itemTirar("Money", av.custo) then P.aviso("The payment failed", 5,false,{kind="siege",phase="error"}); return end
         S.seg, S.prox, avisado = 0, sortear(), {}
         chat(string.format("[SIEGE] The attackers took %s gold and withdrew. Next siege in about %d minutes.", milhar(av.custo), math.floor(S.prox / 60)))
         P.log("cerco: clemencia paga: " .. av.custo)
@@ -597,14 +600,14 @@ end
 local function chamarChefes() prepararEtapa(#(S.etapas or {}), CF.esperaChefesSeg or 10) end
 
 local function iniciar(soChefes)
-    if S.ativo then P.aviso("A siege is already in progress", 4); return end
+    if S.ativo then P.aviso("A siege is already in progress", 4,false,{kind="siege",phase="error"}); return end
     if remoto() then
         S.msg = "server side"
         P.log("cerco: cliente de servidor - a invasao e iniciada no servidor")
         return
     end
     local c, erro = contexto()
-    if not c then P.aviso(P.TF("Siege: %s", P.T(erro)), 6); S.msg = erro; P.log("cerco: nao comecou (" .. tostring(erro) .. ")"); return end
+    if not c then P.aviso(P.TF("Siege: %s", P.T(erro)), 6,false,{kind="siege",phase="error"}); S.msg = erro; P.log("cerco: nao comecou (" .. tostring(erro) .. ")"); return end
     ctx = c
     preparar()
     local Pl = P.nivelJogador() or 1

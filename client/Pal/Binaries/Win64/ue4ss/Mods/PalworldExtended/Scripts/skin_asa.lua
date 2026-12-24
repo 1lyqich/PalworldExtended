@@ -1291,7 +1291,7 @@ function S.salvarPreset(n)
     S.presets[n] = t
     salvarPresets()
     P.log("guarda_roupa: preset " .. n .. " salvo")
-    pcall(function() P.aviso(P.TF("%s saved", S.nomePreset(n)), 3) end)
+    pcall(function() P.aviso(P.TF("%s saved", S.nomePreset(n)), 3,false,{kind="wardrobe",phase="result"}) end)
 end
 function S.carregarPreset(n)
     local pr = S.presets[n]; if not pr then return end
@@ -1309,7 +1309,7 @@ function S.carregarPreset(n)
         end
     end
     P.log("guarda_roupa: preset " .. n .. " carregando")
-    pcall(function() P.aviso(P.TF("Loading %s...", S.nomePreset(n)), 3) end)
+    pcall(function() P.aviso(P.TF("Loading %s...", S.nomePreset(n)), 3,false,{kind="wardrobe",phase="request"}) end)
 end
 local function resumoPreset(n)
     local pr = S.presets[n]; if not pr then return "empty" end
@@ -1383,7 +1383,7 @@ local function proxAviso()
     local tx = table.remove(S.fila, 1)
     if not tx then S.mostrando = false; return end
     S.mostrando = true
-    pcall(function() P.aviso(tx, 4) end)
+    pcall(function() P.aviso(tx, 4,false,{kind="wardrobe",phase="success"}) end)
     ExecuteWithDelay(4300, proxAviso)
 end
 function S.avisarSkin(id)
@@ -1611,7 +1611,7 @@ pcall(RegisterKeyBind, Key.B, { ModifierKey.CONTROL, ModifierKey.SHIFT }, functi
     ExecuteInGameThread(function()
         local ok, n = pcall(S.liberarTudo)
         n = ok and n or 0
-        pcall(function() P.aviso(n > 0 and ("Wardrobe: " .. n .. " skins unlocked") or "Wardrobe: all skins already unlocked", 4) end)
+        pcall(function() P.aviso(n > 0 and ("Wardrobe: " .. n .. " skins unlocked") or "Wardrobe: all skins already unlocked", 4,false,{kind="wardrobe",phase="result"}) end)
     end)
 end)
 

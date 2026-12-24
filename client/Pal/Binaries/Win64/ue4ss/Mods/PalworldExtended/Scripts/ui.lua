@@ -1322,7 +1322,12 @@ function U.pronto(overlay)
     end
     local desde = P.mundoDesde
     if desde and (P.t - desde) < ESPERA_MENU then
-        pcall(P.aviso, P.TF("Loading the world... menu opens in %d s", math.ceil(ESPERA_MENU - (P.t - desde))), 3, true)
+        local sec=math.ceil(ESPERA_MENU - (P.t - desde))
+        local m={kind="system",phase="load",key="loading_world"}
+        local lang=P.i18n and P.i18n.carregado
+        if lang=="ru" then m.title="Загрузка мира";m.body="Меню откроется через";m.timer=sec.." с"
+        elseif lang=="en" then m.title="Loading the world";m.body="Menu opens in";m.timer=sec.." s" end
+        pcall(P.aviso, P.TF("Loading the world... menu opens in %d s", sec), 3, true,m)
         return false
     end
     return true

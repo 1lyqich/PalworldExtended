@@ -288,12 +288,12 @@ end
 
 -- Mercy Hit: liga/desliga (F8 ou F10); a proxima batida reaplica no jogador e no pal
 function P.mercyAlternar()
-    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4); return end
+    if P.servcmd and P.servcmd.souDono and not P.servcmd.souDono() then P.aviso(P.T("Only the host can do that"), 4,false,{kind="settings",phase="error"}); return end
     P.cfg.mercy = not P.cfg.mercy
     S.forcar = true
     if P.salvarCfg then P.salvarCfg() end
     if P.servcmd and P.servcmd.enviar then pcall(P.servcmd.enviar, "mercy " .. (P.cfg.mercy and "on" or "off")) end
-    P.aviso(P.TF("Mercy Hit: %s", P.T(P.cfg.mercy and "ON (you and your Pal leave enemies at 1 HP)" or "OFF")), 4)
+    P.aviso(P.TF("Mercy Hit: %s", P.T(P.cfg.mercy and "ON (you and your Pal leave enemies at 1 HP)" or "OFF")), 4,false,{kind="settings",phase="result"})
 end
 
 -- mundo trocado (inclusive a tela inicial): devolve tudo que as estatuas mudaram nas tabelas do jogo e esquece o que foi aplicado

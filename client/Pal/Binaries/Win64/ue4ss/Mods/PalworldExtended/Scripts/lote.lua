@@ -662,7 +662,7 @@ function P.loteExecTick()
         L.msg = P.TF("%s - %s: %d done, %d stopped (items/limit), %d items used, %.0f s", nomeTipo(res.tipo),
             P.loteOnde(), res.ok, res.recusado, res.itens, P.agora() - res.inicio)
         grava("lote: " .. L.msg)
-        P.aviso(L.msg, 8)
+        P.aviso(L.msg, 8,false,{kind="lab",phase="result"})
     else
         L.msg = P.TF("%s - %s: %d Pals left...", nomeTipo(res.tipo), P.loteOnde(), #fila)
     end

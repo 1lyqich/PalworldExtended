@@ -92,10 +92,10 @@ function R.pedir(fonte)
     P.noJogo(function()
         local lista, err, vistos, nomeBase
         if fonte == "base" then lista, err, vistos, nomeBase = mortosBase() else lista, err, vistos = mortosPalbox() end
-        if not lista then P.aviso(P.TF("[Revive] %s", P.T(tostring(err))), 4); return end
+        if not lista then P.aviso(P.TF("[Revive] %s", P.T(tostring(err))), 4,false,{kind="revive",phase="error"}); return end
         local tem = pocoes()
         if #lista == 0 then
-            P.aviso(string.format("[Revive] No dead Pals in the %s (%d checked).", onde(fonte, nomeBase), vistos or 0), 4)
+            P.aviso(string.format("[Revive] No dead Pals in the %s (%d checked).", onde(fonte, nomeBase), vistos or 0), 4,false,{kind="revive",phase="result"})
             if P.ui and P.ui.montar then P.ui.montar() end
             return
         end
@@ -108,11 +108,11 @@ function R.confirmar()
     local c = R.confirma
     R.confirma = nil
     if not c then return end
-    if c.vai < 1 then P.aviso("[Revive] You have no Revive Potions.", 4); return end
+    if c.vai < 1 then P.aviso("[Revive] You have no Revive Potions.", 4,false,{kind="revive",phase="error"}); return end
     R.fila, R.pend, R.res = {}, {}, { ok = 0, falhou = 0, usadas = 0, total = c.vai, onde = c.onde }
     for i = 1, c.vai do R.fila[#R.fila + 1] = c.lista[i] end
     R.ativo = true
-    P.aviso(string.format("[Revive] Reviving %d Pal(s) in the %s...", c.vai, c.onde), 4)
+    P.aviso(string.format("[Revive] Reviving %d Pal(s) in the %s...", c.vai, c.onde), 4,false,{kind="revive",phase="progress"})
 end
 
 local function usarPocao(id)
@@ -149,7 +149,7 @@ function R.tick()
     end
     if #R.fila == 0 and #R.pend == 0 then
         R.ativo = false
-        P.aviso(string.format("[Revive] Done: %d revived, %d failed (%d potion(s) used) - %s.", R.res.ok, R.res.falhou, R.res.usadas, R.res.onde), 8)
+        P.aviso(string.format("[Revive] Done: %d revived, %d failed (%d potion(s) used) - %s.", R.res.ok, R.res.falhou, R.res.usadas, R.res.onde), 8,false,{kind="revive",phase=(R.res.ok>0 and R.res.falhou==0) and "success" or "result"})
         if P.ui and P.ui.montar then P.ui.montar() end
     end
 end
