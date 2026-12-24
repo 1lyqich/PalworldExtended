@@ -14,6 +14,7 @@ P.olho = { alcance = 0, alvo = nil, selvagens = {} }
 local O = P.olho
 O.slots = slots
 local CONE = math.cos(math.rad(6))
+local avisoAtivo = false
 
 local function recalcularElmo()
     local melhor = 0
@@ -21,11 +22,14 @@ local function recalcularElmo()
         local m = ALCANCES[item]
         if m and m > melhor then melhor = m end
     end
-    if (melhor > 0) ~= (O.alcance > 0) then
-        P.aviso(melhor > 0 and string.format("Seer's Eye: active (range %d m)", melhor) or "Seer's Eye: off", 4,false,{kind="settings",phase="result"})
+    -- Alcance e uma propriedade do elmo, nao uma confirmacao de que o HUD esta ligado.
+    local ativo = melhor > 0 and P.cfg.olho ~= false
+    if ativo ~= avisoAtivo then
+        avisoAtivo = ativo
+        P.aviso(ativo and string.format("Seer's Eye: active (range %d m)", melhor) or "Seer's Eye: off", 4,false,{kind="settings",phase="result"})
     end
     O.alcance = melhor
-    if melhor == 0 then O.alvo = nil end
+    if not ativo then O.alvo = nil end
 end
 
 local function itemDoSlot(itemSlot)

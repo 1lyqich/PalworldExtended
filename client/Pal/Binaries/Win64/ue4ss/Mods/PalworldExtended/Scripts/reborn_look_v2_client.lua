@@ -6,20 +6,58 @@ return function(P)
  local gate=require('remote_look_selection_gate').new();local track={}
  local lastAt,seen,fail,world=nil,{},{},nil
  local nextObserver=nil
+ -- Presentation-only receipt of the already accepted, exact owner publication.
+ -- Riding never authorizes an RPC; any identity, publication or intent change clears it.
+ local ownerVisual,ridingPresentation=nil,false
  local function reset()
+  ownerVisual,ridingPresentation=nil,false
   v.reset();gate(nil,nil,nil,nil,0);track={};nextObserver=nil;lastAt,seen,fail,world=nil,{},{},nil
   if P.skinAsa and P.skinAsa.rebornRemoteConfirm then P.skinAsa.rebornRemoteConfirm(nil) end
+ end
+ local function retainRider(pc,me)
+  local r=ownerVisual
+  local skin=P.skinAsa
+  if not r or not skin or not skin.rebornRemoteGetIntent then return false end
+  return P.safe(function()
+   local mounted=pc:K2_GetPawn()
+   if not P.valid(mounted) or h.eq(mounted,me) or pc:IsRiding()~=true or
+      not h.eq(pc:GetRiderCharacter(),me) or not h.live(me) then return false end
+   local w=me:GetWorld()
+   if h.a(w)~=r.wa or not h.eq(mounted:GetWorld(),w) or
+      h.a(me)~=r.pa or h.a(pc)~=r.co or h.a(pc.PlayerState)~=r.ps or
+      not h.eq(pc.PlayerState,me.PlayerState) then return false end
+   local reverse=me.PlayerState:GetPawn()
+   if not h.eq(reverse,me) and not h.eq(reverse,mounted) then return false end
+   local c=h.find(me,false)
+   local requested,seq=skin.rebornRemoteGetIntent()
+   return h.a(c)==r.ca and c.PackedAppearance==r.pv and seq==r.seq and
+      (requested==nil or requested==r.id)
+  end)==true
  end
  P.aoNovoMundo(reset)
  return function()
   if not P.servcmd or P.servcmd.autoridade()~=false or P.carregando then if world then reset()end;return end
   local t=P.agora();if lastAt and t>=lastAt and t-lastAt<0.5 then return end;lastAt=t
   local _,me=P.jogadorIP();local pc=P.controle()
-  if not P.valid(me) or not P.valid(pc) or not h.eq(pc:K2_GetPawn(),me) or not me:IsLocallyControlled() then if world then reset()end;return end
+  if not P.valid(me) or not P.valid(pc) then if world then reset()end;return end
+  if not h.eq(pc:K2_GetPawn(),me) or not me:IsLocallyControlled() then
+   if retainRider(pc,me) then
+    -- Keep only the already-confirmed local rider presentation. Retire the
+    -- observer leases as before. Do not call the owner gate or Send RPCs here.
+    if not ridingPresentation then
+     v.reset();track={};nextObserver=nil;seen,fail={},{}
+     ridingPresentation=true;mark("rider_presentation_retained")
+    end
+    return
+   end
+   if world then reset()end;return
+  end
+  ridingPresentation=false
   local w=me:GetWorld();local wa=h.a(w);if not wa then reset();return end;if world and world~=wa then reset()end;world=wa
   mark("client_owner_ready");local c=h.find(me,false)
  local skin=P.skinAsa
  local selected
+ ownerVisual=nil
  if skin and skin.rebornRemoteGetIntent and skin.rebornRemoteConfirm and c and h.live(me)
     and h.eq(pc.PlayerState,me.PlayerState) and h.eq(me.PlayerState:GetPawn(),me) then
   local ca,pa,co,ps=h.a(c),h.a(me),h.a(pc),h.a(pc.PlayerState)
@@ -32,6 +70,10 @@ return function(P)
    if not h.eq(c,h.find(me,false)) or not h.eq(pc:K2_GetPawn(),me) or not h.live(me) then error("look_owner_changed") end
    c:Server_RequestLook(k)
   end)
+  if selected and catalog[selected] and epoch and math.type(pv)=="integer" and pv%256==selected and
+     (requested==nil or requested==catalog[selected]) then
+   ownerVisual={wa=wa,ca=ca,pa=pa,co=co,ps=ps,pv=pv,seq=seq,id=catalog[selected]}
+  end
  else
   gate(nil,nil,nil,nil,t)
  end
